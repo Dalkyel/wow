@@ -1,19 +1,43 @@
 const calculatorState={recipeId:selectedRecipe,destination:'vendor',minimumProfit:1,salePrice:null,
-  prices:new Map(),choices:new Map(),shape:null,quoteLabels:new Map(),fixedLabels:new Map()};
+  prices:new Map(),choices:new Map(),planSettings:new Map(),planLoadError:null,shape:null,quoteLabels:new Map(),fixedLabels:new Map()};
+function calculatorSavedPlan() {
+  return typeof recipeProfitPlans==='undefined' ? null : recipeProfitPlans?.recipes[calculatorState.recipeId] ?? null;
+}
+function initializeCalculatorPlan() {
+  const plan=calculatorSavedPlan();if (!plan) return;
+  const settings=calculatorState.planSettings.get(calculatorState.recipeId) ?? {
+    minimumProfit:plan.minimumProfitCopper,destination:plan.destination,salePrice:null};
+  Object.assign(calculatorState,settings);
+  $('#calculator-min-profit').value=String(calculatorState.minimumProfit);
+  $('#calculator-destination').value=calculatorState.destination;
+  $('#calculator-sale-price').value=calculatorState.salePrice ?? '';
+}
+function rememberCalculatorSettings() {
+  if (calculatorSavedPlan()) calculatorState.planSettings.set(calculatorState.recipeId,{
+    minimumProfit:calculatorState.minimumProfit,destination:calculatorState.destination,salePrice:calculatorState.salePrice});
+}
+function calculatorPlansReady() {
+  return typeof loadRecipeProfitPlans!=='function' || Boolean(recipeProfitPlans);
+}
 function calculatorPrices() {
-  if (!calculatorState.prices.has(calculatorState.recipeId)) calculatorState.prices.set(calculatorState.recipeId,new Map());
+  if (!calculatorPlansReady()) return new Map();
+  if (!calculatorState.prices.has(calculatorState.recipeId)) {
+    const plan=calculatorSavedPlan();
+    calculatorState.prices.set(calculatorState.recipeId,plannerSavedPlanPrices(plan));
+  }
   return calculatorState.prices.get(calculatorState.recipeId);
 }
 function calculatorView() {
   const recipe=plannerRecipes.find(item=>item.recipeId===calculatorState.recipeId);
-  return plannerProjection(recipe,plannerRecipes,auctionQuotes,{destination:calculatorState.destination,
+  return plannerProjection(recipe,plannerRecipes,auctionQuotes,{destination:calculatorState.destination,route:calculatorSavedPlan()?.ingredientRoute ?? 'craft',
     choices:calculatorState.choices.get(calculatorState.recipeId) ?? {}});
 }
 function openPriceCalculator(recipeId,view=null) {
   if (calculatorState.recipeId!==recipeId) {calculatorState.salePrice=null;$('#calculator-sale-price').value='';}
-  calculatorState.recipeId=recipeId;
+  calculatorState.recipeId=recipeId;initializeCalculatorPlan();
   if (view) {
     calculatorState.destination=view.destination;
+    if (view.profitPlanPrices) {calculatorState.prices.set(recipeId,new Map(view.profitPlanPrices));calculatorState.minimumProfit=view.profitPlanMinimumProfit;$('#calculator-min-profit').value=String(calculatorState.minimumProfit);calculatorState.shape=null;}
     calculatorState.choices.set(recipeId,Object.fromEntries((view.plan.decisions ?? []).map(item=>[item.name,item.craft?'craft':'buy'])));
   }
   $('#calculator-destination').value=calculatorState.destination;
@@ -21,12 +45,17 @@ function openPriceCalculator(recipeId,view=null) {
   selectProfession($('#calculator-tab'));renderPriceCalculator();
 }
 function renderPriceCalculator() {
+  if (!calculatorPlansReady()) {$('#calculator-status').textContent=calculatorState.planLoadError ?? 'Loading saved profit plans…';return;}
+  rememberCalculatorSettings();
   const view=calculatorView();
   $('#calculator-selected-recipe').textContent=`${view.recipe.name} · ${view.recipe.profession}`;
+  const saved=calculatorSavedPlan();
+  $('#calculator-plan-status').textContent=!saved ? '' : saved.status==='ready'
+    ? 'Saved profit plan loaded. Prices work together; edits are calculator trials.'
+    : saved.status==='no-vendor-sale' ? 'This recipe needs an AH sale price before a profit plan can be calculated.'
+      : 'This recipe has no saved paid buying plan at its vendor payout.';
   $('#calculator-sale-label').hidden=calculatorState.destination!=='auction';
-  const route=$('#calculator-route');route.replaceChildren(plannerRouteControls(view,choices=>{
-    calculatorState.choices.set(calculatorState.recipeId,choices);renderPriceCalculator();
-  }));
+  renderCalculatorRouteControls(view);
   const shape=JSON.stringify([calculatorState.recipeId,view.inputs.map(item=>[item.name,item.quantity,item.fixed])]);
   const prices=calculatorPrices();
   if (shape!==calculatorState.shape) {
@@ -62,8 +91,17 @@ function renderPriceCalculator() {
   }
   renderCalculatorResult();
 }
+function renderCalculatorRouteControls(view) {
+  $('#calculator-route').replaceChildren(plannerRouteControls(view,choices=>{
+    calculatorState.choices.set(calculatorState.recipeId,choices);renderPriceCalculator();
+  },{budgetPrices:true,recommend:input=>plannerBudgetCraftRecommendation(view,input.name,input.quantity,plannerRecipes,auctionQuotes,calculatorPrices(),
+    {minimumProfit:calculatorState.minimumProfit,salePrice:calculatorState.destination==='auction' ? calculatorState.salePrice : null})}));
+}
 function renderCalculatorResult() {
+  if (!calculatorPlansReady()) return;
+  rememberCalculatorSettings();
   const view=calculatorView();
+  renderCalculatorRouteControls(view);
   const result=plannerPriceCalculation(view,calculatorPrices(),{minimumProfit:calculatorState.minimumProfit,
     salePrice:calculatorState.destination==='auction' ? calculatorState.salePrice : null});
   const output=$('#calculator-results');output.replaceChildren();
@@ -73,6 +111,17 @@ function renderCalculatorResult() {
   if (result.budget!==null) output.append(node('p',`${money(result.gross)} sale − ${money(result.fee)} selling fee − ${money(result.minimumProfit)} desired profit = ${money(result.budget)} ingredient budget.`,'budget-equation'));
   const status=$('#calculator-status');
   if (result.status==='invalid'||result.status==='no-sale-price') {status.textContent=result.message;return;}
+  if (result.total!==null && result.total!==undefined) {
+    const inputs=result.example ?? result.locked;
+    const scenario={prices:new Map(inputs.filter(input=>!input.fixed).map(input=>[input.name,input.price])),minimumProfit:calculatorState.minimumProfit};
+    const recommendation=node('section',undefined,'recipe-comparison');
+    recommendation.append(node('h3','What should I craft with these purchase prices?'));
+    if (result.unpriced.length) recommendation.append(node('p','Uses your entered prices plus the completed targets below. These targets are not confirmed AH listings.','quiet'));
+    renderPurchasePriceRecommendation(recommendation,view.recipe,scenario);
+    const apply=node('button','Compare these prices in Recipes','secondary-action');apply.type='button';
+    apply.addEventListener('click',()=>{recipePriceScenario=scenario;selectRecipe(view.recipe.recipeId,{route:'buy'});});
+    recommendation.append(apply);output.append(recommendation);
+  }
   const reserved=node('section',undefined,'calculator-reserved');reserved.append(node('h3','Prices already set'));
   for (const item of result.locked) reserved.append(node('p',`${item.quantity} × ${item.name} at ${money(item.price)} each = ${money(item.quantity*item.price)}${item.fixed ? ' (vendor)' : ''}`));
   if (!result.locked.length) reserved.append(node('p','No purchase prices have been set yet.','quiet'));
@@ -105,7 +154,7 @@ function renderCalculatorResult() {
 let calculatorRecipeMatches=[];
 function chooseCalculatorRecipe(recipeId) {
   if (calculatorState.recipeId!==recipeId) {calculatorState.salePrice=null;$('#calculator-sale-price').value='';}
-  calculatorState.recipeId=recipeId;
+  calculatorState.recipeId=recipeId;initializeCalculatorPlan();
   $('#calculator-recipe-picker').open=false;
   renderCalculatorRecipePicker();renderPriceCalculator();
   $('#calculator-selected-recipe').focus?.();
@@ -144,9 +193,26 @@ $('#calculator-destination').addEventListener('change',()=>{calculatorState.dest
 $('#calculator-min-profit').addEventListener('input',()=>{calculatorState.minimumProfit=Number($('#calculator-min-profit').value);renderCalculatorResult();});
 $('#calculator-sale-price').addEventListener('input',()=>{calculatorState.salePrice=$('#calculator-sale-price').value==='' ? null : Number($('#calculator-sale-price').value);renderCalculatorResult();});
 $('#calculator-clear').addEventListener('click',()=>{calculatorPrices().clear();calculatorState.shape=null;renderPriceCalculator();});
+$('#calculator-load-plan').addEventListener('click',()=>{
+  const plan=calculatorSavedPlan();if (!plan) return;
+  calculatorState.prices.delete(calculatorState.recipeId);calculatorState.choices.delete(calculatorState.recipeId);
+  calculatorState.minimumProfit=plan.minimumProfitCopper;calculatorState.destination=plan.destination;calculatorState.salePrice=null;calculatorState.shape=null;
+  $('#calculator-min-profit').value=String(plan.minimumProfitCopper);$('#calculator-destination').value=plan.destination;$('#calculator-sale-price').value='';
+  renderPriceCalculator();
+});
 $('#calculator-use-quotes').addEventListener('click',()=>{
   const prices=calculatorPrices();
   for (const input of calculatorView().inputs) if (!input.fixed) {if (input.price!==null) prices.set(input.name,input.price);else prices.delete(input.name);}
   calculatorState.shape=null;renderPriceCalculator();
 });
-renderPriceCalculator();
+function startCalculatorWithPlans() {
+  initializeCalculatorPlan();renderCalculatorRecipePicker();renderPlanner();
+}
+if (typeof loadRecipeProfitPlans==='function' && !recipeProfitPlans) {
+  $('#calculator-status').textContent='Loading saved profit plans…';
+  renderRecipes();
+  calculatorState.ready=loadRecipeProfitPlans().then(startCalculatorWithPlans).catch(error=>{
+    calculatorState.planLoadError=`Saved profit plans could not be loaded. Reload the page after syncing its saved plans. ${error.message}`;
+    $('#calculator-status').textContent=calculatorState.planLoadError;renderRecipes();
+  });
+} else startCalculatorWithPlans();

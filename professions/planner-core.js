@@ -45,6 +45,34 @@ function plannerUsesMaterial(recipe, target, recipes) {
   return recipe.name!==target && recipe.materials.some(([name])=>reaches(name,new Set([recipe.name])));
 }
 
+// Compare complete selected routes, including intermediate crafts and output yields.
+// A larger per-craft profit alone says nothing about competing uses of inventory.
+function plannerRecipeComparisons(recipes, quotes, optionsById={}) {
+  const rows=recipes.map(recipe=>{
+    const view=plannerProjection(recipe,recipes,quotes,{...optionsById[recipe.recipeId],destination:'vendor'});
+    const category=recipe.profession ?? (recipe.recipeId?.includes(':') ? recipe.recipeId.split(':')[0] : '');
+    const resources=new Map(view.inputs.filter(input=>!input.fixed).map(input=>[input.name,input.quantity]));
+    const margin=view.net===null || view.plan.status==='unknown' ? null : view.net-view.plan.fixedCost;
+    return {recipe,category,view,resources,margin,better:null};
+  });
+  for (const row of rows) {
+    if (row.margin===null) continue;
+    for (const other of rows) {
+      if (other===row || other.category!==row.category || other.margin===null || !other.resources.size) continue;
+      // Whole crafts only: fractional output or a recipe requiring an extra material
+      // cannot replace this craft from the same available auction materials.
+      const count=Math.floor(Math.min(...[...other.resources].map(([name,quantity])=>(row.resources.get(name) ?? 0)/quantity)));
+      if (count<1) continue;
+      const crafts=other.margin>0 ? count : 1;
+      const gain=crafts*other.margin-row.margin;
+      if (gain>0 && (!row.better || gain>row.better.gain)) row.better={recipe:other.recipe,crafts,gain};
+    }
+  }
+  const ranked=rows.filter(row=>row.view.currentProfit!==null)
+    .sort((a,b)=>b.view.currentProfit-a.view.currentProfit || a.recipe.name.localeCompare(b.recipe.name));
+  return {rows,ranked,missing:rows.filter(row=>row.view.currentProfit===null).length};
+}
+
 function plannerCoins(amount) {
   if (amount===null || !Number.isFinite(amount)) return 'Unknown';
   const sign=amount<0 ? '−' : '';
@@ -53,11 +81,78 @@ function plannerCoins(amount) {
   return sign+[gold ? `${gold}g` : '',silver ? `${silver}s` : '',copper || (!gold&&!silver) ? `${copper}c` : ''].filter(Boolean).join(' ');
 }
 
+// One purchase-price scenario shared by every recipe. Never invent prices for
+// ingredients absent from the scenario or silently replace a bought cured hide.
+function plannerComparePurchasePrices(recipe, recipes, quotes, prices, minimumProfit=1) {
+  const category=item=>item.profession ?? (item.recipeId?.includes(':') ? item.recipeId.split(':')[0] : '');
+  const rows=recipes.filter(item=>category(item)===category(recipe)).map(item=>{
+    const inputs=item.materials.map(([name,quantity])=>({name,quantity,
+      price:quotes[name]?.vendorCopper ?? prices.get(name) ?? null}));
+    const missing=inputs.filter(input=>input.price===null || !Number.isSafeInteger(input.price) || input.price<0);
+    const cost=missing.length ? null : inputs.reduce((sum,input)=>sum+input.quantity*input.price,0);
+    const payout=item.vendorCopper>0 ? item.vendorCopper*item.unitsPerCraft : null;
+    const profit=cost===null || payout===null ? null : payout-cost;
+    return {recipe:item,inputs,missing,cost,payout,profit,worthCrafting:profit!==null && profit>=minimumProfit};
+  });
+  const profitable=rows.filter(row=>row.worthCrafting).sort((a,b)=>b.profit-a.profit || a.recipe.name.localeCompare(b.recipe.name));
+  const selected=rows.find(row=>row.recipe.recipeId===recipe.recipeId);
+  return {rows,selected,best:profitable[0] ?? null,profitable,missing:rows.filter(row=>row.profit===null).length,minimumProfit};
+}
+
+// Complete one missing AH material at a time. Keep every already-priced input
+// fixed, and retain only the best craft enabled by each material's buy ceiling.
+function plannerOtherPurchaseTargets(recipe, recipes, quotes, prices, minimumProfit=1) {
+  const base=plannerComparePurchasePrices(recipe,recipes,quotes,prices,minimumProfit);
+  if (base.selected?.profit===null || !base.selected) return [];
+  const requiredProfit=Math.max(minimumProfit,base.selected.profit+1,(base.best?.profit ?? -Infinity)+1);
+  const ceilings=new Map();
+  for (const row of base.rows) {
+    const missing=[...new Set(row.missing.map(input=>input.name))];
+    if (missing.length!==1 || row.payout===null) continue;
+    const name=missing[0];
+    const quantity=row.inputs.filter(input=>input.name===name).reduce((sum,input)=>sum+input.quantity,0);
+    const knownCost=row.inputs.filter(input=>input.name!==name).reduce((sum,input)=>sum+input.quantity*input.price,0);
+    const maximum=Math.floor((row.payout-requiredProfit-knownCost)/quantity);
+    if (maximum>=1 && maximum>(ceilings.get(name) ?? 0)) ceilings.set(name,maximum);
+  }
+  return [...ceilings].map(([material,maximum])=>{
+    const scenario=new Map([...prices,[material,maximum]]);
+    const compared=plannerComparePurchasePrices(recipe,recipes,quotes,scenario,minimumProfit);
+    const best=compared.best;
+    if (!best || best.profit<requiredProfit) return null;
+    return {material,maximum,recipe:best.recipe,cost:best.cost,profit:best.profit,
+      quantity:best.inputs.filter(input=>input.name===material).reduce((sum,input)=>sum+input.quantity,0),prices:scenario};
+  }).filter(Boolean).sort((a,b)=>a.recipe.name.localeCompare(b.recipe.name));
+}
+
+// A mathematical ceiling is not evidence that materials can be bought there.
+// Only surface opportunities supported by a recent, sufficiently stocked quote.
+function plannerOtherPurchaseOptions(recipe, recipes, quotes, prices, minimumProfit=1, now=Date.now()) {
+  const base=plannerComparePurchasePrices(recipe,recipes,quotes,prices,minimumProfit);
+  const requiredProfit=Math.max(minimumProfit,(base.selected?.profit ?? -Infinity)+1,(base.best?.profit ?? -Infinity)+1);
+  return plannerOtherPurchaseTargets(recipe,recipes,quotes,prices,minimumProfit).flatMap(target=>{
+    const quote=quotes[target.material];
+    const age=now-Date.parse(quote?.scannedAt);
+    if (quote?.status!=='available' || !(quote.quantity>0) || !Number.isSafeInteger(quote.auctionCopper) ||
+        quote.auctionCopper<=0 || quote.auctionCopper>target.maximum || !Number.isFinite(age) || age<0 || age>3600000) return [];
+    const scenario=new Map([...prices,[target.material,quote.auctionCopper]]);
+    const best=plannerComparePurchasePrices(recipe,recipes,quotes,scenario,minimumProfit).best;
+    if (!best || best.profit<requiredProfit) return [];
+    const quantity=best.inputs.filter(input=>input.name===target.material).reduce((sum,input)=>sum+input.quantity,0);
+    if (!quantity || quote.quantity<quantity) return [];
+    const knownCost=best.cost-quantity*quote.auctionCopper;
+    const maximum=Math.floor((best.payout-requiredProfit-knownCost)/quantity);
+    return [{material:target.material,maximum,recipe:best.recipe,cost:best.cost,profit:best.profit,quantity,
+      prices:scenario,quotedPrice:quote.auctionCopper,scannedAt:quote.scannedAt,sourceUrl:quote.sourceUrl}];
+  }).sort((a,b)=>b.profit-a.profit || a.recipe.name.localeCompare(b.recipe.name));
+}
+
 // Solve each ingredient independently while keeping every other purchase at its
 // quoted price. Each result is a complete alternative, never a combined set of caps.
 function plannerPurchaseAlternatives(view) {
-  return view.inputs.filter(input=>!input.fixed).map(input=>{
-    const others=view.inputs.filter(other=>other.name!==input.name);
+  const inputs=view.profitPlanPrices ? view.inputs.map(input=>({...input,price:input.target})) : view.inputs;
+  return inputs.filter(input=>!input.fixed).map(input=>{
+    const others=inputs.filter(other=>other.name!==input.name);
     const base={name:input.name,quantity:input.quantity,others};
     if (view.plan.budget===null || others.some(other=>other.price===null)) return {...base,status:'missing-quotes',maximum:null};
     const otherCost=others.reduce((sum,other)=>sum+other.quantity*other.price,0);
@@ -66,6 +161,112 @@ function plannerPurchaseAlternatives(view) {
     const total=otherCost+input.quantity*maximum;
     return {...base,status:'ready',maximum,otherCost,total,profit:view.net-total};
   });
+}
+
+// Compare every known purchase depth for each direct craftable ingredient.
+// Quantities use whole crafting batches, including intermediate leftovers.
+function plannerMaterialRoutes(view, recipes, quotes) {
+  const suppliers=new Map(recipes.map(recipe=>[recipe.name,recipe]));
+  function routes(name,quantity,chain) {
+    const bought={purchases:[{name,quantity}],choices:{[name]:'buy'}};
+    const supplier=suppliers.get(name);
+    if (!supplier || chain.has(name)) return [bought];
+    const crafts=Math.ceil(quantity/supplier.unitsPerCraft);
+    let crafted=[{purchases:[],choices:{[name]:'craft'}}];
+    for (const [input,amount] of supplier.materials) {
+      const next=routes(input,amount*crafts,new Set([...chain,name]));
+      crafted=crafted.flatMap(left=>next.filter(right=>Object.keys(right.choices).every(key=>
+        !left.choices[key] || left.choices[key]===right.choices[key])).map(right=>({
+          purchases:[...left.purchases,...right.purchases],choices:{...left.choices,...right.choices}})));
+    }
+    return [bought,...crafted];
+  }
+  const selected={...view.choices,...Object.fromEntries((view.plan.decisions ?? []).map(input=>[input.name,input.craft?'craft':'buy']))};
+  return view.recipe.materials.filter(([name])=>suppliers.has(name)).map(([name,quantity])=>{
+    const options=routes(name,quantity,new Set([view.recipe.name])).map(option=>{
+      const totals=new Map();
+      for (const input of option.purchases) totals.set(input.name,(totals.get(input.name) ?? 0)+input.quantity);
+      const purchases=[...totals].map(([name,quantity])=>({name,quantity,price:plannerPurchaseQuote(name,quotes).price}));
+      const cost=purchases.some(input=>input.price===null) ? null : purchases.reduce((sum,input)=>sum+input.quantity*input.price,0);
+      const choices={...selected,...option.choices};
+      const projected=plannerProjection(view.recipe,recipes,quotes,{destination:view.destination,choices});
+      return {purchases,cost,choices,profit:projected.currentProfit};
+    });
+    const known=options.filter(option=>option.cost!==null);
+    const best=known.reduce((best,option)=>!best || option.cost<best.cost ? option : best,null);
+    return {name,quantity,options,best,complete:known.length===options.length};
+  });
+}
+
+function plannerCraftRecommendation(view, name, quantity, recipes, quotes) {
+  // Compare all known crafting depths against buying this same material.
+  // Final recipe profit and the calculator profit target do not gate Craft.
+  const subtree={...view,recipe:{...view.recipe,name:'Material route comparison',materials:[[name,quantity]]}};
+  const group=plannerMaterialRoutes(subtree,recipes,quotes)[0];
+  const crafted=group?.options.filter(option=>option.choices[name]==='craft' && option.cost!==null)
+    .sort((a,b)=>a.cost-b.cost)[0];
+  const bought=group?.options[0];
+  const costs={buyCost:bought?.cost ?? null,craftCost:crafted?.cost ?? null};
+  if (!crafted) return {...costs,allowed:true};
+  if (bought.cost!==null && crafted.cost>bought.cost)
+    return {...costs,allowed:false,reason:`Crafting ${name} costs more than buying it ready-made.`};
+  return {...costs,allowed:true,choices:crafted.choices};
+}
+
+function plannerSavedPlanPrices(plan) {
+  return new Map(Object.entries({...plan?.craftInputPricesCopper,...plan?.buyPricesCopper}).filter(([,price])=>price!==null));
+}
+
+// Use one calculation for the saved plan while retaining actual quotes separately.
+function plannerApplyProfitPlan(view,prices,minimumProfit=1) {
+  const calculated=plannerPriceCalculation(view,prices,{minimumProfit});
+  const targets=new Map((calculated.example ?? calculated.locked ?? []).map(input=>[input.name,input.price]));
+  const inputs=view.inputs.map(input=>({...input,target:targets.get(input.name) ?? null}));
+  const ingredients=inputs.map(input=>({...input,price:input.target}));
+  const fixedCost=ingredients.filter(input=>input.fixed).reduce((sum,input)=>sum+input.quantity*(input.price ?? 0),0);
+  const ready=calculated.example && calculated.profit>=minimumProfit;
+  const status=ready ? 'ready' : calculated.status==='over-budget' ? 'saved-prices-exceed-budget'
+    : calculated.status==='no-paid-price' ? 'paid-inputs-exceed-budget' : calculated.status==='no-sale-price' ? 'no-sale-price' : 'unknown';
+  return {...view,inputs,profitPlanPrices:prices,profitPlanMinimumProfit:minimumProfit,profitPlanCalculation:calculated,
+    plan:{...view.plan,ingredients,budget:calculated.budget,fixedCost,
+      variableBudget:calculated.budget===null ? null : calculated.budget-fixedCost,
+      total:calculated.total ?? null,profit:calculated.profit ?? null,status}};
+}
+
+// Purchase assumptions belong to the selected recipe plan.
+function plannerScenarioPurchaseQuotes(quotes,prices=new Map()) {
+  const names=new Set([...Object.keys(quotes),...prices.keys()]);
+  return Object.fromEntries([...names].map(name=>{
+    const vendorCopper=quotes[name]?.vendorCopper;
+    if (vendorCopper!=null) return [name,{vendorCopper}];
+    const price=prices.get(name);
+    return [name,Number.isSafeInteger(price) && price>=0
+      ? {auctionCopper:price,quantity:1,status:'available'} : {auctionCopper:null,quantity:0,status:'unlisted'}];
+  }));
+}
+
+function plannerBudgetCraftRecommendation(view,name,quantity,recipes,quotes,prices,options={}) {
+  const shared=plannerScenarioPurchaseQuotes(quotes,prices);
+  // Raw-input costs stay fixed. Do not solve cheaper raw prices for this route.
+  const crafted=plannerCraftRecommendation(view,name,quantity,recipes,shared);
+  const current=plannerPriceCalculation(view,prices,options);
+  const completed=new Map((current.example ?? current.locked ?? []).map(input=>[input.name,input.price]));
+  const selected={...view.choices,...Object.fromEntries((view.plan.decisions ?? []).map(input=>[input.name,input.craft?'craft':'buy']))};
+  const bought=plannerProjection(view.recipe,recipes,shared,{choices:{...selected,[name]:'buy'}});
+  const target=bought.inputs.find(input=>input.name===name);
+  // Use the same other-ingredient prices shown in the calculator's plan.
+  // Missing prices stay unknown; AH listings never supply profit limits.
+  const others=bought.inputs.filter(input=>input.name!==name).map(input=>({...input,
+    price:input.fixed ? input.price : prices.get(input.name) ?? completed.get(input.name) ?? input.price}));
+  const missingPrices=others.filter(input=>input.price===null || !Number.isSafeInteger(input.price) || input.price<0).map(input=>input.name);
+  const otherCost=missingPrices.length ? null : others.reduce((sum,input)=>sum+input.quantity*input.price,0);
+  const unitLimit=current.status!=='invalid' && current.budget!==null && otherCost!==null && target
+    ? Math.floor((current.budget-otherCost)/target.quantity) : null;
+  const buyCost=unitLimit===null ? null : unitLimit*quantity;
+  const craftCost=crafted.craftCost;
+  const tooExpensive=buyCost!==null && craftCost!==null && craftCost>buyCost;
+  return {buyCost,craftCost,missingPrices,otherCost,budget:current.budget,choices:crafted.choices,allowed:!tooExpensive,
+    reason:tooExpensive ? `Crafting costs ${plannerCoins(craftCost/quantity)} each; this recipe can afford at most ${plannerCoins(unitLimit)} each.` : null};
 }
 
 function plannerCraftableInputCosts(view, recipes, quotes) {

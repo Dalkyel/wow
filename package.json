@@ -6,7 +6,9 @@
     "start": "node scripts/server.cjs",
     "character:refresh": "node scripts/refresh-character.cjs",
     "prices:refresh": "node scripts/refresh-auction-prices.cjs",
-    "test": "node --test"
+    "test": "node --test",
+    "plans:sync": "node scripts/sync-recipe-profit-plans.cjs",
+    "prestart": "npm run plans:sync"
   },
   "engines": {
     "node": ">=18"

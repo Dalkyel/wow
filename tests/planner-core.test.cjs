@@ -147,3 +147,218 @@ test('calculator proposed AH prices and profit targets account for the entire ou
   assert.equal(result.gross,303);assert.equal(result.fee,15);assert.equal(result.budget,278);
   assert.equal(result.maximum,139);assert.equal(result.total,278);assert.equal(result.profit,10);
 });
+
+test('a warning requires no extra auction inputs and greater proceeds after fixed supplies',()=>{
+  const make=(recipeId,payout,materials)=>({recipeId,name:recipeId,unitsPerCraft:1,vendorCopper:payout,materials});
+  const all=[make('wasteful',200,[['Leather',8],['Thread',5]]),make('efficient',190,[['Leather',7],['Thread',1]]),
+    make('needs-hide',900,[['Leather',1],['Hide',1]])];
+  const result=context.plannerRecipeComparisons(all,{Thread:{vendorCopper:10}});
+  const warning=result.rows[0].better;
+  assert.equal(warning.recipe.recipeId,'efficient');assert.equal(warning.gain,30);
+  assert.equal(result.rows[1].better,null);
+  assert.equal(result.missing,3); // Proof works without making up purchase prices.
+});
+test('whole batches can replace a craft, but fractional crafts cannot',()=>{
+  const all=[{recipeId:'large',name:'Large',unitsPerCraft:1,vendorCopper:100,materials:[['Raw',5]]},
+    {recipeId:'small',name:'Small',unitsPerCraft:3,vendorCopper:20,materials:[['Raw',2]]}];
+  const result=context.plannerRecipeComparisons(all,{});
+  assert.equal(result.rows[0].better.crafts,2);assert.equal(result.rows[0].better.gain,20);
+  all[0].materials[0][1]=3;
+  assert.equal(context.plannerRecipeComparisons(all,{}).rows[0].better,null);
+});
+test('a higher profit per craft with more materials is only a quote ranking',()=>{
+  const all=[{recipeId:'pants',name:'Pants',unitsPerCraft:1,vendorCopper:599,materials:[['Leather',10],['Hide',1]]},
+    {recipeId:'gloves',name:'Gloves',unitsPerCraft:1,vendorCopper:181,materials:[['Leather',4],['Hide',1]]}];
+  const result=context.plannerRecipeComparisons(all,{Leather:available(10),Hide:available(10)});
+  assert.equal(result.ranked[0].recipe.name,'Pants');
+  assert.equal(result.rows[1].better,null);
+  assert.equal(result.rows[0].better,null);
+  assert.equal(context.plannerRecipeComparisons(all,{Leather:{...available(10),status:'error'},Hide:available(10)}).ranked.length,0);
+});
+test('comparisons expand selected intermediate routes and always start with vendor sales',()=>{
+  const final={recipeId:'final',name:'Final',unitsPerCraft:1,vendorCopper:140,materials:[['Cured Light Hide',1]]};
+  const all=[hide,final];
+  const result=context.plannerRecipeComparisons(all,{Salt:{vendorCopper:50}});
+  assert.equal(result.rows[0].better.recipe.name,'Final');
+  assert.equal(result.rows[0].better.gain,30);
+  const bought=context.plannerRecipeComparisons(all,{Salt:{vendorCopper:50}},{final:{route:'buy'}});
+  assert.equal(bought.rows[0].better,null);
+  const auction=context.plannerRecipeComparisons(all,{Salt:{vendorCopper:50},'Cured Light Hide':available(200)}, {hide:{destination:'auction'}});
+  assert.equal(auction.rows[0].view.net,110);assert.equal(auction.rows[0].view.destination,'vendor');assert.equal(auction.rows[0].better.recipe.name,'Final');
+});
+
+test('vendor replacements stay within their profession even when another profession uses the same inputs',()=>{
+  const all=[{recipeId:'leatherworking:a',name:'Leather craft',unitsPerCraft:1,vendorCopper:100,materials:[['Raw',2]]},
+    {recipeId:'cooking:b',name:'Food craft',unitsPerCraft:1,vendorCopper:900,materials:[['Raw',1]]},
+    {recipeId:'leatherworking:c',name:'Better leather craft',unitsPerCraft:1,vendorCopper:150,materials:[['Raw',2]]}];
+  const result=context.plannerRecipeComparisons(all,{});
+  assert.equal(result.rows[0].better.recipe.name,'Better leather craft');
+  assert.equal(result.rows[2].better,null);
+  assert.equal(result.rows[1].better,null);
+  all[1].profession='Leatherworking';all[0].profession='Leatherworking';
+  assert.equal(context.plannerRecipeComparisons(all,{}).rows[0].better.recipe.name,'Food craft');
+});
+
+test('the player’s bought-leather and cured-hide prices are shared across recipes without inventing raw-hide prices',()=>{
+  const embossed={recipeId:'embossed',name:'Embossed Leather Pants',profession:'Leatherworking',unitsPerCraft:1,vendorCopper:347,
+    materials:[['Light Leather',6],['Cured Light Hide',1],['Coarse Thread',2]]};
+  const all=[{...pants,profession:'Leatherworking'},{...hide,profession:'Leatherworking'},embossed,
+    {recipeId:'food',name:'Food',profession:'Cooking',unitsPerCraft:1,vendorCopper:9999,materials:[['Light Leather',1]]}];
+  const prices=new Map([['Light Leather',35],['Cured Light Hide',148]]);
+  const result=context.plannerComparePurchasePrices(all[0],all,{...quotes,'Coarse Thread':{vendorCopper:10}},prices);
+  assert.equal(result.selected.cost,598);assert.equal(result.selected.profit,1);
+  assert.equal(result.best.recipe.name,'Light Leather Pants');
+  assert.equal(result.rows.find(row=>row.recipe.recipeId==='embossed').profit,-31);
+  assert.equal(result.rows.find(row=>row.recipe.recipeId==='hide').profit,null);
+  assert.equal(result.rows.length,3);
+  prices.set('Light Leather',20);
+  assert.equal(context.plannerComparePurchasePrices(all[0],all,quotes,prices).selected.profit,151);
+});
+
+test('other purchase options reproduce the player’s four alternative buy ceilings from the real recipe catalog',()=>{
+  const catalog=vm.createContext({});
+  for(const file of ['known-recipes-data.js','auction-prices.js','recipe-buying-plan.js','planner-core.js'])
+    vm.runInContext(fs.readFileSync(path.join(__dirname,'../professions',file),'utf8'),catalog);
+  const result=JSON.parse(vm.runInContext(`JSON.stringify((()=>{
+    const recipe=knownRecipes.find(item=>item.name==='Light Leather Pants');
+    const prices=new Map([['Light Leather',35],['Cured Light Hide',148]]);
+    return plannerOtherPurchaseTargets(recipe,knownRecipes,auctionPriceSnapshot.materials,prices)
+      .map(option=>({name:option.recipe.name,material:option.material,maximum:option.maximum,profit:option.profit,quantity:option.quantity}));
+  })())`,catalog));
+  for(const [name,material,maximum,profit,quantity] of [
+    ["Hillman's Cloak",'Heavy Leather',165,2,5],['Dark Leather Pants','Medium Leather',53,3,12],
+    ['Cured Light Hide','Light Hide',58,2,1],['Kodo Hide Bag','Thin Kodo Leather',32,4,3]]) {
+    assert.deepEqual(result.find(option=>option.name===name),{name,material,maximum,profit,quantity});
+  }
+});
+test('other options do not invent several unknown prices or override existing purchase prices',()=>{
+  const base={recipeId:'base',name:'Base',profession:'Cooking',unitsPerCraft:1,vendorCopper:10,materials:[['Raw',1]]};
+  const other={recipeId:'other',name:'Other',profession:'Cooking',unitsPerCraft:1,vendorCopper:50,materials:[['Raw',1],['Extra',2]]};
+  const unknown={recipeId:'unknown',name:'Unknown',profession:'Cooking',unitsPerCraft:1,vendorCopper:999,materials:[['A',1],['B',1]]};
+  const prices=new Map([['Raw',9]]);
+  const options=context.plannerOtherPurchaseTargets(base,[base,other,unknown],{},prices);
+  assert.equal(options.length,1);assert.equal(options[0].maximum,19);assert.equal(options[0].profit,3);
+  assert.equal(options[0].prices.get('Raw'),9);assert.equal(prices.has('Extra'),false);
+  assert.equal(context.plannerOtherPurchaseTargets(base,[base,other],{},new Map()).length,0);
+});
+
+test('an AH average or ask above a mathematical buy ceiling is not an actionable opportunity',()=>{
+  const base={recipeId:'base',name:'Base',profession:'Leatherworking',unitsPerCraft:1,vendorCopper:100,materials:[['Known',1]]};
+  const hide={recipeId:'hide',name:'Cured Medium Hide',profession:'Leatherworking',unitsPerCraft:1,vendorCopper:200,materials:[['Medium Hide',1],['Salt',1]]};
+  const prices=new Map([['Known',16]]);const now=Date.now();
+  const quotes={Salt:{vendorCopper:50},'Medium Hide':{auctionCopper:587,quantity:10,status:'available',scannedAt:new Date(now).toISOString()}};
+  const all=[base,hide];
+  assert.equal(context.plannerOtherPurchaseTargets(base,all,quotes,prices)[0].maximum,65);
+  assert.equal(context.plannerOtherPurchaseOptions(base,all,quotes,prices,1,now).length,0);
+  quotes['Medium Hide'].auctionCopper=65;
+  let options=context.plannerOtherPurchaseOptions(base,all,quotes,prices,1,now);
+  assert.equal(options.length,1);assert.equal(options[0].quotedPrice,65);assert.equal(options[0].profit,85);
+  assert.equal(options[0].prices.get('Medium Hide'),65);
+  quotes['Medium Hide'].status='error';
+  assert.equal(context.plannerOtherPurchaseOptions(base,all,quotes,prices,1,now).length,0);
+  quotes['Medium Hide'].status='available';quotes['Medium Hide'].scannedAt=new Date(now-3600001).toISOString();
+  assert.equal(context.plannerOtherPurchaseOptions(base,all,quotes,prices,1,now).length,0);
+  quotes['Medium Hide'].scannedAt=new Date(now).toISOString();quotes['Medium Hide'].quantity=0;
+  assert.equal(context.plannerOtherPurchaseOptions(base,all,quotes,prices,1,now).length,0);
+  delete quotes['Medium Hide'];
+  assert.equal(context.plannerOtherPurchaseOptions(base,all,quotes,prices,1,now).length,0);
+});
+
+test('material routes compare the full cloak chain at quotes instead of treating targets as offers',()=>{
+  const leather={name:'Light Leather',unitsPerCraft:1,vendorCopper:15,materials:[['Ruined Leather Scraps',3]]};
+  const medium={name:'Medium Leather',unitsPerCraft:1,vendorCopper:50,materials:[['Light Leather',4]]};
+  const heavy={name:'Heavy Leather',unitsPerCraft:1,vendorCopper:150,materials:[['Medium Leather',5]]};
+  const cloak={name:"Hillman's Cloak",unitsPerCraft:1,vendorCopper:1027,materials:[['Heavy Leather',5],['Fine Thread',2]]};
+  const all=[leather,medium,heavy,cloak];
+  const market={'Heavy Leather':available(165),'Medium Leather':available(79),'Light Leather':available(44),'Ruined Leather Scraps':available(9),'Fine Thread':{vendorCopper:100}};
+  const view=context.plannerProjection(cloak,all,market);
+  const group=context.plannerMaterialRoutes(view,all,market)[0];
+  assert.deepEqual(Array.from(group.options,option=>option.cost),[825,1975,4400,2700]);
+  assert.deepEqual(Array.from(group.options,option=>option.profit),[2,-1148,-3573,-1873]);
+  assert.equal(group.best.choices['Heavy Leather'],'buy');assert.equal(group.complete,true);
+  const scraps=group.options[3];assert.equal(scraps.purchases[0].quantity,300);
+  assert.equal(context.plannerProjection(cloak,all,market,{choices:scraps.choices}).currentProfit,scraps.profit);
+  const cheap={...market,'Ruined Leather Scraps':available(1)};
+  assert.equal(context.plannerMaterialRoutes(context.plannerProjection(cloak,all,cheap),all,cheap)[0].best.purchases[0].name,'Ruined Leather Scraps');
+  const missing={...market,'Medium Leather':{status:'unlisted',quantity:0}};
+  const partial=context.plannerMaterialRoutes(context.plannerProjection(cloak,all,missing),all,missing)[0];
+  assert.equal(partial.options[1].cost,null);assert.equal(partial.complete,false);
+});
+
+test('material routes charge whole batches and keep other selected ingredients',()=>{
+  const batch={name:'Batch',unitsPerCraft:3,vendorCopper:1,materials:[['Raw',2]]};
+  const final={name:'Final',unitsPerCraft:1,vendorCopper:1000,materials:[['Batch',4],['Cured Light Hide',1]]};
+  const all=[batch,hide,final];const market={...quotes,Batch:available(40),Raw:available(10)};
+  const view=context.plannerProjection(final,all,market,{choices:{'Cured Light Hide':'buy'}});
+  const group=context.plannerMaterialRoutes(view,all,market)[0];
+  assert.equal(group.best.cost,40);assert.equal(group.best.purchases[0].quantity,4);
+  assert.equal(group.best.profit,740);assert.equal(group.best.choices['Cured Light Hide'],'buy');
+});
+
+test('craft is blocked only when the material costs more to make than buy',()=>{
+  const leather={name:'Light Leather',unitsPerCraft:1,vendorCopper:15,materials:[['Ruined Leather Scraps',3]]};
+  const all=[...recipes,leather];
+  const market={...quotes,'Ruined Leather Scraps':available(9)};
+  const view=context.plannerProjection(pants,all,market,{choices:{'Cured Light Hide':'buy'}});
+  assert.equal(context.plannerCraftRecommendation(view,'Light Leather',10,all,market).allowed,true);
+  assert.equal(context.plannerCraftRecommendation(view,'Light Leather',10,all,market,10).allowed,true);
+  const losing={...market,'Ruined Leather Scraps':available(10)};
+  assert.equal(context.plannerCraftRecommendation(view,'Light Leather',10,all,losing).allowed,true);
+  const expensive={...market,'Ruined Leather Scraps':available(12)};
+  assert.match(context.plannerCraftRecommendation(view,'Light Leather',10,all,expensive).reason,/costs more than buying/);
+  const equal={...market,'Light Leather':available(27)};
+  assert.equal(context.plannerCraftRecommendation(view,'Light Leather',10,all,equal).allowed,true);
+  const missing={...market,'Ruined Leather Scraps':{status:'unlisted',quantity:0}};
+  assert.equal(context.plannerCraftRecommendation(view,'Light Leather',10,all,missing).allowed,true);
+});
+
+test('calculator Craft compares raw cost to the ready-made limit from the same profit budget',()=>{
+  const leather={name:'Light Leather',unitsPerCraft:1,vendorCopper:15,materials:[['Ruined Leather Scraps',3]]};
+  const all=[...recipes,leather];
+  const view=context.plannerProjection(pants,all,quotes,{choices:{'Cured Light Hide':'buy'}});
+  const prices=new Map([['Cured Light Hide',220],['Ruined Leather Scraps',10]]);
+  const compare=(market=quotes,settings={})=>context.plannerBudgetCraftRecommendation(view,'Light Leather',10,all,market,prices,settings);
+  assert.equal(compare().buyCost,270);assert.equal(compare().craftCost,300);assert.equal(compare().allowed,false);
+  assert.equal(compare({...quotes,'Light Leather':available(99999),'Ruined Leather Scraps':available(1)}).allowed,false);
+  prices.set('Ruined Leather Scraps',9);assert.equal(compare().allowed,true);
+  prices.delete('Ruined Leather Scraps');
+  // Missing raw costs remain unknown; no AH price or invented target is used.
+  assert.equal(compare().craftCost,null);assert.equal(compare().allowed,true);
+  prices.set('Ruined Leather Scraps',10);prices.set('Cured Light Hide',100);
+  assert.equal(compare().buyCost,390);assert.equal(compare().allowed,true);
+  assert.equal(compare(quotes,{minimumProfit:99}).buyCost,300);
+  assert.equal(compare(quotes,{minimumProfit:100}).allowed,false);
+});
+
+test('budget route comparisons use whole intermediate batches and the selected AH sale proceeds',()=>{
+  const batch={name:'Batch',unitsPerCraft:3,vendorCopper:1,materials:[['Raw',2]]};
+  const final={name:'Final',unitsPerCraft:1,vendorCopper:101,materials:[['Batch',4],['Thread',1]]};
+  const market={Thread:{vendorCopper:10},Final:available(200)};
+  const all=[batch,final];
+  const view=context.plannerProjection(final,all,market,{destination:'auction'});
+  const prices=new Map([['Raw',46]]);
+  const compare=options=>context.plannerBudgetCraftRecommendation(view,'Batch',4,all,market,prices,options);
+  assert.equal(compare({salePrice:200}).buyCost,176);
+  assert.equal(compare({salePrice:200}).craftCost,184);
+  assert.equal(compare({salePrice:200}).allowed,false);
+  assert.equal(compare({salePrice:300}).allowed,true);
+});
+
+test('the target material uses its recipe-specific ceiling rather than a saved or entered buy price',()=>{
+  const leather={name:'Light Leather',unitsPerCraft:1,vendorCopper:15,materials:[['Ruined Leather Scraps',3]]};
+  const all=[...recipes,leather];
+  const view=context.plannerProjection(pants,all,quotes,{choices:{'Cured Light Hide':'buy'}});
+  const prices=new Map([['Cured Light Hide',100],['Ruined Leather Scraps',8],['Light Leather',20]]);
+  const compare=()=>context.plannerBudgetCraftRecommendation(view,'Light Leather',10,all,quotes,prices,{});
+  // Pants: (599c payout - 1c profit - 100c hide - 100c thread) / 10 = 39c.
+  // Scraps: 3 * 8c = 24c per leather. The old 20c reference must not block it.
+  assert.equal(compare().buyCost,390);assert.equal(compare().craftCost,240);assert.equal(compare().allowed,true);
+  prices.set('Light Leather',1);
+  assert.equal(compare().buyCost,390);assert.equal(compare().allowed,true);
+  prices.set('Cured Light Hide',280);
+  // With a different other-ingredient price, the same recipe can afford only
+  // 21c leather, so crafting at 24c is now above the profitable ceiling.
+  assert.equal(compare().buyCost,210);assert.equal(compare().allowed,false);
+  prices.delete('Light Leather');
+  assert.equal(compare().buyCost,210);assert.equal(compare().allowed,false);
+});

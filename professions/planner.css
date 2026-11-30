@@ -130,6 +130,9 @@
 @media(max-width:640px) { .calculator-controls { grid-template-columns:1fr; } .calculator-table th,.calculator-table td { padding:10px 6px; } .calculator-table input { min-width:140px; } }
 
 .calculator-recipe-field { display:grid; gap:7px; align-content:start; }
+.recipe-comparison { margin:20px 0; padding:16px; border:1px solid #78623c; border-radius:7px; background:#25271f; }
+.recipe-comparison p { font:13px/1.7 system-ui,sans-serif; margin:10px 0; }
+.recipe-warning { color:#f0c18b; font:13px/1.6 system-ui,sans-serif; }
 .calculator-recipe-picker { position:relative; }
 .calculator-recipe-picker>summary { list-style:none; cursor:pointer; padding:10px 32px 10px 10px; border:1px solid #394354; border-radius:5px; background:#0d131e; color:#ede9df; font:14px/1.4 system-ui,sans-serif; position:relative; }
 .calculator-recipe-picker>summary::-webkit-details-marker { display:none; }
@@ -149,3 +152,14 @@
 @media(max-width:640px) { .calculator-picker-panel { width:100%; max-width:none; } }
 
 @media(max-width:640px) { #recipe-list { max-height:none; overflow:visible; } }
+
+.material-route-comparison { margin:24px 0; }
+.material-route-group { margin:18px 0; }
+.material-route-group h4 { margin-bottom:8px; color:#e6e1d6; }
+.material-route-group>p { font:13px/1.7 system-ui,sans-serif; }
+.material-route-group .purchase-option button { margin-top:10px; }
+
+.route-choice:disabled,.purchase-option button:disabled { opacity:.45; cursor:not-allowed; }
+
+.calculator-comparison { margin-top:24px; border-top:1px solid #303a49; padding-top:14px; }
+.calculator-comparison>summary { cursor:pointer; color:#b5bfce; font:13px/1.6 system-ui,sans-serif; }
