@@ -4,7 +4,7 @@ Open [Crafting Profit](index.html) to compare current purchase quotes with a com
 
 ## Recipes
 
-Recipes shows one final **Profit per craft** or **Loss per craft**, using the currently loaded AH purchase quotes for the selected ingredient route. Sale proceeds, ingredient cost and selling fee explain that result; an ingredient table shows quantities, unit quotes and costs. A missing quote produces **Unknown**, never an assumed profit. The profitable-only filter and recipe list use those same current quotes.
+Recipes shows one final **Profit per craft** or **Loss per craft**, using the currently loaded AH purchase quotes for the selected ingredient route. Sale proceeds, ingredient cost and selling fee explain that result; an ingredient table shows quantities, unit quotes and costs. A missing quote produces **Unknown**, never an assumed profit. The recipe list shows both vendor and AH profits, including the 5% AH fee, and sorts by the higher profit per craft. The profitable-only filter includes recipes profitable at either destination. Missing profits sort last; ties sort by name. Selecting a recipe opens its more profitable sale destination (vendor on a tie). AH profit assumes a sale at the output quote and excludes lost deposits and relisting costs.
 
 There are no saved-plan profits, hypothetical purchase alternatives or calculator comparisons in the recipe detail. The selected recipe has only one final profit figure. A more profitable recipe can be linked by name without displaying a competing profit amount. **Change ingredient route** and **Crafting steps** are collapsed by default.
 

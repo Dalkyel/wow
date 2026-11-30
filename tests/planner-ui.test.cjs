@@ -26,6 +26,33 @@ const text=element=>[element.textContent,...element.children.map(text)].join(' '
 function find(element,predicate) {if(predicate(element))return element;for(const child of element.children){const found=find(child,predicate);if(found)return found;}}
 function findAll(element,predicate) {return [...(predicate(element)?[element]:[]),...element.children.flatMap(child=>findAll(child,predicate))];}
 
+test('recipe list ranks both sale destinations after fees and includes AH-only profits',()=>{
+  const {document,context}=page();
+  vm.runInContext(`
+    plannerRecipes.splice(0,plannerRecipes.length,
+      {recipeId:'alpha',name:'Alpha',profession:'Cooking',unitsPerCraft:1,vendorCopper:150,materials:[['Raw',1]]},
+      {recipeId:'zulu',name:'Zulu',profession:'Cooking',unitsPerCraft:2,vendorCopper:0,materials:[['Raw',1]]},
+      {recipeId:'loss',name:'Loss',profession:'Cooking',unitsPerCraft:1,vendorCopper:90,materials:[['Raw',1]]},
+      {recipeId:'unknown',name:'Unknown',profession:'Cooking',unitsPerCraft:1,vendorCopper:0,materials:[['Missing',1]]});
+    auctionQuotes.Raw={auctionCopper:100,status:'available',quantity:100};
+    auctionQuotes.Zulu={auctionCopper:100,status:'available',quantity:100};
+    selectedRecipe='alpha';renderRecipes();`,context);
+  const list=document.querySelector('#recipe-list');
+  const names=()=>list.children.map(button=>button.children[0].textContent);
+  assert.deepEqual(names(),['Zulu','Alpha','Loss','Unknown']);
+  assert.match(text(list.children[0]),/Vendor: Sale price unavailable.*AH \(after 5% fee\): 90c profit at quotes/);
+  assert.match(text(list.children[1]),/Vendor: 50c profit at quotes.*AH \(after 5% fee\): Sale price unavailable/);
+  const only=document.querySelector('#recipe-available-only');only.checked=true;only.listeners.change();
+  assert.deepEqual(names(),['Zulu','Alpha']);
+  list.children[0].listeners.click();
+  assert.equal(vm.runInContext('saleDestination',context),'auction');
+  assert.match(text(find(document.querySelector('#recipe-detail'),e=>e.className==='current-quote-panel')),/Profit per craft 90c.*Selling fee 10c/);
+  vm.runInContext("auctionQuotes.Zulu.auctionCopper=70;renderRecipes()",context);
+  assert.deepEqual(names(),['Alpha','Zulu']);
+  vm.runInContext("auctionQuotes.Zulu.quantity=0;renderRecipes()",context);
+  assert.deepEqual(names(),['Alpha']);
+});
+
 test('Recipes shows one loss result and an actual ingredient breakdown without hypothetical profits',()=>{
   const {document}=page();const detail=document.querySelector('#recipe-detail');
   const result=find(detail,e=>e.className==='current-quote-panel');

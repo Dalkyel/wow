@@ -12,7 +12,7 @@
   <script src="recipe-buying-plan.js?v=visible-mobile-recipes-1" defer></script>
   <script src="planner-core.js?v=clear-recipe-result-25" defer></script>
   <script src="profit-plan-loader.js?v=clear-recipe-result-25" defer></script>
-  <script src="planner-ui.js?v=preserve-route-toggle-26" defer></script>
+  <script src="planner-ui.js?v=rank-vendor-ah-profit-28" defer></script>
   <script src="price-calculator.js?v=ah-only-recipe-plans-27" defer></script>
   <script src="auction-client.js" defer></script>
   <script src="profession-tabs.js" defer></script>
@@ -41,7 +41,8 @@
           <div class="selection-controls">
             <label for="recipe-search">Find a recipe<input id="recipe-search" type="search" placeholder="Light Leather Pants…"></label>
             <label for="recipe-profession">Profession<select id="recipe-profession"><option value="all">All professions</option><option value="Leatherworking">Leatherworking</option><option value="Cooking">Cooking</option><option value="First Aid">First Aid</option></select></label>
-            <label class="checkbox-label"><input id="recipe-available-only" type="checkbox" checked><span id="recipe-profit-filter-label">Profitable at current AH prices only</span></label>
+            <label class="checkbox-label"><input id="recipe-available-only" type="checkbox" checked><span id="recipe-profit-filter-label">Profitable at vendor or AH only</span></label>
+            <p class="quiet">Highest profit per craft first, comparing vendor and AH sales after the 5% AH fee.</p>
             <p id="recipe-count" class="quiet" aria-live="polite"></p>
           </div>
           <div id="recipe-list" class="selection-list"></div>

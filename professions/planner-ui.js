@@ -82,24 +82,34 @@ function renderRecipes() {
   const search=$('#recipe-search').value.trim().toLowerCase();
   const profession=$('#recipe-profession').value;
   const only=$('#recipe-available-only').checked;
-  $('#recipe-profit-filter-label').textContent='Profitable at current AH prices only';
+  $('#recipe-profit-filter-label').textContent='Profitable at vendor or AH only';
   const recipes=plannerRecipes.filter(recipe=>(profession==='all'||recipe.profession===profession)&&recipe.name.toLowerCase().includes(search))
-    .map(recipe=>({recipe,view:projection(recipe,recipe.recipeId===selectedRecipe
-      ? {destination:saleDestination,route:purchaseRoute} : {destination:'vendor',keepMaterial:null})})).filter(item=>!only||item.view.currentProfit>0)
-    .sort((a,b)=>a.recipe.name.localeCompare(b.recipe.name));
+    .map(recipe=>{
+      const options=recipe.recipeId===selectedRecipe ? {route:purchaseRoute} : {keepMaterial:null};
+      const vendor=projection(recipe,{...options,destination:'vendor'});
+      const auction=projection(recipe,{...options,destination:'auction'});
+      const best=auction.currentProfit!==null && (vendor.currentProfit===null || auction.currentProfit>vendor.currentProfit) ? auction : vendor;
+      return {recipe,vendor,auction,best,view:saleDestination==='auction' && recipe.recipeId===selectedRecipe ? auction : vendor};
+    }).filter(item=>!only||item.best.currentProfit>0)
+    .sort((a,b)=>{
+      if (a.best.currentProfit===null) return b.best.currentProfit===null ? a.recipe.name.localeCompare(b.recipe.name) : 1;
+      if (b.best.currentProfit===null) return -1;
+      return b.best.currentProfit-a.best.currentProfit || a.recipe.name.localeCompare(b.recipe.name);
+    });
   $('#recipe-count').textContent=`${recipes.length} known recipes`;
   const list=$('#recipe-list');list.replaceChildren();
-  for (const {recipe,view} of recipes) {
+  for (const {recipe,view,vendor,auction,best} of recipes) {
     const button=node('button',undefined,`selection-item${recipe.recipeId===selectedRecipe ? ' selected' : ''}`);
     button.type='button';button.setAttribute('aria-pressed',String(recipe.recipeId===selectedRecipe));
-    button.append(node('strong',recipe.name),node('span',`${recipe.profession} · ${view.destination==='auction' ? `AH ${money(view.gross)}` : recipe.vendorCopper>0 ? `Vendor ${money(recipe.vendorCopper*recipe.unitsPerCraft)}` : 'Cannot vendor'}`,'quiet'),
-      node('span',recipeStatus(view),view.status==='profitable' ? 'positive' : 'quiet'));
+    button.append(node('strong',recipe.name),node('span',recipe.profession,'quiet'),
+      node('span',`Vendor: ${recipeStatus(vendor)}`,vendor.status==='profitable' ? 'positive' : 'quiet'),
+      node('span',`AH (after 5% fee): ${recipeStatus(auction)}`,auction.status==='profitable' ? 'positive' : 'quiet'));
     const comparison=recipeComparisons.rows.find(row=>row.recipe.recipeId===recipe.recipeId);
     const better=comparison?.better;
     const other=better && recipeComparisons.rows.find(row=>row.recipe.recipeId===better.recipe.recipeId);
     const verifiedBetter=view.destination==='vendor' && other?.view.currentProfit>0 && view.currentProfit!==null && better.crafts*other.view.currentProfit>view.currentProfit;
     if (verifiedBetter) button.append(node('span',`Better use: ${better.crafts} × ${better.recipe.name}`,'recipe-warning'));
-    button.addEventListener('click',()=>{selectedRecipe=recipe.recipeId;saleDestination='vendor';purchaseRoute=null;selectedKeepMaterial=null;ingredientChoices={};renderRecipes();});
+    button.addEventListener('click',()=>{selectedRecipe=recipe.recipeId;saleDestination=best.destination;purchaseRoute=null;selectedKeepMaterial=null;ingredientChoices={};renderRecipes();});
     list.append(button);
   }
   if (!recipes.length) list.append(node('p','No recipes match these filters.','empty-state'));
