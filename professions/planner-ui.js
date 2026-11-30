@@ -10,7 +10,8 @@ let purchaseRoute=null;
 let selectedKeepMaterial=null;
 let ingredientChoices={};
 let recipeComparisons=null;
-let recipePriceScenario=null;
+const recipeRouteExpansion=new Map();
+let recipeRouteDisclosure=null;
 const $=selector=>document.querySelector(selector);
 const money=plannerCoins;
 function node(tag,text,className) {
@@ -68,8 +69,8 @@ function recipeStatus(view) {
     ? view.currentProfit===0 ? 'Breaks even at quotes' : `${money(-view.currentProfit)} loss at quotes`
     : view.status==='no-sale-price' ? 'Sale price unavailable' : 'Ingredient quote missing';
 }
-function selectRecipe(id,{destination='vendor',route=null,keepMaterial=null}={}) {
-  selectedRecipe=id;saleDestination=destination;purchaseRoute=route;selectedKeepMaterial=keepMaterial;ingredientChoices=keepMaterial ? {[keepMaterial]:'buy'} : {};
+function selectRecipe(id,{destination='vendor',route=null,keepMaterial=null,choices=null}={}) {
+  selectedRecipe=id;saleDestination=destination;purchaseRoute=route;selectedKeepMaterial=keepMaterial;ingredientChoices=choices ?? (keepMaterial ? {[keepMaterial]:'buy'} : {});
   $('#recipe-search').value='';$('#recipe-profession').value='all';
   selectProfession($('#recipes-tab'));
   renderRecipes();
@@ -146,120 +147,79 @@ function plannerRouteControls(view,onChoose,{quotes=auctionQuotes,recommend=null
   } else route.append(node('p','Buy the recipe ingredients.','quiet'));
   return route;
 }
-function renderMaterialRoutes(container,view,{quotes=auctionQuotes,description=null,onChoose=null,minimumProfit=1}={}) {
-  const groups=plannerMaterialRoutes(view,plannerRecipes,quotes);
-  if (!groups.length) return;
-  const section=node('section',undefined,'material-route-comparison');
-  section.append(node('h3','Buy or craft the materials?'),node('p',description ?? 'At current purchase quotes: compare every known starting point. Material cost includes whole crafting batches; final profit includes all recipe ingredients and selling fees. Calculator comparison prices are separate.','quiet'));
-  for (const group of groups) {
-    const block=node('div',undefined,'material-route-group');
-    block.append(node('h4',`${group.quantity} × ${group.name}`));
-    if (group.best) {
-      const buysFinished=group.best.choices[group.name]==='buy';
-      const cheaperCraft=group.options.some(option=>option.choices[group.name]==='craft' && option.cost!==null && option.cost<group.options[0].cost);
-      block.append(node('p',buysFinished
-        ? `${group.complete ? 'Buy' : 'Best known option: buy'} ${group.name} ready-made.${group.complete && !cheaperCraft ? ' No crafting route is cheaper at these quotes.' : ''}`
-        : `${group.complete ? 'Cheapest' : 'Cheapest known'} route: buy ${group.best.purchases.map(input=>input.name).join(' + ')} and craft ${group.name}.`,'target-price'));
-      if (group.best.profit!==null && group.best.profit<minimumProfit) block.append(node('p',group.best.profit<=0 ? 'This material choice still leaves no profit on the finished recipe.' : `This material choice falls below your ${money(minimumProfit)} profit target.`,'recipe-warning'));
-    } else block.append(node('p','Purchase quotes are missing; no route can be recommended.','quiet'));
-    if (!group.complete) block.append(node('p','Some routes have missing quotes and cannot be ranked.','quiet'));
-    for (const option of group.options) {
-      const card=node('div',undefined,'purchase-option');
-      card.append(node('strong',`Buy ${option.purchases.map(input=>`${input.quantity} × ${input.name}`).join(' + ')}`),
-        node('p',`Material cost: ${money(option.cost)} · Finished recipe profit: ${money(option.profit)}`));
-      if (option.choices[group.name]==='craft') {
-        const inputs=option.purchases.map(input=>`${input.name} ${money(input.price)} each`).join('; ');
-        card.append(node('small',`Craft ${group.name} from these purchases. Quotes: ${inputs}.`));
-      }
-      const use=node('button','Use this material route','secondary-action');use.type='button';
-      const reason=option.choices[group.name]==='craft' && option.cost!==null && group.options[0].cost!==null && option.cost>group.options[0].cost
-        ? 'Crafting costs more than buying this material ready-made.' : null;
-      use.disabled=Boolean(reason);
-      if (reason) card.append(node('p',reason,'quiet'));
-      use.addEventListener('click',()=>{if (use.disabled) return;if (onChoose) {onChoose(option.choices);return;}ingredientChoices=option.choices;selectedKeepMaterial=null;purchaseRoute='craft';recipePriceScenario=null;renderRecipes();});
-      card.append(use);block.append(card);
-    }
-    section.append(block);
-  }
-  container.append(section);
-}
 function renderRecipeDetail() {
+  if (recipeRouteDisclosure) {
+    recipeRouteExpansion.set(recipeRouteDisclosure.recipeId,Boolean(recipeRouteDisclosure.element.open));
+    recipeRouteDisclosure=null;
+  }
   const recipe=plannerRecipes.find(item=>item.recipeId===selectedRecipe);
   const detail=$('#recipe-detail');detail.replaceChildren();
   if (!recipe) {detail.append(node('p','Choose a recipe.'));return;}
   const view=projection(recipe,{destination:saleDestination,route:purchaseRoute});
-  detail.append(heading(recipe.profession,recipe.name,`${recipe.unitsPerCraft} item${recipe.unitsPerCraft===1 ? '' : 's'} produced per craft. All amounts below are for one craft.`));
-  renderRecipeComparison(detail,recipe,view);
-  renderCurrentQuotePanel(detail,view);
-  const controls=node('div',undefined,'plan-controls');
-  const sale=node('label','Sell the finished item to');
+  detail.append(heading(recipe.profession,recipe.name,`All amounts are for one craft: ${recipe.unitsPerCraft} finished item${recipe.unitsPerCraft===1 ? '' : 's'}.`));
+  const sale=node('label','Sell finished items to','recipe-sale-control');
   const saleSelect=node('select');saleSelect.setAttribute('aria-label','Sell the finished item to');
   for (const [value,label] of [['vendor','Vendor'],['auction','Auction House (5% fee)']]) {
     const option=node('option',label);option.value=value;saleSelect.append(option);
   }
   saleSelect.value=saleDestination;
-  saleSelect.addEventListener('change',()=>{saleDestination=saleSelect.value;renderRecipes();});sale.append(saleSelect);
-  const route=plannerRouteControls(view,choices=>{ingredientChoices=choices;selectedKeepMaterial=null;renderRecipes();},view.profitPlanPrices ? {
+  saleSelect.addEventListener('change',()=>{saleDestination=saleSelect.value;renderRecipes();});sale.append(saleSelect);detail.append(sale);
+  renderCurrentQuotePanel(detail,view);
+  renderCurrentIngredients(detail,view);
+  const routeDetails=node('details',undefined,'recipe-route-details');
+  routeDetails.open=recipeRouteExpansion.get(recipe.recipeId) ?? false;
+  recipeRouteDisclosure={recipeId:recipe.recipeId,element:routeDetails};
+  routeDetails.append(node('summary','Change ingredient route'));
+  routeDetails.append(plannerRouteControls(view,choices=>{ingredientChoices=choices;selectedKeepMaterial=null;renderRecipes();},view.profitPlanPrices ? {
     budgetPrices:true,recommend:input=>plannerBudgetCraftRecommendation(view,input.name,input.quantity,plannerRecipes,auctionQuotes,view.profitPlanPrices,
-      {minimumProfit:view.profitPlanMinimumProfit})} : {});
-  controls.append(sale,route);detail.append(controls);
-  if (!view.profitPlanPrices) renderMaterialRoutes(detail,view);
+      {minimumProfit:view.profitPlanMinimumProfit})} : {}));
+  detail.append(routeDetails);
+  const steps=node('details',undefined,'crafting-steps');steps.append(node('summary','Crafting steps'));
+  const ol=node('ol');for (const step of view.plan.steps ?? []) ol.append(node('li',step));steps.append(ol);detail.append(steps);
+  renderRecipeComparison(detail,recipe,view);
   const calculator=node('button','Try your own purchase prices','secondary-action calculator-link');calculator.type='button';
   calculator.addEventListener('click',()=>openPriceCalculator(recipe.recipeId,view));detail.append(calculator);
-  const metrics=node('div',undefined,'metric-grid');
-  metrics.append(metric(saleDestination==='vendor' ? 'Vendor pays' : 'AH sale proceeds',money(view.gross)),
-    metric(saleDestination==='vendor' ? 'Selling fee' : 'AH fee · 5%',money(view.fee)),
-    metric('Maximum ingredient spend',money(view.plan.budget),'budget-metric'));
-  detail.append(metrics);
-  if (view.net!==null) detail.append(node('p',`${money(view.gross)} sale − ${money(view.fee)} selling fee − at least ${money(view.profitPlanMinimumProfit ?? 1)} profit = ${money(view.plan.budget)} purchase budget.`,'budget-equation'));
-  if (selectedKeepMaterial && view.route==='craft' && plannerRecipes.some(item=>item.name===selectedKeepMaterial)) detail.append(node('p',`This plan buys ${selectedKeepMaterial} ready-made and crafts the other intermediate ingredients.`,'quiet'));
-  renderPurchaseAlternatives(detail,view);renderBuyingExample(detail,view);
-  if (recipePriceScenario) renderRecipeTrialComparison(detail,recipe);
-  const steps=node('section',undefined,'crafting-steps');steps.append(node('h3','Crafting order'));
-  const ol=node('ol');for (const step of view.plan.steps ?? []) ol.append(node('li',step));steps.append(ol);detail.append(steps);
-  detail.append(node('p',saleDestination==='auction'
-    ? 'AH profit assumes a sale at the quoted price. Refunded deposits add no sale cost; lost deposits and relisting costs are excluded.'
-    : 'Vendor payout is fixed. Ingredient AH quotes are snapshot minimums; stock at that price can change.','footnote'));
+  detail.append(node('p','Saved buy limits and hypothetical prices are available in the Price Calculator.','quiet'));
+  detail.append(node('p','AH quotes are snapshot minimums. Check the price for the full quantity before buying.'+(saleDestination==='auction' ? ' Profit assumes a sale at the quoted output price; lost deposits and relisting costs are excluded.' : ''),'footnote'));
 }
 function renderCurrentQuotePanel(container,view) {
   const now=node('section',undefined,'current-quote-panel');
-  now.append(node('h3','At current purchase quotes'));
-  const current=node('div',undefined,'current-metrics');
-  current.append(metric('Ingredients cost',money(view.currentCost)),
-    metric('Profit after all costs',money(view.currentProfit),view.currentProfit>0?'positive':view.currentProfit<0?'negative':''));
-  now.append(current,node('p','Uses the current AH ingredient quotes and fixed vendor supplies for the selected route. Saved plan prices do not determine this profit.','quiet'));
-  container.append(now);
+  now.append(node('h3','At current AH prices'));
+  const profit=view.currentProfit;
+  now.append(metric(profit<0 ? 'Loss per craft' : 'Profit per craft',money(profit===null ? null : Math.abs(profit)),
+    `recipe-profit-result${profit>0?' positive':profit<0?' negative':''}`));
+  const verdict=profit===null ? 'Profit cannot be calculated yet.' : profit>0 ? 'Profitable at these quotes.'
+    : profit===0 ? 'Breaks even. No profit.' : 'Not profitable at these quotes.';
+  now.append(node('p',verdict,'profit-verdict'));
+  if (profit===null) {
+    const missing=view.inputs.filter(input=>input.price===null).map(input=>input.name);
+    now.append(node('p',view.net===null ? 'The sale price is unavailable.' : `Missing purchase quotes: ${missing.join(', ')}.`,'quiet'));
+  }
+  const totals=node('div',undefined,'current-metrics quote-cost-summary');
+  totals.append(metric(view.destination==='vendor'?'Vendor pays':'AH sale proceeds',money(view.gross)),
+    metric('Ingredients cost',money(view.currentCost)),metric('Selling fee',money(view.fee)));
+  now.append(totals);container.append(now);
+}
+function renderCurrentIngredients(container,view) {
+  const section=node('section',undefined,'current-ingredients');section.append(node('h3','Ingredients to buy'));
+  const scroll=node('div',undefined,'table-scroll'),table=node('table'),head=node('thead'),row=node('tr');
+  for (const label of ['Ingredient','Price each','Cost per craft']) {const th=node('th',label);th.setAttribute('scope','col');row.append(th);}
+  head.append(row);table.append(head);const body=node('tbody');
+  for (const input of view.inputs) {
+    const row=node('tr'),name=node('td');name.append(node('strong',`${input.quantity} × ${input.name}`),node('small',input.source));
+    const price=node('td');price.append(quoteLink(input.name,input.price));
+    row.append(name,price,node('td',money(input.price===null ? null : input.quantity*input.price)));body.append(row);
+  }
+  table.append(body);scroll.append(table);section.append(scroll);container.append(section);
 }
 function renderRecipeComparison(container,recipe,view) {
+  if (view.destination!=='vendor') return;
+  const best=recipeComparisons?.ranked.find(row=>row.recipe.recipeId!==recipe.recipeId && row.recipe.profession===recipe.profession && row.view.currentProfit>0);
+  if (!best || (view.currentProfit!==null && best.view.currentProfit<=view.currentProfit)) return;
   const section=node('section',undefined,'recipe-comparison');
-  section.append(node('h3','Crafting recommendation at current AH prices'));
-  if (view.currentProfit!==null) {
-    section.append(node('p',view.currentProfit>0
-      ? `Worth crafting at current quotes: ${money(view.currentProfit)} profit per craft.`
-      : view.currentProfit===0 ? 'Don’t craft for profit at current quotes: this recipe breaks even.'
-      : `Don’t craft at current quotes: ${money(-view.currentProfit)} loss per craft.`,view.currentProfit>0?'positive':'recipe-warning'));
-  } else {
-    const missing=view.inputs.filter(input=>input.price===null).map(input=>input.name);
-    section.append(node('p',view.net===null ? 'Current profit is unknown because the sale price is unavailable.'
-      : `Current profit is unknown. Missing purchase quotes: ${missing.join(', ')}.`,'quiet'));
-  }
-  if (view.destination==='vendor') {
-    const best=recipeComparisons?.ranked.find(row=>row.recipe.recipeId!==recipe.recipeId && row.recipe.profession===recipe.profession && row.view.currentProfit>0);
-    if (best && (view.currentProfit===null || best.view.currentProfit>view.currentProfit)) {
-      section.append(node('p',`${best.recipe.name} earns ${money(best.view.currentProfit)} vendor profit per craft at current quotes. Compared within ${recipe.profession}, per craft.`,'positive'));
-      const open=node('button',`Open ${best.recipe.name}`,'secondary-action');open.type='button';
-      open.addEventListener('click',()=>selectRecipe(best.recipe.recipeId));section.append(open);
-    }
-  }
-  container.append(section);
-}
-function renderRecipeTrialComparison(container,recipe) {
-  const section=node('details',undefined,'calculator-comparison');
-  section.append(node('summary','Calculator comparison · hypothetical purchase prices'));
-  renderPurchasePriceRecommendation(section,recipe,recipePriceScenario);
-  const clear=node('button','Clear comparison prices','secondary-action');clear.type='button';
-  clear.addEventListener('click',()=>{recipePriceScenario=null;renderRecipes();});section.append(clear);
-  container.append(section);
+  section.append(node('p',view.currentProfit===null ? 'Another recipe has known profitable quotes:' : 'A more profitable recipe at these quotes:','quiet'));
+  const open=node('button',`Open ${best.recipe.name}`,'secondary-action');open.type='button';
+  open.addEventListener('click',()=>selectRecipe(best.recipe.recipeId));section.append(open);container.append(section);
 }
 function renderPurchasePriceRecommendation(container,recipe,scenario) {
   const comparison=plannerComparePurchasePrices(recipe,plannerRecipes,auctionQuotes,scenario.prices,scenario.minimumProfit);
@@ -289,60 +249,10 @@ function renderOtherPurchaseOptions(container,recipe,scenario,example=false) {
     const card=node('div',undefined,'purchase-option');
     card.append(node('strong',option.recipe.name),node('p',`${option.quantity} × ${option.material} quoted at ${money(option.quotedPrice)} each → ${money(option.profit)} vendor profit per craft at that unit price.`),
       node('small',`Buy limit ${money(option.maximum)} each · All ingredients ${money(option.cost)} · Vendor pays ${money(option.recipe.vendorCopper*option.recipe.unitsPerCraft)}. Includes vendor supplies. Quote scanned ${new Date(option.scannedAt).toLocaleString()}.`));
-    const apply=node('button','Compare this scenario in Recipes','secondary-action');apply.type='button';
-    apply.addEventListener('click',()=>{recipePriceScenario={prices:option.prices,minimumProfit:scenario.minimumProfit};selectRecipe(option.recipe.recipeId,{route:'buy'});});
+    const apply=node('button','Try this scenario in Calculator','secondary-action');apply.type='button';
+    apply.addEventListener('click',()=>openCalculatorPriceScenario(option.recipe.recipeId,option.prices,scenario.minimumProfit));
     card.append(apply);section.append(card);
   }
-  container.append(section);
-}
-function renderPurchaseAlternatives(container,view) {
-  const alternatives=plannerPurchaseAlternatives(view);
-  if (!alternatives.length || view.plan.budget===null) return;
-  const section=node('section',undefined,'purchase-alternatives');
-  section.append(node('h3','What price should I look for?'),node('p',`Each purchased material has its own buy limit, with all other purchases at ${view.profitPlanPrices ? 'this profit plan’s prices' : 'their quoted prices'}. Switch any ingredient between Buy and Craft above to see its other routes. Use one complete option at a time.`,'quiet'));
-  for (const alternative of alternatives) {
-    const card=node('div',undefined,'purchase-option');
-    if (alternative.status==='ready') {
-      card.append(node('strong',`Buy ${alternative.quantity} × ${alternative.name} at ${money(alternative.maximum)} each or less.`,'target-price'));
-      card.append(node('p',`With ${alternative.others.map(item=>`${item.quantity} × ${item.name} at ${money(item.price)} each`).join('; ')}.`));
-      card.append(node('small',`All purchases ${money(alternative.total)} → ${money(view.net)} after selling fees → ${money(alternative.profit)} profit per craft.`));
-    } else card.append(node('p',alternative.status==='missing-quotes'
-      ? `A ${view.profitPlanPrices ? 'plan price' : 'quote'} for another ingredient is missing, so the buy limit for ${alternative.name} is unknown.`
-      : `No paid price for ${alternative.name} leaves ${money(view.profitPlanMinimumProfit ?? 1)} profit at the other ${view.profitPlanPrices ? 'plan' : 'quoted'} prices. The other ingredients alone cost ${money(alternative.otherCost)} against a ${money(view.plan.budget)} budget.`));
-    section.append(card);
-  }
-  container.append(section);
-}
-function renderBuyingExample(container,view) {
-  const section=node('section',undefined,'buying-example');
-  const title=node('div',undefined,'section-title');title.append(node('h3','Buying plan'),node('span',view.profitPlanPrices ? 'SAVED PLAN · NOT AH QUOTES' : 'EXAMPLE TARGETS · NOT AH QUOTES','example-tag'));section.append(title);
-  const plan=view.plan;
-  if (view.net===null) {section.append(node('p','No sale price is available for this destination, so a profitable purchase budget cannot be calculated.'));container.append(section);return;}
-  const variables=plan.ingredients.filter(item=>!item.fixed);
-  const fixed=plan.ingredients.filter(item=>item.fixed);
-  const formula=variables.length ? `${variables.map(item=>`${item.quantity} × ${item.name} price`).join(' + ')} ≤ ${money(plan.variableBudget)}` : 'All supplies have fixed vendor prices.';
-  section.append(node('p',formula,'shared-budget-rule'));
-  if (fixed.length) section.append(node('p',`${money(plan.fixedCost)} is reserved for vendor supplies: ${fixed.map(item=>`${item.quantity} × ${item.name}`).join(', ')}.`,'quiet'));
-  if (plan.status!=='ready') {
-    section.append(node('p',plan.status==='saved-prices-exceed-budget' ? 'The selected purchase assumptions exceed this recipe’s profit budget. Adjust them in the calculator.'
-      : plan.status==='vendor-costs-exceed-budget' ? 'Vendor supplies alone cost more than the sale can cover.'
-      : plan.status==='paid-inputs-exceed-budget' ? 'The remaining budget cannot cover even 1c per purchased raw material.' : 'No complete buying example can be calculated for this recipe.'));
-    container.append(section);return;
-  }
-  const scroll=node('div',undefined,'table-scroll');
-  const table=node('table');const head=node('thead');const hr=node('tr');
-  for (const label of ['Buy','Current price / each',view.profitPlanPrices ? 'Plan price / each' : 'Example target / each',view.profitPlanPrices ? 'Plan total' : 'Example total']) { const th=node('th',label);th.setAttribute('scope','col');hr.append(th); }head.append(hr);table.append(head);
-  const body=node('tbody');
-  for (const input of view.inputs) {
-    const tr=node('tr');const name=node('td');name.append(node('strong',`${input.quantity} × ${input.name}`),node('small',input.fixed?'Vendor supply':'Auction material'));
-    const actual=node('td');actual.append(quoteLink(input.name,input.price),node('small',input.source));
-    const target=node('td',`${input.fixed ? '' : '≤ '}${money(input.target)}`,'target-price');
-    const total=node('td',money(input.quantity*input.target));tr.append(name,actual,target,total);body.append(tr);
-  }
-  table.append(body);scroll.append(table);section.append(scroll);
-  const result=node('div',undefined,'example-result');
-  result.append(metric(view.profitPlanPrices ? 'Plan ingredient total' : 'Example ingredient total',money(plan.total)),metric(view.profitPlanPrices ? 'Plan profit' : 'Example profit',money(view.net-plan.total),'positive'));
-  section.append(result,node('p','These prices work together. They are one possible split of the budget—not separate maximums. You can pay more for one ingredient if you spend less on another.','quiet'));
   container.append(section);
 }
 function renderMaterials() {

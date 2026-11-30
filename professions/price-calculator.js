@@ -44,6 +44,13 @@ function openPriceCalculator(recipeId,view=null) {
   $('#calculator-recipe-search').value='';$('#calculator-recipe-profession').value='all';renderCalculatorRecipePicker();
   selectProfession($('#calculator-tab'));renderPriceCalculator();
 }
+function openCalculatorPriceScenario(recipeId,prices,minimumProfit) {
+  const recipe=plannerRecipes.find(item=>item.recipeId===recipeId);
+  calculatorState.prices.set(recipeId,new Map(prices));
+  calculatorState.choices.set(recipeId,Object.fromEntries(recipe.materials.map(([name])=>[name,'buy'])));
+  calculatorState.planSettings.set(recipeId,{destination:'vendor',minimumProfit,salePrice:null});
+  calculatorState.shape=null;openPriceCalculator(recipeId);
+}
 function renderPriceCalculator() {
   if (!calculatorPlansReady()) {$('#calculator-status').textContent=calculatorState.planLoadError ?? 'Loading saved profit plans…';return;}
   rememberCalculatorSettings();
@@ -118,8 +125,9 @@ function renderCalculatorResult() {
     recommendation.append(node('h3','What should I craft with these purchase prices?'));
     if (result.unpriced.length) recommendation.append(node('p','Uses your entered prices plus the completed targets below. These targets are not confirmed AH listings.','quiet'));
     renderPurchasePriceRecommendation(recommendation,view.recipe,scenario);
-    const apply=node('button','Compare these prices in Recipes','secondary-action');apply.type='button';
-    apply.addEventListener('click',()=>{recipePriceScenario=scenario;selectRecipe(view.recipe.recipeId,{route:'buy'});});
+    const apply=node('button','Open recipe at current AH quotes','secondary-action');apply.type='button';
+    apply.addEventListener('click',()=>selectRecipe(view.recipe.recipeId,{destination:view.destination,route:view.route,
+      choices:Object.fromEntries((view.plan.decisions ?? []).map(input=>[input.name,input.craft?'craft':'buy']))}));
     recommendation.append(apply);output.append(recommendation);
   }
   const reserved=node('section',undefined,'calculator-reserved');reserved.append(node('h3','Prices already set'));

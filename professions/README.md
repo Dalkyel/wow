@@ -4,17 +4,11 @@ Open [Crafting Profit](index.html) to compare current purchase quotes with a com
 
 ## Recipes
 
-The Recipes tab answers **what is profitable at current AH quotes, and by how much?** Its leading recommendation, ingredient-cost/profit panel, recipe-list figures, and profitable-only filter always use actual purchase quotes for the selected ingredient route, including vendor supplies and selling fees. A saved plan that would make 1c does not make a currently losing recipe appear profitable. Missing quotes leave current profit unknown. The recommendation can link to another currently profitable recipe within the same profession, with its per-craft profit.
+Recipes shows one final **Profit per craft** or **Loss per craft**, using the currently loaded AH purchase quotes for the selected ingredient route. Sale proceeds, ingredient cost and selling fee explain that result; an ingredient table shows quantities, unit quotes and costs. A missing quote produces **Unknown**, never an assumed profit. The profitable-only filter and recipe list use those same current quotes.
 
-Choose a recipe, a sale destination, and an ingredient route. The three top figures are the sale proceeds, selling fee, and maximum total ingredient spend. **Purchase budget = sale proceeds − selling fee − 1c.** A vendor sale has no AH fee. An AH sale uses a 5% cut on the whole output sale and needs an output quote; otherwise its sale price and budget stay unknown.
+There are no saved-plan profits, hypothetical purchase alternatives or calculator comparisons in the recipe detail. The selected recipe has only one final profit figure. A more profitable recipe can be linked by name without displaying a competing profit amount. **Change ingredient route** and **Crafting steps** are collapsed by default.
 
-**At current purchase quotes** prices the exact chosen ingredients using their AH snapshot minimums or curated vendor purchase prices. This is the primary result; saved buy targets are shown separately below. Missing quotes stay unknown. No gathered or hypothetical inventory cost is substituted.
-
-The separate **Buying plan** loads the selected recipe’s saved purchase assumptions from [recipe-profit-plans.json](recipe-profit-plans.json). Its plan prices and total use the same calculation as Price Calculator. Actual AH observations remain in the separate current-quote panel and quote column; they do not define or cap the profitable buy limits.
-
-For example, Light Leather Pants pays 599c. Its saved plan buys 10 Light Leather at 35c, 1 Cured Light Hide at 148c and 1 Fine Thread at 100c, spending 598c and keeping 1c profit. The default route buys the direct ingredients, matching the saved plan. Choosing Craft uses that recipe’s fixed raw-input assumptions and whole intermediate batches. For the pants plan, 3 scraps at 9c make each leather for 27c, below its 35c limit.
-
-Every craftable ingredient has independent Buy and Craft buttons. Recipes and Price Calculator call the same profit-limit function: **Craft is disabled only when its cost exceeds the maximum price that recipe can afford for the material**, after its other purchases and desired profit are covered. The row shows both numbers. AH quote changes do not alter those planned limits. **Try your own purchase prices** copies the exact Recipes route, plan assumptions and minimum profit into the calculator.
+The ingredient-route settings retain the same saved buy-limit rules as Price Calculator: Craft is blocked only when its cost exceeds that recipe’s maximum profitable buy price, with the same other-ingredient assumptions. These are planning rules, while the result above always uses actual quotes for the chosen route. **Try your own purchase prices** opens the Calculator with that recipe’s route and saved plan, where all hypothetical limits and profits can be explored.
 
 ## Materials
 
@@ -48,11 +42,9 @@ Run `npm test` for the data, quote, core calculation, UI, and existing regressio
 
 ## Ready-made ingredients and buying alternatives
 
-Recipes with intermediate inputs offer explicit **Craft [ingredient]** and **Buy [ingredient] ready-made** buttons. Choosing the ready-made route purchases that item directly and removes its raw ingredients from the budget. For pants, buying cured hide means no separate Salt or Light Hide purchase: 100c Fine Thread leaves 498c for 10 Light Leather plus 1 Cured Light Hide.
+Open **Change ingredient route** in Recipes to choose **Craft [ingredient]** or **Buy [ingredient] ready-made**. The ingredient list and single current-price result update to match. Buying cured hide means no separate Salt or raw hide purchase; crafting leather replaces leather purchases with the required whole batches of scraps. Crafting steps are available in their own collapsed detail.
 
-**What price should I look for?** solves a separate buy limit for every AH ingredient while holding all other purchases at the saved plan’s prices. Every alternative lists those other prices, the combined spend, and final profit. Limits from different alternatives must not be combined. Missing other quotes stay unknown; if no positive purchase price can leave 1c profit, the option says so. Materials cards show the same conditional limits and open the matching recipe route.
-
-For pants, choosing **Craft Light Leather** requires 30 Ruined Leather Scraps for 10 leather. Cured Light Hide can independently remain a ready-made purchase. At 220c cured hide and 100c thread, the 598c purchase budget leaves 278c for all 30 scraps: buy scraps at 9c each or less, giving at least 9c vendor profit. No Salt or raw Light Hide is charged in that route. Crafting the hide instead replaces that ready-made purchase with its own inputs, and every purchased raw material gets a new conditional buy limit.
+Purchase-price limits, saved profit plans and alternative price scenarios belong in Price Calculator. These limits are conditional on the recipe and the other ingredient assumptions; they are never presented as current AH profit in Recipes.
 
 ## Price Calculator
 
@@ -60,6 +52,6 @@ Use the searchable recipe picker in the **Price Calculator** tab: type part of a
 
 One blank price produces its highest whole-copper buy price for the desired profit. Multiple blanks share the remaining purchase budget and get one complete example; independent maximums are never combined. All filled prices show the resulting profit directly. Over-budget or invalid entries are labeled and cannot appear as a profitable plan. **Use AH quotes** fills available ingredient prices; **Clear my prices** restores blank AH inputs.
 
-**Compare these prices in Recipes** opens a clearly labelled hypothetical comparison below the live result. It never replaces the Recipes AH profit, changes the profitable-only filter, or overwrites the saved plan.
+**Open recipe at current AH quotes** switches to Recipes and prices the same ingredient route at actual quotes. Hypothetical comparisons remain in the Calculator. **Try this scenario in Calculator** applies a quoted alternative there without adding a second profit result to Recipes.
 
 Trial inputs are isolated from quotes and other views, are preserved during live quote updates and route changes in this page session, and reset when the page reloads. Each recipe has its own trial purchase prices; a proposed output sale price is cleared when changing recipes.
