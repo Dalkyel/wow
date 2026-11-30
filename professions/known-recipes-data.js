@@ -1,5 +1,37 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:dusky-leather-armor",
+    name: "Dusky Leather Armor",
+    unitsPerCraft: 1,
+    vendorCopper: 3760,
+    materials: [["Heavy Leather", 10, 204], ["Shadow Oil", 1, 3400], ["Fine Thread", 2, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=9196/dusky-leather-armor",
+  },
+  {
+    recipeId: "leatherworking:barbaric-shoulders",
+    name: "Barbaric Shoulders",
+    unitsPerCraft: 1,
+    vendorCopper: 2609,
+    materials: [["Heavy Leather", 8, 204], ["Cured Heavy Hide", 1, 1333], ["Fine Thread", 2, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=7151/barbaric-shoulders",
+  },
+  {
+    recipeId: "leatherworking:guardian-pants",
+    name: "Guardian Pants",
+    unitsPerCraft: 1,
+    vendorCopper: 2794,
+    materials: [["Heavy Leather", 12, 204], ["Bolt of Silk Cloth", 2, 904], ["Fine Thread", 2, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=7147/guardian-pants",
+  },
+  {
+    recipeId: "leatherworking:green-leather-belt",
+    name: "Green Leather Belt",
+    unitsPerCraft: 1,
+    vendorCopper: 1311,
+    materials: [["Cured Heavy Hide", 1, 1333], ["Heavy Leather", 5, 204], ["Fine Thread", 1, 100], ["Green Dye", 1, 100], ["Iron Buckle", 1, 195]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3774/green-leather-belt",
+  },
+  {
     recipeId: "leatherworking:wardens-leather-belt",
     name: "Warden's Leather Belt",
     unitsPerCraft: 1,
@@ -126,6 +158,15 @@ const knownRecipes = [
     vendorCopper: 150,
     materials: [["Medium Leather", 5, 96]],
     sourceUrl: "https://db.icy-veins.com/wow-forever/items/4234",
+  },
+  {
+    recipeId: "leatherworking:mystic-heavy-armor-kit",
+    name: "Mystic Heavy Armor Kit",
+    unitsPerCraft: 1,
+    vendorCopper: 0,
+    vendorNote: "No vendor sell value is listed for the crafted item. The pattern vendor price is not the output payout.",
+    materials: [["Heavy Armor Kit", 1, 650], ["Soul Dust", 2, 569], ["Lesser Mana Potion", 2, 40]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=1255096/mystic-heavy-armor-kit",
   },
   {
     recipeId: "leatherworking:heavy-armor-kit",
@@ -474,6 +515,15 @@ const knownRecipes = [
 ];
 
 const cookingRecipes = [
+  {
+    recipeId: "cooking:mithril-headed-trout",
+    name: "Mithril Headed Trout",
+    unitsPerCraft: 1,
+    vendorCopper: 6,
+    materials: [["Raw Mithril Head Trout", 1, 47]],
+    stockMaterials: ["Raw Mithril Head Trout"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=20916/mithril-headed-trout",
+  },
   {
     recipeId: "cooking:spider-sausage",
     name: "Spider Sausage",

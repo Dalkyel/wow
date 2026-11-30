@@ -3,7 +3,7 @@ const test = require("node:test");
 const { readFileSync } = require("node:fs");
 const { join } = require("node:path");
 const vm = require("node:vm");
-const { parseAuctionPage, refreshPrices } = require("../scripts/refresh-auction-prices.cjs");
+const { parseAuctionPage, refreshPrices, recipeQuoteDefinitions } = require("../scripts/refresh-auction-prices.cjs");
 
 const tail = { name: "Thunder Lizard Tail", itemId: 5470 };
 function fixture(material = tail, changes = {}) {
@@ -82,4 +82,13 @@ test("every known recipe material has a unique item mapping", () => {
   assert.equal(new Set(definitions.map(material => material.name)).size, definitions.length);
   assert.equal(new Set(definitions.map(material => material.itemId)).size, definitions.length);
   assert.deepEqual(names.filter(name => !definitions.some(material => material.name === name)), []);
+});
+
+test('price refresh retains explicitly mapped recipe outputs as well as all ingredients',()=>{
+  const recipes=[{name:'Mystic Heavy Armor Kit',materials:[['Heavy Armor Kit',1],['Soul Dust',2],['Lesser Mana Potion',2]]}];
+  const definitions=[{name:'Heavy Armor Kit',itemId:4265},{name:'Soul Dust',itemId:11083},
+    {name:'Lesser Mana Potion',itemId:3385},{name:'Mystic Heavy Armor Kit',itemId:252452},{name:'Unrelated item',itemId:1}];
+  const selected=recipeQuoteDefinitions(recipes,definitions);
+  assert.deepEqual(selected.map(item=>item.itemId),[4265,3385,252452,11083]);
+  assert.throws(()=>recipeQuoteDefinitions(recipes,definitions.filter(item=>item.name!=='Soul Dust')),/Soul Dust/);
 });

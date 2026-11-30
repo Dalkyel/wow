@@ -59,7 +59,9 @@ function renderPriceCalculator() {
   const saved=calculatorSavedPlan();
   $('#calculator-plan-status').textContent=!saved ? '' : saved.status==='ready'
     ? 'Saved profit plan loaded. Prices work together; edits are calculator trials.'
-    : saved.status==='no-vendor-sale' ? 'This recipe needs an AH sale price before a profit plan can be calculated.'
+    : saved.status==='no-vendor-sale' ? view.destination==='auction' && view.net!==null
+      ? 'No vendor sale value. AH purchase limits use the selected AH sale price.'
+      : 'This recipe needs an AH sale price before a profit plan can be calculated.'
       : 'This recipe has no saved paid buying plan at its vendor payout.';
   $('#calculator-sale-label').hidden=calculatorState.destination!=='auction';
   renderCalculatorRouteControls(view);

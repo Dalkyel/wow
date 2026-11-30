@@ -1,15 +1,53 @@
 ---
 name: add-crafting-recipe
-description: Add or update a known WoW Forever recipe in this project's Crafting Profit list from a recipe name or item link. Use when the user asks to save a craft or update its vendor profit.
+description: Add or update a known WoW Forever recipe in Crafting Profit, including its ingredients, item mappings, saved recipe-specific profit plan, and offline fallback.
 ---
 
 # Add a crafting recipe
 
-1. Check whether the recipe already exists in `professions/known-recipes-data.js` — match by name, profession, or `recipeId`. That file is the only recipe catalog the live page reads, so an existing record there is the current source of truth for its output per craft and ingredients. If it's missing, or its recorded values disagree with the item page, verify the WoW Forever recipe before recording the relevant values.
-   Treat player-observed crafting output as evidence when it conflicts with published recipe yields. Record the observation beside the override and keep the local catalog consistent. Strider Stew is one output per craft based on the player's 51-output batch, despite databases listing two. Do not overwrite that correction from a database without resolving the discrepancy. Distinguish crafting actions, output items, gross vendor proceeds, and profit after purchased ingredients when checking a batch.
-2. When given a PriceWatch Forever item link, use its market parameters. The usual market is US Normal Horde. Read the item's **Sell Price** for the vendor payout per unit and the **Crafted by** table for ingredient prices. Auction market value is only relevant to the cost of materials bought there. Wait for prices to load before treating a value as missing.
-3. Apply the user's material assumptions. Count gathered Ruined Leather Scraps and owned Light Leather at 0 copper, and Coarse Thread at 10 copper, unless the user specifies otherwise. When the user asks about buying scraps, use the verified purchase price for that calculation. Record bought Light Hide at 114 copper. The recipe table offers a gathered option at 0 copper. For other materials use the verified unit price or the user's stated crafting cost. Use `null` for unknown prices. Keep all coin values in copper.
-4. Add or update the record in `professions/known-recipes-data.js` by `recipeId`. Follow the existing structure. Record `name`, `unitsPerCraft`, `vendorCopper` per output item, `materials` as `[name, quantityPerCraft, copperPerUnit]` tuples, and `sourceUrl` for the item or other pricing source. Update only the values supported by the request or its sources. The page calculates and sorts profit using these records.
-5. Verify the recipe ID is unique, ingredient quantities and yield match the verified recipe, and displayed profit equals vendor proceeds minus ingredient costs. The per-craft table uses the lower cost when a known recipe can make an ingredient more cheaply than its recorded purchase price. Report the vendor payout, crafting cost, profit per craft, and any missing price or owned-material assumption. The planner creates inventory fields for ingredients whose names end in Leather, Hide, or Leather Scraps and uses those quantities when comparing known recipes.
-6. Before saving, grep `professions/known-recipes-data.js` for every other occurrence of each material name in the new or updated record. If an existing recipe prices that material differently, reconcile to one value (prefer the newer source) across all of them instead of leaving the old price in place — a stale price elsewhere skews that recipe's craft cost even though it isn't the one you touched. Run `node --test tests/known-recipes-data.test.cjs` to confirm no material price disagrees across recipes and no recipe ID is duplicated.
-7. Keep newly introduced materials mapped to verified item IDs in `professions/auction-materials.json`. Use the [auction-price refresh process](../refresh-auction-prices/SKILL.md) to update their saved minimum buyouts. The page loads purchase prices from that snapshot, so changing only a recipe's recorded material price may leave an older snapshot price active.
+## Keep recipe facts, AH quotes, and profit limits separate
+
+- `professions/known-recipes-data.js` is the live recipe catalog. Its ingredient tuples retain shared legacy cost assumptions; Recipes uses loaded AH quotes, not these tuple prices, for current profitability.
+- `professions/auction-materials.json` maps purchased items to item IDs and independently verified vendor supply prices. `auction-prices.js` and `auction-prices.csv` are saved market observations. Refreshing these observations does not change profitable purchase limits.
+- `professions/recipe-profit-plans.json` stores one profit scenario per recipe. A material's **maximum profitable buy price** belongs to that recipe and its other ingredient assumptions; it is not the current AH price, a historical minimum, or a global profitable price for every recipe.
+- Recipes shows one current-quote profit/loss result. Saved and hypothetical profits belong in Price Calculator. Do not reintroduce inventory forms, gathered-cost defaults, competing profit figures, or a shared `material-buy-prices` file into the live view.
+
+## Verify and record the recipe
+
+1. Find the recipe by name or `recipeId` in the appropriate array in `known-recipes-data.js` before adding a duplicate. Verify the WoW Forever recipe's output quantity, ingredients per craft, and vendor **sell** price per output item. The pattern’s sell price is not the crafted output’s vendor payout. Record a supporting `sourceUrl`. Use the user's market parameters for purchase-price observations; the usual market is US Normal Horde.
+   Preserve player-observed yield corrections. Strider Stew produces one item per craft based on the player's 51-output batch, despite databases listing two. Distinguish crafting actions, output items, gross vendor proceeds and net profit.
+2. Maintain `recipeId`, `name`, `unitsPerCraft`, `vendorCopper`, and `materials` tuples `[name, quantityPerCraft, copperPerUnit]`. Preserve appropriate existing profession metadata, such as Cooking `stockMaterials`. Keep all prices in integer copper; unknown purchase costs are `null`.
+   For an existing material, search its other catalog occurrences and retain one consistent tuple price, reconciling changes to a supported source. These common catalog values are distinct from recipe-specific plan prices. Apply owned/gathered costs only in an explicitly requested scenario; they do not make bought materials free in Recipes.
+3. Map every newly purchased ingredient to its verified item ID in `auction-materials.json`. Verify vendor **purchase** prices independently; a vendor sell price or generic item `BuyPrice` does not prove vendor availability. Populate a missing saved input quote using the [auction-price refresh process](../refresh-auction-prices/SKILL.md), preserving scan time, quantity, market and unknown/error states. An already verified saved quote does not need an unrelated full-market refresh for a plan-only repair.
+   AH output selling additionally needs a supported output-item quote. Do not infer an output quote from the raw ingredient's item ID or price. Confirm explicitly mapped recipe outputs remain included in later quote refreshes as well as the input materials.
+
+## Add or update the saved profit plan
+
+4. Add an entry under the exact `recipeId` in `recipe-profit-plans.json`, or update the existing entry when yield, payout, quantities or scenario assumptions change. A catalog entry without a plan fails the shared loader validation and prevents saved plans from loading.
+   Record:
+   - `recipeName`, matching the catalog; `destination: "vendor"`; `ingredientRoute: "buy"`.
+   - `minimumProfitCopper`, using the user's target or 1c by default.
+   - `buyPricesCopper`, containing all direct ingredients, including fixed vendor supplies, as one jointly affordable purchase scenario.
+   - `maximumBuyCopper`, containing each ingredient's conditional buy limit while the other plan prices stay fixed. For fixed vendor supplies, retain the known vendor purchase price as expected by the loader.
+   - `craftInputPricesCopper`, containing separate, supported purchase-cost assumptions for deeper known conversions, or `{}` when there are none. Use `null` for unknown costs. Never lower these costs automatically to make an alternative route appear profitable.
+   - `status: "ready"` only when the scenario can pay for its ingredients and retain the desired profit. Follow existing `no-paid-plan` or `no-vendor-sale` entries when no paid scenario or vendor payout is supported; preserve unknown prices as `null` instead of inventing free inputs.
+5. Calculate limits from the recipe, not the market:
+
+   `payout = unitsPerCraft × vendorCopper`
+
+   `maximum unit buy price = floor((payout − minimumProfitCopper − other plan ingredient costs) / quantity needed)`
+
+   Verify the joint plan total leaves at least `minimumProfitCopper`. With multiple materials, the limits are conditional; do not combine independently calculated ceilings with incompatible other-price assumptions. Preserve existing user-selected plans rather than regenerating unrelated recipes. When adding a known intermediate recipe, check dependent recipes' conversion assumptions without changing their saved targets unnecessarily.
+6. Run `npm run plans:sync` after every plan edit. This updates the generated JSON embedded in `professions/index.html`, which supports direct-file visits and failed network requests. The standalone JSON remains the source of truth; do not hand-edit the embedded copy or create a duplicate JavaScript data file. `npm start` also syncs, but merely editing the JSON leaves the direct-file fallback stale.
+
+## Verify the complete addition
+
+7. Run:
+
+   ```sh
+   node --test tests/known-recipes-data.test.cjs tests/auction-prices.test.cjs tests/recipe-profit-plans.test.cjs
+   ```
+
+   These check catalog consistency and unique recipe IDs, ingredient item mappings, every saved plan's profit/limits, and equality of the embedded fallback with the JSON. Broaden checks when implementation changes require them.
+8. Check both behaviors: Recipes prices the chosen route at actual quotes and reports a loss or unknown when appropriate; Price Calculator loads the saved purchase limits and desired profit. The **Profitable at current AH prices only** filter hides losing or unknown recipes, even when their hypothetical saved plan is profitable.
+   Report the recipe/yield, vendor payout, profitable buy limit and its assumptions, and the profit/loss at the available quote separately. Identify stale or missing quotes instead of describing them as current prices.

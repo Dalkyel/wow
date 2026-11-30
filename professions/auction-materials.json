@@ -1,5 +1,9 @@
 [
   {
+    "name": "Barbaric Shoulders",
+    "itemId": 5964
+  },
+  {
     "name": "Bleach",
     "itemId": 2324,
     "vendorCopper": 25
@@ -7,6 +11,10 @@
   {
     "name": "Boar Ribs",
     "itemId": 2677
+  },
+  {
+    "name": "Bolt of Silk Cloth",
+    "itemId": 4305
   },
   {
     "name": "Bolt of Woolen Cloth",
@@ -51,12 +59,20 @@
     "itemId": 2674
   },
   {
+    "name": "Cured Heavy Hide",
+    "itemId": 4236
+  },
+  {
     "name": "Cured Light Hide",
     "itemId": 4231
   },
   {
     "name": "Cured Medium Hide",
     "itemId": 4233
+  },
+  {
+    "name": "Dusky Leather Armor",
+    "itemId": 7374
   },
   {
     "name": "Elemental Air",
@@ -114,6 +130,23 @@
     "vendorCopper": 350
   },
   {
+    "name": "Green Dye",
+    "itemId": 2605,
+    "vendorCopper": 100
+  },
+  {
+    "name": "Green Leather Belt",
+    "itemId": 4257
+  },
+  {
+    "name": "Guardian Pants",
+    "itemId": 5962
+  },
+  {
+    "name": "Heavy Armor Kit",
+    "itemId": 4265
+  },
+  {
     "name": "Heavy Hide",
     "itemId": 4235
   },
@@ -131,6 +164,10 @@
     "itemId": 5500
   },
   {
+    "name": "Iron Buckle",
+    "itemId": 7071
+  },
+  {
     "name": "Jade",
     "itemId": 1529
   },
@@ -142,6 +179,10 @@
     "name": "Leaded Vial",
     "itemId": 3372,
     "vendorCopper": 40
+  },
+  {
+    "name": "Lesser Mana Potion",
+    "itemId": 3385
   },
   {
     "name": "Liferoot",
@@ -185,6 +226,10 @@
     "vendorCopper": 2
   },
   {
+    "name": "Mystic Heavy Armor Kit",
+    "itemId": 252452
+  },
+  {
     "name": "Peacebloom",
     "itemId": 2447
   },
@@ -207,6 +252,10 @@
   {
     "name": "Raw Longjaw Mud Snapper",
     "itemId": 6289
+  },
+  {
+    "name": "Raw Mithril Head Trout",
+    "itemId": 8365
   },
   {
     "name": "Raw Rainbow Fin Albacore",
@@ -239,6 +288,10 @@
     "itemId": 5466
   },
   {
+    "name": "Shadow Oil",
+    "itemId": 3824
+  },
+  {
     "name": "Shiny Red Apple",
     "itemId": 4536,
     "vendorCopper": 5
@@ -250,6 +303,10 @@
   {
     "name": "Small Venom Sac",
     "itemId": 1475
+  },
+  {
+    "name": "Soul Dust",
+    "itemId": 11083
   },
   {
     "name": "Spider Ichor",

@@ -107,25 +107,33 @@ function saveSnapshot(snapshot) {
   }
 }
 
+function recipeQuoteDefinitions(recipes, definitions) {
+  const byName = new Map(definitions.map(material => [material.name, material]));
+  const names = new Set(recipes.flatMap(recipe => recipe.materials.map(([name]) => name)));
+  const missing = [...names].filter(name => !byName.has(name));
+  if (missing.length) throw new Error(`Add item IDs to professions/auction-materials.json for ${missing.join(", ")}`);
+  // Retain explicitly mapped outputs so AH-only crafts survive later refreshes.
+  for (const recipe of recipes) if (byName.has(recipe.name)) names.add(recipe.name);
+  return [...names].sort().map(name => byName.get(name));
+}
+
 async function main() {
   const lock = join(directory, ".auction-price-refresh.lock");
   const handle = openSync(lock, "wx");
   try {
     const context = vm.createContext({});
     vm.runInContext(readFileSync(join(directory, "known-recipes-data.js"), "utf8"), context);
-    const names = JSON.parse(vm.runInContext("JSON.stringify([...new Set([...knownRecipes, ...cookingRecipes, ...firstAidRecipes].flatMap(recipe => recipe.materials.map(([name]) => name)))])", context));
+    const recipes = JSON.parse(vm.runInContext("JSON.stringify([...knownRecipes, ...cookingRecipes, ...firstAidRecipes])", context));
     const definitions = JSON.parse(readFileSync(join(directory, "auction-materials.json"), "utf8"));
-    const byName = new Map(definitions.map(material => [material.name, material]));
-    const missing = names.filter(name => !byName.has(name));
-    if (missing.length) throw new Error(`Add item IDs to professions/auction-materials.json for ${missing.join(", ")}`);
+    const materialsToRefresh = recipeQuoteDefinitions(recipes, definitions);
     const filename = join(directory, "auction-prices.js");
     const previous = existsSync(filename)
       ? JSON.parse(readFileSync(filename, "utf8").trim().slice(snapshotPrefix.length, -1)).materials : {};
-    const materials = await refreshPrices(names.sort().map(name => byName.get(name)), previous,
+    const materials = await refreshPrices(materialsToRefresh, previous,
       fetchPage, record => console.log(`${record.name}: ${record.status === "error" ? record.error : record.auctionCopper === null ? "no current listings" : record.auctionCopper + "c"}`));
     saveSnapshot({ market, refreshedAt: new Date().toISOString(), materials });
     const failed = Object.values(materials).filter(record => record.status === "error");
-    console.log(`Saved ${names.length - failed.length}/${names.length} material quotes for US Normal Horde.`);
+    console.log(`Saved ${materialsToRefresh.length - failed.length}/${materialsToRefresh.length} material quotes for US Normal Horde.`);
     if (failed.length) process.exitCode = 1;
   } finally {
     closeSync(handle);
@@ -134,4 +142,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error(error.message); process.exitCode = 1; });
-module.exports = { itemUrl, parseAuctionPage, refreshPrices };
+module.exports = { itemUrl, parseAuctionPage, refreshPrices, recipeQuoteDefinitions };

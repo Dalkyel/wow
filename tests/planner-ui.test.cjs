@@ -538,3 +538,24 @@ test('hypothetical prices cannot introduce another final profit or change the Re
   const only=document.querySelector('#recipe-available-only');only.checked=true;only.listeners.change();
   assert.doesNotMatch(text(document.querySelector('#recipe-list')),/Light Leather Pants/);
 });
+
+test('Mystic Heavy Armor Kit can be priced through AH sale without inventing vendor profit',()=>{
+  const catalog=vm.createContext({});vm.runInContext(fs.readFileSync(path.join(__dirname,'../professions/known-recipes-data.js'),'utf8'),catalog);
+  const added=JSON.parse(vm.runInContext("JSON.stringify(knownRecipes.find(recipe=>recipe.recipeId==='leatherworking:mystic-heavy-armor-kit'))",catalog));
+  const saved=savedFixturePlans();saved.recipes[added.recipeId]=JSON.parse(fs.readFileSync(path.join(__dirname,'../professions/recipe-profit-plans.json'),'utf8')).recipes[added.recipeId];
+  const {document,context}=page(saved);context.added=added;
+  vm.runInContext(`plannerRecipes.push({...added,profession:'Leatherworking'});
+    for(const [name,price]of [['Heavy Armor Kit',650],['Soul Dust',569],['Lesser Mana Potion',40],['Mystic Heavy Armor Kit',1900]])
+      auctionQuotes[name]={auctionCopper:price,status:'available',quantity:100};
+    selectRecipe(added.recipeId);`,context);
+  const detail=document.querySelector('#recipe-detail');
+  assert.match(text(find(detail,e=>e.className==='current-quote-panel')),/Profit per craft Unknown.*sale price is unavailable/);
+  const sale=find(detail,e=>e.tag==='select' && e.attributes['aria-label']==='Sell the finished item to');sale.value='auction';sale.listeners.change();
+  assert.match(text(find(detail,e=>e.className==='current-quote-panel')),/Loss per craft 63c.*AH sale proceeds 19s.*Ingredients cost 18s 68c.*Selling fee 95c/);
+  assert.equal(findAll(detail,e=>e.className?.split(' ').includes('recipe-profit-result')).length,1);
+  find(detail,e=>e.tag==='button' && e.textContent==='Try your own purchase prices').listeners.click();
+  assert.match(document.querySelector('#calculator-plan-status').textContent,/AH purchase limits use the selected AH sale price/);
+  document.querySelector('#calculator-use-quotes').listeners.click();
+  assert.match(document.querySelector('#calculator-status').textContent,/exceed the purchase budget by 64c/);
+  assert.match(text(document.querySelector('#calculator-results')),/Profit at your set prices −63c/);
+});

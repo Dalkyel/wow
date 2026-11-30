@@ -3,6 +3,102 @@
   "unit": "copper-per-item",
   "description": "Recipe-specific joint purchase plans, not AH quotes. maximumBuyCopper holds each other ingredient at buyPricesCopper. craftInputPricesCopper are separate fixed cost assumptions for evaluating known conversions; they are never recomputed to make a route profitable.",
   "recipes": {
+    "leatherworking:dusky-leather-armor": {
+      "recipeName": "Dusky Leather Armor",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 323,
+        "Shadow Oil": 329,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 323,
+        "Shadow Oil": 329,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      }
+    },
+    "leatherworking:barbaric-shoulders": {
+      "recipeName": "Barbaric Shoulders",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 267,
+        "Cured Heavy Hide": 272,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 267,
+        "Cured Heavy Hide": 272,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12,
+        "Heavy Hide": 978,
+        "Salt": 50
+      }
+    },
+    "leatherworking:guardian-pants": {
+      "recipeName": "Guardian Pants",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 185,
+        "Bolt of Silk Cloth": 186,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 185,
+        "Bolt of Silk Cloth": 186,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      }
+    },
+    "leatherworking:green-leather-belt": {
+      "recipeName": "Green Leather Belt",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Cured Heavy Hide": 162,
+        "Heavy Leather": 158,
+        "Fine Thread": 100,
+        "Green Dye": 100,
+        "Iron Buckle": 158
+      },
+      "maximumBuyCopper": {
+        "Cured Heavy Hide": 162,
+        "Heavy Leather": 158,
+        "Fine Thread": 100,
+        "Green Dye": 100,
+        "Iron Buckle": 158
+      },
+      "craftInputPricesCopper": {
+        "Heavy Hide": 978,
+        "Salt": 50,
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      }
+    },
     "leatherworking:wardens-leather-belt": {
       "recipeName": "Warden's Leather Belt",
       "destination": "vendor",
@@ -360,6 +456,30 @@
       "craftInputPricesCopper": {
         "Light Leather": null,
         "Ruined Leather Scraps": 8
+      }
+    },
+    "leatherworking:mystic-heavy-armor-kit": {
+      "recipeName": "Mystic Heavy Armor Kit",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "no-vendor-sale",
+      "buyPricesCopper": {
+        "Heavy Armor Kit": null,
+        "Soul Dust": null,
+        "Lesser Mana Potion": null
+      },
+      "maximumBuyCopper": {
+        "Heavy Armor Kit": null,
+        "Soul Dust": null,
+        "Lesser Mana Potion": null
+      },
+      "craftInputPricesCopper": {
+        "Heavy Leather": 231,
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12,
+        "Fine Thread": 100
       }
     },
     "leatherworking:heavy-armor-kit": {
@@ -1200,6 +1320,20 @@
       "craftInputPricesCopper": {
         "Ruined Leather Scraps": 8
       }
+    },
+    "cooking:mithril-headed-trout": {
+      "recipeName": "Mithril Headed Trout",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Raw Mithril Head Trout": 5
+      },
+      "maximumBuyCopper": {
+        "Raw Mithril Head Trout": 5
+      },
+      "craftInputPricesCopper": {}
     },
     "cooking:spider-sausage": {
       "recipeName": "Spider Sausage",

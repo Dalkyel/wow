@@ -63,3 +63,56 @@ test('an available but invalid JSON plan is reported even when a fallback exists
   const invalid=structuredClone(plans);invalid.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']=20;
   await assert.rejects(c.loadRecipeProfitPlans(async()=>({ok:true,json:async()=>invalid})),/Stale Light Leather/);
 });
+
+test('Mithril Headed Trout loads a 5c profit limit independently of its AH quote',()=>{
+  const c=runtime();
+  const recipe=vm.runInContext("plannerRecipes.find(recipe=>recipe.recipeId==='cooking:mithril-headed-trout')",c);
+  const quotes=vm.runInContext('auctionQuotes',c);
+  const plan=plans.recipes[recipe.recipeId];
+  assert.equal(recipe.unitsPerCraft,1);assert.equal(recipe.vendorCopper,6);
+  assert.equal(recipe.materials.length,1);assert.equal(recipe.materials[0][0],'Raw Mithril Head Trout');assert.equal(recipe.materials[0][1],1);
+  const definitions=JSON.parse(fs.readFileSync(path.join(directory,'auction-materials.json'),'utf8'));
+  assert.equal(definitions.find(item=>item.name==='Raw Mithril Head Trout').itemId,8365);
+  assert.equal(quotes['Raw Mithril Head Trout'].itemId,8365);
+  const view=c.plannerProjection(recipe,vm.runInContext('plannerRecipes',c),quotes,{route:plan.ingredientRoute});
+  const calculation=c.plannerPriceCalculation(view,c.plannerSavedPlanPrices(plan),{minimumProfit:plan.minimumProfitCopper});
+  assert.equal(plan.maximumBuyCopper['Raw Mithril Head Trout'],5);
+  assert.equal(calculation.total,5);assert.equal(calculation.profit,1);
+  const observed=c.plannerPurchaseQuote('Raw Mithril Head Trout',quotes).price;
+  assert.equal(view.currentCost,observed);assert.equal(view.currentProfit,observed===null ? null : 6-observed);
+  const market={...quotes,'Raw Mithril Head Trout':{itemId:8365,auctionCopper:4,status:'available',quantity:100}};
+  const cheaper=c.plannerProjection(recipe,vm.runInContext('plannerRecipes',c),market,{route:plan.ingredientRoute});
+  assert.equal(cheaper.currentProfit,2);assert.equal(plan.maximumBuyCopper['Raw Mithril Head Trout'],5);
+});
+
+test('Mystic Heavy Armor Kit has complete mappings and an honest AH-only profit calculation',()=>{
+  const c=runtime(),recipes=vm.runInContext('plannerRecipes',c);
+  const recipe=recipes.find(item=>item.recipeId==='leatherworking:mystic-heavy-armor-kit');
+  const plan=plans.recipes[recipe.recipeId];
+  assert.equal(recipe.unitsPerCraft,1);assert.equal(recipe.vendorCopper,0);
+  assert.deepEqual(JSON.parse(JSON.stringify(recipe.materials.map(([name,quantity])=>[name,quantity]))),
+    [['Heavy Armor Kit',1],['Soul Dust',2],['Lesser Mana Potion',2]]);
+  assert.equal(plan.status,'no-vendor-sale');
+  for(const [name] of recipe.materials) {assert.equal(plan.buyPricesCopper[name],null);assert.equal(plan.maximumBuyCopper[name],null);}
+  const definitions=JSON.parse(fs.readFileSync(path.join(directory,'auction-materials.json'),'utf8'));
+  const expected={'Heavy Armor Kit':4265,'Soul Dust':11083,'Lesser Mana Potion':3385,'Mystic Heavy Armor Kit':252452};
+  for(const [name,id]of Object.entries(expected)) {
+    assert.equal(definitions.find(item=>item.name===name).itemId,id);
+    assert.equal(vm.runInContext('auctionQuotes',c)[name].itemId,id);
+  }
+  const quote=auctionCopper=>({auctionCopper,status:'available',quantity:100});
+  const market={'Heavy Armor Kit':quote(650),'Soul Dust':quote(569),'Lesser Mana Potion':quote(40),'Mystic Heavy Armor Kit':quote(1900)};
+  const vendor=c.plannerProjection(recipe,recipes,market,{route:'buy'});
+  assert.equal(vendor.currentCost,1868);assert.equal(vendor.currentProfit,null);assert.equal(vendor.status,'no-sale-price');
+  const auction=c.plannerProjection(recipe,recipes,market,{destination:'auction',route:'buy'});
+  assert.equal(auction.gross,1900);assert.equal(auction.fee,95);assert.equal(auction.currentProfit,-63);
+  const prices=new Map([['Heavy Armor Kit',650],['Soul Dust',569],['Lesser Mana Potion',40]]);
+  const calc=c.plannerPriceCalculation(auction,prices,{minimumProfit:1});
+  assert.equal(calc.status,'over-budget');assert.equal(calc.profit,-63);
+  const ceiling=c.plannerPurchaseAlternatives(auction).find(input=>input.name==='Soul Dust');
+  assert.equal(ceiling.maximum,537);
+  const higherSale=c.plannerPriceCalculation(auction,prices,{minimumProfit:1,salePrice:2000});
+  assert.equal(higherSale.profit,32);
+  const missing={...market};delete missing['Mystic Heavy Armor Kit'];
+  assert.equal(c.plannerProjection(recipe,recipes,missing,{destination:'auction',route:'buy'}).currentProfit,null);
+});
