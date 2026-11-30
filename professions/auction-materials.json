@@ -30,6 +30,10 @@
     "itemId": 769
   },
   {
+    "name": "Citrine",
+    "itemId": 3864
+  },
+  {
     "name": "Clam Meat",
     "itemId": 5503
   },
@@ -55,8 +59,16 @@
     "itemId": 4233
   },
   {
+    "name": "Elemental Air",
+    "itemId": 7069
+  },
+  {
     "name": "Elemental Earth",
     "itemId": 7067
+  },
+  {
+    "name": "Elemental Water",
+    "itemId": 7070
   },
   {
     "name": "Elixir of Lesser Defense",
@@ -113,6 +125,14 @@
     "name": "Hot Spices",
     "itemId": 2692,
     "vendorCopper": 40
+  },
+  {
+    "name": "Iridescent Pearl",
+    "itemId": 5500
+  },
+  {
+    "name": "Jade",
+    "itemId": 1529
   },
   {
     "name": "Kodo Meat",

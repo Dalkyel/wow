@@ -4,7 +4,7 @@ const auctionPriceSnapshot = {
     "realm": "pve-forever-us",
     "faction": "horde"
   },
-  "refreshedAt": "2026-11-21T14:50:20.513Z",
+  "refreshedAt": "2026-11-30T15:11:51.692Z",
   "materials": {
     "Bleach": {
       "name": "Bleach",
@@ -13,9 +13,10 @@ const auctionPriceSnapshot = {
       "quantity": 466,
       "vendorCopper": 25,
       "purchaseCopper": 25,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bleach-2324"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bleach-2324",
+      "error": "fetch failed"
     },
     "Boar Ribs": {
       "name": "Boar Ribs",
@@ -24,9 +25,20 @@ const auctionPriceSnapshot = {
       "quantity": 459,
       "vendorCopper": null,
       "purchaseCopper": 200,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/boar-ribs-2677"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/boar-ribs-2677",
+      "error": "fetch failed"
+    },
+    "Bolt of Woolen Cloth": {
+      "name": "Bolt of Woolen Cloth",
+      "itemId": 2997,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bolt-of-woolen-cloth-2997",
+      "status": "error",
+      "error": "fetch failed"
     },
     "Bottle of Dalaran Noir": {
       "name": "Bottle of Dalaran Noir",
@@ -35,9 +47,10 @@ const auctionPriceSnapshot = {
       "quantity": 1458,
       "vendorCopper": 50,
       "purchaseCopper": 50,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bottle-of-dalaran-noir-2723"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bottle-of-dalaran-noir-2723",
+      "error": "fetch failed"
     },
     "Briarthorn": {
       "name": "Briarthorn",
@@ -46,9 +59,10 @@ const auctionPriceSnapshot = {
       "quantity": 2897,
       "vendorCopper": null,
       "purchaseCopper": 110,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/briarthorn-2450"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/briarthorn-2450",
+      "error": "fetch failed"
     },
     "Bruiseweed": {
       "name": "Bruiseweed",
@@ -57,9 +71,10 @@ const auctionPriceSnapshot = {
       "quantity": 1079,
       "vendorCopper": null,
       "purchaseCopper": 90,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bruiseweed-2453"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bruiseweed-2453",
+      "error": "fetch failed"
     },
     "Chunk of Boar Meat": {
       "name": "Chunk of Boar Meat",
@@ -68,9 +83,20 @@ const auctionPriceSnapshot = {
       "quantity": 3574,
       "vendorCopper": null,
       "purchaseCopper": 160,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/chunk-of-boar-meat-769"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/chunk-of-boar-meat-769",
+      "error": "fetch failed"
+    },
+    "Citrine": {
+      "name": "Citrine",
+      "itemId": 3864,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/citrine-3864",
+      "status": "error",
+      "error": "fetch failed"
     },
     "Clam Meat": {
       "name": "Clam Meat",
@@ -79,9 +105,10 @@ const auctionPriceSnapshot = {
       "quantity": 5219,
       "vendorCopper": null,
       "purchaseCopper": 110,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/clam-meat-5503"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/clam-meat-5503",
+      "error": "fetch failed"
     },
     "Coarse Thread": {
       "name": "Coarse Thread",
@@ -90,9 +117,10 @@ const auctionPriceSnapshot = {
       "quantity": 2743,
       "vendorCopper": 10,
       "purchaseCopper": 10,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/coarse-thread-2320"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/coarse-thread-2320",
+      "error": "fetch failed"
     },
     "Coyote Meat": {
       "name": "Coyote Meat",
@@ -101,9 +129,10 @@ const auctionPriceSnapshot = {
       "quantity": 598,
       "vendorCopper": null,
       "purchaseCopper": 852,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/coyote-meat-2673"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/coyote-meat-2673",
+      "error": "fetch failed"
     },
     "Crawler Meat": {
       "name": "Crawler Meat",
@@ -112,9 +141,10 @@ const auctionPriceSnapshot = {
       "quantity": 135,
       "vendorCopper": null,
       "purchaseCopper": 299,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/crawler-meat-2674"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/crawler-meat-2674",
+      "error": "fetch failed"
     },
     "Cured Light Hide": {
       "name": "Cured Light Hide",
@@ -123,9 +153,10 @@ const auctionPriceSnapshot = {
       "quantity": 469,
       "vendorCopper": null,
       "purchaseCopper": 144,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/cured-light-hide-4231"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/cured-light-hide-4231",
+      "error": "fetch failed"
     },
     "Cured Medium Hide": {
       "name": "Cured Medium Hide",
@@ -134,9 +165,40 @@ const auctionPriceSnapshot = {
       "quantity": 2304,
       "vendorCopper": null,
       "purchaseCopper": 377,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/cured-medium-hide-4233"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/cured-medium-hide-4233",
+      "error": "fetch failed"
+    },
+    "Elemental Air": {
+      "name": "Elemental Air",
+      "itemId": 7069,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elemental-air-7069",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    "Elemental Earth": {
+      "name": "Elemental Earth",
+      "itemId": 7067,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elemental-earth-7067",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    "Elemental Water": {
+      "name": "Elemental Water",
+      "itemId": 7070,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elemental-water-7070",
+      "status": "error",
+      "error": "fetch failed"
     },
     "Elixir of Lesser Defense": {
       "name": "Elixir of Lesser Defense",
@@ -145,9 +207,10 @@ const auctionPriceSnapshot = {
       "quantity": 347,
       "vendorCopper": null,
       "purchaseCopper": 383,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-lesser-defense-3389"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-lesser-defense-3389",
+      "error": "fetch failed"
     },
     "Elixir of Minor Agility": {
       "name": "Elixir of Minor Agility",
@@ -156,9 +219,10 @@ const auctionPriceSnapshot = {
       "quantity": 827,
       "vendorCopper": null,
       "purchaseCopper": 399,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-minor-agility-2457"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-minor-agility-2457",
+      "error": "fetch failed"
     },
     "Elixir of Minor Strength": {
       "name": "Elixir of Minor Strength",
@@ -167,9 +231,10 @@ const auctionPriceSnapshot = {
       "quantity": 489,
       "vendorCopper": null,
       "purchaseCopper": 100,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-minor-strength-2454"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-minor-strength-2454",
+      "error": "fetch failed"
     },
     "Elixir of Wisdom": {
       "name": "Elixir of Wisdom",
@@ -178,9 +243,10 @@ const auctionPriceSnapshot = {
       "quantity": 1022,
       "vendorCopper": null,
       "purchaseCopper": 100,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-wisdom-3383"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-wisdom-3383",
+      "error": "fetch failed"
     },
     "Empty Vial": {
       "name": "Empty Vial",
@@ -189,9 +255,10 @@ const auctionPriceSnapshot = {
       "quantity": 1732,
       "vendorCopper": 4,
       "purchaseCopper": 4,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/empty-vial-3371"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/empty-vial-3371",
+      "error": "fetch failed"
     },
     "Fine Leather Belt": {
       "name": "Fine Leather Belt",
@@ -200,9 +267,10 @@ const auctionPriceSnapshot = {
       "quantity": 246,
       "vendorCopper": null,
       "purchaseCopper": 261,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-leather-belt-4246"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-leather-belt-4246",
+      "error": "fetch failed"
     },
     "Fine Leather Gloves": {
       "name": "Fine Leather Gloves",
@@ -211,9 +279,10 @@ const auctionPriceSnapshot = {
       "quantity": 134,
       "vendorCopper": null,
       "purchaseCopper": 389,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-leather-gloves-2312"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-leather-gloves-2312",
+      "error": "fetch failed"
     },
     "Fine Leather Tunic": {
       "name": "Fine Leather Tunic",
@@ -222,9 +291,10 @@ const auctionPriceSnapshot = {
       "quantity": 17,
       "vendorCopper": null,
       "purchaseCopper": 570,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-leather-tunic-4243"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-leather-tunic-4243",
+      "error": "fetch failed"
     },
     "Fine Thread": {
       "name": "Fine Thread",
@@ -233,9 +303,10 @@ const auctionPriceSnapshot = {
       "quantity": 464,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-thread-2321"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/fine-thread-2321",
+      "error": "fetch failed"
     },
     "Gray Dye": {
       "name": "Gray Dye",
@@ -244,9 +315,10 @@ const auctionPriceSnapshot = {
       "quantity": 338,
       "vendorCopper": 350,
       "purchaseCopper": 350,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/gray-dye-4340"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/gray-dye-4340",
+      "error": "fetch failed"
     },
     "Heavy Hide": {
       "name": "Heavy Hide",
@@ -255,9 +327,10 @@ const auctionPriceSnapshot = {
       "quantity": 1142,
       "vendorCopper": null,
       "purchaseCopper": 690,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/heavy-hide-4235"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/heavy-hide-4235",
+      "error": "fetch failed"
     },
     "Heavy Leather": {
       "name": "Heavy Leather",
@@ -266,9 +339,10 @@ const auctionPriceSnapshot = {
       "quantity": 4328,
       "vendorCopper": null,
       "purchaseCopper": 187,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/heavy-leather-4234"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/heavy-leather-4234",
+      "error": "fetch failed"
     },
     "Hot Spices": {
       "name": "Hot Spices",
@@ -277,9 +351,30 @@ const auctionPriceSnapshot = {
       "quantity": 2887,
       "vendorCopper": 40,
       "purchaseCopper": 40,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/hot-spices-2692"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/hot-spices-2692",
+      "error": "fetch failed"
+    },
+    "Iridescent Pearl": {
+      "name": "Iridescent Pearl",
+      "itemId": 5500,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/iridescent-pearl-5500",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    "Jade": {
+      "name": "Jade",
+      "itemId": 1529,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/jade-1529",
+      "status": "error",
+      "error": "fetch failed"
     },
     "Kodo Meat": {
       "name": "Kodo Meat",
@@ -288,9 +383,10 @@ const auctionPriceSnapshot = {
       "quantity": 330,
       "vendorCopper": null,
       "purchaseCopper": 16,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/kodo-meat-5467"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/kodo-meat-5467",
+      "error": "fetch failed"
     },
     "Leaded Vial": {
       "name": "Leaded Vial",
@@ -299,9 +395,10 @@ const auctionPriceSnapshot = {
       "quantity": 43,
       "vendorCopper": 40,
       "purchaseCopper": 40,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/leaded-vial-3372"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/leaded-vial-3372",
+      "error": "fetch failed"
     },
     "Liferoot": {
       "name": "Liferoot",
@@ -310,9 +407,10 @@ const auctionPriceSnapshot = {
       "quantity": 2636,
       "vendorCopper": null,
       "purchaseCopper": 185,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/liferoot-3357"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/liferoot-3357",
+      "error": "fetch failed"
     },
     "Light Hide": {
       "name": "Light Hide",
@@ -321,9 +419,10 @@ const auctionPriceSnapshot = {
       "quantity": 2039,
       "vendorCopper": null,
       "purchaseCopper": 83,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/light-hide-783"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/light-hide-783",
+      "error": "fetch failed"
     },
     "Light Leather": {
       "name": "Light Leather",
@@ -332,9 +431,10 @@ const auctionPriceSnapshot = {
       "quantity": 17926,
       "vendorCopper": null,
       "purchaseCopper": 20,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/light-leather-2318"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/light-leather-2318",
+      "error": "fetch failed"
     },
     "Linen Cloth": {
       "name": "Linen Cloth",
@@ -343,9 +443,10 @@ const auctionPriceSnapshot = {
       "quantity": 21370,
       "vendorCopper": null,
       "purchaseCopper": 18,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/linen-cloth-2589"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/linen-cloth-2589",
+      "error": "fetch failed"
     },
     "Lion Meat": {
       "name": "Lion Meat",
@@ -354,9 +455,10 @@ const auctionPriceSnapshot = {
       "quantity": 1048,
       "vendorCopper": null,
       "purchaseCopper": 135,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/lion-meat-3731"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/lion-meat-3731",
+      "error": "fetch failed"
     },
     "Long Tail Feather": {
       "name": "Long Tail Feather",
@@ -365,9 +467,10 @@ const auctionPriceSnapshot = {
       "quantity": 874,
       "vendorCopper": null,
       "purchaseCopper": 300,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/long-tail-feather-5116"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/long-tail-feather-5116",
+      "error": "fetch failed"
     },
     "Medium Armor Kit": {
       "name": "Medium Armor Kit",
@@ -376,9 +479,10 @@ const auctionPriceSnapshot = {
       "quantity": 239,
       "vendorCopper": null,
       "purchaseCopper": 310,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-armor-kit-2313"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-armor-kit-2313",
+      "error": "fetch failed"
     },
     "Medium Hide": {
       "name": "Medium Hide",
@@ -387,9 +491,10 @@ const auctionPriceSnapshot = {
       "quantity": 768,
       "vendorCopper": null,
       "purchaseCopper": 270,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-hide-4232"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-hide-4232",
+      "error": "fetch failed"
     },
     "Medium Leather": {
       "name": "Medium Leather",
@@ -398,9 +503,10 @@ const auctionPriceSnapshot = {
       "quantity": 11369,
       "vendorCopper": null,
       "purchaseCopper": 79,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-leather-2319"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-leather-2319",
+      "error": "fetch failed"
     },
     "Mild Spices": {
       "name": "Mild Spices",
@@ -409,9 +515,10 @@ const auctionPriceSnapshot = {
       "quantity": 406,
       "vendorCopper": 2,
       "purchaseCopper": 2,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/mild-spices-2678"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/mild-spices-2678",
+      "error": "fetch failed"
     },
     "Peacebloom": {
       "name": "Peacebloom",
@@ -420,9 +527,10 @@ const auctionPriceSnapshot = {
       "quantity": 2463,
       "vendorCopper": null,
       "purchaseCopper": 35,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/peacebloom-2447"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/peacebloom-2447",
+      "error": "fetch failed"
     },
     "Raptor Egg": {
       "name": "Raptor Egg",
@@ -431,9 +539,10 @@ const auctionPriceSnapshot = {
       "quantity": 1862,
       "vendorCopper": null,
       "purchaseCopper": 100,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raptor-egg-3685"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raptor-egg-3685",
+      "error": "fetch failed"
     },
     "Raw Brilliant Smallfish": {
       "name": "Raw Brilliant Smallfish",
@@ -442,9 +551,10 @@ const auctionPriceSnapshot = {
       "quantity": 1191,
       "vendorCopper": null,
       "purchaseCopper": 67,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-brilliant-smallfish-6291"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-brilliant-smallfish-6291",
+      "error": "fetch failed"
     },
     "Raw Bristle Whisker Catfish": {
       "name": "Raw Bristle Whisker Catfish",
@@ -453,9 +563,20 @@ const auctionPriceSnapshot = {
       "quantity": 733,
       "vendorCopper": null,
       "purchaseCopper": 20,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-bristle-whisker-catfish-6308"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-bristle-whisker-catfish-6308",
+      "error": "fetch failed"
+    },
+    "Raw Greater Sagefish": {
+      "name": "Raw Greater Sagefish",
+      "itemId": 21153,
+      "vendorCopper": null,
+      "auctionCopper": null,
+      "purchaseCopper": null,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-greater-sagefish-21153",
+      "status": "error",
+      "error": "fetch failed"
     },
     "Raw Longjaw Mud Snapper": {
       "name": "Raw Longjaw Mud Snapper",
@@ -464,9 +585,10 @@ const auctionPriceSnapshot = {
       "quantity": 4122,
       "vendorCopper": null,
       "purchaseCopper": 9,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-longjaw-mud-snapper-6289"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-longjaw-mud-snapper-6289",
+      "error": "fetch failed"
     },
     "Raw Rainbow Fin Albacore": {
       "name": "Raw Rainbow Fin Albacore",
@@ -475,9 +597,10 @@ const auctionPriceSnapshot = {
       "quantity": 2139,
       "vendorCopper": null,
       "purchaseCopper": 10,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-rainbow-fin-albacore-6361"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-rainbow-fin-albacore-6361",
+      "error": "fetch failed"
     },
     "Raw Sagefish": {
       "name": "Raw Sagefish",
@@ -486,9 +609,10 @@ const auctionPriceSnapshot = {
       "quantity": 1249,
       "vendorCopper": null,
       "purchaseCopper": 57,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-sagefish-21071"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-sagefish-21071",
+      "error": "fetch failed"
     },
     "Raw Slitherskin Mackerel": {
       "name": "Raw Slitherskin Mackerel",
@@ -497,9 +621,10 @@ const auctionPriceSnapshot = {
       "quantity": 202,
       "vendorCopper": null,
       "purchaseCopper": 30,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-slitherskin-mackerel-6303"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-slitherskin-mackerel-6303",
+      "error": "fetch failed"
     },
     "Refreshing Spring Water": {
       "name": "Refreshing Spring Water",
@@ -508,9 +633,10 @@ const auctionPriceSnapshot = {
       "quantity": 730,
       "vendorCopper": 5,
       "purchaseCopper": 5,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/refreshing-spring-water-159"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/refreshing-spring-water-159",
+      "error": "fetch failed"
     },
     "Ruined Leather Scraps": {
       "name": "Ruined Leather Scraps",
@@ -519,9 +645,10 @@ const auctionPriceSnapshot = {
       "quantity": 6662,
       "vendorCopper": null,
       "purchaseCopper": 8,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/ruined-leather-scraps-2934"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/ruined-leather-scraps-2934",
+      "error": "fetch failed"
     },
     "Salt": {
       "name": "Salt",
@@ -530,9 +657,10 @@ const auctionPriceSnapshot = {
       "quantity": 2689,
       "vendorCopper": 50,
       "purchaseCopper": 50,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/salt-4289"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/salt-4289",
+      "error": "fetch failed"
     },
     "Scorpid Stinger": {
       "name": "Scorpid Stinger",
@@ -541,9 +669,10 @@ const auctionPriceSnapshot = {
       "quantity": 1128,
       "vendorCopper": null,
       "purchaseCopper": 24,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/scorpid-stinger-5466"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/scorpid-stinger-5466",
+      "error": "fetch failed"
     },
     "Shiny Red Apple": {
       "name": "Shiny Red Apple",
@@ -552,9 +681,10 @@ const auctionPriceSnapshot = {
       "quantity": 593,
       "vendorCopper": 5,
       "purchaseCopper": 5,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/shiny-red-apple-4536"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/shiny-red-apple-4536",
+      "error": "fetch failed"
     },
     "Small Egg": {
       "name": "Small Egg",
@@ -563,9 +693,10 @@ const auctionPriceSnapshot = {
       "quantity": 2154,
       "vendorCopper": null,
       "purchaseCopper": 120,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/small-egg-6889"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/small-egg-6889",
+      "error": "fetch failed"
     },
     "Small Venom Sac": {
       "name": "Small Venom Sac",
@@ -574,9 +705,10 @@ const auctionPriceSnapshot = {
       "quantity": 546,
       "vendorCopper": null,
       "purchaseCopper": 100,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/small-venom-sac-1475"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/small-venom-sac-1475",
+      "error": "fetch failed"
     },
     "Spider Ichor": {
       "name": "Spider Ichor",
@@ -585,9 +717,10 @@ const auctionPriceSnapshot = {
       "quantity": 1440,
       "vendorCopper": null,
       "purchaseCopper": 17,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/spider-ichor-3174"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/spider-ichor-3174",
+      "error": "fetch failed"
     },
     "Spider's Silk": {
       "name": "Spider's Silk",
@@ -596,9 +729,10 @@ const auctionPriceSnapshot = {
       "quantity": 547,
       "vendorCopper": null,
       "purchaseCopper": 1480,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/spiders-silk-3182"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/spiders-silk-3182",
+      "error": "fetch failed"
     },
     "Strange Dust": {
       "name": "Strange Dust",
@@ -607,9 +741,10 @@ const auctionPriceSnapshot = {
       "quantity": 4691,
       "vendorCopper": null,
       "purchaseCopper": 99,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/strange-dust-10940"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/strange-dust-10940",
+      "error": "fetch failed"
     },
     "Strider Meat": {
       "name": "Strider Meat",
@@ -618,9 +753,10 @@ const auctionPriceSnapshot = {
       "quantity": 1274,
       "vendorCopper": null,
       "purchaseCopper": 29,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/strider-meat-5469"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/strider-meat-5469",
+      "error": "fetch failed"
     },
     "Stringy Wolf Meat": {
       "name": "Stringy Wolf Meat",
@@ -629,9 +765,10 @@ const auctionPriceSnapshot = {
       "quantity": 931,
       "vendorCopper": null,
       "purchaseCopper": 104,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/stringy-wolf-meat-2672"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/stringy-wolf-meat-2672",
+      "error": "fetch failed"
     },
     "Tangy Clam Meat": {
       "name": "Tangy Clam Meat",
@@ -640,9 +777,10 @@ const auctionPriceSnapshot = {
       "quantity": 2948,
       "vendorCopper": null,
       "purchaseCopper": 49,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/tangy-clam-meat-5504"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/tangy-clam-meat-5504",
+      "error": "fetch failed"
     },
     "Thin Kodo Leather": {
       "name": "Thin Kodo Leather",
@@ -651,9 +789,10 @@ const auctionPriceSnapshot = {
       "quantity": 1355,
       "vendorCopper": null,
       "purchaseCopper": 53,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thin-kodo-leather-5082"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thin-kodo-leather-5082",
+      "error": "fetch failed"
     },
     "Thunder Lizard Tail": {
       "name": "Thunder Lizard Tail",
@@ -662,9 +801,10 @@ const auctionPriceSnapshot = {
       "quantity": 487,
       "vendorCopper": null,
       "purchaseCopper": 200,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thunder-lizard-tail-5470"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thunder-lizard-tail-5470",
+      "error": "fetch failed"
     },
     "White Spider Meat": {
       "name": "White Spider Meat",
@@ -673,9 +813,10 @@ const auctionPriceSnapshot = {
       "quantity": 320,
       "vendorCopper": null,
       "purchaseCopper": 144,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-23T21:25:07.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/white-spider-meat-12205"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/white-spider-meat-12205",
+      "error": "fetch failed"
     },
     "Wool Cloth": {
       "name": "Wool Cloth",
@@ -684,9 +825,10 @@ const auctionPriceSnapshot = {
       "quantity": 17041,
       "vendorCopper": null,
       "purchaseCopper": 150,
-      "status": "available",
+      "status": "error",
       "scannedAt": "2026-11-21T14:25:03.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/wool-cloth-2592"
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/wool-cloth-2592",
+      "error": "fetch failed"
     }
   }
 };
