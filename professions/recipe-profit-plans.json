@@ -1858,6 +1858,20 @@
         "Peacebloom": -2
       },
       "craftInputPricesCopper": {}
+    },
+    "cooking:rockscale-cod": {
+      "recipeName": "Rockscale Cod",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Raw Rockscale Cod": 5
+      },
+      "maximumBuyCopper": {
+        "Raw Rockscale Cod": 5
+      },
+      "craftInputPricesCopper": {}
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."

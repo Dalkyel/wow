@@ -699,6 +699,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-rainbow-fin-albacore-6361"
     },
+    "Raw Rockscale Cod": {
+      "name": "Raw Rockscale Cod",
+      "itemId": 6362,
+      "auctionCopper": 4,
+      "vendorCopper": null,
+      "purchaseCopper": 4,
+      "quantity": 9871,
+      "status": "available",
+      "scannedAt": "2026-12-01T22:04:46.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/6362?hours=1"
+    },
     "Raw Sagefish": {
       "name": "Raw Sagefish",
       "itemId": 21071,

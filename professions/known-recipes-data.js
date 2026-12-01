@@ -516,6 +516,15 @@ const knownRecipes = [
 
 const cookingRecipes = [
   {
+    recipeId: "cooking:rockscale-cod",
+    name: "Rockscale Cod",
+    unitsPerCraft: 1,
+    vendorCopper: 6,
+    materials: [["Raw Rockscale Cod", 1, 4]],
+    stockMaterials: ["Raw Rockscale Cod"],
+    sourceUrl: "https://forevermastery.com/en/recipes/7828-rockscale-cod",
+  },
+  {
     recipeId: "cooking:mithril-headed-trout",
     name: "Mithril Headed Trout",
     unitsPerCraft: 1,
