@@ -500,19 +500,45 @@ test('Recipes shows actual crafting cost while the Calculator retains its separa
   assert.match(document.querySelector('#calculator-status').textContent,/This craft earns 1c/);
 });
 
-test('saved target changes stay in planning while Recipes continues to report the actual AH result',()=>{
+test('saved target changes stay in Calculator while Recipes and Materials report actual AH results',()=>{
   const plans=savedFixturePlans();plans.recipes.pants.minimumProfitCopper=2;
   plans.recipes.pants.buyPricesCopper['Cured Light Hide']=147;plans.recipes.pants.maximumBuyCopper['Cured Light Hide']=147;
   const {document,context}=page(plans);const detail=document.querySelector('#recipe-detail');
   assert.match(text(find(detail,e=>e.className==='current-quote-panel')),/Loss per craft 1s 61c/);
   vm.runInContext("selectedMaterial='Cured Light Hide';renderMaterials()",context);
   const card=find(document.querySelector('#material-detail'),e=>e.className==='material-recipe-card' && e.children[0].textContent==='Light Leather Pants');
-  assert.match(text(card),/Buy 1 × Cured Light Hide at 1s 47c each or less/);
+  assert.match(text(card),/Loss per craft 1s 61c.*Ingredients cost 7s 60c/);
+  assert.match(text(card),/Conditional buy limit: 58c each/);
+  assert.doesNotMatch(text(card),/1s 47c|other plan prices|Profit 2c/);
   find(card,e=>e.tag==='button').listeners.click();
   assert.match(text(find(detail,e=>e.className==='current-quote-panel')),/Loss per craft 1s 61c/);
   find(detail,e=>e.tag==='button' && e.textContent==='Try your own purchase prices').listeners.click();
   assert.equal(document.querySelector('#calculator-min-profit').value,'2');
   assert.match(document.querySelector('#calculator-status').textContent,/This craft earns 2c/);
+});
+
+test('Dusky material cards use quoted Shadow Oil costs instead of a saved 1c profit example',()=>{
+  const catalog=vm.createContext({});
+  for (const file of ['known-recipes-data.js','auction-prices.js']) vm.runInContext(fs.readFileSync(path.join(__dirname,'../professions',file),'utf8'),catalog);
+  const recipe=JSON.parse(vm.runInContext("JSON.stringify(knownRecipes.find(recipe=>recipe.name==='Dusky Leather Armor'))",catalog));
+  const snapshot=JSON.parse(vm.runInContext('JSON.stringify(auctionPriceSnapshot)',catalog));
+  const plans=savedFixturePlans();
+  plans.recipes[recipe.recipeId]=JSON.parse(fs.readFileSync(path.join(__dirname,'../professions/recipe-profit-plans.json'),'utf8')).recipes[recipe.recipeId];
+  const {document,context}=page(plans);context.dusky=recipe;context.snapshot=snapshot;
+  vm.runInContext("plannerRecipes.push({...dusky,profession:'Leatherworking'});selectedMaterial='Heavy Leather';applyAuctionPrices(snapshot,'saved')",context);
+  const card=()=>find(document.querySelector('#material-detail'),e=>e.className==='material-recipe-card' && e.children[0].textContent==='Dusky Leather Armor');
+  assert.match(text(card()),/Loss per craft 21s 50c.*Not profitable at these quotes/);
+  assert.match(text(card()),/Ingredients cost 59s 10c/);
+  assert.match(text(card()),/10 × Heavy Leather.*2s 31c.*1 × Shadow Oil.*34s/);
+  assert.match(text(card()),/Conditional buy limit: 15c each/);
+  assert.doesNotMatch(text(card()),/3s 23c|3s 29c|Profit 1c per craft/);
+  vm.runInContext("auctionQuotes['Shadow Oil'].auctionCopper=100;renderMaterials()",context);
+  assert.match(text(card()),/Profit per craft 11s 50c.*Profitable at these quotes/);
+  assert.match(text(card()),/Conditional buy limit: 3s 45c each/);
+  vm.runInContext("auctionQuotes['Shadow Oil'].quantity=0;renderMaterials()",context);
+  assert.match(text(card()),/Profit per craft Unknown.*Missing purchase quotes: Shadow Oil/);
+  assert.match(text(card()),/Buy limit unavailable/);
+  assert.doesNotMatch(text(card()),/Conditional buy limit|Profitable at these quotes/);
 });
 
 test('Recipes and Calculator block the same cloak conversions using its saved Heavy Leather limit',()=>{

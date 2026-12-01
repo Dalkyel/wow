@@ -34,6 +34,7 @@
 .selection-item:hover { background:#192131; }
 .selection-item.selected { background:#20283a; border-left-color:#d9b776; }
 .selection-item.selected strong { color:#f1d6a0; }
+.selection-item strong.recipe-loss-word { color:#f08080; font:inherit; font-weight:700; }
 .detail-panel { padding:28px; background:#111722; border:1px solid #30394a; border-radius:10px; min-width:0; }
 .detail-heading h2 { font:normal 29px/1.25 Georgia,serif; margin:0 0 10px; color:#f0e8d7; }
 .quiet { color:#9eabba; font-size:13px; }

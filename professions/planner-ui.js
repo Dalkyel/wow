@@ -69,6 +69,14 @@ function recipeStatus(view) {
     ? view.currentProfit===0 ? 'Breaks even at quotes' : `${money(-view.currentProfit)} loss at quotes`
     : view.status==='no-sale-price' ? 'Sale price unavailable' : 'Ingredient quote missing';
 }
+function recipeStatusLine(label,view) {
+  const line=node('span',undefined,view.status==='profitable' ? 'positive' : 'quiet');
+  if (view.currentProfit!==null && view.currentProfit<0) {
+    line.textContent=`${label}: ${money(-view.currentProfit)} `;
+    line.append(node('strong','loss','recipe-loss-word'),node('span',' at quotes'));
+  } else line.textContent=`${label}: ${recipeStatus(view)}`;
+  return line;
+}
 function selectRecipe(id,{destination='vendor',route=null,keepMaterial=null,choices=null}={}) {
   selectedRecipe=id;saleDestination=destination;purchaseRoute=route;selectedKeepMaterial=keepMaterial;ingredientChoices=choices ?? (keepMaterial ? {[keepMaterial]:'buy'} : {});
   $('#recipe-search').value='';$('#recipe-profession').value='all';
@@ -102,8 +110,8 @@ function renderRecipes() {
     const button=node('button',undefined,`selection-item${recipe.recipeId===selectedRecipe ? ' selected' : ''}`);
     button.type='button';button.setAttribute('aria-pressed',String(recipe.recipeId===selectedRecipe));
     button.append(node('strong',recipe.name),node('span',recipe.profession,'quiet'),
-      node('span',`Vendor: ${recipeStatus(vendor)}`,vendor.status==='profitable' ? 'positive' : 'quiet'),
-      node('span',`AH (after 5% fee): ${recipeStatus(auction)}`,auction.status==='profitable' ? 'positive' : 'quiet'));
+      recipeStatusLine('Vendor',vendor),
+      recipeStatusLine('AH (after 5% fee)',auction));
     const comparison=recipeComparisons.rows.find(row=>row.recipe.recipeId===recipe.recipeId);
     const better=comparison?.better;
     const other=better && recipeComparisons.rows.find(row=>row.recipe.recipeId===better.recipe.recipeId);
@@ -296,21 +304,24 @@ function renderMaterialDetail() {
     const button=node('button','Open craft-and-sell plan','primary-action');button.type='button';button.addEventListener('click',()=>selectRecipe(supplier.recipeId,{destination:'auction'}));conversion.append(button);detail.append(conversion);
   }
   const uses=plannerRecipes.filter(recipe=>plannerUsesMaterial(recipe,name,plannerRecipes))
-    .map(recipe=>({recipe,view:projection(recipe,{keepMaterial:name})})).sort((a,b)=>a.recipe.name.localeCompare(b.recipe.name));
-  detail.append(node('h3',`Recipe buying plans · ${uses.length}`),node('p','Each card belongs to one final recipe. Its ingredient prices must work together within that recipe’s budget.','quiet'));
+    .map(recipe=>({recipe,view:plannerProjection(recipe,plannerRecipes,auctionQuotes,
+      {route:recipeSavedPlan(recipe)?.ingredientRoute ?? 'craft',keepMaterial:name})}))
+    .sort((a,b)=>a.recipe.name.localeCompare(b.recipe.name));
+  detail.append(node('h3',`Recipes at current quotes · ${uses.length}`),node('p','Each card includes all ingredient purchases at the loaded AH quotes and fixed vendor prices. Buy limits depend on the other ingredients’ quoted costs.','quiet'));
   for (const {recipe,view} of uses) {
     const card=node('section',undefined,'material-recipe-card');
-    card.append(node('h4',recipe.name),node('p',view.gross===null ? 'No vendor sale budget is available for this recipe.'
-      : `Vendor pays ${money(view.gross)} · Spend at most ${money(view.plan.budget)} on all ingredients.`));
+    card.append(node('h4',recipe.name));
+    renderCurrentQuotePanel(card,view);
+    renderCurrentIngredients(card,view);
     const input=view.inputs.find(item=>item.name===name);
     const alternative=plannerPurchaseAlternatives(view).find(item=>item.name===name);
     if (alternative?.status==='ready') {
-      card.append(node('p',`Buy ${alternative.quantity} × ${name} at ${money(alternative.maximum)} each or less to profit at the other ${view.profitPlanPrices ? 'plan' : 'quoted'} prices.`,'material-target'));
-      card.append(node('p',`Other purchases: ${alternative.others.map(item=>`${item.quantity} × ${item.name} at ${money(item.price)} each`).join('; ')}.`,'quiet'));
-      card.append(node('p',`Total ${money(alternative.total)} · Profit ${money(alternative.profit)} per craft.`,'quiet'));
-    } else card.append(node('p',alternative?.status==='no-paid-price' ? `The other ${view.profitPlanPrices ? 'plan' : 'quoted'} ingredient prices leave no profitable paid price for this material.`
+      card.append(node('p',`Conditional buy limit: ${money(alternative.maximum)} each for ${alternative.quantity} × ${name}, keeping all other ingredients at their quoted prices. This is a price ceiling, not an AH offer.`,'material-target'));
+      if (input.price!==null && input.price>alternative.maximum) card.append(node('p',`Current purchase quote is ${money(input.price-alternative.maximum)} each above this limit.`,'negative'));
+    } else card.append(node('p',alternative?.status==='no-paid-price' ? 'The other quoted ingredient prices leave no profitable paid price for this material.'
       : input?.fixed ? `Vendor supply: ${money(input.price)} each. Open the plan to check all purchases together.`
-      : 'Open the plan to see the ingredient route and shared budget.','material-target'));
+      : 'Buy limit unavailable: a sale price or another ingredient quote is missing.','material-target'));
+    card.append(node('p','AH quotes are snapshot minimums. Check the price for the full quantity before buying.','quiet'));
 
     const button=node('button','Open buying plan','secondary-action');button.type='button';
     button.setAttribute('aria-label',`Open buying plan for ${recipe.name}`);

@@ -12,7 +12,7 @@ The ingredient-route settings retain the same saved buy-limit rules as Price Cal
 
 ## Materials
 
-The Materials view lists purchase quotes and the known recipes using each material, including indirect uses. Opening a raw material such as Ruined Leather Scraps forces the conversions needed to reach that material, so its price limit is shown even when the default route would buy Light Leather. Each recipe card uses the corresponding saved recipe plan and conditional purchase limit. **Open buying plan** takes you to that exact recipe and ingredient route, preserving the material as a purchased input so its target matches the card.
+The Materials view lists purchase quotes and the known recipes using each material, including indirect uses. Opening a raw material such as Ruined Leather Scraps forces the conversions needed to reach that material, even when the default route would buy Light Leather. Each recipe card shows its actual profit or loss and full ingredient breakdown at the loaded quotes and fixed vendor prices. Conditional buy limits hold the other ingredients at their quoted prices; they are price ceilings, not AH offers. Missing quotes leave profit unknown. Saved hypothetical purchase prices stay in Price Calculator. **Open buying plan** takes you to that exact recipe and ingredient route, preserving the material as a purchased input so its costs match the card.
 
 For a material you know how to craft, **Open craft-and-sell plan** opens its recipe with an AH sale selected. This uses the actual quoted ingredient costs and a 5% AH selling cut. Refunded deposits are not an expense; lost deposits and relisting costs are excluded.
 
