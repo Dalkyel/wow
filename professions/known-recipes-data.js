@@ -1,5 +1,21 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:murloc-scale-bracers",
+    name: "Murloc Scale Bracers",
+    unitsPerCraft: 1,
+    vendorCopper: 2316,
+    materials: [["Thick Murloc Scale", 16, 495], ["Cured Heavy Hide", 1, 1333], ["Heavy Leather", 14, 204], ["Silken Thread", 1, 500]],
+    sourceUrl: "https://www.foreverdb.app/en/forever/spells/6705/murloc-scale-bracers",
+  },
+  {
+    recipeId: "leatherworking:thick-murloc-armor",
+    name: "Thick Murloc Armor",
+    unitsPerCraft: 1,
+    vendorCopper: 3211,
+    materials: [["Thick Murloc Scale", 12, 495], ["Cured Heavy Hide", 1, 1333], ["Heavy Leather", 10, 204], ["Fine Thread", 3, 100]],
+    sourceUrl: "https://www.foreverdb.app/en/forever/spells/6704/thick-murloc-armor",
+  },
+  {
     recipeId: "leatherworking:stormriders-leather-helm",
     name: "Stormrider's Leather Helm",
     unitsPerCraft: 1,
@@ -563,6 +579,35 @@ const knownRecipes = [
 ];
 
 const cookingRecipes = [
+  {
+    recipeId: "cooking:filet-of-redgill",
+    name: "Filet of Redgill",
+    unitsPerCraft: 1,
+    vendorCopper: 5,
+    materials: [["Raw Redgill", 1, 7]],
+    stockMaterials: ["Raw Redgill"],
+    sourceUrl: "https://www.foreverdb.app/en/forever/spells/18241/filet-of-redgill",
+  },
+  {
+    recipeId: "cooking:cooked-glossy-mightfish",
+    name: "Cooked Glossy Mightfish",
+    unitsPerCraft: 1,
+    vendorCopper: 8,
+    materials: [["Raw Glossy Mightfish", 1, 48], ["Soothing Spices", 1, 160]],
+    stockMaterials: ["Raw Glossy Mightfish", "Soothing Spices"],
+    buyIfMissing: ["Soothing Spices"],
+    sourceUrl: "https://www.foreverdb.app/en/forever/spells/18239/cooked-glossy-mightfish",
+  },
+  {
+    recipeId: "cooking:giant-clam-scorcho",
+    name: "Giant Clam Scorcho",
+    unitsPerCraft: 1,
+    vendorCopper: 312,
+    materials: [["Giant Clam Meat", 1, 400], ["Hot Spices", 1, 40]],
+    stockMaterials: ["Giant Clam Meat", "Hot Spices"],
+    buyIfMissing: ["Hot Spices"],
+    sourceUrl: "https://www.foreverdb.app/en/forever/spells/7213/giant-clam-scorcho",
+  },
   {
     recipeId: "cooking:rockscale-cod",
     name: "Rockscale Cod",

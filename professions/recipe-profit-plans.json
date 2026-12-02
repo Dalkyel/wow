@@ -2011,6 +2011,104 @@
         "Medium Hide": 350,
         "Salt": 50
       }
+    },
+    "leatherworking:thick-murloc-armor": {
+      "recipeName": "Thick Murloc Armor",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Thick Murloc Scale": 126,
+        "Cured Heavy Hide": 138,
+        "Heavy Leather": 126,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Thick Murloc Scale": 126,
+        "Cured Heavy Hide": 138,
+        "Heavy Leather": 126,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 98,
+        "Light Leather": 40,
+        "Ruined Leather Scraps": 12,
+        "Heavy Hide": 978,
+        "Salt": 50
+      }
+    },
+    "leatherworking:murloc-scale-bracers": {
+      "recipeName": "Murloc Scale Bracers",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Thick Murloc Scale": 58,
+        "Cured Heavy Hide": 75,
+        "Heavy Leather": 58,
+        "Silken Thread": 500
+      },
+      "maximumBuyCopper": {
+        "Thick Murloc Scale": 58,
+        "Cured Heavy Hide": 75,
+        "Heavy Leather": 58,
+        "Silken Thread": 500
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 98,
+        "Light Leather": 40,
+        "Ruined Leather Scraps": 12,
+        "Heavy Hide": 978,
+        "Salt": 50
+      }
+    },
+    "cooking:giant-clam-scorcho": {
+      "recipeName": "Giant Clam Scorcho",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Giant Clam Meat": 271,
+        "Hot Spices": 40
+      },
+      "maximumBuyCopper": {
+        "Giant Clam Meat": 271,
+        "Hot Spices": 40
+      },
+      "craftInputPricesCopper": {}
+    },
+    "cooking:cooked-glossy-mightfish": {
+      "recipeName": "Cooked Glossy Mightfish",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "no-paid-plan",
+      "buyPricesCopper": {
+        "Raw Glossy Mightfish": null,
+        "Soothing Spices": 160
+      },
+      "maximumBuyCopper": {
+        "Raw Glossy Mightfish": -153,
+        "Soothing Spices": 160
+      },
+      "craftInputPricesCopper": {}
+    },
+    "cooking:filet-of-redgill": {
+      "recipeName": "Filet of Redgill",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Raw Redgill": 4
+      },
+      "maximumBuyCopper": {
+        "Raw Redgill": 4
+      },
+      "craftInputPricesCopper": {}
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."

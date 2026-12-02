@@ -174,12 +174,12 @@ const auctionPriceSnapshot = {
     "Cured Heavy Hide": {
       "name": "Cured Heavy Hide",
       "itemId": 4236,
-      "auctionCopper": 1333,
+      "auctionCopper": 1373,
       "vendorCopper": null,
-      "purchaseCopper": 1333,
-      "quantity": 1354,
+      "purchaseCopper": 1373,
+      "quantity": 771,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4236?hours=1"
     },
     "Cured Light Hide": {
@@ -342,10 +342,21 @@ const auctionPriceSnapshot = {
       "auctionCopper": 105,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "quantity": 1216,
+      "quantity": 1080,
       "status": "available",
-      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2321?hours=1"
+    },
+    "Giant Clam Meat": {
+      "name": "Giant Clam Meat",
+      "itemId": 4655,
+      "auctionCopper": 400,
+      "vendorCopper": null,
+      "purchaseCopper": 400,
+      "quantity": 188,
+      "status": "available",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4655?hours=1"
     },
     "Gray Dye": {
       "name": "Gray Dye",
@@ -416,24 +427,24 @@ const auctionPriceSnapshot = {
     "Heavy Leather": {
       "name": "Heavy Leather",
       "itemId": 4234,
-      "auctionCopper": 195,
+      "auctionCopper": 299,
       "vendorCopper": null,
-      "purchaseCopper": 195,
-      "quantity": 6919,
+      "purchaseCopper": 299,
+      "quantity": 5870,
       "status": "available",
-      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4234?hours=1"
     },
     "Hot Spices": {
       "name": "Hot Spices",
       "itemId": 2692,
       "auctionCopper": 49,
-      "quantity": 3081,
       "vendorCopper": 40,
       "purchaseCopper": 40,
+      "quantity": 1871,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/hot-spices-2692"
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2692?hours=1"
     },
     "Iridescent Pearl": {
       "name": "Iridescent Pearl",
@@ -677,6 +688,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-bristle-whisker-catfish-6308"
     },
+    "Raw Glossy Mightfish": {
+      "name": "Raw Glossy Mightfish",
+      "itemId": 13754,
+      "auctionCopper": 48,
+      "vendorCopper": null,
+      "purchaseCopper": 48,
+      "quantity": 3414,
+      "status": "available",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/13754?hours=1"
+    },
     "Raw Greater Sagefish": {
       "name": "Raw Greater Sagefish",
       "itemId": 21153,
@@ -720,6 +742,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raw-rainbow-fin-albacore-6361"
+    },
+    "Raw Redgill": {
+      "name": "Raw Redgill",
+      "itemId": 13758,
+      "auctionCopper": 7,
+      "vendorCopper": null,
+      "purchaseCopper": 7,
+      "quantity": 3017,
+      "status": "available",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/13758?hours=1"
     },
     "Raw Rockscale Cod": {
       "name": "Raw Rockscale Cod",
@@ -820,6 +853,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/shiny-red-apple-4536"
     },
+    "Silken Thread": {
+      "name": "Silken Thread",
+      "itemId": 4291,
+      "auctionCopper": 490,
+      "vendorCopper": 500,
+      "purchaseCopper": 500,
+      "quantity": 463,
+      "status": "available",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4291?hours=1"
+    },
     "Small Egg": {
       "name": "Small Egg",
       "itemId": 6889,
@@ -852,6 +896,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/small-venom-sac-1475"
+    },
+    "Soothing Spices": {
+      "name": "Soothing Spices",
+      "itemId": 3713,
+      "auctionCopper": 178,
+      "vendorCopper": 160,
+      "purchaseCopper": 160,
+      "quantity": 2285,
+      "status": "available",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/3713?hours=1"
     },
     "Soul Dust": {
       "name": "Soul Dust",
@@ -929,6 +984,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/tangy-clam-meat-5504"
+    },
+    "Thick Murloc Scale": {
+      "name": "Thick Murloc Scale",
+      "itemId": 5785,
+      "auctionCopper": 495,
+      "vendorCopper": null,
+      "purchaseCopper": 495,
+      "quantity": 783,
+      "status": "available",
+      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5785?hours=1"
     },
     "Thin Kodo Leather": {
       "name": "Thin Kodo Leather",

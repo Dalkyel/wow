@@ -129,6 +129,10 @@
     "vendorCopper": 100
   },
   {
+    "name": "Giant Clam Meat",
+    "itemId": 4655
+  },
+  {
     "name": "Gray Dye",
     "itemId": 4340,
     "vendorCopper": 350
@@ -254,6 +258,10 @@
     "itemId": 6308
   },
   {
+    "name": "Raw Glossy Mightfish",
+    "itemId": 13754
+  },
+  {
     "name": "Raw Greater Sagefish",
     "itemId": 21153
   },
@@ -268,6 +276,10 @@
   {
     "name": "Raw Rainbow Fin Albacore",
     "itemId": 6361
+  },
+  {
+    "name": "Raw Redgill",
+    "itemId": 13758
   },
   {
     "name": "Raw Rockscale Cod",
@@ -309,6 +321,11 @@
     "vendorCopper": 5
   },
   {
+    "name": "Silken Thread",
+    "itemId": 4291,
+    "vendorCopper": 500
+  },
+  {
     "name": "Small Egg",
     "itemId": 6889
   },
@@ -319,6 +336,11 @@
   {
     "name": "Small Venom Sac",
     "itemId": 1475
+  },
+  {
+    "name": "Soothing Spices",
+    "itemId": 3713,
+    "vendorCopper": 160
   },
   {
     "name": "Soul Dust",
@@ -347,6 +369,10 @@
   {
     "name": "Tangy Clam Meat",
     "itemId": 5504
+  },
+  {
+    "name": "Thick Murloc Scale",
+    "itemId": 5785
   },
   {
     "name": "Thin Kodo Leather",
