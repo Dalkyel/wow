@@ -114,6 +114,7 @@ function renderCalculatorResult() {
   const result=plannerPriceCalculation(view,calculatorPrices(),{minimumProfit:calculatorState.minimumProfit,
     salePrice:calculatorState.destination==='auction' ? calculatorState.salePrice : null});
   const output=$('#calculator-results');output.replaceChildren();
+  renderProfitBlocker(output,view,result.net);
   const metrics=node('div',undefined,'metric-grid calculator-metrics');
   metrics.append(metric('Sale proceeds',money(result.gross)),metric('Selling fee',money(result.fee)),metric('Maximum ingredient spend',money(result.budget),'budget-metric'));
   output.append(metrics);

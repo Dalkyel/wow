@@ -522,6 +522,7 @@ test('Dusky material cards use quoted Shadow Oil costs instead of a saved 1c pro
   for (const file of ['known-recipes-data.js','auction-prices.js']) vm.runInContext(fs.readFileSync(path.join(__dirname,'../professions',file),'utf8'),catalog);
   const recipe=JSON.parse(vm.runInContext("JSON.stringify(knownRecipes.find(recipe=>recipe.name==='Dusky Leather Armor'))",catalog));
   const snapshot=JSON.parse(vm.runInContext('JSON.stringify(auctionPriceSnapshot)',catalog));
+  snapshot.materials['Heavy Leather'].auctionCopper=231;
   const plans=savedFixturePlans();
   plans.recipes[recipe.recipeId]=JSON.parse(fs.readFileSync(path.join(__dirname,'../professions/recipe-profit-plans.json'),'utf8')).recipes[recipe.recipeId];
   const {document,context}=page(plans);context.dusky=recipe;context.snapshot=snapshot;
@@ -611,4 +612,33 @@ test('Mystic Heavy Armor Kit can be priced through AH sale without inventing ven
   document.querySelector('#calculator-use-quotes').listeners.click();
   assert.match(document.querySelector('#calculator-status').textContent,/exceed the purchase budget by 64c/);
   assert.match(text(document.querySelector('#calculator-results')),/Profit at your set prices −63c/);
+});
+
+test('impossible purchase profit gets a prominent warning in Recipes and Calculator, scoped to the sale and route',()=>{
+  const {document,context}=page();
+  vm.runInContext(`
+    plannerRecipes.push({recipeId:'fish',name:'Cooked Fish',profession:'Cooking',unitsPerCraft:1,vendorCopper:8,
+      materials:[['Raw Fish',1],['Spices',1]]});
+    auctionQuotes.Spices={vendorCopper:160};
+    auctionQuotes['Raw Fish']={auctionCopper:48,quantity:10,status:'available'};
+    selectedRecipe='fish';saleDestination='vendor';renderRecipes();
+    openPriceCalculator('fish');`,context);
+  const warning=container=>find(container,e=>e.className==='recipe-profit-warning');
+  const detail=document.querySelector('#recipe-detail');
+  const output=document.querySelector('#calculator-results');
+  assert.match(text(warning(detail)),/NO PROFITABLE PURCHASE — VENDOR SALE.*1s 60c.*8c.*Even free/);
+  assert.match(text(warning(output)),/Even free other ingredients cannot leave a profit/);
+  assert.equal(warning(output).attributes.role,'note');
+  // A manual AH scenario can support profit even though the vendor sale cannot.
+  vm.runInContext(`calculatorState.destination='auction';calculatorState.salePrice=500;renderCalculatorResult();`,context);
+  assert.equal(warning(output),undefined);
+  // A normal loss at AH ingredient quotes is not an impossible purchase plan.
+  vm.runInContext(`plannerRecipes.find(r=>r.recipeId==='fish').vendorCopper=200;saleDestination='vendor';renderRecipes();`,context);
+  assert.equal(warning(detail),undefined);
+  assert.match(text(detail),/Loss per craft 8c/);
+  // Switching to a conversion route must use that route's fixed supplies.
+  vm.runInContext(`plannerRecipes.push({recipeId:'spice',name:'Spices',profession:'Cooking',unitsPerCraft:1,vendorCopper:1,
+    materials:[['Expensive Supply',1]]});auctionQuotes['Expensive Supply']={vendorCopper:300};
+    ingredientChoices={Spices:'craft'};renderRecipes();`,context);
+  assert.match(text(warning(detail)),/3s.*2s.*Even free/);
 });

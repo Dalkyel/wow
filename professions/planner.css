@@ -133,6 +133,9 @@
 .recipe-comparison { margin:20px 0; padding:16px; border:1px solid #78623c; border-radius:7px; background:#25271f; }
 .recipe-comparison p { font:13px/1.7 system-ui,sans-serif; margin:10px 0; }
 .recipe-warning { color:#f0c18b; font:13px/1.6 system-ui,sans-serif; }
+.recipe-profit-warning { margin:20px 0; padding:22px; border:2px solid #ff6767; border-left-width:8px; border-radius:8px; background:#451b22; color:#fff0f0; }
+.recipe-profit-warning>strong { display:block; color:#ffabab; font:800 clamp(18px,2.5vw,24px)/1.35 system-ui,sans-serif; }
+.recipe-profit-warning>p { margin:12px 0 0; color:#fff0f0; font:15px/1.6 system-ui,sans-serif; }
 .calculator-recipe-picker { position:relative; }
 .calculator-recipe-picker>summary { list-style:none; cursor:pointer; padding:10px 32px 10px 10px; border:1px solid #394354; border-radius:5px; background:#0d131e; color:#ede9df; font:14px/1.4 system-ui,sans-serif; position:relative; }
 .calculator-recipe-picker>summary::-webkit-details-marker { display:none; }

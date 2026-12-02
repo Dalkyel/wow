@@ -69,6 +69,18 @@ function recipeStatus(view) {
     ? view.currentProfit===0 ? 'Breaks even at quotes' : `${money(-view.currentProfit)} loss at quotes`
     : view.status==='no-sale-price' ? 'Sale price unavailable' : 'Ingredient quote missing';
 }
+function renderProfitBlocker(container,view,net=view.net) {
+  const blocker=plannerProfitBlocker(view,net);
+  if (!blocker) return;
+  const warning=node('section',undefined,'recipe-profit-warning');
+  warning.setAttribute('role','note');
+  const destination=view.destination==='vendor' ? 'vendor sale' : 'this AH sale price';
+  warning.append(node('strong',`⚠ NO PROFITABLE PURCHASE — ${destination.toUpperCase()}`));
+  warning.append(node('p',blocker.freeStillUnprofitable
+    ? `Fixed vendor supplies cost ${money(blocker.fixedCost)} per craft, against ${money(net)} in net sale proceeds. Even free other ingredients cannot leave a profit.`
+    : `Net sale proceeds of ${money(net)} cannot cover fixed vendor supplies and at least 1c for each other ingredient. No profitable paid buy price exists.`));
+  container.append(warning);
+}
 function recipeStatusLine(label,view) {
   const line=node('span',undefined,view.status==='profitable' ? 'positive' : 'quiet');
   if (view.currentProfit!==null && view.currentProfit<0) {
@@ -175,6 +187,7 @@ function renderRecipeDetail() {
   if (!recipe) {detail.append(node('p','Choose a recipe.'));return;}
   const view=projection(recipe,{destination:saleDestination,route:purchaseRoute});
   detail.append(heading(recipe.profession,recipe.name,`All amounts are for one craft: ${recipe.unitsPerCraft} finished item${recipe.unitsPerCraft===1 ? '' : 's'}.`));
+  renderProfitBlocker(detail,view);
   const sale=node('label','Sell finished items to','recipe-sale-control');
   const saleSelect=node('select');saleSelect.setAttribute('aria-label','Sell the finished item to');
   for (const [value,label] of [['vendor','Vendor'],['auction','Auction House (5% fee)']]) {

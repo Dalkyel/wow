@@ -362,3 +362,12 @@ test('the target material uses its recipe-specific ceiling rather than a saved o
   prices.delete('Light Leather');
   assert.equal(compare().buyCost,210);assert.equal(compare().allowed,false);
 });
+
+test('impossible-profit warnings distinguish free inputs, paid copper floors and unknown proceeds',()=>{
+  const view=net=>({net,plan:{status:'ready'},inputs:[{quantity:2,fixed:false,price:null},{quantity:1,fixed:true,price:40}]});
+  assert.equal(context.plannerProfitBlocker(view(40)).freeStillUnprofitable,true);
+  assert.equal(context.plannerProfitBlocker(view(42)).freeStillUnprofitable,false);
+  assert.equal(context.plannerProfitBlocker(view(43)),null);
+  assert.equal(context.plannerProfitBlocker(view(null)),null);
+  assert.equal(context.plannerProfitBlocker({...view(8),plan:{status:'unknown'}}),null);
+});

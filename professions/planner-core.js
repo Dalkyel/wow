@@ -35,6 +35,15 @@ function plannerProjection(recipe, recipes, quotes, {destination='vendor',route=
     status:net===null ? 'no-sale-price' : currentProfit===null ? 'missing-quotes' : currentProfit>0 ? 'profitable' : 'wait'};
 }
 
+function plannerProfitBlocker(view,net=view.net) {
+  if (net===null || !Number.isFinite(net) || view.plan.status==='unknown') return null;
+  const fixedCost=view.inputs.filter(input=>input.fixed).reduce((sum,input)=>sum+input.quantity*input.price,0);
+  const paidUnits=view.inputs.filter(input=>!input.fixed).reduce((sum,input)=>sum+input.quantity,0);
+  if (fixedCost>=net) return {fixedCost,freeStillUnprofitable:true};
+  if (fixedCost+paidUnits>=net) return {fixedCost,freeStillUnprofitable:false};
+  return null;
+}
+
 function plannerUsesMaterial(recipe, target, recipes) {
   const suppliers=new Map(recipes.map(item=>[item.name,item]));
   function reaches(name,chain) {
