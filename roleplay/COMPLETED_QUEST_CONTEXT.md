@@ -1,12 +1,12 @@
 # Context from Orken's completed quests
 
-Reviewed December 1, 2026. This index summarizes existing project records; it does not add completed quests or establish new events. Read the source records again when detailed dialogue or objectives matter.
+Reviewed December 2, 2026. This index summarizes existing project records; it does not add completed quests or establish new events. Read the source records again when detailed dialogue or objectives matter.
 
 ## Local sources
 
-- [quests-data.js](../quests-data.js): 33 completed quest entries in recorded order, including two stages called Sarkoth. Each contains objectives, associated NPCs, and Orken's first-person account. The introductory comment saying the log is empty is stale. The most recent additions are Lost in the Shadows, Break a Few Eggs, Practical Prey, and Thwarting Kolkar Aggression. The New Horde remains a backfilled opening entry, not a later journey.
-- [volume0/nodes.js](../volume0/nodes.js): 15 encountered entities plus their category node: places, NPCs, a faction, and a creature.
-- [volume0/links.js](../volume0/links.js): 37 graph links, including structural category links and relationships between those entities.
+- [quests-data.js](../quests-data.js): 49 completed quest entries in recorded order, including two Sarkoth stages, two Admiral's Orders stages, and three Taming the Beast stages. Each contains objectives, associated NPCs, and Orken's first-person account. The introductory comment saying the log is empty is stale. The latest reconciliation adds sixteen records from Ukor's Lost Pack through Training the Beast, plus the player-confirmed taming of Shal'ma during that arc. The New Horde remains a backfilled opening entry, not a later journey.
+- [volume0/nodes.js](../volume0/nodes.js): 34 encountered entities plus their category node: places, NPCs, a faction, and a creature.
+- [volume0/links.js](../volume0/links.js): 83 graph links, including structural category links and relationships between those entities.
 - [volume0/timeline.js](../volume0/timeline.js): intentionally empty. Completed gameplay is recorded in quests-data.js.
 - [volume1/timeline.js](../volume1/timeline.js), [volume1/nodes.js](../volume1/nodes.js), and [volume1/links.js](../volume1/links.js): book-reading reflections and lore, not evidence that Orken visited those places or met those figures.
 - [figures-data.js](../figures-data.js): curated lore-reference introductions, aliases, and connection hints; not a completed-quest ledger.
@@ -44,18 +44,33 @@ Reviewed December 1, 2026. This index summarizes existing project records; it do
 | Report to Orgnil (`report-to-orgnil`) | Master Gadrin, Orgnil Soulscar | Sen'jin Village to Razor Hill | Carried the Burning Blade warning and news of the Darkspear's troubles to Orgnil. At this stage Orken reported to Orgnil in Razor Hill; later records continue his journey. |
 | Vanquish the Betrayers (`vanquish-the-betrayers`) | Gar'thok, Lieutenant Benedict; Kul Tiras Sailors and Marines | Tiragarde Keep; Razor Hill | Killed ten sailors, eight marines, and Benedict. Heard Gar'thok's explanation of Proudmoore's breach of peace and the reserve occupation. |
 | The Admiral's Orders, second stage (`the-admirals-orders-2`) | Gar'thok, Nazgrel | Orgrimmar; Thrall's chamber; Proudmoore's orders | Delivered the orders to Nazgrel, who said he would counsel Thrall. An earlier recorded turn-in, not live tracking; does not establish meeting Thrall. |
-
 | Lost in the Shadows (`lost-in-the-shadows`) | Pal'juh, Master Vornal | Kolkar Crag; Sen'jin Village | Helped Pal'juh escape after her scouting magic ran out, then reported success to Vornal. Heard his assessment of her promise and impatience; no specific battle or reward choice is recorded. |
 | Break a Few Eggs (`break-a-few-eggs`) | Cook Torka; protective taillashers described | Echo Isles; three Taillasher Eggs; Razor Hill | Visited the isles, gathered three intact eggs, and delivered them to Torka. No specific taillasher kill is recorded. |
 | Practical Prey (`practical-prey`) | Vel'rin Fang; Durotar tigers | Echo Isles; four Durotar Tiger Furs; Sen'jin Village | Hunted for furs and delivered four for blankets, armor, and tents. Vel'rin's day-long first hunt is his story, not Orken's experience. |
-| Thwarting Kolkar Aggression (`thwarting-kolkar-aggression`) | Lar Prowltusk; Kolkar centaurs | Kolkar Crag; attack plans targeting the Valley of Trials, Sen'jin Village, and Orgrimmar | Entered the crag and destroyed all three sets of plans, then returned to Lar outside Sen'jin. No named leader kill is recorded. Latest recorded turn-in, not live tracking. |
+| Thwarting Kolkar Aggression (`thwarting-kolkar-aggression`) | Lar Prowltusk; Kolkar centaurs | Kolkar Crag; attack plans targeting the Valley of Trials, Sen'jin Village, and Orgrimmar | Entered the crag and destroyed all three sets of plans, then returned to Lar outside Sen'jin. No named leader kill is recorded. This is an earlier turn-in, not live tracking. |
+| Ukor's Lost Pack (`ukors-lost-pack`) | Ukor | Southern Durotar; named pack | Returned the pack; heard Ukor say he dropped it while fleeing a huge spider. Does not establish fighting that spider. |
+| From The Wreckage.... (`from-the-wreckage`) | Gar'Thok | Shipwrecks east of Tiragarde Keep; three Gnomish Tools | Swam through wreckage and delivered the tools. Their later shipment to Orgrimmar is promised, not witnessed. |
+| Bloodtalon Matriarch (`bloodtalon-matriarch`) | Xar'Ti, Bloodtalon Matriarch | Echo Isles; eggs; Sen'jin Village | Defeated the adult and returned eggs for Xar'Ti to raise. Future hatchlings are not yet observed or Orken's companions. |
+| Finding the Antidote (`finding-the-antidote`) | Kor'ghan; Rhinag discussed | Orgrimmar entrance area; four Venomtail Poison Sacs; Venomtail Antidote | Gathered sacs and obtained the antidote; its delivery is recorded in Need for a Cure. |
+| Forgotten Loa Idols (`forgotten-loa-idols`) | Master Vornal, Master Gadrin | Largest Echo Isle; eight idols; Sen'jin Village | Returned sacred objects and learned their role in communing with loa. Did not witness the rituals. |
+| Minshina's Skull (`minshinas-skull`) | Master Gadrin; his brother discussed | Circle of power on the largest Echo Isle; skull | Recovered the skull; Gadrin credited Orken with freeing Minshina's spirit. Does not establish meeting Minshina or seeing the spirit. |
+| Need for a Cure (`need-for-a-cure`) | Rhinag, Kor'ghan | Northwestern Durotar; Orgrimmar; antidote | Delivered the mixture in time and received Rhinag's thanks for saving his life. This rescue has a recorded outcome, unlike Hana'zua's promised aid. |
+| Winds in the Desert (`winds-in-the-desert`) | Rezlak; Dustwind harpy theft reported | Razorwind Canyon; five Sacks of Supplies | Recovered supplies and returned them near Orgrimmar. Gazlowe is mentioned, not met; no specific harpy kill recorded. |
+| Beasts of Thunder Ridge (`beasts-of-thunder-ridge`) | Kamari; lizards | Thunder Ridge; Orgrimmar; five Rough Lizard Hides and two Cured Light Hides | Gathered and delivered hides for new buildings. Establishes visiting Thunder Ridge, not meeting Fizzle. |
+| Encroachment (`encroachment`) | Gar'Thok; Razormane quilboars, scouts, dustrunners, battleguards | Camps west of Razor Hill | Killed four of each requested type and reported. Gar'Thok planned to have structures burned; Orken did not see those fires. |
+| Zalazane (`zalazane`) | Master Gadrin, Zalazane; Voodoo and Hexed Trolls | Echo Isles; Zalazane's head; Sen'jin Village | Defeated eight trolls of each requested kind and Zalazane, then delivered proof. Gadrin's relief is recorded; Bom'bay is only mentioned. No later expansion resurrection is inferred. |
+| The Hunter's Path (`the-hunters-path`) | Jen'shan, Thotar | Razor Hill | Reported for beast-companion training after Jen'shan's referral. |
+| Taming the Beast, boar (`taming-the-beast`) | Thotar; Dire Mottled Boar | Near Razor Hill; Taming Rod | Tamed and practiced with the boar, then returned the rod. Training exercise, not a permanent companion addition. |
+| Taming the Beast, crawler (`taming-the-beast-2`) | Thotar; Surf Crawler | Coast near Sen'jin and the Echo Isles; Taming Rod | Tamed and practiced with the crawler, then returned to Thotar. Separate stage, not a duplicate quest. |
+| Taming the Beast, scorpid (`taming-the-beast-3`) | Thotar; Armored Scorpid | Razor Hill turn-in; Taming Rod | Completed the third exercise and learned Tame Beast, Call Pet, and Dismiss Pet. Exact scorpid encounter location is not specified. |
+| Training the Beast (`training-the-beast`) | Thotar, Ormak Grimshot | Valley of Honor, Orgrimmar | Learned Beast Training, Feed Pet, and Revive Pet. Latest recorded turn-in is Ormak, not live tracking. |
 
 Objects above are mentioned in the quest records; they are not necessarily separate graph nodes or items Orken still possesses. The Den and Burning Blade Coven are described in the records but do not currently have standalone nodes in volume0. Valley of Trials and Razor Hill do.
 
 ## Continuity for future original adventures
 
-- The last explicitly reported roleplaying position was atop the Den. Subsequent gameplay records establish further travel through southern Durotar, Sen'jin Village, Razor Hill, the Razormane Grounds, Tiragarde Keep, and Orgrimmar. Later records establish visits to Kolkar Crag and the Echo Isles. The latest recorded turn-in is to Lar Prowltusk outside Sen'jin Village; this is the newest gameplay anchor, not a live location reading. Do not keep treating him as confined to the Valley of Trials.
-- Eitrigg, Vel'rin Fang, Gar'thok, Master Gadrin, Brakk, Cook Torka, Rawrk, and Lau'Tiki are now established contacts, even though volume0 has not yet gained corresponding nodes.
+- The last explicitly reported roleplaying position was atop the Den. Subsequent gameplay records establish further travel through southern Durotar, Sen'jin Village, Razor Hill, the Razormane Grounds, Tiragarde Keep, and Orgrimmar. Later records establish visits to Kolkar Crag, the Echo Isles, coastal shipwrecks, Razorwind Canyon, Thunder Ridge, and the Valley of Honor. The latest recorded turn-in is to Ormak Grimshot in the Valley of Honor, Orgrimmar; this is the newest gameplay anchor, not a live location reading. Do not keep treating him as confined to the Valley of Trials.
+- Eitrigg, Vel'rin Fang, Gar'thok, Master Gadrin, Brakk, Cook Torka, Rawrk, and Lau'Tiki are established contacts. The graph now includes some of these and several newer encounters, but the completed quest log remains the source for the full roster.
 - Master Vornal, Furl Scornbrow, Turroc, and Orgnil Soulscar are also established contacts. The source quest IDs are preserved in the table above.
 - Pal'juh and Lar Prowltusk are established contacts. Pal'juh was helped out of Kolkar Crag; Lar received confirmation that all three attack plans were destroyed. Echo Isles travel is now established by egg gathering and tiger hunting, rather than Gadrin's earlier dialogue alone.
 - Turroc's request establishes Orken's personal experience with the fallen raiders' possessions. This can inform later original stories about memory and loyalty, but it does not finish Kzan's What We Leave Behind quest.
@@ -68,6 +83,11 @@ Objects above are mentioned in the quest records; they are not necessarily separ
 - The Burning Blade is already known to Orken, and Yarrog's defeat is already logged. A custom investigation must move beyond those completed objectives rather than presenting them anew.
 - Zureetha's warning supports a possible ongoing mystery, but it does not establish a specific conspiracy, culprit, or next destination.
 - Book knowledge and firsthand experience are different. Avoid turning Chronicle cosmology or our researched sourcebook destinations into memories of places Orken has visited.
+
+- Xar'Ti, Kor'ghan, Rhinag, Rezlak, Kamari, Thotar, and Ormak Grimshot are newly reconciled contacts. The Bloodtalon Matriarch and Zalazane are defeated enemies; the boar, crawler, and armored scorpid are taming-training encounters.
+- Player confirmation on December 2, 2026 establishes that Orken tamed Shal'ma during the taming-beast arc. This is a personal milestone, not a fiftieth completed quest. Use the latest spelling Shal'ma; earlier Shalma and Shal ma refer to the same tiger. Do not assign a taming location or exact stage without evidence.
+- Earlier narration already includes Shal'ma above the Den. Preserve that undated scene without using prose order to date the training or retconning the player's observation. The bear's Tirisfal history and the separate tabby remain accepted.
+- Rhinag's survival is explicitly recorded; Hana'zua's later recovery still is not. The idols' rituals, raising raptor hatchlings, caravan shipment, and Razormane camp fires are not witnessed outcomes.
 
 ## Source limitations to retain
 

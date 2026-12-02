@@ -11,19 +11,19 @@ The player reports actual discoveries and chooses Orken's actions. Those choices
 Orken has three animal companions:
 
 <!-- web-companions:start -->
-- Shalma — a black tiger whose trust Orken earned.
+- Shal'ma — a black tiger tamed during Orken's beast-companion training. Orken earned the tiger's trust.
 - A grizzly bear — met in Tirisfal, in Lordaeron. Orken earned its trust; its name has yet to be chosen.
 - A black tabby cat — also found in Tirisfal. Its name has yet to be chosen.
 <!-- web-companions:end -->
 
-Shalma is identified by the player as an existing in-game tiger of that name. Preserve the player-provided spelling; its in-game identity and location have not yet been independently researched. The tiger and tabby are separate companions. Their personalities and the specific circumstances of the companions' meetings with Orken remain open.
+The player confirms that Orken tamed Shal'ma during the taming-beast training arc (December 2, 2026), and uses this spelling; earlier Shalma and Shal ma refer to the same tiger. Its exact taming location, method of earning trust, and timing within the individual training stages are not yet specified. This personal milestone is separate from Thotar's boar, crawler, and scorpid training exercises. The tiger and tabby are separate companions. The bear's previously established Tirisfal history is preserved.
 
 An Armory profile may show only the active pet; it does not replace this companion roster. The Armory labels “Cat” and “Bear” are not confirmed personal names.
 
 ## Player-confirmed character context
 
-- Last explicitly reported roleplaying position: atop the Den cave, looking over the valley with Shalma and the black tabby, observing new recruits beginning their journeys. His Valley initiation is complete for this campaign. The original quest What We Leave Behind remains unfinished; see [journal](JOURNAL.md).
-- Newer gameplay context: 33 completed quest entries now establish travel through Durotar, fighting at Tiragarde Keep, a delivery to Orgrimmar, an escape from Kolkar Crag, and gathering and hunting on the Echo Isles. The latest recorded turn-in is to Lar Prowltusk outside Sen'jin Village (thwarting-kolkar-aggression). Use this as the newest gameplay anchor without claiming a live current position or assuming the original roleplaying quest was completed.
+- Last explicitly reported roleplaying position: atop the Den cave, looking over the valley with Shal'ma and the black tabby, observing new recruits beginning their journeys. His Valley initiation is complete for this campaign. The original quest What We Leave Behind remains unfinished; see [journal](JOURNAL.md).
+- Newer gameplay context: 49 completed quest entries now establish further exploration of Durotar, the Echo Isles, Razorwind Canyon, Thunder Ridge, and Orgrimmar. The latest recorded turn-in is to Ormak Grimshot in the Valley of Honor, Orgrimmar (training-the-beast). The player also confirms taming Shal'ma during this training arc. Use the turn-in as the newest gameplay anchor, not a live position reading; What We Leave Behind remains unfinished.
 - Name: Stonewalker expresses his adventurous spirit and the idea of walking on stone. No clan, family origin, or earned-title story has been established for it.
 - Motivation: exploration, knowledge, and understanding the new world he now lives in.
 - Personality: quiet and suspicious because the world around him is unfamiliar.
@@ -90,6 +90,15 @@ The player authorizes using completed quest objectives and their journal account
 - Pal'juh: helped her escape Kolkar Crag after her scouting magic ran out; reported her safety to Vornal (`lost-in-the-shadows`).
 - Lar Prowltusk: met outside Sen'jin Village, learned of the Kolkar's attack plans, destroyed them, and returned to report success (`thwarting-kolkar-aggression`).
 
+- Xar'Ti: received the Bloodtalon Matriarch's eggs after Orken defeated the adult, to raise the hatchlings as companions (`bloodtalon-matriarch`).
+- Kor'ghan: prepared Rhinag's antidote from four venomtail poison sacs and advised studying prey (`finding-the-antidote`).
+- Rhinag: received the antidote near Durotar's northwestern border and thanked Orken for saving his life (`need-for-a-cure`).
+- Rezlak: received five sacks recovered from Razorwind Canyon for his building work (`winds-in-the-desert`).
+- Kamari: received rough lizard hides and cured light hides in Orgrimmar for lining new buildings (`beasts-of-thunder-ridge`).
+- Zalazane: defeated on the Echo Isles; Orken returned his head to Gadrin as requested (`zalazane`).
+- Thotar: met in Razor Hill through Jen'shan's referral, supervised three taming exercises, then taught Tame Beast, Call Pet, and Dismiss Pet (`the-hunters-path`, `taming-the-beast`, `taming-the-beast-2`, `taming-the-beast-3`).
+- Ormak Grimshot: met in the Valley of Honor, Orgrimmar; taught Beast Training, Feed Pet, and Revive Pet (`training-the-beast`).
+
 ### Places visited
 
 - Valley of Trials, Durotar: setting for the completed starting quests and the last explicitly described roleplaying scene.
@@ -115,13 +124,23 @@ The player authorizes using completed quest objectives and their journal account
 - Kolkar Crag: entered to help Pal'juh escape and later destroy all three sets of Kolkar attack plans (`lost-in-the-shadows`, `thwarting-kolkar-aggression`).
 - Echo Isles: visited to gather Taillasher Eggs and hunt Durotar tigers for furs (`break-a-few-eggs`, `practical-prey`).
 
+- Coastal shipwrecks east of Tiragarde Keep: swam through the wreckage to recover three Gnomish Tools (`from-the-wreckage`).
+- Northwestern Durotar and the area near Orgrimmar's entrance: visited Rhinag and gathered venomtail poison sacs (`finding-the-antidote`, `need-for-a-cure`).
+- Largest Echo Isle: recovered loa idols and Minshina's skull from a circle of power; fought Zalazane and his followers (`forgotten-loa-idols`, `minshinas-skull`, `zalazane`).
+- Razorwind Canyon: entered to recover stolen supplies (`winds-in-the-desert`).
+- Thunder Ridge: hunted for rough lizard hides (`beasts-of-thunder-ridge`).
+- Coast near Sen'jin and the Echo Isles: practiced taming a surf crawler (`taming-the-beast-2`).
+- Valley of Honor, Orgrimmar: visited Ormak Grimshot for pet training (`training-the-beast`).
+
 ### Other encounters and boundaries
 
 Orken encountered Sarkoth, mottled boars, scorpid workers, vile familiars, felstalkers, and the valley's peons. Through Yarrog and the cave activity, he has firsthand experience of the Burning Blade threat. He also killed Ridgeshade Creepers and Lurkers during Legging It. A Solvent Spirit records gathering makrura eyes and crawler mucus, but gives no named enemy or exact gathering site. Vanquish the Betrayers establishes killing ten Kul Tiras Sailors, eight Kul Tiras Marines, and Lieutenant Benedict, then reporting to Gar'thok.
 
-The completed quest log does not establish visits to the fire shrine or Thunder Ridge. Echo Isles visits are now established by egg gathering and tiger hunting; Kolkar Crag was visited for the rescue and destruction of attack plans. Kolkar centaur activity is recorded, but no named centaur kill or specific taillasher fight is established. Tiragarde Keep is now a recorded battle site, and Orgrimmar and Thrall's chamber are visited. No particular room inside Tiragarde is described. Hearing about a place does not establish a visit. Hidden Path and Spirit Rock are separately confirmed by the player. Nor does Gornek's promise of aid establish that Orken witnessed Hana'zua recover. Tirisfal is separately established by the player's companion history, not by these completed quest entries.
+The completed quest log does not establish a visit to the fire shrine; Thunder Ridge is now visited through Beasts of Thunder Ridge. Echo Isles visits are now established by egg gathering and tiger hunting; Kolkar Crag was visited for the rescue and destruction of attack plans. Kolkar centaur activity is recorded, but no named centaur kill or specific taillasher fight is established. Tiragarde Keep is now a recorded battle site, and Orgrimmar and Thrall's chamber are visited. No particular room inside Tiragarde is described. Hearing about a place does not establish a visit. Hidden Path and Spirit Rock are separately confirmed by the player. Nor does Gornek's promise of aid establish that Orken witnessed Hana'zua recover. Tirisfal is separately established by the player's companion history, not by these completed quest entries.
 
 Gar'thok explained that Proudmoore broke Thrall's peace with Jaina, and that Benedict's reserves reoccupied Tiragarde. Later, he explained his concern about more ships following Proudmoore's plans. These explanations are now Orken's knowledge, without implying he read every word of the orders.
+
+The latest quests establish encounters with venomtail scorpids, Thunder Ridge lizards, the Bloodtalon Matriarch, Razormane quilboars/scouts/dustrunners/battleguards, and the Voodoo and Hexed Trolls fought alongside Zalazane. Orken also worked with a Dire Mottled Boar, Surf Crawler, and Armored Scorpid using Thotar's borrowed Taming Rod; they are training encounters, not confirmed permanent companions. Dustwind harpy theft is reported in Rezlak's account, but no particular harpy kill is recorded. Bom'bay and Gazlowe are mentioned, not established personal contacts.
 
 ### Objects and firsthand knowledge from the latest quests
 
@@ -133,6 +152,14 @@ Gar'thok explained that Proudmoore broke Thrall's peace with Jaina, and that Ben
 
 - Gathered and returned three intact Taillasher Eggs and four Durotar Tiger Furs (`break-a-few-eggs`, `practical-prey`).
 - Destroyed the Kolkar attack plans targeting the Valley of Trials, Sen'jin Village, and Orgrimmar; these documents are not retained possessions (`thwarting-kolkar-aggression`).
+
+- Returned Ukor's Lost Pack after he lost it fleeing a spider (`ukors-lost-pack`).
+- Recovered three Gnomish Tools for Gar'Thok; their later shipment is promised, not witnessed (`from-the-wreckage`).
+- Delivered the Matriarch's eggs to Xar'Ti, eight Forgotten Loa Idols to Gadrin, and Minshina's Skull to Gadrin. Gadrin credits the skull's return with freeing his brother; Orken has not witnessed the loa rituals or hatchlings being raised (`bloodtalon-matriarch`, `forgotten-loa-idols`, `minshinas-skull`).
+- Gathered poison sacs, obtained the Venomtail Antidote, and delivered it in time to Rhinag (`finding-the-antidote`, `need-for-a-cure`).
+- Returned five Sacks of Supplies to Rezlak, five Rough Lizard Hides and two Cured Light Hides to Kamari. Building work and caravan movement beyond those hand-ins are not witnessed (`winds-in-the-desert`, `beasts-of-thunder-ridge`).
+- Reported the Razormane fighting to Gar'Thok; he intended to have structures burned, but Orken did not observe the fires (`encroachment`).
+- Used and returned the borrowed Taming Rod through three exercises; learned Tame Beast, Call Pet, Dismiss Pet, Beast Training, Feed Pet, and Revive Pet (`taming-the-beast` through `training-the-beast`). Learning Revive Pet does not establish that a companion died.
 
 Orken has learned camping fundamentals, Cooking, and recipes for a camp First Aid Kit and Fish Bowl. He has rested at Brakk's fire. Independently setting up a camp or crafting those furnishings has not been recorded.
 
@@ -152,7 +179,7 @@ These are dated gameplay facts. Refreshable stats remain in `../character-data.j
 
 ## Background to discover with the player
 
-- Names for the bear and tabby; companion personalities; where he met Shalma; how he earned Shalma's and the bear's trust; how he met the tabby.
+- Names for the bear and tabby; companion personalities; where he met Shal'ma; how he earned Shal'ma's and the bear's trust; how he met the tabby.
 - Family ties and specific personal memories.
 - Reasons for his doubts about the Horde; fears and relationships.
 

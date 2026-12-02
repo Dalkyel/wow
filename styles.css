@@ -223,6 +223,9 @@ svg:active{cursor:grabbing}
 .roleplay-entry p+p,.roleplay-section>p+p{margin-top:14px}
 .roleplay-narrative{max-width:720px;padding:4px 0 12px}
 .roleplay-narrative p+p{margin-top:1.2em}
+.roleplay-history{max-width:720px;margin-top:18px;border-top:1px solid #30374a}
+.roleplay-history>summary{padding:14px 0;color:var(--gold-lt);font-size:16px;cursor:pointer}
+.roleplay-history>.roleplay-narrative{padding-top:12px}
 .roleplay-empty{color:#aab4c8!important;font-style:italic}
 .roleplay-archive{margin-bottom:14px}.roleplay-archive>summary{padding:12px 0;color:#e8d4a8;cursor:pointer;font-size:18px}
 .roleplay-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:20px 0 24px}

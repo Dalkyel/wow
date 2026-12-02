@@ -66,7 +66,7 @@ Edit the existing structure, preserving player-authored and accepted material:
 
 1. **`COMPLETED_QUEST_CONTEXT.md`:** reconcile the count and quest table, including enemies, objects, and sublocations found in notes. Add a source ID column or otherwise record stable IDs for changed rows. Revise continuity and limitations that are now stale. Keep original records as the authority.
 2. **`ORKEN.md`:** merge new people, places, enemies, factions, objects, and learned abilities into encounter history. Update the latest gameplay context with the location qualification above. Preserve age, Frostwolf history, personality, moral boundary, companion roster, and player-confirmed visits absent from the quest log. Avoid describing an earlier location as still current elsewhere in the same file.
-3. **`JOURNAL.md`:** maintain continuous first-person prose that weaves the completed game quests into Orken's journey. Use natural paragraph breaks as places, people, or themes change; do not create a heading, card, or mini-entry for each quest. Cover each completed record briefly, combining connected errands into flowing paragraphs and retaining supported reactions from the full notes in `quests-data.js`. Reconcile missing older events and keep same-name stages distinct in provenance. Do not invent dialogue, motives, feelings, companions present, routes, dates, or choices absent from the records. Preserve original roleplaying scenes separately in the source. The webpage presents the public prose in one reading column without individual entry titles. Keep factual reconciliation notes outside public blocks.
+3. **`JOURNAL.md`:** keep the default journal compact: revise its current first-person recap in place, around 100–150 words in one or two flowing paragraphs. Focus on meaningful developments, companions, the latest supported travel/training, and relevant open threads. Do not add a sentence for every quest or keep appending to the recap. Keep the detailed per-quest record in `quests-data.js` and the context table. Preserve existing long prose and original roleplaying scenes as history, collapsed on the webpage; add to that history only for a meaningful story arc or player-reported scene, not every routine batch. Do not invent dialogue, motives, feelings, companions present, routes, dates, or choices absent from the records. Keep factual reconciliation notes outside public blocks.
 
 Use a lightweight provenance marker near each new journal passage, for example:
 
@@ -74,7 +74,7 @@ Use a lightweight provenance marker near each new journal passage, for example:
 <!-- quest-sync: the-adventurer, the-great-outdoors -->
 ```
 
-Markers track coverage, not source truth. A continuous narrative block can cover multiple quest IDs; list each covered ID once. Extend or revise the relevant paragraphs when quests are added or corrected rather than appending duplicate recaps. Preserve original roleplaying scenes and compare actual content even when a marker exists.
+Markers track narrative coverage, not source truth. A preserved history block can cover multiple quest IDs; list each covered ID once. New routine quests need context-table coverage but do not each need archive prose. Record any recap review IDs in a separate `quest-reviewed` comment outside public blocks; do not claim an event is narrated in the archive if it only informed the recap. Preserve original roleplaying scenes and compare actual content even when a marker exists.
 
 If a source record is removed or corrected, remove unsupported claims from derived summaries and annotate affected journal history when necessary; preserve separately player-confirmed facts. Do not silently erase an original roleplaying scene or replace accepted biography because a game record is missing it.
 
@@ -85,6 +85,7 @@ Update `LORE_CONTEXT.md` or `QUEST_SOURCEBOOK.md` only where the new evidence ma
 The Quest Log's Roleplaying tab reads generated `roleplay-data.js` offline and `/api/roleplay` when the local server is running. `scripts/sync-roleplay.cjs` produces both views from the same source files.
 
 - Wrap each reader-facing first-person passage in `JOURNAL.md` with `<!-- web-journal:start -->` and `<!-- web-journal:end -->`. Start each block with a `### Entry title`. Keep provenance markers, reconciliation notes, and session state outside those blocks. Existing entries already demonstrate the format.
+- The default compact recap lives between `<!-- web-recap:start -->` and `<!-- web-recap:end -->`, with no heading inside. Keep it around 100–150 words and replace it as the story changes. The `web-journal` blocks are the preserved history behind “Read the full journal,” not the default reading view.
 - `ORKEN.md` uses `web-companions` and `web-background` start/end markers around public companion bullets and accepted background prose. Preserve those markers. The webpage also reads the Age, Clan, Motivation, Personality, Horde allegiance, and Moral boundary bullets by label; keep those labels when editing facts.
 - `roleplay/adventures.json` holds already revealed original adventure premises, objectives with `done` booleans, progress, choices, and outcomes. Valid statuses are `active`, `completed`, and `paused`. Update it only when player-reported actions support the change, keeping it consistent with `JOURNAL.md`. Real quest completion alone never checks off an original objective.
 - Future plot hooks and narrator-only notes stay in the research/context files, outside public markers and outside `adventures.json`.
@@ -95,6 +96,6 @@ Do not modify `quests-data.js`, `volume0/`, book data, character stats, or app c
 ## Verify and report
 
 - Cross-check new encounters and visits against their source quest IDs, objectives, and notes. Check that latest-location statements and unresolved original quests agree across the updated files.
-- Check the actual quest count and ensure no same-name stages were collapsed or backfilled quests skipped. Confirm existing journal material is preserved and a second pass would add no duplicate prose or rows.
+- Check the actual quest count and ensure no same-name stages were collapsed or backfilled quests skipped in the context index. Confirm the recap remains compact, existing history is preserved, and a second pass would add no duplicate prose or rows.
 - Run `git diff --check` and inspect the changed files. Markdown-only synchronization does not require the app test suite.
 - Report newly recognized quests, contacts, enemies, and places with links to the updated local files. State material uncertainty briefly. If nothing has changed, say the journal is up to date and avoid making cosmetic edits.

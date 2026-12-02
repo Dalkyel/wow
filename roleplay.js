@@ -63,10 +63,22 @@
     active.forEach(a => current.append(adventureCard(a)));
     if (!active.length) prose(current, 'The next adventure has yet to begin.', 'roleplay-empty');
     const journal = section('Orken’s journal', 'rp-journal');
-    if (!data.entries.length) prose(journal, 'The next page is still blank.', 'roleplay-empty');
-    const narrative = el('article', 'roleplay-narrative');
-    data.entries.forEach(entry => entry.paragraphs.forEach(p => prose(narrative, p)));
-    journal.append(narrative);
+    const recap = el('article', 'roleplay-narrative');
+    (data.recap || []).forEach(p => prose(recap, p));
+    journal.append(recap);
+    if (!data.entries.length && !data.recap?.length) prose(journal, 'The next page is still blank.', 'roleplay-empty');
+    if (data.entries.length) {
+      const history = el('details', 'roleplay-history');
+      history.append(el('summary', '', 'Read the full journal'));
+      // Build the longer prose only when requested; keep the default view compact.
+      history.addEventListener('toggle', () => {
+        if (!history.open || history.dataset.loaded) return;
+        const narrative = el('article', 'roleplay-narrative');
+        data.entries.forEach(entry => entry.paragraphs.forEach(p => prose(narrative, p)));
+        history.append(narrative); history.dataset.loaded = 'true';
+      });
+      journal.append(history);
+    }
     const past = section('Past adventures', 'rp-past');
     const archived = data.adventures.filter(a => a.status !== 'active');
     if (!archived.length) prose(past, 'No past adventures yet. Our first story is still unfolding.', 'roleplay-empty');

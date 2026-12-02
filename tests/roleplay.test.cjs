@@ -24,6 +24,9 @@ Born on Draenor.
 Unrevealed background notes.`);
   fs.writeFileSync(path.join(root, 'roleplay/JOURNAL.md'), `# Journal
 Hidden research and session state.
+<!-- web-recap:start -->
+I have learned to care for a companion.
+<!-- web-recap:end -->
 <!-- quest-sync: an-old-quest -->
 <!-- web-journal:start -->
 ### A quiet moment
@@ -44,6 +47,8 @@ test('publishes selected journal and character content without private context o
   const data = buildRoleplayData(fixture(t));
   assert.equal(data.entries.length, 1);
   assert.equal(data.entries[0].title, 'A quiet moment');
+  assert.deepEqual(data.recap, ['I have learned to care for a companion.']);
+  assert.notEqual(data.recap[0], data.entries[0].paragraphs[0]);
   assert.equal(data.character.companions.length, 3);
   assert.deepEqual(data.character.facts, [{ label: 'Clan', value: 'Frostwolf' }]);
   assert.doesNotMatch(JSON.stringify(data), /secret|Secret|Unrevealed|Session state|quest-sync/);

@@ -29,6 +29,7 @@ function buildRoleplayData(directory = root) {
     return line ? [{ label, value: plain(line.slice(label.length + 4)).split('. ')[0].replace(/\.$/, '') }] : [];
   });
   return {
+    recap: publicBlocks(journal, 'recap').flatMap(block => plain(block).split(/\n\s*\n/).filter(Boolean)),
     adventures: adventures.map(a => ({
       id: a.id, title: a.title, status: a.status, location: a.location || '',
       contacts: a.contacts || [], premise: a.premise || '',

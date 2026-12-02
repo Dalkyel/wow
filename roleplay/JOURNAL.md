@@ -2,6 +2,16 @@
 
 Original campaign scenes are separate from the completed in-game quest log in `../quests-data.js`. Journal prose paraphrases player-reported observations in Orken's first-person voice; it does not establish unreported actions or decisions.
 
+## Current recap
+
+<!-- web-recap:start -->
+I have traveled beyond the Valley of Trials, through Razor Hill and Sen'jin, the Echo Isles, and Orgrimmar. Carrying supplies, returning the belongings of the dead, and helping Rhinag survive a scorpid sting have shown me how much work goes into making a home here. Fighting at Tiragarde and among the Razormane has left me with more history to understand.
+
+My latest lessons brought me to Thotar and then Ormak Grimshot in the Valley of Honor. I learned to work alongside beasts and care for them. During that training, I tamed Shal'ma and earned the black tiger's trust. I still want to know this world better, and I will not betray a companion for what I might learn.
+<!-- web-recap:end -->
+
+The recap is the default webpage journal and should stay around 100–150 words. Replace or revise it as the journey changes instead of appending routine quest recaps. The longer prose below is preserved history, available on demand.
+
 ## What We Leave Behind — in progress
 
 Original quest premise: after Orken's completed Valley of Trials initiation, an invented conversation with Kzan Thornslash raises a question about the notches on a recovered training weapon and why a recruit might abandon it. This conversation and the marked weapon are campaign fiction, not a new in-game quest or confirmed game object.
@@ -9,13 +19,13 @@ Original quest premise: after Orken's completed Valley of Trials initiation, an 
 <!-- web-journal:start -->
 ### Above the Den
 
-I stand atop the Den's cave, looking out across the Valley of Trials. Shalma is here with me, and so is the black tabby. Below us, new recruits are beginning their journeys.
+I stand atop the Den's cave, looking out across the Valley of Trials. Shal'ma is here with me, and so is the black tabby. Below us, new recruits are beginning their journeys.
 <!-- web-journal:end -->
 
 ### Session state
 
 - Player-reported position: atop the Den cave, facing the valley.
-- Present companions: Shalma (also typed “Shal ma” by the player) and the black tabby cat.
+- Present companions: Shal'ma (also typed “Shal ma” by the player) and the black tabby cat.
 - Player-reported observation: new recruits beginning their journeys.
 - The player's description does not distinguish other players from NPC recruits; do not invent that distinction.
 - Orken's interpretation of the recruits and the abandoned weapon remains undecided. Quest is not complete; he has not reported a return to Kzan.
@@ -27,7 +37,7 @@ The continuous prose below weaves completed game quests together in their record
 
 ## Gameplay journal
 
-<!-- quest-sync: the-new-horde, your-place-in-the-world, cutting-teeth, etched-tablet, a-peons-burden, galgars-cactus-apple-surprise, sting-of-the-scorpid, lazy-peons, wayward-weapons, vile-familiars, sarkoth, sarkoth-2, thazzrils-pick, burning-blade-medallion, legging-it, report-to-senjin-village, the-adventurer, the-great-outdoors, camping-101-cooking, camping-101-first-aid, camping-101-fishing, this-fruit-could-bite-back, a-solvent-spirit, carry-your-weight, for-honor, the-admirals-orders, report-to-orgnil, vanquish-the-betrayers, the-admirals-orders-2, lost-in-the-shadows, break-a-few-eggs, practical-prey, thwarting-kolkar-aggression -->
+<!-- quest-sync: the-new-horde, your-place-in-the-world, cutting-teeth, etched-tablet, a-peons-burden, galgars-cactus-apple-surprise, sting-of-the-scorpid, lazy-peons, wayward-weapons, vile-familiars, sarkoth, sarkoth-2, thazzrils-pick, burning-blade-medallion, legging-it, report-to-senjin-village, the-adventurer, the-great-outdoors, camping-101-cooking, camping-101-first-aid, camping-101-fishing, this-fruit-could-bite-back, a-solvent-spirit, carry-your-weight, for-honor, the-admirals-orders, report-to-orgnil, vanquish-the-betrayers, the-admirals-orders-2, lost-in-the-shadows, break-a-few-eggs, practical-prey, thwarting-kolkar-aggression, ukors-lost-pack, from-the-wreckage, bloodtalon-matriarch, finding-the-antidote, forgotten-loa-idols, minshinas-skull, need-for-a-cure, winds-in-the-desert, beasts-of-thunder-ridge, encroachment, zalazane, the-hunters-path, taming-the-beast, taming-the-beast-2, taming-the-beast-3, training-the-beast -->
 <!-- web-journal:start -->
 ### Through Durotar
 
@@ -58,8 +68,24 @@ In Kolkar Crag, I found Pal'juh hiding after a scouting trip on her own had gone
 Torka's breakfast preparations took me to the Echo Isles for three taillasher eggs. She warned me about protective parents and nests buried too deep to reach safely. I brought the eggs back intact and earned the observation that I might be weak, but at least I wasn't clumsy. I thought the delivery deserved a warmer review. Vel'rin needed something from the islands too: four tiger furs for blankets, armor, and tents. He spoke of letting the beasts thrive as well as hunting them, then recalled nearly a whole day spent waiting motionless during his first tiger hunt. Vornal's comparison stayed with me while I hunted. When I returned with the furs, Vel'rin thanked me for helping keep his people warm. I liked knowing what the hides would become.
 
 Lar Prowltusk warned me to keep my voice down outside Sen'jin. He had found plans for Kolkar attacks on the Valley of Trials, the village, and Orgrimmar, divided among three leaders in the crag. I went in and destroyed all three sets. Helping one trapped scout escape had already shown me the danger there; those targets made its reach clearer. Lar thought the Horde would prevail in a battle, but was glad we had spared our warriors the bloodshed. I was glad too. I had walked through every place named in those plans and knew people living in them.
+
+Ukor's name brought me another errand, this time stitched onto a lost pack. He had dropped it while fleeing a huge spider and was glad to see his belongings again. Gar'Thok sent me back toward Tiragarde's coast for something less personal: gnomish tools among the wrecks of Proudmoore's fleet. I swam through the wreckage and recovered three. He promised to send them to Orgrimmar. I wondered what our people might learn from machinery left behind by those we had fought.
+
+On the Echo Isles, I hunted the Bloodtalon Matriarch for Xar'Ti and brought back her eggs. The raptor had killed villagers, and attempts to capture her had failed. Xar'Ti hoped to raise the hatchlings beside her people. I left the eggs in her care without knowing what would come of them. In Orgrimmar, Kor'ghan needed venomtail poison sacs for a more immediate concern: Rhinag was poisoned. I gathered the sacs, received the antidote, and took his advice about studying a beast's behavior seriously. Gornek had already shown me how a scorpid's venom could supply its cure.
+
+Vornal and Gadrin sent me to the largest isle for things their people had lost when they fled. I returned eight loa idols so Gadrin could resume the rituals, then brought home his brother Minshina's skull from a circle of power. Gadrin told me Zalazane had trapped his brother's spirit inside it; afterward he thanked me for freeing Minshina from slavery. The idols had needed explanation before I understood their worth. Hearing him speak about his brother made the loss much more personal. Rhinag, too, was waiting for something I could bring back. I delivered the antidote in time, and he thanked me for his life before complaining about the training rituals still ahead of him. I recognized the boars and scorpid tails on that list. I was glad he was alive to complain.
+
+Rezlak needed stolen supplies recovered from Razorwind Canyon before he could get back to helping build Durotar. I brought him five sacks and heard him immediately wonder who would haul them. Kamari's work took me into Thunder Ridge for thick lizard hides to line Orgrimmar's new buildings. I returned with those and the lighter cured hides she needed. She told me to remember my part in the city's growth whenever I walked its paths. West of Razor Hill, Gar'Thok had a different task among the Razormane brambles. I fought the forces he named and returned with my report. He meant to have their structures burned next. I did not see those fires; I had gathered fruit among those camps before, and now my report would help decide what happened to them.
+
+Gadrin finally asked me to confront Zalazane. The trolls I fought on the islands had once been his own people, he told me, before the witch doctor's hexes. I defeated them and brought Zalazane's head back to Sen'jin. Gadrin said his tribe could sleep in peace again. After carrying back the idols and his brother's remains, I was glad to hear relief in his voice. He mentioned Bom'bay if I ever needed help with an ailment. For now, I had brought him the proof he wanted.
+
+Jen'shan then judged me ready to learn how to handle a beast companion and sent me to Thotar in Razor Hill. His first lesson put a taming rod in my hands and a dire mottled boar at my side. I practiced fighting with it and returned the rod. Gornek had sent me after boars to prove I could hunt; this lesson made me pay attention to what one could do beside me. Thotar sent me to the coast for a surf crawler next. I had gathered their mucus for Vornal, but working with one required another kind of attention. When I returned, he called me a swift learner.
+
+An armored scorpid completed those exercises. Thotar wanted me to learn from its quick strikes as well as tame it. I practiced, brought back his rod, and learned Tame Beast, Call Pet, and Dismiss Pet. He trusted me to choose a companion of my own. Ormak Grimshot took the lessons further in Orgrimmar's Valley of Honor, teaching me Beast Training, Feed Pet, and Revive Pet. I left thinking about what a companion would need from me wherever we traveled. It was during this part of my training that I tamed Shal'ma. I earned the black tiger's trust, and the lessons in feeding, care, and training belonged to our journey together now.
 <!-- web-journal:end -->
 
 ### Latest synchronization state
 
-All 33 completed game quests are covered in the continuous narrative above; the source IDs remain in its hidden provenance marker. Full quest accounts remain in the game log. Latest recorded turn-in: Lar Prowltusk outside Sen'jin Village, not a live position reading. The earlier delivery to Nazgrel in Thrall's chamber does not establish meeting Thrall. The original scene Above the Den remains preserved separately, and What We Leave Behind is still in progress.
+All 49 completed game quests are covered in the continuous narrative above; the source IDs remain in its hidden provenance marker. Full quest accounts remain in the game log. Latest recorded turn-in: Ormak Grimshot in the Valley of Honor, Orgrimmar, not a live position reading. The earlier delivery to Nazgrel in Thrall's chamber does not establish meeting Thrall. The original scene Above the Den remains preserved separately, and What We Leave Behind is still in progress.
+
+Player confirmation, December 2, 2026: the taming-beast arc is when Orken tamed Shal'ma. That personal milestone is player-reported, not an additional quest record or one of Thotar's three training beasts. The exact taming location, method of earning trust, and placement relative to the individual training stages remain open. Earlier spellings Shalma and Shal ma refer to the same tiger. Preserve the already reported scene with the tiger above the Den as an undated roleplaying scene, not evidence of the taming's order within the game log. Do not reassign the bear's Tirisfal origin or imply the training beasts are permanent additions to the companion roster.

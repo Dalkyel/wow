@@ -84,6 +84,8 @@ Researched December 1, 2026 (America/Bogota). A first collection of real-world a
 
 ### 7. Thunder Ridge and Fizzle Darkstorm — landscape and hostile NPC
 
+**Orken's experience:** Beasts of Thunder Ridge establishes visiting the ridge and gathering lizard hides for Kamari. Fizzle has not been met or defeated in the recorded quests; future stories should begin from a known landscape without inventing that encounter.
+
 **Grounding:** Fizzle Darkstorm is a Burning Blade goblin warlock associated with Thunder Ridge. The modern name Darkclaw and his death in the Cataclysm must not be projected backward into the Classic setting. A Forever Wowhead listing retains Darkstorm.
 
 **Original possibility — A Scar in the Land:** Explore the ridge and record actual wildlife and camp details. In our fiction, Orken must decide what evidence would distinguish ordinary hardship from deliberate corruption before accusing someone.
@@ -148,7 +150,7 @@ Researched December 1, 2026 (America/Bogota). A first collection of real-world a
 
 ## Companion research lead
 
-The player identifies Orken's black tiger as **Shalma**. A creator's November 12, 2026 [Shal'ma taming guide](https://www.youtube.com/watch?v=vq65hURuoeM) independently surfaced under the spelling **Shal'ma**. Its description supports a possible identity match, but the video was not watched and no location, speed, damage, rarity, or respawn claim has been verified. Keep the player's spelling and established trust-based bond. Ask for or research a stronger location source before writing a meeting-place history.
+The player identifies Orken's black tiger as **Shal'ma**, previously written Shalma or Shal ma, and confirms on December 2, 2026 that Orken tamed the tiger during the beast-companion training arc. Orken earned the tiger's trust. The exact location and individual stage remain unspecified. A creator's November 12, 2026 [Shal'ma taming guide](https://www.youtube.com/watch?v=vq65hURuoeM) surfaced during earlier research, but was not watched; no location, speed, damage, rarity, or respawn claim has been verified. Do not import those claims into the player's personal taming story.
 
 ## Suggested opening sequence — proposal only
 
