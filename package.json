@@ -8,7 +8,8 @@
     "prices:refresh": "node scripts/refresh-auction-prices.cjs",
     "test": "node --test",
     "plans:sync": "node scripts/sync-recipe-profit-plans.cjs",
-    "prestart": "npm run plans:sync"
+    "roleplay:sync": "node scripts/sync-roleplay.cjs",
+    "prestart": "npm run plans:sync && npm run roleplay:sync"
   },
   "engines": {
     "node": ">=18"

@@ -1,32 +1,32 @@
 // Public Armory snapshot. Refresh with npm run character:refresh.
 const characterSnapshot = {
   "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/orken-stonewalker",
-  "fetchedAt": "2026-11-20T18:16:29.968Z",
-  "updatedAt": "2026-11-20T17:12:59Z",
+  "fetchedAt": "2026-12-02T00:54:09.956Z",
+  "updatedAt": "2026-12-02T00:29:25Z",
   "outdated": false,
   "name": "Orken Stonewalker",
-  "level": 22,
+  "level": 24,
   "race": "Orc",
   "class": "Hunter",
   "faction": "Horde",
   "guild": "Aguipardos",
   "specialization": "Beast Mastery",
-  "averageItemLevel": 18,
+  "averageItemLevel": null,
   "professions": [
     {
       "name": "Leatherworking",
-      "skill": 130,
-      "max": 150
+      "skill": 150,
+      "max": 225
     },
     {
       "name": "Skinning",
-      "skill": 153,
+      "skill": 161,
       "max": 225
     },
     {
       "name": "Cooking",
-      "skill": 150,
-      "max": 150
+      "skill": 225,
+      "max": 225
     },
     {
       "name": "Fishing",
@@ -35,109 +35,95 @@ const characterSnapshot = {
     },
     {
       "name": "First Aid",
-      "skill": 150,
+      "skill": 160,
       "max": 225
     }
   ],
   "pet": {
-    "name": "Bear",
-    "family": "Bear",
-    "level": 20
+    "name": "Cat",
+    "family": "Cat",
+    "level": 19
   },
   "stats": [
     {
       "name": "Health",
-      "value": 628
+      "value": 713
     },
     {
       "name": "Mana",
-      "value": 730
+      "value": 993
     }
   ],
   "equipment": [
     {
       "slot": "Back",
       "name": "Webwing Cloak",
-      "id": 5751,
-      "itemLevel": 27
+      "id": 5751
     },
     {
       "slot": "Chest",
       "name": "Heckler's Hide",
-      "id": 286536,
-      "itemLevel": 19
+      "id": 286536
     },
     {
       "slot": "Feet",
       "name": "Gray Leather Boots",
-      "id": 2315,
-      "itemLevel": 20
+      "id": 2315
     },
     {
       "slot": "Hands",
-      "name": "Wrangler's Gloves of Power",
-      "id": 15334,
-      "itemLevel": 27
+      "name": "Wrangler's Gloves of the Falcon",
+      "id": 15334
     },
     {
       "slot": "Ring 1",
-      "name": "Depleted Ritual Band",
-      "id": 281268,
-      "itemLevel": 9
+      "name": "Chrome Ring of the Wolf",
+      "id": 11983
     },
     {
       "slot": "Legs",
       "name": "Bristlebark Britches",
-      "id": 14574,
-      "itemLevel": 26
+      "id": 14574
     },
     {
       "slot": "Neck",
       "name": "Roadwatcher's Confidence",
-      "id": 281265,
-      "itemLevel": 20
+      "id": 281265
     },
     {
       "slot": "Ranged",
-      "name": "Precision Bow",
-      "id": 8183,
-      "itemLevel": 27
+      "name": "Long Battle Bow",
+      "id": 15284
     },
     {
       "slot": "Ring 2",
       "name": "Zircon Band of the Wolf",
-      "id": 11967,
-      "itemLevel": 23
+      "id": 11967
     },
     {
       "slot": "Shirt",
       "name": "Trapper's Shirt",
-      "id": 127,
-      "itemLevel": 1
+      "id": 127
     },
     {
       "slot": "Shoulders",
-      "name": "Hillman's Shoulders",
-      "id": 4251,
-      "itemLevel": 26
+      "name": "Dark Leather Shoulders",
+      "id": 4252
     },
     {
       "slot": "Waist",
       "name": "Robust Girdle of the Falcon",
-      "id": 15120,
-      "itemLevel": 26
+      "id": 15120
     },
     {
       "slot": "Main Hand",
-      "name": "Axe of Orgrimmar",
-      "id": 15424,
-      "itemLevel": 18
+      "name": "Barbarian War Axe of the Owl",
+      "id": 3201
     },
     {
       "slot": "Wrist",
       "name": "Forest Leather Bracers",
-      "id": 3202,
-      "itemLevel": 24
+      "id": 3202
     }
   ],
   "images": {

@@ -12,6 +12,12 @@ npm start
 
 Open [Orken's Journal](http://127.0.0.1:8788). Each page load requests the current character from Blizzard. Opening `index.html` directly or using a generic static server still supports the journal, but displays the saved character profile.
 
+## Roleplaying journal
+
+Open **My Quest Log → Roleplaying**, or use the **Roleplaying** button on the welcome screen. The tab contains original adventures, Orken's first-person journal, past adventures, and his character and companions. Game Quests keeps the completed in-game quest log.
+
+The saved sources live in `roleplay/`: `adventures.json` contains revealed adventure progress, while public blocks in `JOURNAL.md` and `ORKEN.md` supply the prose and profile. Research and session notes stay outside the public blocks. Run `npm run roleplay:sync` after editing these sources to regenerate the offline snapshot, `roleplay-data.js`. `npm start` also syncs it automatically. While that server is running, opening the Roleplaying tab rereads the saved sources through `/api/roleplay`; static and direct-file visits use the snapshot. The [sync-orken-journal skill](.claude/skills/sync-orken-journal/SKILL.md) maintains this workflow.
+
 ## Tests
 
 Pure data/logic modules (the `*-core.js` files) are covered by Node's built-in test runner:

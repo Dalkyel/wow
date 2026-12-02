@@ -190,6 +190,58 @@ svg:active{cursor:grabbing}
 .quest-item p{font-size:14px;line-height:1.5;color:#b9c0d0}
 .quest-npcs{font-size:13px;color:#9aa4ba;font-style:italic}
 .quest-objective{font-size:13px;color:#efc77d;margin:4px 0}
+
+/* Game quests and the original roleplaying campaign share one journal. */
+#quest-panel[open]{display:flex;flex-direction:column}
+#quest-panel .reference-header{height:auto;min-height:92px;flex-shrink:0}
+#quest-close{white-space:nowrap}
+#quest-panel [hidden]{display:none!important}
+#quest-panel>.quest-body{height:auto;flex:1;min-height:0;max-width:none}
+.quest-tabs{display:flex;gap:8px;padding:12px 24px;border-bottom:1px solid #2e3650;flex-shrink:0;background:#141926}
+.quest-tabs [aria-selected="true"]{border-color:var(--gold);background:#3c3020;color:var(--gold-lt)}
+#quest-body>.quest-location-group{max-width:800px}
+#roleplay-body{scroll-behavior:smooth}
+.roleplay-intro,.roleplay-nav,.roleplay-section,.roleplay-sync{max-width:850px;margin-left:auto;margin-right:auto}
+.roleplay-intro{margin-bottom:20px}
+.roleplay-eyebrow{font-size:14px;color:var(--gold-lt);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+.roleplay-intro h2{font:600 28px 'Cinzel',serif;color:#f0e8d0;margin-bottom:10px}
+.roleplay-intro p,.roleplay-section p{font-size:17px;line-height:1.75;color:#d1d5de}
+.roleplay-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.roleplay-nav button{font-size:14px}
+.roleplay-section{margin-bottom:36px;scroll-margin-top:20px}
+.roleplay-section>h2{font:600 18px 'Cinzel',serif;color:var(--gold-lt);margin-bottom:16px}
+.roleplay-adventure{border:1px solid #42435a;border-left:3px solid var(--gold);background:linear-gradient(135deg,#222638,#171c2c);border-radius:6px;padding:24px}
+.roleplay-status{display:inline-block;font-size:14px;color:#efc77d;border:1px solid #74603c;border-radius:20px;padding:4px 10px;margin-bottom:14px}
+.roleplay-adventure h3,.roleplay-entry h3,.roleplay-section>h3{font:600 22px 'Cinzel',serif;color:#f0e8d0;margin-bottom:12px}
+.roleplay-adventure h4{font-size:16px;color:var(--gold-lt);margin:20px 0 8px}
+.roleplay-adventure .roleplay-meta{font-size:14px;color:#b2bbce;margin-bottom:16px}
+.roleplay-objectives{list-style:none;padding:0;margin:0}
+.roleplay-objectives li{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid #30374a;font-size:16px;line-height:1.6}
+.roleplay-objective-state{flex-shrink:0;min-width:42px;font-size:14px;color:#d6b779}
+.roleplay-objectives .done .roleplay-objective-state{color:#9ac9ab}
+.roleplay-entry{padding:22px 26px;background:#191f30;border-left:3px solid #596a88;border-radius:0 6px 6px 0;margin-bottom:18px}
+.roleplay-entry p+p,.roleplay-section>p+p{margin-top:14px}
+.roleplay-narrative{max-width:720px;padding:4px 0 12px}
+.roleplay-narrative p+p{margin-top:1.2em}
+.roleplay-empty{color:#aab4c8!important;font-style:italic}
+.roleplay-archive{margin-bottom:14px}.roleplay-archive>summary{padding:12px 0;color:#e8d4a8;cursor:pointer;font-size:18px}
+.roleplay-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:20px 0 24px}
+.roleplay-facts dt{font-size:14px;color:var(--gold-lt);margin-bottom:4px}
+.roleplay-facts dd{font-size:16px;line-height:1.6;color:#d1d5de;margin:0}
+.roleplay-section>h3{margin-top:24px}
+.roleplay-companions{padding-left:22px;color:#d1d5de;font-size:17px;line-height:1.75}.roleplay-companions li{margin-bottom:10px}
+.roleplay-sync{border-top:1px solid #30374a;padding-top:16px;color:#929eb7;font-size:14px}
+@media(max-width:600px){
+  #quest-panel>.quest-body{padding:22px 16px 36px}
+  #quest-panel .reference-header{padding:16px;gap:10px;align-items:flex-start}
+  #quest-panel .reference-header h1{font-size:20px}
+  #quest-panel .reference-header p{font-size:14px}
+  .quest-tabs{padding:10px 16px}.quest-tabs button{flex:1}
+  .roleplay-intro h2{font-size:24px}.roleplay-adventure,.roleplay-entry{padding:18px}
+  .roleplay-facts{grid-template-columns:1fr}.roleplay-nav{gap:6px}
+  .roleplay-objectives li{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){#roleplay-body{scroll-behavior:auto}}
 .reference-index{padding:20px 16px;overflow-y:auto;border-right:1px solid #2e3650;background:#141926}
 .reference-index>label{display:block;margin-bottom:7px;color:#c9d0e0}
 .reference-index>input,.reference-index>select{width:100%;margin-bottom:10px}

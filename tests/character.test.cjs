@@ -27,6 +27,11 @@ test('rejects missing data, another character, and incomplete profiles', () => {
   assert.throws(() => parseCharacterPage(page({ ...character, class: null })), /Incomplete/);
 });
 
+test('accepts an Armory profile that omits item level', () => {
+  const { averageItemLevel, ...withoutItemLevel } = character;
+  assert.equal(parseCharacterPage(page(withoutItemLevel)).averageItemLevel, null);
+});
+
 test('rejects executable JavaScript instead of evaluating it', () => {
   assert.throws(() => parseCharacterPage('<script id="character-profile-mount-initial-state">var characterProfileInitialState = process.exit();</script>'));
 });

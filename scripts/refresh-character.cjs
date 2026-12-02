@@ -11,7 +11,7 @@ function parseCharacterPage(html, fetchedAt = new Date().toISOString()) {
   if (c?.slug !== 'orken-stonewalker' || c.region !== 'us' || !Number.isInteger(c.level) || c.level < 1) {
     throw new Error('Armory returned an invalid or different character');
   }
-  if (!c.race?.name || !c.class?.name || !Number.isFinite(c.averageItemLevel)) throw new Error('Incomplete character profile');
+  if (!c.race?.name || !c.class?.name) throw new Error('Incomplete character profile');
   const professions = [...(c.professions?.primaries || []), ...(c.professions?.secondaries || [])]
     .flatMap(p => (p.tiers || []).map(t => ({ name: p.name, skill: t.skillPoints, max: t.maxSkillPoints })));
   return {
@@ -20,7 +20,7 @@ function parseCharacterPage(html, fetchedAt = new Date().toISOString()) {
     name: [c.name, c.surname].filter(Boolean).join(' '), level: c.level,
     race: c.race.name, class: c.class.name, faction: c.faction?.name || '',
     guild: c.guild?.name || '', specialization: c.specs?.find(s => s.active)?.name || '',
-    averageItemLevel: c.averageItemLevel, professions,
+    averageItemLevel: Number.isFinite(c.averageItemLevel) ? c.averageItemLevel : null, professions,
     pet: c.pets?.filter(p => p.active).map(p => ({ name: p.name, family: p.family?.name, level: p.level }))[0] || null,
     stats: (c.stats?.basic?.primary || []).filter(s => ['HEALTH', 'MANA'].includes(s.enum))
       .map(s => ({ name: s.enum === 'HEALTH' ? 'Health' : 'Mana', value: s.value.value })),

@@ -24,7 +24,7 @@
     body.append(text('p', 'character-affiliation', [c.specialization, c.faction, c.guild && `〈${c.guild}〉`].filter(Boolean).join(' · ')));
     const stats = document.createElement('dl');
     stats.className = 'character-stats';
-    for (const stat of [{ name: 'Item level', value: c.averageItemLevel }, ...c.stats]) {
+    for (const stat of [{ name: 'Item level', value: c.averageItemLevel }, ...c.stats].filter(s => Number.isFinite(s.value))) {
       const group = document.createElement('div');
       group.append(text('dt', '', stat.name), text('dd', '', stat.value.toLocaleString()));
       stats.append(group);

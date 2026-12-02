@@ -34,6 +34,7 @@
       <div class="welcome-actions">
         <button id="btn-open-journal" class="clue-button welcome-cta" type="button">📖 My Journal</button>
         <button id="btn-open-quests" class="clue-button welcome-cta" type="button">📜 My Quest Log</button>
+        <button id="btn-open-roleplay" class="clue-button welcome-cta" type="button">Roleplaying</button>
         <a class="clue-button welcome-cta" href="professions/index.html">Crafting Profit</a>
       </div>
     </div>
@@ -99,11 +100,16 @@
     <div class="reference-header">
       <div>
         <h1 id="quest-heading">Orken's Quest Log</h1>
-        <p>Where I've been and what I did there, zone by zone.</p>
+        <p>Completed game quests and the adventures we write together.</p>
       </div>
       <button id="quest-close" type="button" aria-label="Close quest log">Close ✕</button>
     </div>
-    <div class="quest-body" id="quest-body"></div>
+    <div class="quest-tabs" role="tablist" aria-label="Quest log sections">
+      <button id="tab-game-quests" type="button" role="tab" aria-selected="true" aria-controls="quest-body">Game Quests</button>
+      <button id="tab-roleplay" type="button" role="tab" aria-selected="false" aria-controls="roleplay-body" tabindex="-1">Roleplaying</button>
+    </div>
+    <div class="quest-body" id="quest-body" role="tabpanel" aria-labelledby="tab-game-quests" tabindex="0"></div>
+    <div class="quest-body" id="roleplay-body" role="tabpanel" aria-labelledby="tab-roleplay" tabindex="0" hidden></div>
   </dialog>
 
   <dialog id="stars-panel" class="reference" aria-labelledby="stars-heading">
@@ -152,6 +158,8 @@
   <script src="timeline-core.js"></script>
   <script src="timeline.js"></script>
   <script src="quests.js"></script>
+  <script src="roleplay-data.js"></script>
+  <script src="roleplay.js"></script>
   <script src="stars.js"></script>
   <script src="figures.js"></script>
   <script src="connections-core.js"></script>

@@ -67,7 +67,8 @@ test('the browser replaces the saved card with the freshly requested profile', a
 
 test('the browser keeps the saved profile and explains a failed refresh', async () => {
   const result = await loadCard(async () => { throw new Error('offline'); });
-  assert.match(result.text, /Level 22 Orc Hunter/);
+  const saved = vm.runInNewContext(readFileSync(require.resolve('../character-data.js'), 'utf8') + '\ncharacterSnapshot');
+  assert.ok(result.text.includes(`Level ${saved.level} Orc Hunter`));
   assert.match(result.text, /Armory refresh unavailable/);
 });
 

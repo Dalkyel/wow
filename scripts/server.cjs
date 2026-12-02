@@ -2,6 +2,7 @@ const http = require('node:http');
 const { readFile, realpath } = require('node:fs/promises');
 const { resolve, sep, extname } = require('node:path');
 const { fetchCharacter } = require('./refresh-character.cjs');
+const { buildRoleplayData } = require('./sync-roleplay.cjs');
 
 const root = resolve(__dirname, '..');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
@@ -19,6 +20,16 @@ function createServer(getCharacter = fetchCharacter) {
     let pathname;
     try { pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname); }
     catch { res.writeHead(400); return res.end('Invalid URL'); }
+    if (pathname === '/api/roleplay') {
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      try {
+        const data = buildRoleplayData();
+        return res.end(req.method === 'HEAD' ? undefined : JSON.stringify(data));
+      } catch {
+        res.writeHead(503);
+        return res.end(JSON.stringify({ error: 'Roleplaying journal unavailable' }));
+      }
+    }
     if (pathname === '/api/character') {
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
       try {

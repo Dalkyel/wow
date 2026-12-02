@@ -76,7 +76,8 @@
     });
   }
 
-  body.addEventListener('click', event => {
+  window.QuestLog = { linkifyText };
+  dialog.addEventListener('click', event => {
     const link = event.target.closest('.mention');
     if (!link) return;
     event.preventDefault(); // mentions can sit inside a <summary>; don't let the click also toggle it
@@ -86,8 +87,30 @@
     else window.openConnections?.(id, reopen);
   });
 
-  function open() { render(); if (!dialog.open) dialog.showModal(); }
-  btnQuests.addEventListener('click', open);
-  document.getElementById('btn-open-quests').addEventListener('click', open);
+  const tabs = [document.getElementById('tab-game-quests'), document.getElementById('tab-roleplay')];
+  const panels = [body, document.getElementById('roleplay-body')];
+  function selectTab(index) {
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      panels[i].hidden = i !== index;
+    });
+    if (index === 1) dialog.dispatchEvent(new Event('roleplay:open'));
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => selectTab(index));
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') next = 1 - index;
+      if (event.key === 'Home') next = 0;
+      if (event.key === 'End') next = 1;
+      if (next === undefined) return;
+      event.preventDefault(); selectTab(next); tabs[next].focus();
+    });
+  });
+  function open(index = 0) { render(); selectTab(index); if (!dialog.open) dialog.showModal(); }
+  btnQuests.addEventListener('click', () => open());
+  document.getElementById('btn-open-quests').addEventListener('click', () => open());
+  document.getElementById('btn-open-roleplay').addEventListener('click', () => open(1));
   questClose.addEventListener('click', () => dialog.close());
 })();

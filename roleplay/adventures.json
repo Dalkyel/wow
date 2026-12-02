@@ -1,0 +1,18 @@
+[
+  {
+    "id": "what-we-leave-behind",
+    "title": "What We Leave Behind",
+    "status": "active",
+    "location": "Valley of Trials, Durotar",
+    "contacts": ["Kzan Thornslash"],
+    "premise": "Among the training weapons Orken recovered, Kzan finds a handle marked with small notches. Before Orken leaves the valley, the weaponsmith asks him to find a quiet place where a frightened recruit might have sat, and consider why someone would abandon a weapon.",
+    "objectives": [
+      { "text": "Choose a quiet lookout over the valley and observe the recruits.", "done": true },
+      { "text": "Consider what might have made a recruit leave a weapon behind.", "done": false },
+      { "text": "Return to Kzan and share what you have learned.", "done": false }
+    ],
+    "progress": "Orken watched new recruits from atop the Den, accompanied by Shalma and the black tabby. His interpretation of the marked weapon remains open.",
+    "choices": [],
+    "outcome": ""
+  }
+]
