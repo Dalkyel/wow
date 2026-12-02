@@ -34,6 +34,10 @@
     "itemId": 2453
   },
   {
+    "name": "Cerulean Dye",
+    "itemId": 249409
+  },
+  {
     "name": "Chunk of Boar Meat",
     "itemId": 769
   },
@@ -176,6 +180,10 @@
     "itemId": 5467
   },
   {
+    "name": "Large Fang",
+    "itemId": 5637
+  },
+  {
     "name": "Leaded Vial",
     "itemId": 3372,
     "vendorCopper": 40
@@ -303,6 +311,10 @@
   {
     "name": "Small Egg",
     "itemId": 6889
+  },
+  {
+    "name": "Small Lustrous Pearl",
+    "itemId": 5498
   },
   {
     "name": "Small Venom Sac",

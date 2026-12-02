@@ -94,6 +94,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/bruiseweed-2453"
     },
+    "Cerulean Dye": {
+      "name": "Cerulean Dye",
+      "itemId": 249409,
+      "auctionCopper": 8165,
+      "vendorCopper": null,
+      "purchaseCopper": 8165,
+      "quantity": 631,
+      "status": "available",
+      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/249409?hours=1"
+    },
     "Chunk of Boar Meat": {
       "name": "Chunk of Boar Meat",
       "itemId": 769,
@@ -174,13 +185,13 @@ const auctionPriceSnapshot = {
     "Cured Light Hide": {
       "name": "Cured Light Hide",
       "itemId": 4231,
-      "auctionCopper": 137,
-      "quantity": 412,
+      "auctionCopper": 139,
       "vendorCopper": null,
-      "purchaseCopper": 137,
+      "purchaseCopper": 139,
+      "quantity": 486,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/cured-light-hide-4231"
+      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4231?hours=1"
     },
     "Cured Medium Hide": {
       "name": "Cured Medium Hide",
@@ -328,12 +339,12 @@ const auctionPriceSnapshot = {
     "Fine Thread": {
       "name": "Fine Thread",
       "itemId": 2321,
-      "auctionCopper": 100,
+      "auctionCopper": 105,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "quantity": 2291,
+      "quantity": 1216,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-02T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2321?hours=1"
     },
     "Gray Dye": {
@@ -405,12 +416,12 @@ const auctionPriceSnapshot = {
     "Heavy Leather": {
       "name": "Heavy Leather",
       "itemId": 4234,
-      "auctionCopper": 231,
+      "auctionCopper": 195,
       "vendorCopper": null,
-      "purchaseCopper": 231,
-      "quantity": 9945,
+      "purchaseCopper": 195,
+      "quantity": 6919,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-02T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4234?hours=1"
     },
     "Hot Spices": {
@@ -468,6 +479,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/kodo-meat-5467"
     },
+    "Large Fang": {
+      "name": "Large Fang",
+      "itemId": 5637,
+      "auctionCopper": 171,
+      "vendorCopper": null,
+      "purchaseCopper": 171,
+      "quantity": 1599,
+      "status": "available",
+      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5637?hours=1"
+    },
     "Leaded Vial": {
       "name": "Leaded Vial",
       "itemId": 3372,
@@ -515,13 +537,13 @@ const auctionPriceSnapshot = {
     "Light Leather": {
       "name": "Light Leather",
       "itemId": 2318,
-      "auctionCopper": 49,
-      "quantity": 12662,
+      "auctionCopper": 40,
       "vendorCopper": null,
-      "purchaseCopper": 49,
+      "purchaseCopper": 40,
+      "quantity": 9519,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/light-leather-2318"
+      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2318?hours=1"
     },
     "Linen Cloth": {
       "name": "Linen Cloth",
@@ -581,13 +603,13 @@ const auctionPriceSnapshot = {
     "Medium Leather": {
       "name": "Medium Leather",
       "itemId": 2319,
-      "auctionCopper": 114,
-      "quantity": 13413,
+      "auctionCopper": 98,
       "vendorCopper": null,
-      "purchaseCopper": 114,
+      "purchaseCopper": 98,
+      "quantity": 6381,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/medium-leather-2319"
+      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2319?hours=1"
     },
     "Mild Spices": {
       "name": "Mild Spices",
@@ -808,6 +830,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/small-egg-6889"
+    },
+    "Small Lustrous Pearl": {
+      "name": "Small Lustrous Pearl",
+      "itemId": 5498,
+      "auctionCopper": 215,
+      "vendorCopper": null,
+      "purchaseCopper": 215,
+      "quantity": 601,
+      "status": "available",
+      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5498?hours=1"
     },
     "Small Venom Sac": {
       "name": "Small Venom Sac",

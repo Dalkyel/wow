@@ -23,7 +23,7 @@ An Armory profile may show only the active pet; it does not replace this compani
 ## Player-confirmed character context
 
 - Last explicitly reported roleplaying position: atop the Den cave, looking over the valley with Shalma and the black tabby, observing new recruits beginning their journeys. His Valley initiation is complete for this campaign. The original quest What We Leave Behind remains unfinished; see [journal](JOURNAL.md).
-- Newer gameplay context: 29 completed quest entries now establish travel through Durotar, fighting at Tiragarde Keep, and a delivery to Orgrimmar. The latest recorded turn-in is to Nazgrel in Thrall's chamber, Orgrimmar (the-admirals-orders-2). Use this as the newest gameplay anchor without claiming a live current position or assuming the original roleplaying quest was completed.
+- Newer gameplay context: 33 completed quest entries now establish travel through Durotar, fighting at Tiragarde Keep, a delivery to Orgrimmar, an escape from Kolkar Crag, and gathering and hunting on the Echo Isles. The latest recorded turn-in is to Lar Prowltusk outside Sen'jin Village (thwarting-kolkar-aggression). Use this as the newest gameplay anchor without claiming a live current position or assuming the original roleplaying quest was completed.
 - Name: Stonewalker expresses his adventurous spirit and the idea of walking on stone. No clan, family origin, or earned-title story has been established for it.
 - Motivation: exploration, knowledge, and understanding the new world he now lives in.
 - Personality: quiet and suspicious because the world around him is unfamiliar.
@@ -71,11 +71,11 @@ The player authorizes using completed quest objectives and their journal account
 - Zureetha Fargaze: assigned the familiar and medallion tasks and warned about the Burning Blade.
 - Hana'zua: Orken spoke with him while wounded, brought back Sarkoth's claw, and carried his request for help to Gornek.
 - Yarrog Baneshadow: encountered as an enemy and killed during Burning Blade Medallion. This establishes a combat encounter, not a conversation or friendship.
-- Vel'rin Fang: requested help clearing spiders along the road toward Razor Hill.
+- Vel'rin Fang: requested help clearing spiders along the road toward Razor Hill, then received four tiger furs from the Echo Isles for village supplies (`practical-prey`).
 - Gar'thok: received Orken's report after Legging It.
 - Master Gadrin: received Zureetha's warning in Sen'jin Village and told Orken about troubles on the Echo Isles.
 - Brakk: received his Lost Journal back and taught Orken about camping and resting by a fire near Razor Hill.
-- Cook Torka: taught Cooking and received prickly pear fruit from the Razormane Grounds.
+- Cook Torka: taught Cooking and received prickly pear fruit from the Razormane Grounds, then three Taillasher Eggs gathered on the Echo Isles (`break-a-few-eggs`).
 - Rawrk: taught Orken to craft a camp First Aid Kit.
 - Lau'Tiki: taught Orken to craft a camp Fish Bowl near Sen'jin Village.
 - Master Vornal: received makrura eyes and crawler mucus in Sen'jin Village; discussed his failing eyesight, alchemy, and patience (`a-solvent-spirit`). Orken has not become his apprentice.
@@ -86,6 +86,9 @@ The player authorizes using completed quest objectives and their journal account
 
 - Lieutenant Benedict: fought and killed at Tiragarde Keep (`vanquish-the-betrayers`).
 - Nazgrel: met in Thrall's chamber in Orgrimmar to deliver Proudmoore's orders (`the-admirals-orders-2`). This does not establish meeting Thrall.
+
+- Pal'juh: helped her escape Kolkar Crag after her scouting magic ran out; reported her safety to Vornal (`lost-in-the-shadows`).
+- Lar Prowltusk: met outside Sen'jin Village, learned of the Kolkar's attack plans, destroyed them, and returned to report success (`thwarting-kolkar-aggression`).
 
 ### Places visited
 
@@ -109,11 +112,14 @@ The player authorizes using completed quest objectives and their journal account
 - Tiragarde Keep: returned to fight Kul Tiran troops and Benedict (`vanquish-the-betrayers`).
 - Orgrimmar and Thrall's chamber: visited to deliver the orders to Nazgrel (`the-admirals-orders-2`).
 
+- Kolkar Crag: entered to help Pal'juh escape and later destroy all three sets of Kolkar attack plans (`lost-in-the-shadows`, `thwarting-kolkar-aggression`).
+- Echo Isles: visited to gather Taillasher Eggs and hunt Durotar tigers for furs (`break-a-few-eggs`, `practical-prey`).
+
 ### Other encounters and boundaries
 
 Orken encountered Sarkoth, mottled boars, scorpid workers, vile familiars, felstalkers, and the valley's peons. Through Yarrog and the cave activity, he has firsthand experience of the Burning Blade threat. He also killed Ridgeshade Creepers and Lurkers during Legging It. A Solvent Spirit records gathering makrura eyes and crawler mucus, but gives no named enemy or exact gathering site. Vanquish the Betrayers establishes killing ten Kul Tiras Sailors, eight Kul Tiras Marines, and Lieutenant Benedict, then reporting to Gar'thok.
 
-The completed quest log does not establish visits to the fire shrine, Echo Isles, or Thunder Ridge. Tiragarde Keep is now a recorded battle site, and Orgrimmar and Thrall's chamber are visited. No particular room inside Tiragarde is described. Hearing about a place does not establish a visit. Hidden Path and Spirit Rock are separately confirmed by the player. Nor does Gornek's promise of aid establish that Orken witnessed Hana'zua recover. Tirisfal is separately established by the player's companion history, not by these completed quest entries.
+The completed quest log does not establish visits to the fire shrine or Thunder Ridge. Echo Isles visits are now established by egg gathering and tiger hunting; Kolkar Crag was visited for the rescue and destruction of attack plans. Kolkar centaur activity is recorded, but no named centaur kill or specific taillasher fight is established. Tiragarde Keep is now a recorded battle site, and Orgrimmar and Thrall's chamber are visited. No particular room inside Tiragarde is described. Hearing about a place does not establish a visit. Hidden Path and Spirit Rock are separately confirmed by the player. Nor does Gornek's promise of aid establish that Orken witnessed Hana'zua recover. Tirisfal is separately established by the player's companion history, not by these completed quest entries.
 
 Gar'thok explained that Proudmoore broke Thrall's peace with Jaina, and that Benedict's reserves reoccupied Tiragarde. Later, he explained his concern about more ships following Proudmoore's plans. These explanations are now Orken's knowledge, without implying he read every word of the orders.
 
@@ -124,6 +130,9 @@ Gar'thok explained that Proudmoore broke Thrall's peace with Jaina, and that Ben
 - Recovered and returned the Raider's Battleaxe, Raider's Bow, and Raider's Shield. Orken did not know the bow's owner and did not recover the warriors' bodies (`for-honor`).
 - Opened a weathered envelope, recognized Proudmoore's seal on an official document, and delivered it to Gar'thok. No personal encounter with Proudmoore, full reading of the orders, or specific acquisition route is recorded (`the-admirals-orders`).
 - Passed on Zureetha's and Gadrin's warnings to Orgnil. This continues an existing chain of contacts rather than establishing a new cult encounter (`report-to-orgnil`).
+
+- Gathered and returned three intact Taillasher Eggs and four Durotar Tiger Furs (`break-a-few-eggs`, `practical-prey`).
+- Destroyed the Kolkar attack plans targeting the Valley of Trials, Sen'jin Village, and Orgrimmar; these documents are not retained possessions (`thwarting-kolkar-aggression`).
 
 Orken has learned camping fundamentals, Cooking, and recipes for a camp First Aid Kit and Fish Bowl. He has rested at Brakk's fire. Independently setting up a camp or crafting those furnishings has not been recorded.
 

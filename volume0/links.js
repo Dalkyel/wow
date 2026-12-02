@@ -36,4 +36,6 @@ const linksVolume0 = [
     {"source":"cat-questlore","target":"yarrog-baneshadow","label":"includes","type":"arc"},
     {"source":"yarrog-baneshadow","target":"valley-of-trials","label":"is camped near","type":"geo"},
     {"source":"yarrog-baneshadow","target":"burning-blade","label":"is a member of","type":"rel"},
+    {"source":"cat-questlore","target":"durotar","label":"includes","type":"arc"},
+    {"source":"ukor","target":"durotar","label":"is found in the southern part of","type":"geo"},
 ];

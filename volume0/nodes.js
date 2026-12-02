@@ -99,4 +99,10 @@ const nodesVolume0 = [
         desc: "Yarrog Baneshadow is the orc cultist camped in the Burning Blade Coven cave near the Valley of Trials, Durotar, whose vile familiars had been spilling out to cause havoc before Orken cleared them and hunted him down, taking his medallion as proof of the cult's rooting-out.",
         star: ""
     },
+    {
+        id: "durotar", label: "Durotar", group: "LOCATION", type: "Region — Kalimdor",
+        era: "the-present-day", chronOrder: 0,
+        desc: "Durotar is the dry, rocky homeland of the orcs on the eastern coast of Kalimdor, named for Durotan. Orken has traveled its roads and settlements while completing assignments for the Horde.",
+        star: ""
+    },
 ];

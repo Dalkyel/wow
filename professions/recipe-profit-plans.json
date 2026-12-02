@@ -1872,6 +1872,145 @@
         "Raw Rockscale Cod": 5
       },
       "craftInputPricesCopper": {}
+    },
+    "leatherworking:wisdoms-leather-pants": {
+      "recipeName": "Wisdom's Leather Pants",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Medium Leather": 50,
+        "Cured Light Hide": 75,
+        "Small Lustrous Pearl": 83
+      },
+      "maximumBuyCopper": {
+        "Medium Leather": 50,
+        "Cured Light Hide": 75,
+        "Small Lustrous Pearl": 83
+      },
+      "craftInputPricesCopper": {
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12,
+        "Light Hide": 88,
+        "Salt": 50
+      }
+    },
+    "leatherworking:guardian-armor": {
+      "recipeName": "Guardian Armor",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 218,
+        "Cured Heavy Hide": 218,
+        "Shadow Oil": 224,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 218,
+        "Cured Heavy Hide": 218,
+        "Shadow Oil": 224,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 98,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12,
+        "Heavy Hide": 978,
+        "Salt": 50
+      }
+    },
+    "leatherworking:stormriders-leather-armor": {
+      "recipeName": "Stormrider's Leather Armor",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Light Leather": 22,
+        "Cured Light Hide": 22,
+        "Cerulean Dye": 29
+      },
+      "maximumBuyCopper": {
+        "Light Leather": 22,
+        "Cured Light Hide": 22,
+        "Cerulean Dye": 29
+      },
+      "craftInputPricesCopper": {
+        "Ruined Leather Scraps": 12,
+        "Light Hide": 88,
+        "Salt": 50
+      }
+    },
+    "leatherworking:barbaric-gloves": {
+      "recipeName": "Barbaric Gloves",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 121,
+        "Large Fang": 122,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 121,
+        "Large Fang": 122,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 98,
+        "Light Leather": 40,
+        "Ruined Leather Scraps": 12
+      }
+    },
+    "leatherworking:stormriders-leather-pants": {
+      "recipeName": "Stormrider's Leather Pants",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Medium Leather": 59,
+        "Cured Light Hide": 59,
+        "Cerulean Dye": 62
+      },
+      "maximumBuyCopper": {
+        "Medium Leather": 59,
+        "Cured Light Hide": 59,
+        "Cerulean Dye": 62
+      },
+      "craftInputPricesCopper": {
+        "Light Leather": 40,
+        "Ruined Leather Scraps": 12,
+        "Light Hide": 88,
+        "Salt": 50
+      }
+    },
+    "leatherworking:stormriders-leather-helm": {
+      "recipeName": "Stormrider's Leather Helm",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Medium Leather": 59,
+        "Cured Medium Hide": 60,
+        "Cerulean Dye": 63
+      },
+      "maximumBuyCopper": {
+        "Medium Leather": 59,
+        "Cured Medium Hide": 60,
+        "Cerulean Dye": 63
+      },
+      "craftInputPricesCopper": {
+        "Light Leather": 40,
+        "Ruined Leather Scraps": 12,
+        "Medium Hide": 350,
+        "Salt": 50
+      }
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."
