@@ -642,3 +642,28 @@ test('impossible purchase profit gets a prominent warning in Recipes and Calcula
     ingredientChoices={Spices:'craft'};renderRecipes();`,context);
   assert.match(text(warning(detail)),/3s.*2s.*Even free/);
 });
+
+test('no-paid-plan recipes are absent from both lists and cannot remain selected',()=>{
+  const plans=savedFixturePlans();
+  plans.recipes.hide.status='no-paid-plan';
+  const {document,context}=page(plans);
+  vm.runInContext(`selectedRecipe='hide';calculatorState.recipeId='hide';renderPlanner();renderCalculatorRecipePicker();`,context);
+  const recipes=document.querySelector('#recipe-list');
+  const picker=document.querySelector('#calculator-recipe-results');
+  assert.doesNotMatch(text(recipes),/Cured Light Hide/);
+  assert.doesNotMatch(text(picker),/Cured Light Hide/);
+  assert.notEqual(vm.runInContext('selectedRecipe',context),'hide');
+  assert.notEqual(vm.runInContext('calculatorState.recipeId',context),'hide');
+  assert.equal(vm.runInContext("plannerRecipes.some(r=>r.recipeId==='hide')",context),true);
+  // A currently losing recipe and an AH-only recipe remain available.
+  assert.match(text(recipes),/Light Leather Pants/);
+  vm.runInContext(`recipeProfitPlans.recipes.leather.status='no-vendor-sale';renderPlanner();renderCalculatorRecipePicker();`,context);
+  assert.match(text(recipes),/Light Leather/);
+  assert.match(text(picker),/Light Leather/);
+  document.querySelector('#recipe-search').value='Cured Light Hide';
+  document.querySelector('#recipe-search').listeners.input();
+  assert.match(text(recipes),/No recipes match/);
+  document.querySelector('#calculator-recipe-search').value='Cured Light Hide';
+  document.querySelector('#calculator-recipe-search').listeners.input();
+  assert.match(text(picker),/No recipes match/);
+});

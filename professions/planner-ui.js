@@ -52,6 +52,9 @@ function quoteLink(name,price) {
 function recipeSavedPlan(recipe) {
   return typeof recipeProfitPlans==='undefined' ? null : recipeProfitPlans?.recipes[recipe?.recipeId] ?? null;
 }
+function recipeIsActive(recipe) {
+  return recipeSavedPlan(recipe)?.status!=='no-paid-plan';
+}
 function projection(recipe, options={}) {
   const saved=recipeSavedPlan(recipe);
   const route=options.route ?? saved?.ingredientRoute ?? 'craft';
@@ -96,6 +99,10 @@ function selectRecipe(id,{destination='vendor',route=null,keepMaterial=null,choi
   renderRecipes();
 }
 function renderRecipes() {
+  if (!plannerRecipes.some(recipe=>recipe.recipeId===selectedRecipe && recipeIsActive(recipe))) {
+    selectedRecipe=plannerRecipes.find(recipeIsActive)?.recipeId;
+    saleDestination='vendor';purchaseRoute=null;selectedKeepMaterial=null;ingredientChoices={};
+  }
   const comparisonOptions=Object.fromEntries(plannerRecipes.map(recipe=>[recipe.recipeId,{route:recipeSavedPlan(recipe)?.ingredientRoute ?? 'craft'}]));
   comparisonOptions[selectedRecipe]={destination:saleDestination,route:purchaseRoute ?? recipeSavedPlan(plannerRecipes.find(recipe=>recipe.recipeId===selectedRecipe))?.ingredientRoute ?? 'craft',keepMaterial:selectedKeepMaterial,choices:ingredientChoices};
   recipeComparisons=plannerRecipeComparisons(plannerRecipes,auctionQuotes,comparisonOptions);
@@ -103,7 +110,7 @@ function renderRecipes() {
   const profession=$('#recipe-profession').value;
   const only=$('#recipe-available-only').checked;
   $('#recipe-profit-filter-label').textContent='Profitable at vendor or AH only';
-  const recipes=plannerRecipes.filter(recipe=>(profession==='all'||recipe.profession===profession)&&recipe.name.toLowerCase().includes(search))
+  const recipes=plannerRecipes.filter(recipe=>recipeIsActive(recipe)&&(profession==='all'||recipe.profession===profession)&&recipe.name.toLowerCase().includes(search))
     .map(recipe=>{
       const options=recipe.recipeId===selectedRecipe ? {route:purchaseRoute} : {keepMaterial:null};
       const vendor=projection(recipe,{...options,destination:'vendor'});

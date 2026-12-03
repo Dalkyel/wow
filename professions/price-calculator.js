@@ -53,6 +53,17 @@ function openCalculatorPriceScenario(recipeId,prices,minimumProfit) {
 }
 function renderPriceCalculator() {
   if (!calculatorPlansReady()) {$('#calculator-status').textContent=calculatorState.planLoadError ?? 'Loading saved profit plans…';return;}
+  if (!plannerRecipes.some(recipe=>recipe.recipeId===calculatorState.recipeId && recipeIsActive(recipe))) {
+    calculatorState.recipeId=plannerRecipes.find(recipeIsActive)?.recipeId;
+    calculatorState.shape=null;
+    if (!calculatorState.recipeId) {
+      $('#calculator-selected-recipe').textContent='No active recipes';
+      for (const id of ['#calculator-inputs','#calculator-results','#calculator-route']) $(id).replaceChildren();
+      $('#calculator-status').textContent='No recipes have a profitable purchase plan.';
+      return;
+    }
+    initializeCalculatorPlan();
+  }
   rememberCalculatorSettings();
   const view=calculatorView();
   $('#calculator-selected-recipe').textContent=`${view.recipe.name} · ${view.recipe.profession}`;
@@ -173,7 +184,7 @@ function chooseCalculatorRecipe(recipeId) {
 function renderCalculatorRecipePicker() {
   const query=$('#calculator-recipe-search').value.trim().toLowerCase();
   const profession=$('#calculator-recipe-profession').value;
-  calculatorRecipeMatches=plannerRecipes.filter(recipe=>(profession==='all'||recipe.profession===profession) && recipe.name.toLowerCase().includes(query))
+  calculatorRecipeMatches=plannerRecipes.filter(recipe=>recipeIsActive(recipe) && (profession==='all'||recipe.profession===profession) && recipe.name.toLowerCase().includes(query))
     .sort((a,b)=>a.name.localeCompare(b.name));
   $('#calculator-recipe-count').textContent=`${calculatorRecipeMatches.length} ${calculatorRecipeMatches.length===1?'recipe':'recipes'} found`;
   const results=$('#calculator-recipe-results');results.replaceChildren();
