@@ -2251,6 +2251,64 @@
         "Light Leather": 31,
         "Ruined Leather Scraps": 14
       }
+    },
+    "leatherworking:murloc-scale-belt": {
+      "recipeName": "Murloc Scale Belt",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Slimy Murloc Scale": 12,
+        "Light Leather": 10,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Slimy Murloc Scale": 12,
+        "Light Leather": 10,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Ruined Leather Scraps": 14
+      }
+    },
+    "leatherworking:murloc-scale-breastplate": {
+      "recipeName": "Murloc Scale Breastplate",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Slimy Murloc Scale": 23,
+        "Cured Light Hide": 40,
+        "Light Leather": 23,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Slimy Murloc Scale": 23,
+        "Cured Light Hide": 40,
+        "Light Leather": 23,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Light Hide": 69,
+        "Salt": 50,
+        "Ruined Leather Scraps": 14
+      }
+    },
+    "cooking:smoked-bear-meat": {
+      "recipeName": "Smoked Bear Meat",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Bear Meat": 5
+      },
+      "maximumBuyCopper": {
+        "Bear Meat": 5
+      },
+      "craftInputPricesCopper": {}
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."

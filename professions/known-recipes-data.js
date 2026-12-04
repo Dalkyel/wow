@@ -1,5 +1,21 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:murloc-scale-breastplate",
+    name: "Murloc Scale Breastplate",
+    unitsPerCraft: 1,
+    vendorCopper: 601,
+    materials: [["Slimy Murloc Scale", 12, 99], ["Cured Light Hide", 1, 172], ["Light Leather", 8, 0], ["Fine Thread", 1, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=6703/murloc-scale-breastplate",
+  },
+  {
+    recipeId: "leatherworking:murloc-scale-belt",
+    name: "Murloc Scale Belt",
+    unitsPerCraft: 1,
+    vendorCopper: 260,
+    materials: [["Slimy Murloc Scale", 8, 99], ["Light Leather", 6, 0], ["Fine Thread", 1, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=6702/murloc-scale-belt",
+  },
+  {
     recipeId: "leatherworking:guardian-gloves",
     name: "Guardian Gloves",
     unitsPerCraft: 1,
@@ -628,6 +644,15 @@ const knownRecipes = [
 ];
 
 const cookingRecipes = [
+  {
+    recipeId: "cooking:smoked-bear-meat",
+    name: "Smoked Bear Meat",
+    unitsPerCraft: 1,
+    vendorCopper: 6,
+    materials: [["Bear Meat", 1, 33]],
+    stockMaterials: ["Bear Meat"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=8607/smoked-bear-meat",
+  },
   {
     recipeId: "cooking:filet-of-redgill",
     name: "Filet of Redgill",

@@ -4,6 +4,10 @@
     "itemId": 5964
   },
   {
+    "name": "Bear Meat",
+    "itemId": 3173
+  },
+  {
     "name": "Black Dye",
     "itemId": 2325,
     "vendorCopper": 1000
@@ -337,6 +341,10 @@
     "name": "Silken Thread",
     "itemId": 4291,
     "vendorCopper": 500
+  },
+  {
+    "name": "Slimy Murloc Scale",
+    "itemId": 5784
   },
   {
     "name": "Small Egg",

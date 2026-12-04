@@ -17,6 +17,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5964?hours=1"
     },
+    "Bear Meat": {
+      "name": "Bear Meat",
+      "itemId": 3173,
+      "auctionCopper": 33,
+      "vendorCopper": null,
+      "purchaseCopper": 33,
+      "quantity": 2425,
+      "status": "available",
+      "scannedAt": "2026-12-04T23:04:44.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/3173?hours=1"
+    },
     "Black Dye": {
       "name": "Black Dye",
       "itemId": 2325,
@@ -196,12 +207,12 @@ const auctionPriceSnapshot = {
     "Cured Light Hide": {
       "name": "Cured Light Hide",
       "itemId": 4231,
-      "auctionCopper": 139,
+      "auctionCopper": 133,
       "vendorCopper": null,
-      "purchaseCopper": 139,
-      "quantity": 486,
+      "purchaseCopper": 133,
+      "quantity": 928,
       "status": "available",
-      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "scannedAt": "2026-12-04T23:04:44.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4231?hours=1"
     },
     "Cured Medium Hide": {
@@ -361,12 +372,12 @@ const auctionPriceSnapshot = {
     "Fine Thread": {
       "name": "Fine Thread",
       "itemId": 2321,
-      "auctionCopper": 99,
+      "auctionCopper": 98,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "quantity": 8392,
+      "quantity": 8294,
       "status": "available",
-      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "scannedAt": "2026-12-04T23:04:44.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2321?hours=1"
     },
     "Forceful Heavy Armor Kit": {
@@ -581,12 +592,12 @@ const auctionPriceSnapshot = {
     "Light Leather": {
       "name": "Light Leather",
       "itemId": 2318,
-      "auctionCopper": 40,
+      "auctionCopper": 60,
       "vendorCopper": null,
-      "purchaseCopper": 40,
-      "quantity": 9519,
+      "purchaseCopper": 60,
+      "quantity": 3543,
       "status": "available",
-      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "scannedAt": "2026-12-04T23:04:44.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2318?hours=1"
     },
     "Linen Cloth": {
@@ -896,6 +907,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4291?hours=1"
+    },
+    "Slimy Murloc Scale": {
+      "name": "Slimy Murloc Scale",
+      "itemId": 5784,
+      "auctionCopper": 99,
+      "vendorCopper": null,
+      "purchaseCopper": 99,
+      "quantity": 208,
+      "status": "available",
+      "scannedAt": "2026-12-04T23:04:44.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5784?hours=1"
     },
     "Small Egg": {
       "name": "Small Egg",
