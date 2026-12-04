@@ -17,6 +17,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5964?hours=1"
     },
+    "Black Dye": {
+      "name": "Black Dye",
+      "itemId": 2325,
+      "auctionCopper": 980,
+      "vendorCopper": 1000,
+      "purchaseCopper": 1000,
+      "quantity": 105,
+      "status": "available",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2325?hours=1"
+    },
     "Bleach": {
       "name": "Bleach",
       "itemId": 2324,
@@ -174,12 +185,12 @@ const auctionPriceSnapshot = {
     "Cured Heavy Hide": {
       "name": "Cured Heavy Hide",
       "itemId": 4236,
-      "auctionCopper": 1373,
+      "auctionCopper": 1698,
       "vendorCopper": null,
-      "purchaseCopper": 1373,
-      "quantity": 771,
+      "purchaseCopper": 1698,
+      "quantity": 325,
       "status": "available",
-      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4236?hours=1"
     },
     "Cured Light Hide": {
@@ -229,24 +240,35 @@ const auctionPriceSnapshot = {
     "Elemental Earth": {
       "name": "Elemental Earth",
       "itemId": 7067,
-      "auctionCopper": 2700,
-      "quantity": 461,
+      "auctionCopper": 3999,
       "vendorCopper": null,
-      "purchaseCopper": 2700,
+      "purchaseCopper": 3999,
+      "quantity": 532,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elemental-earth-7067"
+      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/7067?hours=1"
     },
     "Elemental Water": {
       "name": "Elemental Water",
       "itemId": 7070,
-      "auctionCopper": 1300,
-      "quantity": 1124,
+      "auctionCopper": 1225,
       "vendorCopper": null,
-      "purchaseCopper": 1300,
+      "purchaseCopper": 1225,
+      "quantity": 871,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elemental-water-7070"
+      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/7070?hours=1"
+    },
+    "Elixir of Giant Growth": {
+      "name": "Elixir of Giant Growth",
+      "itemId": 6662,
+      "auctionCopper": 497,
+      "vendorCopper": null,
+      "purchaseCopper": 497,
+      "quantity": 296,
+      "status": "available",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/6662?hours=1"
     },
     "Elixir of Lesser Defense": {
       "name": "Elixir of Lesser Defense",
@@ -339,13 +361,24 @@ const auctionPriceSnapshot = {
     "Fine Thread": {
       "name": "Fine Thread",
       "itemId": 2321,
-      "auctionCopper": 105,
+      "auctionCopper": 99,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "quantity": 1080,
+      "quantity": 8392,
       "status": "available",
-      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2321?hours=1"
+    },
+    "Forceful Heavy Armor Kit": {
+      "name": "Forceful Heavy Armor Kit",
+      "itemId": 252453,
+      "auctionCopper": 2796,
+      "vendorCopper": null,
+      "purchaseCopper": 2796,
+      "quantity": 213,
+      "status": "available",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/252453?hours=1"
     },
     "Giant Clam Meat": {
       "name": "Giant Clam Meat",
@@ -372,12 +405,12 @@ const auctionPriceSnapshot = {
     "Green Dye": {
       "name": "Green Dye",
       "itemId": 2605,
-      "auctionCopper": 100,
+      "auctionCopper": 102,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "quantity": 1092,
+      "quantity": 210,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2605?hours=1"
     },
     "Green Leather Belt": {
@@ -405,12 +438,12 @@ const auctionPriceSnapshot = {
     "Heavy Armor Kit": {
       "name": "Heavy Armor Kit",
       "itemId": 4265,
-      "auctionCopper": 650,
+      "auctionCopper": 825,
       "vendorCopper": null,
-      "purchaseCopper": 650,
-      "quantity": 303,
+      "purchaseCopper": 825,
+      "quantity": 989,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4265?hours=1"
     },
     "Heavy Hide": {
@@ -427,12 +460,12 @@ const auctionPriceSnapshot = {
     "Heavy Leather": {
       "name": "Heavy Leather",
       "itemId": 4234,
-      "auctionCopper": 299,
+      "auctionCopper": 278,
       "vendorCopper": null,
-      "purchaseCopper": 299,
-      "quantity": 5870,
+      "purchaseCopper": 278,
+      "quantity": 5537,
       "status": "available",
-      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4234?hours=1"
     },
     "Hot Spices": {
@@ -460,12 +493,12 @@ const auctionPriceSnapshot = {
     "Iron Buckle": {
       "name": "Iron Buckle",
       "itemId": 7071,
-      "auctionCopper": 195,
+      "auctionCopper": 170,
       "vendorCopper": null,
-      "purchaseCopper": 195,
-      "quantity": 589,
+      "purchaseCopper": 170,
+      "quantity": 422,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/7071?hours=1"
     },
     "Jade": {
@@ -856,12 +889,12 @@ const auctionPriceSnapshot = {
     "Silken Thread": {
       "name": "Silken Thread",
       "itemId": 4291,
-      "auctionCopper": 490,
+      "auctionCopper": 475,
       "vendorCopper": 500,
       "purchaseCopper": 500,
-      "quantity": 463,
+      "quantity": 479,
       "status": "available",
-      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4291?hours=1"
     },
     "Small Egg": {
@@ -911,12 +944,12 @@ const auctionPriceSnapshot = {
     "Soul Dust": {
       "name": "Soul Dust",
       "itemId": 11083,
-      "auctionCopper": 569,
+      "auctionCopper": 400,
       "vendorCopper": null,
-      "purchaseCopper": 569,
-      "quantity": 7844,
+      "purchaseCopper": 400,
+      "quantity": 2043,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
+      "scannedAt": "2026-12-04T17:04:38.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/11083?hours=1"
     },
     "Spider Ichor": {

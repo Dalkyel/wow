@@ -2109,6 +2109,148 @@
         "Raw Redgill": 4
       },
       "craftInputPricesCopper": {}
+    },
+    "leatherworking:forceful-heavy-armor-kit": {
+      "recipeName": "Forceful Heavy Armor Kit",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "no-vendor-sale",
+      "buyPricesCopper": {
+        "Heavy Armor Kit": null,
+        "Soul Dust": null,
+        "Elixir of Giant Growth": null
+      },
+      "maximumBuyCopper": {
+        "Heavy Armor Kit": null,
+        "Soul Dust": null,
+        "Elixir of Giant Growth": null
+      },
+      "craftInputPricesCopper": {
+        "Heavy Leather": 278,
+        "Medium Leather": 115,
+        "Light Leather": 31,
+        "Ruined Leather Scraps": 14,
+        "Fine Thread": 100
+      }
+    },
+    "leatherworking:green-leather-bracers": {
+      "recipeName": "Green Leather Bracers",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Cured Heavy Hide": 218,
+        "Heavy Leather": 216,
+        "Green Dye": 100,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Cured Heavy Hide": 218,
+        "Heavy Leather": 216,
+        "Green Dye": 100,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Heavy Hide": 1295,
+        "Salt": 50,
+        "Medium Leather": 115,
+        "Light Leather": 31,
+        "Ruined Leather Scraps": 14
+      }
+    },
+    "leatherworking:frost-leather-cloak": {
+      "recipeName": "Frost Leather Cloak",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 206,
+        "Elemental Earth": 206,
+        "Elemental Water": 210,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 206,
+        "Elemental Earth": 206,
+        "Elemental Water": 210,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 115,
+        "Light Leather": 31,
+        "Ruined Leather Scraps": 14
+      }
+    },
+    "leatherworking:dusky-bracers": {
+      "recipeName": "Dusky Bracers",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 9,
+        "Black Dye": 1000,
+        "Silken Thread": 500
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 9,
+        "Black Dye": 1000,
+        "Silken Thread": 500
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 115,
+        "Light Leather": 31,
+        "Ruined Leather Scraps": 14
+      }
+    },
+    "leatherworking:barbaric-harness": {
+      "recipeName": "Barbaric Harness",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 169,
+        "Fine Thread": 100,
+        "Iron Buckle": 171
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 169,
+        "Fine Thread": 100,
+        "Iron Buckle": 171
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 115,
+        "Light Leather": 31,
+        "Ruined Leather Scraps": 14
+      }
+    },
+    "leatherworking:guardian-gloves": {
+      "recipeName": "Guardian Gloves",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 174,
+        "Cured Heavy Hide": 177,
+        "Silken Thread": 500
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 174,
+        "Cured Heavy Hide": 177,
+        "Silken Thread": 500
+      },
+      "craftInputPricesCopper": {
+        "Heavy Hide": 1295,
+        "Salt": 50,
+        "Medium Leather": 115,
+        "Light Leather": 31,
+        "Ruined Leather Scraps": 14
+      }
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."

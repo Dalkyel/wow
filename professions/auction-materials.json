@@ -4,6 +4,11 @@
     "itemId": 5964
   },
   {
+    "name": "Black Dye",
+    "itemId": 2325,
+    "vendorCopper": 1000
+  },
+  {
     "name": "Bleach",
     "itemId": 2324,
     "vendorCopper": 25
@@ -91,6 +96,10 @@
     "itemId": 7070
   },
   {
+    "name": "Elixir of Giant Growth",
+    "itemId": 6662
+  },
+  {
     "name": "Elixir of Lesser Defense",
     "itemId": 3389
   },
@@ -127,6 +136,10 @@
     "name": "Fine Thread",
     "itemId": 2321,
     "vendorCopper": 100
+  },
+  {
+    "name": "Forceful Heavy Armor Kit",
+    "itemId": 252453
   },
   {
     "name": "Giant Clam Meat",
