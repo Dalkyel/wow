@@ -32,6 +32,8 @@ Pure data/logic modules (the `*-core.js` files) are covered by Node's built-in t
 npm test
 ```
 
+The [Cat & Bear Solo Plan](leveling/index.html#pets) adds photo observations, pet catch-up priorities, solo roles, Beast Training steps, rank targets, teacher leads and Focus/autocast troubleshooting. Complementary pet-detail photos establish cat level 21, bear level 22, Happy status, Best Friend loyalty, Bite/Claw 2 and displayed point counters (39/105 and 52/110). Unknown addon tiles and autocast remain unconfirmed; the selected cat’s detailed snapshot supersedes the earlier stable-level label.
+
 ## Armory reference on Character & Leveling
 
 The [Beast Mastery progression guide](leveling/beast-mastery.html) covers levels 1–60 with nine combined action-bar slots, a later burst slot, level-specific upgrades, 23 toolkit stages and rank-training checkpoints. Its 33 individual-spell macros are an optional expandable reference. Talent and tome requirements are explicit; Black Arrow's client-data listing remains unverified for live availability. Macro text is checked for length and syntax structure, with browser checks for the controls and clipboard; execution in the Forever client still needs an in-game check. The full guide remains readable offline without JavaScript.
