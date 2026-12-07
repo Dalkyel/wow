@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Creature Journal — Orken Stonewalker</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="bestiary.css">
+  <script defer src="kills-data.js"></script>
+  <script defer src="lore-data.js"></script>
+  <script defer src="../quests-data.js"></script>
+  <script defer src="../quests-core.js"></script>
+  <script defer src="bestiary.js"></script>
+  <script defer src="../navigation.js"></script>
+</head>
+<body class="bestiary-page">
+  <header>
+    <a class="home-link" href="../index.html">← Orken’s Journal</a>
+    <span class="header-title">The Creature Journal</span>
+    <details class="site-menu"><summary aria-label="More options">☰ More</summary>
+      <nav class="site-menu-links" aria-label="Project pages">
+        <a href="../index.html">Home</a><a href="../index.html#journal">My Journal</a>
+        <a href="../index.html#quests">My Quest Log</a><a href="../index.html#roleplay">Roleplaying</a>
+        <a href="index.html" aria-current="page">Creature Journal</a>
+        <a href="../leveling/index.html">Character &amp; Leveling</a><a href="../professions/index.html">Crafting Profit</a>
+        <a href="../index.html#map">Map</a><a href="../index.html#figures">Figures &amp; Factions</a>
+        <a href="../index.html#connections">Explore Connections</a><a href="../index.html#notable">★ Notable</a>
+      </nav>
+    </details>
+  </header>
+  <main>
+    <section class="bestiary-intro">
+      <p class="eyebrow">ORKEN STONEWALKER · A FIELD JOURNAL · WOW FOREVER</p>
+      <h1>Creatures along the way.</h1>
+      <p class="lede">A record of beasts, adversaries, and small lives crossed. Their stories belong to Azeroth; the tally belongs to the journey.</p>
+      <p id="totals" class="totals"></p>
+    </section>
+    <div class="journal-layout">
+      <aside class="creature-index" aria-label="Creature index">
+        <div class="index-tools">
+          <h2>In these pages</h2>
+          <label for="search">Find a creature</label>
+          <input type="search" id="search" placeholder="Name, place, faction, or NPC ID…" autocomplete="off">
+          <div class="filter-pair">
+            <label>Creature type<select id="type"><option value="">All types</option></select></label>
+            <label>Order<select id="sort"><option value="name">A → Z</option><option value="kills">Most recorded kills</option></select></label>
+          </div>
+          <div class="filter-pair">
+            <label for="rank">Creature rank<select id="rank"><option value="">All ranks</option></select></label>
+            <label for="research">Research<select id="research"><option value="">All entries</option><option value="researched">Lore &amp; identity researched</option><option value="limited">Limited published lore</option><option value="pending">Awaiting research</option></select></label>
+          </div>
+          <p id="results-count" role="status" aria-live="polite"></p>
+        </div>
+        <ul id="creature-list"></ul>
+      </aside>
+      <section class="journal-leaf" aria-label="Creature entry">
+        <div class="leaf-top"><span>THE CREATURE JOURNAL</span><span id="folio"></span></div>
+        <article id="entry" aria-labelledby="creature-name"><h2 id="creature-name">Opening the journal…</h2></article>
+        <nav class="leaf-navigation" aria-label="Browse entries"><button id="previous" type="button">← Previous</button><button id="next" type="button">Next →</button></nav>
+      </section>
+    </div>
+    <footer>
+      <p>Kill counts come from Orken’s copied KillTrackerForever save. They include the addon’s pet and group credit, and describe recorded progress rather than every kill ever made. Creature IDs remain separate even when names repeat.</p>
+      <p>Lore describes the creature in the game world. It does not establish where or when Orken met it. Each researched page links its sources; ordinary wildlife may have only a brief published description.</p>
+      <p><a id="download-names" href="extracted_enemies.txt" download="extracted_enemies.txt">Download creature names</a> · <a href="kills.json" download>Download recorded kills</a> · <a href="lore.json" download>Download lore &amp; sources</a></p>
+    </footer>
+    <noscript><p>This journal needs JavaScript to browse. The <a href="kills.json">complete kill record</a> and <a href="lore.json">lore and sources</a> remain available as downloads.</p></noscript>
+  </main>
+</body>
+</html>

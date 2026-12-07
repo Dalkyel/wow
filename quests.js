@@ -5,22 +5,30 @@
   const body = document.getElementById('quest-body');
   const btnQuests = document.getElementById('btn-quests');
   const questClose = document.getElementById('quest-close');
+  const creatureMatcher = QuestCore.buildCreatureMatcher(window.creatureKills?.creatures || []);
 
-  // Reuses the same mention-matcher the Chronicle journal links through (built once
-  // in timeline.js from the full merged graph, volume0's in-game lore included) so an
-  // NPC/location name already in the lore graph renders as a clickable link here too;
-  // an unmatched name just stays plain text.
+  // Recorded creatures open the bestiary; other known figures and places retain
+  // their existing graph links. Creature names take precedence on overlapping spans.
   function linkifyText(el) {
-    if (!mentionMatcher.regex) return;
-    const matches = FigureReference.findMentions(el.textContent, mentionMatcher);
+    const creatureMatches = QuestCore.findCreatureMentions(el.textContent, creatureMatcher);
+    const graphMatches = mentionMatcher.regex ? FigureReference.findMentions(el.textContent, mentionMatcher) : [];
+    const matches = [...creatureMatches, ...graphMatches.filter(graph =>
+      !creatureMatches.some(creature => creature.start < graph.end && creature.end > graph.start)
+    )].sort((a, b) => a.start - b.start);
     if (!matches.length) return;
     const text = el.textContent;
     el.replaceChildren();
     let cursor = 0;
     matches.forEach(m => {
       if (m.start > cursor) el.append(text.slice(cursor, m.start));
-      const link = document.createElement('button');
-      link.type = 'button'; link.className = 'mention'; link.dataset.id = m.id;
+      const link = document.createElement(m.ids ? 'a' : 'button');
+      link.className = 'mention';
+      if (m.ids) {
+        link.classList.add('creature-mention');
+        link.href = m.ids.length === 1 ? `bestiary/index.html#${m.ids[0]}`
+          : `bestiary/index.html?search=${encodeURIComponent(m.name)}`;
+        link.title = `Read ${m.name} in the Creature Journal`;
+      } else { link.type = 'button'; link.dataset.id = m.id; }
       link.textContent = m.text;
       el.append(link);
       cursor = m.end;
@@ -48,6 +56,7 @@
       group.forEach(q => {
         const item = document.createElement('details');
         item.className = 'quest-item';
+        item.dataset.questId = q.id;
         const name = document.createElement('summary');
         name.textContent = q.name;
         item.append(name);
@@ -68,6 +77,7 @@
         if (q.note) {
           const note = document.createElement('p');
           note.textContent = q.note;
+          linkifyText(note);
           item.append(note);
         }
         locationGroup.append(item);
@@ -76,10 +86,19 @@
     });
   }
 
-  window.QuestLog = { linkifyText };
+  function openQuest(id) {
+    const quest = quests.find(quest => quest.id === id);
+    if (!quest) return;
+    open();
+    const item = [...body.querySelectorAll('.quest-item')].find(item => item.dataset.questId === id);
+    item.parentElement.open = true; item.open = true;
+    item.querySelector('summary').focus(); item.scrollIntoView({ block: 'center' });
+  }
+  window.QuestLog = { linkifyText, openQuest };
   dialog.addEventListener('click', event => {
     const link = event.target.closest('.mention');
     if (!link) return;
+    if (link.classList.contains('creature-mention')) { event.stopPropagation(); return; }
     event.preventDefault(); // mentions can sit inside a <summary>; don't let the click also toggle it
     const id = link.dataset.id;
     const reopen = () => { if (!dialog.open) dialog.showModal(); };

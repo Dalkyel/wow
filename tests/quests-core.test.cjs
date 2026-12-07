@@ -29,3 +29,29 @@ test('groupByLocation falls back to "Unknown" for entries with no location', () 
   const groups = core.groupByLocation(quests);
   assert.equal(groups[0].location, 'Unknown');
 });
+
+test('creature mentions support plurals and possessives without matching inside other words', () => {
+  const matcher = core.buildCreatureMatcher([{ id: 3205, name: 'Zalazane' },
+    { id: 3098, name: 'Mottled Boar' }, { id: 4075, name: 'Rat' }, { id: 3058, name: "Arra'chea" }]);
+  const text = 'Zalazane’s followers hunted mottled boars near Ratchet. Arra’chea remained.';
+  const matches = core.findCreatureMentions(text, matcher);
+  assert.deepEqual(matches.map(match => match.ids), [[3205], [3098], [3058]]);
+  for (const match of matches) assert.equal(text.slice(match.start, match.end), match.text);
+});
+
+test('same-named IDs stay ambiguous and longest creature names take precedence', () => {
+  const matcher = core.buildCreatureMatcher([{ id: 1, name: 'Plainstrider' },
+    { id: 2, name: 'Adult Plainstrider' }, { id: 3, name: 'Kul Tiras Marine' }, { id: 4, name: 'Kul Tiras Marine' }]);
+  const matches = core.findCreatureMentions('Adult Plainstriders and Kul Tiras Marines.', matcher);
+  assert.deepEqual(matches.map(match => match.ids), [[2], [3, 4]]);
+});
+
+test('quest relationships include notes and mentions without turning them into kill evidence', () => {
+  const matcher = core.buildCreatureMatcher([{ id: 3205, name: 'Zalazane' }]);
+  const quests = [{ id: 'a', name: 'Zalazane' },
+    { id: 'b', name: 'Minshina’s Skull', note: 'Gadrin told me Zalazane trapped his brother’s spirit.' },
+    { id: 'c', name: 'Other', objective: 'Speak to Gadrin.' }];
+  assert.deepEqual(core.relatedQuests(quests, 3205, matcher).map(q => q.id), ['a', 'b']);
+  assert.equal(quests[1].kills, undefined);
+  assert.deepEqual(core.findCreatureMentions('Nothing recorded.', core.buildCreatureMatcher([])), []);
+});

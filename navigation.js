@@ -37,6 +37,11 @@
     '#notable': 'btn-stars',
   };
   function openLinkedView() {
+    if (location.hash.startsWith('#quest=')) {
+      const questId = new URLSearchParams(location.hash.slice(1)).get('quest');
+      window.QuestLog?.openQuest(questId);
+      return;
+    }
     const id = targets[location.hash];
     if (id) document.getElementById(id)?.click();
   }
