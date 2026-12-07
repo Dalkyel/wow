@@ -376,5 +376,4 @@ chapterPaneEl.addEventListener('click', event => {
 function loadLog() { renderVolumeTabs(); renderSectionList(); }
 function openLog() { if (bookTabsEl.innerHTML === '') loadLog(); if (!summaryPanel.open) summaryPanel.showModal(); }
 btnLog.addEventListener('click', openLog);
-document.getElementById('btn-open-journal').addEventListener('click', openLog);
 summaryClose.addEventListener('click', () => summaryPanel.close());

@@ -10,13 +10,19 @@ No build step is needed. For automatic character updates, start the local server
 npm start
 ```
 
-Open [Orken's Journal](http://127.0.0.1:8788). Each page load requests the current character from Blizzard. Opening `index.html` directly or using a generic static server still supports the journal, but displays the saved character profile.
+Open [Orken's Journal](http://127.0.0.1:8788). Opening Character & Leveling requests the current character from Blizzard. Opening `index.html` directly or using a generic static server still supports the journal, but displays the saved character profile.
 
 ## Roleplaying journal
 
-Open **My Quest Log → Roleplaying**, or use the **Roleplaying** button on the welcome screen. The tab contains original adventures, Orken's first-person journal, past adventures, and his character and companions. Game Quests keeps the completed in-game quest log.
+Open **My Quest Log → Roleplaying**, or choose **Roleplaying** from **More ☰**. The tab contains original adventures, Orken's first-person journal, past adventures, and his character and companions. Game Quests keeps the completed in-game quest log.
 
 The saved sources live in `roleplay/`: `adventures.json` contains revealed adventure progress, while public blocks in `JOURNAL.md` and `ORKEN.md` supply the prose and profile. Research and session notes stay outside the public blocks. Run `npm run roleplay:sync` after editing these sources to regenerate the offline snapshot, `roleplay-data.js`. `npm start` also syncs it automatically. While that server is running, opening the Roleplaying tab rereads the saved sources through `/api/roleplay`; static and direct-file visits use the snapshot. The [sync-orken-journal skill](.claude/skills/sync-orken-journal/SKILL.md) maintains this workflow.
+
+## Character & Leveling
+
+Open **Character & Leveling** from the **More ☰** navigation menu on any page to read [Orken’s combined character page and field guide](leveling/index.html). The welcome screen’s Armory card now lives here, together with the December 7 photographed character snapshot, professions, reputations, visible equipment and cumulative adventure statistics. Photos show level 25 and 165g 33s 61c current gold; the peak balance of 167g 62s is kept distinct. Two character panels show /225 profession caps while the statistics panel uses /300; that conflict remains explicit. Photo observations are dated independently of the refreshable Armory reference and do not overwrite the raw Blizzard snapshot or add quest-log entries.
+
+The guide includes a suggested allocation of 100g for riding, 20g for essentials and 45g 33s 61c for selective spending, hunter cheat sheets, profession habits, and research checked December 7, 2026. Orgrimmar Honored and 44 free bag slots inform the recommendations. It has no transaction log or quest route. Revise dated observations when new evidence arrives. Unconfirmed guild-bank pricing and conflicting epic-mount reports remain marked. Photo text and guidance work offline; Armory refresh, portrait, external sources and web fonts need a connection. Print styling is included.
 
 ## Tests
 
@@ -26,15 +32,21 @@ Pure data/logic modules (the `*-core.js` files) are covered by Node's built-in t
 npm test
 ```
 
-## Character on the welcome screen
+## Armory reference on Character & Leveling
 
-The welcome screen shows the saved [Orken Stonewalker Armory](https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/orken-stonewalker) profile immediately, then automatically replaces it with the latest response on each page load. The card includes level, specialization, guild, item level, health, mana, professions, companion, and Blizzard's character render. The snapshot also preserves equipped item names and IDs in `character-data.js`. Images are served by Blizzard; the saved text works offline.
+The [Beast Mastery progression guide](leveling/beast-mastery.html) covers levels 1–60 with nine combined action-bar slots, a later burst slot, level-specific upgrades, 23 toolkit stages and rank-training checkpoints. Its 33 individual-spell macros are an optional expandable reference. Talent and tome requirements are explicit; Black Arrow's client-data listing remains unverified for live availability. Macro text is checked for length and syntax structure, with browser checks for the controls and clipboard; execution in the Forever client still needs an in-game check. The full guide remains readable offline without JavaScript.
+
+The combined character page shows the saved [Orken Stonewalker Armory](https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/orken-stonewalker) profile immediately, then automatically replaces it with the latest response on each page load. The card includes level, specialization, guild, item level, health, mana, professions, companion, and Blizzard's character render. The snapshot also preserves equipped item names and IDs in `character-data.js`. Images are served by Blizzard; the saved text works offline.
 
 `npm start` serves the site and a fixed `/api/character` endpoint on loopback port 8788. The browser requests this endpoint without caching; the endpoint fetches Blizzard on every request, bypassing its cache when supported. Blizzard's own Armory update timing still applies. A failed refresh keeps the saved profile visible and labels it as saved. No credentials are required. The server is needed because Blizzard's Armory response does not grant cross-origin browser access.
 
 The optional `npm run character:refresh` command updates the offline fallback. If necessary, download the public page as HTML and run `npm run character:refresh -- /absolute/path/armory.html`. A failed fetch or parse leaves the existing snapshot intact.
 
 The source is JSON assigned to `characterProfileInitialState` inside the page's `character-profile-mount-initial-state` script. The refresh code parses JSON without executing the page's JavaScript. This is website data rather than a documented public API, so Blizzard layout changes can require parser updates. The page also links item and item-media resources under `partner-us.api.blizzard.net/GameDataService/v1/wow/` with `namespace=static-forever-us`; direct access to those partner endpoints has not been verified.
+
+## Navigation
+
+Every page has a **More ☰** hamburger menu for Home, My Journal, My Quest Log, Roleplaying, Character & Leveling, Crafting Profit, Map, Figures & Factions, Explore Connections and Notable. The crafting page also includes its price documentation. The menu supports keyboard focus, Escape, outside-click dismissal, and direct links into the home page’s panels.
 
 ## Project layout
 

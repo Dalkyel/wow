@@ -334,3 +334,21 @@ svg:active{cursor:grabbing}
   .map-legend{top:8px;left:8px;max-width:270px;max-height:60%;font-size:14px}
   #detail-panel{max-height:calc(100dvh - 45px)}
 }
+
+.welcome-character-link{margin:12px 0;font-size:16px}.welcome-character-link a{color:var(--gold-lt);text-underline-offset:4px}
+
+/* Shared project navigation: native disclosure remains usable without JavaScript. */
+.site-menu{position:relative;margin-left:auto;flex-shrink:0;text-align:left;font-family:'Crimson Pro',Georgia,serif;line-height:1.4}
+.site-menu>summary{display:flex;align-items:center;justify-content:center;gap:9px;list-style:none;cursor:pointer;min-height:44px;padding:8px 14px;border:1px solid #806039;border-radius:5px;background:#161d29;color:var(--gold-lt);font-size:16px;user-select:none}
+.site-menu>summary::-webkit-details-marker{display:none}
+.site-menu>summary:hover,.site-menu[open]>summary{background:#273027;border-color:var(--gold-lt)}
+.site-menu>summary:focus-visible,.site-menu .site-menu-links>a:focus-visible,.site-menu .site-menu-links>button:focus-visible{outline:2px solid var(--gold-lt);outline-offset:3px}
+.menu-icon{font-family:Arial,sans-serif;font-size:22px;line-height:1}
+.site-menu .site-menu-links{position:absolute;right:0;top:calc(100% + 10px);z-index:200;display:flex;flex-direction:column;gap:3px;width:260px;max-width:calc(100vw - 38px);max-height:calc(100dvh - 115px);overflow:auto;padding:9px;background:#151b26;border:1px solid #806039;border-radius:6px;box-shadow:0 12px 32px #0009}
+.site-menu:not([open])>.site-menu-links{display:none}
+.site-menu .site-menu-links>a,.site-menu .site-menu-links>button{display:block;width:100%;margin:0;padding:10px 13px;min-height:42px;border:0;border-radius:3px;text-align:left;background:transparent;color:var(--parch);font:400 17px/1.3 'Crimson Pro',Georgia,serif;letter-spacing:0;text-decoration:none;cursor:pointer}
+.site-menu .site-menu-links>a:hover,.site-menu .site-menu-links>button:hover{background:#ffffff0c;color:var(--gold-lt)}
+.site-menu .site-menu-links>[aria-current="page"]{background:#c9933a15;color:var(--gold-lt);box-shadow:inset 2px 0 var(--gold)}
+#welcome-screen>.welcome-blurb{margin-bottom:auto}
+@media(max-width:480px){header .header-title{font-size:12px;letter-spacing:1px}header .header-sub{font-size:11px}.site-menu>summary{padding:8px 11px}.site-menu>summary>span:last-child{display:none}}
+@media print{.site-menu{display:none}}

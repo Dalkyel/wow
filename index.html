@@ -17,26 +17,28 @@
       <div class="header-title">Orken Stonewalker's Journal</div>
       <div class="header-sub">Orc Hunter · Explorer · Future Archaeologist</div>
     </div>
-    <button id="btn-map" class="clue-button" type="button">🗺️ Map</button>
-    <button id="btn-figures" class="clue-button" type="button">Figures &amp; Factions</button>
-    <button id="btn-connections" class="clue-button" type="button">Explore Connections</button>
-    <button id="btn-stars" class="clue-button" type="button">★ Notable</button>
-    <a class="clue-button" href="professions/index.html">Crafting Profit</a>
-    <button id="btn-log" class="ctrl-btn" title="Open my journal" aria-label="My journal">📖</button>
-    <button id="btn-quests" class="ctrl-btn" title="Open my quest log" aria-label="My quest log">📜</button>
+    <details class="site-menu">
+      <summary aria-label="More options"><span class="menu-icon" aria-hidden="true">☰</span><span>More</span></summary>
+      <nav class="site-menu-links" aria-label="Project pages">
+        <a href="index.html" aria-current="page">Home</a>
+        <button id="btn-log" type="button">My Journal</button>
+        <button id="btn-quests" type="button">My Quest Log</button>
+        <button id="btn-open-roleplay" type="button">Roleplaying</button>
+        <a href="leveling/index.html">Character &amp; Leveling</a>
+        <a href="professions/index.html">Crafting Profit</a>
+        <button id="btn-map" type="button">Map</button>
+        <button id="btn-figures" type="button">Figures &amp; Factions</button>
+        <button id="btn-connections" type="button">Explore Connections</button>
+        <button id="btn-stars" type="button">★ Notable</button>
+      </nav>
+    </details>
   </header>
   <div class="main">
     <div id="welcome-screen">
       <div class="welcome-title">Orken Stonewalker</div>
       <div class="welcome-sub">Orc Hunter · Explorer · Future Archaeologist</div>
-      <section id="character-profile" class="character-profile" aria-label="Orken's Armory profile" hidden></section>
-      <p class="welcome-blurb">This is where I keep track of everything I've learned — the lore I've read, the quests I've done, and how it all connects. Pick a journal to open.</p>
-      <div class="welcome-actions">
-        <button id="btn-open-journal" class="clue-button welcome-cta" type="button">📖 My Journal</button>
-        <button id="btn-open-quests" class="clue-button welcome-cta" type="button">📜 My Quest Log</button>
-        <button id="btn-open-roleplay" class="clue-button welcome-cta" type="button">Roleplaying</button>
-        <a class="clue-button welcome-cta" href="professions/index.html">Crafting Profit</a>
-      </div>
+      <p class="welcome-blurb">This is where I keep track of everything I've learned — the lore I've read, the quests I've done, and how it all connects. Open More ☰ to choose a journal, your character profile, or another page.</p>
+
     </div>
     <div id="graph-container" hidden>
       <svg id="graph"></svg>
@@ -123,8 +125,6 @@
     <div class="quest-body" id="stars-body"></div>
   </dialog>
 
-  <script src="character-data.js"></script>
-  <script src="character.js"></script>
   <script src="groups.js"></script>
   <script src="shared/eras.js"></script>
   <!-- Volume 0 data (in-game lore graph, not a book — see volume0/nodes.js) -->
@@ -165,5 +165,6 @@
   <script src="connections-core.js"></script>
   <script src="connections.js"></script>
   <script src="readability.js"></script>
+  <script src="navigation.js"></script>
 </body>
 </html>

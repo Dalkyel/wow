@@ -19,7 +19,10 @@ test('each character request fetches again and cannot reuse a cached response', 
     assert.equal((await first.json()).level, 22);
     assert.equal((await (await fetch(base + '/api/character')).json()).level, 23);
     assert.equal(requests, 2);
-    assert.match(await (await fetch(base + '/')).text(), /character\.js/);
+    assert.match(await (await fetch(base + '/')).text(), /leveling\/index\.html/);
+    const combinedPage = await (await fetch(base + '/leveling/index.html')).text();
+    assert.match(combinedPage, /id="character-profile"/);
+    assert.match(combinedPage, /character\.js/);
     assert.equal((await fetch(base + '/.git/config')).status, 404);
     assert.equal((await fetch(base + '/scripts/server.cjs')).status, 404);
   });

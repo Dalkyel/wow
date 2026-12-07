@@ -110,7 +110,6 @@
   });
   function open(index = 0) { render(); selectTab(index); if (!dialog.open) dialog.showModal(); }
   btnQuests.addEventListener('click', () => open());
-  document.getElementById('btn-open-quests').addEventListener('click', () => open());
   document.getElementById('btn-open-roleplay').addEventListener('click', () => open(1));
   questClose.addEventListener('click', () => dialog.close());
 })();
