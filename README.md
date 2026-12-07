@@ -22,7 +22,7 @@ The supplied internet extractor is Python, despite the `.lua` input filename. It
 
 ## Roleplaying journal
 
-Creature names in quest NPC fields, objectives, personal notes, and roleplaying prose link to their Creature Journal entries. Each creature entry also lists quests mentioning it, with links that open the corresponding quest. Zalazane, for example, connects to Forgotten Loa Idols, Minshina's Skull, and Zalazane. These relationships are matched from the saved records and update with future creature imports; a textual mention does not add kills or establish which same-named NPC was involved.
+Creature names in quest NPC fields, objectives, personal notes, and roleplaying prose link to their Creature Journal entries. Every applicable quest also shows a “Creatures mentioned” list, gathered from its title, NPCs, objective, and note. Each creature entry lists quests mentioning it, with links that open the corresponding quest. These relationships cover the full journal, are matched from the saved records, and update with future creature imports; a textual mention does not add kills or establish which same-named NPC was involved.
 
 Open **My Quest Log → Roleplaying**, or choose **Roleplaying** from **More ☰**. The tab contains original adventures, Orken's first-person journal, past adventures, and his character and companions. Game Quests keeps the completed in-game quest log.
 

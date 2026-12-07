@@ -7,6 +7,16 @@
   const questClose = document.getElementById('quest-close');
   const creatureMatcher = QuestCore.buildCreatureMatcher(window.creatureKills?.creatures || []);
 
+  function creatureLink(mention, text = mention.name) {
+    const link = document.createElement('a');
+    link.className = 'mention creature-mention';
+    link.href = mention.ids.length === 1 ? `bestiary/index.html#${mention.ids[0]}`
+      : `bestiary/index.html?search=${encodeURIComponent(mention.name)}`;
+    link.title = `Read ${mention.name} in the Creature Journal`;
+    link.textContent = text;
+    return link;
+  }
+
   // Recorded creatures open the bestiary; other known figures and places retain
   // their existing graph links. Creature names take precedence on overlapping spans.
   function linkifyText(el) {
@@ -21,15 +31,10 @@
     let cursor = 0;
     matches.forEach(m => {
       if (m.start > cursor) el.append(text.slice(cursor, m.start));
-      const link = document.createElement(m.ids ? 'a' : 'button');
-      link.className = 'mention';
-      if (m.ids) {
-        link.classList.add('creature-mention');
-        link.href = m.ids.length === 1 ? `bestiary/index.html#${m.ids[0]}`
-          : `bestiary/index.html?search=${encodeURIComponent(m.name)}`;
-        link.title = `Read ${m.name} in the Creature Journal`;
-      } else { link.type = 'button'; link.dataset.id = m.id; }
-      link.textContent = m.text;
+      const link = m.ids ? creatureLink(m, m.text) : document.createElement('button');
+      if (!m.ids) {
+        link.className = 'mention'; link.type = 'button'; link.dataset.id = m.id; link.textContent = m.text;
+      }
       el.append(link);
       cursor = m.end;
     });
@@ -60,6 +65,18 @@
         const name = document.createElement('summary');
         name.textContent = q.name;
         item.append(name);
+        const creatures = QuestCore.creaturesMentionedInQuest(q, creatureMatcher);
+        if (creatures.length) {
+          const connections = document.createElement('p');
+          connections.className = 'quest-creatures';
+          const label = document.createElement('strong'); label.textContent = 'Creatures mentioned: ';
+          connections.append(label);
+          creatures.forEach((creature, index) => {
+            if (index) connections.append(', ');
+            connections.append(creatureLink(creature));
+          });
+          item.append(connections);
+        }
         if (q.npcs?.length) {
           const npcs = document.createElement('p');
           npcs.className = 'quest-npcs';

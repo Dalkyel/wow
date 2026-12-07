@@ -55,3 +55,33 @@ test('quest relationships include notes and mentions without turning them into k
   assert.equal(quests[1].kills, undefined);
   assert.deepEqual(core.findCreatureMentions('Nothing recorded.', core.buildCreatureMatcher([])), []);
 });
+
+test('the complete quest journal connects creatures across objectives, titles, NPCs, and personal notes', () => {
+  const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
+  const root = path.resolve(__dirname, '..');
+  const quests = vm.runInNewContext(fs.readFileSync(path.join(root, 'quests-data.js'), 'utf8') + ';quests');
+  const creatures = JSON.parse(fs.readFileSync(path.join(root, 'bestiary/kills.json'), 'utf8')).creatures;
+  const matcher = core.buildCreatureMatcher(creatures);
+  const byQuest = new Map(quests.map(q => [q.id, core.creaturesMentionedInQuest(q, matcher)]));
+  for (const [questId, expected] of [
+    ['cutting-teeth', ['Mottled Boar']],
+    ['burning-blade-medallion', ['Felstalker', 'Yarrog Baneshadow']],
+    ['legging-it', ['Ridgeshade Creeper', 'Ridgeshade Lurker']],
+    ['vanquish-the-betrayers', ['Kul Tiras Sailor', 'Kul Tiras Marine', 'Lieutenant Benedict']],
+    ['encroachment', ['Razormane Quilboar', 'Razormane Scout', 'Razormane Dustrunner', 'Razormane Battleguard']],
+    ['zalazane', ['Zalazane', 'Voodoo Troll', 'Hexed Troll']],
+    ['dark-storms', ['Fizzle Darkstorm', 'Halikor']],
+    ['securing-the-lines', ['Dustwind Savage', 'Dustwind Storm Witch']],
+    ['taming-the-beast-3', ['Armored Scorpid']],
+    ['the-hunt-continues', ['Mountain Cougar']],
+  ]) {
+    for (const name of expected) assert.ok(byQuest.get(questId).some(row => row.name === name), `${questId}: ${name}`);
+  }
+  for (const quest of quests) {
+    const mentions = byQuest.get(quest.id);
+    assert.equal(new Set(mentions.map(row => row.ids.join(','))).size, mentions.length);
+    for (const mention of mentions) for (const id of mention.ids) {
+      assert.ok(core.relatedQuests(quests, id, matcher).some(row => row.id === quest.id));
+    }
+  }
+});

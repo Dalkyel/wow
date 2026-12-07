@@ -39,13 +39,22 @@
     });
   }
 
-  function relatedQuests(quests, creatureId, matcher) {
-    return quests.filter(quest => findCreatureMentions(
-      [quest.name, ...(quest.npcs || []), quest.objective, quest.note].filter(Boolean).join('\n'), matcher
-    ).some(mention => mention.ids.includes(creatureId)));
+  function creaturesMentionedInQuest(quest, matcher) {
+    const text = [quest.name, ...(quest.npcs || []), quest.objective, quest.note].filter(Boolean).join('\n');
+    const unique = new Map();
+    for (const mention of findCreatureMentions(text, matcher)) {
+      const key = mention.ids.join(',');
+      if (!unique.has(key)) unique.set(key, { name: mention.name, ids: mention.ids });
+    }
+    return [...unique.values()];
   }
 
-  const api = { groupByLocation, buildCreatureMatcher, findCreatureMentions, relatedQuests };
+  function relatedQuests(quests, creatureId, matcher) {
+    return quests.filter(quest => creaturesMentionedInQuest(quest, matcher)
+      .some(mention => mention.ids.includes(creatureId)));
+  }
+
+  const api = { groupByLocation, buildCreatureMatcher, findCreatureMentions, creaturesMentionedInQuest, relatedQuests };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.QuestCore = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
