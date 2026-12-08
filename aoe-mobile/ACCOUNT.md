@@ -203,3 +203,12 @@ Individual capacity is not the complete march capacity. Recheck troop capacity a
 Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Talent views show Military Tactics Mastery1/1 and Intrepid Warrior0/1, a nearby unnamed1/2 node, an unnamed0/2 node and a blue-star balance5. The selected hero is not labeled on these views; do not assign these points to Mulan without confirmation. Tooltips, complete route and reset quote remain unknown. A notification indicator does not establish the point count. Exact XP-book, medal and scroll inventory, next upgrade prices and reset costs remain unknown. The current cap blocks level-56 skill options; level 38 is reachable within it.
 
 Mulan remains at one completed star (Rank I). The Advance panel previews Rank II, a +2.5 Might step and a locked troop damage+2.5% benefit; it requires8 Hua Mulan Medals with0 available. This is not a completed advance or a quote for the whole rank. Both purple skills are equipped at8 and1; names remain unconfirmed without tooltips.
+
+## PvE progression and defense selection
+
+|Mode|Latest recorded state|Current setup and limits|
+|---|---|---|
+|Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Three defense heroes selected: Mulan38, Josephine30, Joan of Arc25. Darius25 and Axel15 also selectable. Additional portraits are locked; identities and unlock rules unconfirmed. This is a separate defense grid, not the normal march’s third hero slot.|
+|Island Tactics|Stage40 target; defeat around this point reported|Exact failed stage, enemy lineup, cards, deployment, imported stats and defeat condition remain unknown. Do not infer stage39 cleared.|
+
+Bloodnight displays wood1K/h and food1K/h within its own interface. Its stage6 reward preview shows +200/h each wood and food and four displayed100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island formation and cards remain unrecorded.

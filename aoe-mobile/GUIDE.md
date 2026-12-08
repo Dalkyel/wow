@@ -248,9 +248,86 @@ Keep **Mulan 38** leading archers with Rani. Her skills are **15 / 8 / 8 / 1**; 
 
 **Move on when:** you have selected a working partner, assigned useful reachable talents on the active pair and gatherers, and confirmed the new equipped skill’s name and worthwhile next upgrade. Exact node clicks depend on each connected tree; exact upgrade quantities depend on the live prices.
 
+## PvE — retry Bloodnight Assault 6
+
+Your defense is **Mulan 38, Josephine 30 and Joan of Arc 25**, with all three slots filled. Keep this trio for the first positioning test. Bloodnight has its own defense selection; choose only heroes offered there. Darius 25 and Axel 15 are alternatives available in that selection, but neither needs investment yet.
+
+### Step 1 — find what causes the defeat
+
+1. Open **Bloodnight Assault → Garrison** and keep the current three heroes. Check the attempt cost before retrying.
+2. Watch the opening attack: which tile receives enemies first, which hero takes damage first, and whether enemies bypass your defenders toward the gate. Use the enemy approach to identify the front; do not assume the row nearest the gate is the front.
+3. Watch the defeat condition. Record whether a defender falls early, enemies get through, or a timer expires. These need different fixes.
+4. Read any Bloodnight-specific hero ability or upgrade description before spending. Check whether this mode imports normal hero levels, skills and talents or uses separate improvements.
+
+### Step 2 — try a formation change before an upgrade
+
+1. If Mulan takes the first contact and dies, move her behind the contact tile. Test Joan on that contact tile as a screening candidate; keep Josephine in a protected position. This is a test, not a guaranteed tank assignment.
+2. If enemies bypass the group, spread the defenders across the approach lanes instead of protecting an unused tile. Keep Mulan able to reach targets.
+3. Change one position at a time and compare how long Mulan survives and how many enemies remain. Keep the better arrangement.
+4. If the same defender still falls first, inspect that hero’s mode abilities and upgrade quote. Consider a survival improvement only if its effect applies here. If everyone survives but the fight times out, inspect Mulan’s applicable damage upgrades instead.
+5. Test Darius or Axel only when their Bloodnight abilities address the observed failure. Do not replace a level-30 hero with Axel 15 solely for his armor appearance, or spend books leveling all five candidates.
+
+**Move on when:** Bloodnight 6 is actually cleared. Claim the awarded rewards afterward. The displayed reward preview is not inventory already received. Do not spend coins, reset talents or delay the city path simply to repeat an unchanged losing setup.
+
+## PvE — break the Island Tactics stage-40 wall
+
+Stage 40 is your next reported wall; check the stage number on the battle panel before testing. First improve the formation and card use. Do not assume more world-map troops or T3 research alone will solve this mode.
+
+### Step 1 — prepare the battle
+
+1. Inspect the enemy formation, troop classes and elite skill descriptions. Check which of your heroes and attributes the mode uses before buying upgrades for it.
+2. If the mode offers your normal hero pairings, start with **Mulan 38 + Rani 25** as the baseline. Keep Mulan away from the enemy’s first contact and from cavalry pressure. If the mode instead offers individual heroes or a fixed roster, arrange those offered units; do not force a world-map march into it.
+3. Match counters where the available roster permits: **archers → swordsmen → pikemen → cavalry → archers**. Put a suitable screening unit where it actually intercepts attackers; avoid leaving your damage dealer exposed.
+4. Select cards for the failure you saw: protection or recovery for an early collapse, damage for a timeout. Read the offered card names and effects; a generic goal such as “more damage” is not a node or card name to search for.
+
+### Step 2 — change one thing and retry
+
+1. Hero attacks and normal hero skill activations are automatic. Use the mode’s skill cards during combat when their effect will help: protect a threatened unit or concentrate damage on the dangerous enemy. Check the current card’s targeting and cooldown.
+2. If Mulan’s group is wiped out early, test safer positioning first. If normal pairings are available, compare Josephine 30 with Rani as the recovery candidate.
+3. If your group survives but time expires, improve target focus and damage-card timing. If normal pairings are available, compare Attila 30 with Rani as the damage candidate.
+4. Keep the enemy stage, available starting units and other choices unchanged during each comparison. Do not duplicate a hero across formations if the mode forbids it.
+5. Only after a useful free test, price the relevant hero improvement. Mulan is already 38 with skills 15 / 8 / 8 / 1; identify the two purple skills and their next prices before allocating the shared skill points. Do not buy more XP simply to repeat the same setup.
+
+### Step 3 — collect useful progression rewards
+
+1. Collect available Island income and affordable useful shop rewards; check the current storage cap and shop prices.
+2. Spend its earned currency on an improvement you can use. Keep Empire Coins out of recovery attempts and retain the 6,000-coin reserve.
+3. At Town Center 15, inspect the Smithy unlock and gear requirements. Mulan’s gear is currently locked; treat archer gear as a later option, not something to equip at TC14 today.
+4. Turn automatic continuation off at the losing stage while testing. Resume it after the formation reliably clears the next fight.
+
+**Move on when:** the target stage is cleared with a repeatable setup. A timeout calls for more useful damage; an early wipe calls for protection, positioning or counters. Neither result alone proves the entire hero build is wrong.
+
+## PvE — choose other useful activities
+
+Keep the city and research queues moving while playing these modes. Use the current activity panel’s rules, attempt price and unlock status.
+
+|Activity|Useful next action|Spending limit|
+|---|---|---|
+|Battlefield Survivor|Use movement to stay alive and collect experience. Try **Military Domain** for nearby pressure and develop a reliable damage ability such as **Wild Rose Arrow** or **The Reaper**, choosing from what the run offers. Concentrate upgrades before spreading across many weak abilities; read evolution requirements.|Do not assume normal Mulan upgrades improve this separate survival run. Start with movement and ability choices.|
+|Lost Borderland|Explore safe fog and loot before committing to the harder fight. Use available healing sanctuaries and temporary tower buffs, then attempt the next reachable enemy.|Check this mode’s wound rules; do not apply its recovery rules to world-map battles.|
+|World-map tribes|Use Mulan’s actual healthy formation, suitable counters and natural stamina. Compare rewards with wounds; move down a target level if repeated healing consumes your development budget.|Keep healing resources. Use stored stamina for a worthwhile reward rather than an expensive losing target.|
+|Alliance PvE rallies and scheduled bosses|Check the active alliance calendar and target rules. Join an eligible rally with the requested troop type and an affordable force.|Do not assume a universal boss schedule or daily reward quota; use the current event panel.|
+|Military Exercise and other newly opened modes|Open the rules, current stage and deployment panel first. Identify whether it uses your army, a preset force or a separate hero grid before choosing upgrades.|Do not transfer a formation or spending plan from a different mode with a similar label.|
+
+**Move on when:** free rewards are collected, one useful wall has been tested, and your queues and recovery budget remain healthy. Stop repeating unchanged losses.
+
 ## Missing information — make the next upgrade clearer
 
 The next city steps are established: **House 13 → University 13 → University 14**, alongside **Tavern 14 → Walls 14**, then TC15. Swords and pikes Defense are 3/5, archers 2/5, and cavalry is upgrading from 2/5. The University dependency route and planning costs are already defined. Use this checklist to fill account-state gaps or resolve a requirement that differs in your game; missing screenshots do not block the established next steps.
+
+### First for PvE — diagnose the two defeats
+
+Bloodnight’s identity, stage and three deployed heroes are already known. The University route and hero talent names do not tell us the enemy behavior or which account stats these modes import.
+
+|Missing detail|Screen or result to share|Decision it improves|
+|---|---|---|
+|Bloodnight 6 failure condition|Battle opening and defeat/result view: enemy approach, first hero to fall, remaining enemies and any gate health or timer shown. A short description of what happens also helps.|Choose between moving defenders, covering a lane, survival or damage. No need to resend the unchanged selection grid.|
+|Bloodnight-specific effects and progression|Its rules/help and the selected defender’s mode ability or upgrade panel, with effect, level, currency and price. Include any statement about normal hero stats.|Determine whether normal skill points, XP, talents or a separate mode upgrade would actually improve the defense.|
+|Island stage-40 enemy and allowed formation|Stage number, enemy deployment and elite skills, your available units/heroes and formation; include the mode rules about imported stats.|Choose a reachable counter and placement without guessing the stage’s enemies or requiring unavailable heroes.|
+|Island cards and loss condition|Available card tooltips, selected cards and the defeat/result screen; note early wipe versus timeout and when cards were used.|Choose the actual card names and timing, and decide whether protection or damage is missing.|
+|PvE spending budget, only if an upgrade is needed|Relevant mode currency, shop or upgrade quote and remaining books/materials.|Price one improvement instead of leveling every candidate. Reward previews do not establish owned inventory.|
+
+**Enough for the first retry:** keep the Bloodnight trio, observe first contact and change one position. For Island, check the enemy and use the available cards deliberately. A guaranteed stage-clear formation needs the battle details above.
 
 ### First — confirm progress and fund the next step
 

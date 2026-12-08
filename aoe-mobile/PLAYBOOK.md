@@ -61,3 +61,13 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 5. Civilization changes, optional city-wide maxing and routine coin resource purchases.
 
 Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enough resources to keep the main army healthy.
+
+## Next PvE session
+
+1. In Bloodnight Assault 6, retain Mulan 38, Josephine 30 and Joan 25. Check attempt cost, watch first contact and identify why you lose. Move Mulan behind the contact tile if she is attacked first; test Joan screening before buying upgrades.
+2. In Island Tactics, confirm stage 40 and inspect the enemy and cards. Protect your damage dealer, match counters and use the offered cards during combat. Compare one change per attempt.
+3. For an early wipe, improve protection or recovery. For a timeout, improve useful damage and targeting. Test Josephine or Attila with Mulan only where the mode actually allows normal pairings.
+4. Collect available mode income and useful free rewards. Use Battlefield Survivor movement/ability choices and Lost Borderland exploration/healing before spending for harder fights.
+5. Return to the TC15/T3 plan while waiting on a meaningful improvement. Keep 6,000 Empire Coins and recovery resources; do not reset a working talent build to guess at a separate mode.
+
+**Move on when:** a target stage is cleared or the next useful adjustment is identified. Repeating the same loss without a change is not progression.

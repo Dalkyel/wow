@@ -1,0 +1,199 @@
+{
+  "coverage": "Curated mode facts and current account gaps; not a complete game database or solved-stage library",
+  "checked": "2026-12-08",
+  "sources": {
+    "publisher-special-modes": {
+      "url": "https://aoemobile.com/m/detail.html?biz=10002&docid=9ea8d65b-87f6-4e10-9cb3-3f38d754ee66",
+      "type": "publisher",
+      "published": "2024-10-25",
+      "read": "Dynamic article read in browser; text-only web fetch returns shell. Historical rules; current client decides differences."
+    },
+    "island-community": {
+      "url": "https://aoemobileguides.com/age-of-empires-mobile-island-tactics-guide/",
+      "type": "community guide",
+      "published": "2026-01-02"
+    },
+    "gear-community": {
+      "url": "https://aoemobileguides.com/age-of-empires-mobile-gear-guide/",
+      "type": "community guide",
+      "published": "2026-01-02"
+    },
+    "bloodnight-community": {
+      "url": "https://www.reddit.com/r/ageofempiresmobile/comments/1tyfnaq/blood_night_assault/",
+      "type": "first-person community discussion",
+      "read": "Thread opened; limited eligible roster is consistent with account UI. Approximate maximum level not adopted."
+    },
+    "account-bloodnight": {
+      "type": "user supplied game interface",
+      "files": [
+        "IMG_7723.PNG",
+        "IMG_7724.PNG"
+      ],
+      "capture_date": null,
+      "client_version": null
+    }
+  },
+  "modes": [
+    {
+      "id": "bloodnight-assault",
+      "name": "Bloodnight Assault",
+      "account": {
+        "stage": 6,
+        "clear_confirmed": false,
+        "defeat_reported": true,
+        "selected": [
+          {
+            "hero": "Hua Mulan",
+            "level": 38
+          },
+          {
+            "hero": "Josephine",
+            "level": 30
+          },
+          {
+            "hero": "Joan of Arc",
+            "level": 25
+          }
+        ],
+        "other_visible_selectable": [
+          {
+            "hero": "Darius the Great",
+            "level": 25
+          },
+          {
+            "hero": "Axel",
+            "level": 15
+          }
+        ]
+      },
+      "confirmed": [
+        "Separate defense deployment interface",
+        "Three selected heroes out of three permitted slots",
+        "Only a limited offered roster is visible"
+      ],
+      "unknown": [
+        "Enemy composition and approach",
+        "Defeat condition",
+        "Normal hero stat, skill and talent carryover",
+        "Mode-specific abilities and upgrades",
+        "Attempt price",
+        "Locked hero unlock rules"
+      ],
+      "sources": [
+        "account-bloodnight",
+        "bloodnight-community"
+      ],
+      "recommendation_status": "Positioning experiment; no verified stage6 clear build"
+    },
+    {
+      "id": "island-tactics",
+      "name": "Island Tactics",
+      "account": {
+        "target_stage": 40,
+        "exact_failed_stage": null,
+        "previous_stage_cleared": null,
+        "defeat_reported": true
+      },
+      "confirmed": [
+        "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",
+        "Elimination and timeout can both lose the fight"
+      ],
+      "unknown": [
+        "Account enemy formation",
+        "Available cards and descriptions",
+        "Allowed account deployment",
+        "Current stat carryover rules",
+        "Current shop prices and income cap"
+      ],
+      "sources": [
+        "publisher-special-modes",
+        "island-community"
+      ],
+      "recommendation_status": "Inspect enemy; test positioning, counters and card timing; no verified stage40 clear build"
+    },
+    {
+      "id": "battlefield-survivor",
+      "name": "Battlefield Survivor",
+      "account": {
+        "progress": null
+      },
+      "confirmed": [
+        "Publisher describes movement and experience pickups with run ability choices"
+      ],
+      "ability_examples": [
+        "Wild Rose Arrow",
+        "Military Domain",
+        "The Reaper"
+      ],
+      "unknown": [
+        "Current run options",
+        "Account best clear",
+        "Current evolution requirements"
+      ],
+      "sources": [
+        "publisher-special-modes"
+      ]
+    },
+    {
+      "id": "lost-borderland",
+      "name": "Lost Borderland",
+      "account": {
+        "progress": null
+      },
+      "confirmed": [
+        "Publisher describes fog exploration, temporary tower buffs and healing sanctuaries"
+      ],
+      "unknown": [
+        "Account difficulty",
+        "Current wound rules",
+        "Map state"
+      ],
+      "sources": [
+        "publisher-special-modes"
+      ]
+    },
+    {
+      "id": "world-tribes",
+      "name": "World-map tribes",
+      "account": {
+        "sustainable_target_level": null
+      },
+      "recommendation_status": "Use actual healthy march; compare rewards, stamina and healing; no fixed daily reward quota adopted",
+      "unknown": [
+        "Comparable combat reports",
+        "Affordable target level"
+      ],
+      "sources": []
+    },
+    {
+      "id": "alliance-pve",
+      "name": "Alliance rallies and scheduled bosses",
+      "account": {
+        "unlocks": null
+      },
+      "recommendation_status": "Follow current alliance target, eligibility and calendar; no universal schedule adopted",
+      "unknown": [
+        "Active event rules",
+        "Target",
+        "Requested troop type",
+        "Current calendar"
+      ],
+      "sources": []
+    },
+    {
+      "id": "military-exercise",
+      "name": "Military Exercise",
+      "account": {
+        "progress": null
+      },
+      "recommendation_status": "Pending current rules; do not classify from contradictory community mode summaries",
+      "unknown": [
+        "Current mode identity and rules",
+        "Deployment format",
+        "Stage",
+        "Imported stats"
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -175,3 +175,14 @@ The displayed 52.1K is a rounded shared balance. Upgrade prices and book/scroll/
 |A hero upgrade is expensive|Name the next benefit and compare it with the main formation’s needs.|
 |Healing consumes your development budget|Reduce fight difficulty or stop poor trades.|
 |An event asks for more than you can afford|Take the attainable reward or skip it.|
+
+## PvE defeat decisions
+
+|What happens|Try first|Do not assume|
+|---|---|---|
+|Bloodnight6: Mulan dies first|Move her behind the actual enemy contact tile; test Joan screening and protect Josephine.|Normal march heroes, T3 troops or TC17 automatically improve this defense grid.|
+|Bloodnight6: enemies bypass defenders|Cover the approach lanes with the three eligible heroes.|The row nearest the gate is always the front.|
+|Island40: early wipe|Safer formation, counters and a protection/recovery card timed to the threat.|More damage fixes a unit that dies before attacking.|
+|Island40: timeout|Target focus, damage-card timing and a damage partner if normal pairings are allowed.|A total talent reset is needed.|
+|Any PvE: upgrade proposed|Read the mode’s stat rules, relevant effect and exact quote.|Normal levels, gear, skills and University research apply equally to every minigame.|
+|Gear suggested at TC14|Continue TC15 and inspect Smithy access then.|Locked gear is available to equip now.|

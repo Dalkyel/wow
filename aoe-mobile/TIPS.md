@@ -49,3 +49,11 @@ Keep natural progress moving between events. Save non-expiring stamina items for
 5. Retreat from bad trades and preserve recovery resources for a useful objective.
 
 The troop counter loop is archers → swords → pikes → cavalry → archers. Tier, skills, troop count and support still matter.
+
+## Make a failed PvE attempt useful
+
+1. Note the stage, starting lineup, positions and card choices before fighting.
+2. Observe the first unit to take damage and the actual loss condition. Change only one position, card or eligible hero before the next comparable attempt.
+3. In Island Tactics, use skill cards during the fight instead of treating automatic hero attacks as the only control. Time the actual effect to the dangerous moment.
+4. Keep Bloodnight’s eligible three-hero grid separate from world-map march advice. Check mode-specific effects before spending normal hero materials.
+5. Stop testing when attempts or recovery become costly. Return after one relevant improvement; save coins and keep construction/research running.
