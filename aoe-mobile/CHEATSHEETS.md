@@ -102,9 +102,9 @@ Complete lower-level building requirements as they appear. Keep construction and
 |Hero or formation|Next recommendation|
 |---|---|
 |Mulan 38, archers|Keep as working commander at 38. Confirm the new equipped level-1 skill before further XP spending.|
-|Attila 30|First partner to test now; double attacks support Mulan’s follow-ups. No leveling is needed to begin testing.|
-|Josephine 30, three stars|Test for repeated fights and lower healing costs; Warcry is already 10. Keep her available for the TC17 third slot.|
-|Rani 25|Keep as the established partner until a tested replacement improves results. Hold new scarce investment during the comparison.|
+|Attila 30|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Prioritize a useful level38 unlock when funded.|
+|Josephine 30, three stars|Choose for recovery and repeated fights; Warcry is already10. Planned sustain third hero at TC17.|
+|Rani 25|Compatible fallback; Warrior Queen targets the next hero. Hold at25 without a specific assigned unlock.|
 |Darius 25 + Narses 25, cavalry|Gather stone or the current shortage. Assign reachable economy talents; hold XP without a specific payoff.|
 |Cleopatra 25 + Nino 25, swords|Gather wood or the current shortage. Upgrade economy effects only when they improve useful trips.|
 |Joan 25 + Wu Wei 25, pikes|Backup for a favorable matchup or a fourth-march job. Save core archer materials.|
@@ -121,8 +121,8 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 |---|---|---|
 |Mulan 38|Hold at 38; both customizable slots are equipped.|Keep activated Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
 |Attila 30|Target 38 after Mulan if selected as partner.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
-|Josephine 30|Target 38 after Mulan if selected; otherwise hold for the third-slot test.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
-|Rani 25|Hold during partner test; target 38 only if she earns the active slot.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
+|Josephine 30|Target 38 after Mulan if selected; otherwise hold for the planned TC17 sustain slot.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
+|Rani 25|Hold at25 as fallback; target38 only for an active role needing its unlock.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
 |Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
 |Cleopatra 25 / Nino 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
 |Joan 25 / Wu Wei 25|Hold while the archer formation needs the books.|For a combat job: pike matching → defense/counterattack → Might and sustain. For gathering, choose economy nodes instead.|
@@ -134,7 +134,7 @@ Follow the connected tree and spend only the points actually available. Support 
 
 ## Your 52.1K skill-point spending cheat sheet
 
-1. Choose the partner with comparable affordable fights before spending partner materials.
+1. Choose Attila for Mulan’s default damage pair or Josephine for recovery. Comparable fights are only a check for a specific unresolved problem, not a requirement to choose.
 2. Inspect one upgrade’s point cost, any scroll requirement and its next effect. Buy an affordable improvement that serves the active job, then reassess.
 3. Retain points for Mulan’s useful equipped skills and the selected partner; do not empty the balance merely because an upgrade is available.
 

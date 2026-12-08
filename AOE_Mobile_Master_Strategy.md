@@ -8,7 +8,7 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 2. **Prepare the next construction.** Finish House 13, then upgrade University 12 → 13 → 14. Finish Tavern 14, then upgrade Walls 13 → 14. Use the next available queue for a ready, funded step.
 3. **Prepare the next research.** Once Cavalry’s Defense finishes, raise Archers’ Defense 1 from rank 2 to rank 3, then research Skilled Archers. If a building requirement blocks either node, upgrade that building first.
 4. **Fund only the next purchase.** Gather wood and stone, use banked resources, then open enough resource chests to cover the remaining cost. Keep the rest closed for later requirements and healing.
-5. **Keep your main army useful.** Use Mulan and Rani with archers for affordable tribe fights and alliance tasks. Use natural stamina before it stays full for long.
+5. **Keep your main army useful.** Use the recommended Mulan + Attila archer damage pair for affordable tribe fights and alliance tasks; choose Josephine instead when recovery is the limiting factor. Use natural stamina before it stays full for long.
 6. **Before logging out,** put available marches on safe resource nodes, start useful long queues and leave the next research or construction purchase planned.
 
 **Move on when:** finished queues have a useful replacement, your economic marches have a job, and you know the cost of your next unlock.
@@ -132,7 +132,7 @@ Food Gathering 1, Troop Load, Resource Protection 1 and the first Mill, Lumber C
 
 ## Army — unlock and field T3 archers
 
-Keep **Mulan 38 + Rani 25** as the working archer pair until the partner tests justify a change. Check current troops and capacity before promotion; prioritize a stronger usable formation over mass basic recruitment.
+Use **Mulan 38 + Attila 30 with archers** as the recommended damage pair. Use **Mulan + Josephine 30** when recovery and repeated fights matter more than damage. Rani25 remains a compatible fallback; you do not need to test every partner before choosing. Check current troops and capacity before promotion; prioritize a stronger usable formation over mass basic recruitment.
 
 ### Step 1 — finish the current research
 
@@ -161,11 +161,11 @@ Do not promote the entire army at once. Idle training queues are acceptable whil
 
 ### Step 4 — make the formation earn its cost
 
-1. Keep Mulan leading and Rani as the working partner.
+1. Keep Mulan leading; use Attila as the default damage partner with archers.
 2. Fight affordable tribes and suitable alliance targets. Increase difficulty only while wounds and healing stay manageable.
-3. Test Attila 30 and Josephine 30 as alternative partners now. Compare each with Rani using the same troop count, tier and target.
-4. Choose the partner who improves useful results before investing scarce medals and scrolls.
-5. At Town Center 17, test a compatible third hero. Mulan, Attila, Rani and Josephine are your candidates; keep enough heroes free for your other formations.
+3. Use Josephine30 instead when the main problem is repeated wounds or early collapse; her recovery has a clear purpose. Keep Rani25 as the fallback when Attila is unavailable.
+4. Develop the chosen pair for its job. Use a comparable battle report only to diagnose poor results or decide between close, expensive upgrades; no full partner-testing rotation is required.
+5. At Town Center17, plan Mulan + Attila + Josephine as the balanced damage/recovery formation. Rani is a damage-support alternative when recovery is unnecessary; inspect next-hero targeting and overlapping double-attack effects before choosing her slot.
 
 **Move on when:** your main march has a useful T3 force and can sustain the fights you want without consuming your development budget in healing.
 
@@ -218,16 +218,32 @@ Use the exact technology names below. Check a rank’s final price before starti
 
 ## Heroes — your next upgrades
 
-### Step 1 — choose Mulan’s partner before spending
+### Step 1 — choose an established partner for the job
 
-1. Keep **Mulan 38** leading your archers. Test **Attila 30** as the first alternative to Rani 25: his double attacks fit Mulan’s normal-attack follow-ups.
-2. Test **Josephine 30** as the recovery alternative. She already has three complete stars and Warcry 10; use her when fewer wounds make repeated fights cheaper.
-3. Compare all three partners against the same affordable target with the same starting troop count and tier. Heal between attempts and repeat close results; inspect damage, wounds and healing cost.
-4. Keep the partner that improves the task you actually do. Use Rani if the alternatives do not improve the result. At TC17, test Mulan + Attila + Josephine against a Rani variant before funding the third hero heavily.
+**You do not need to try every partner.** Choose from compatible established combinations, use their skill interaction to define a role, then develop the chosen pair. A talent tree improves a hero; it does not by itself rank every possible partner or enemy matchup.
+
+|Purpose|Recommended formation from your roster|Why this pair makes sense|
+|---|---|---|
+|Default archer damage, affordable tribes and field combat|**Mulan38 leading + Attila30**|Both support archers and the Warrior style. Attila’s **Annihilator** can give all heroes double attack; additional normal attacks support Mulan’s **Starchaser** follow-ups. Attila is already30 with Annihilator8. This is the recommended development pair, not a guarantee of the best result against every enemy.|
+|Recovery, repeated fights or a formation that collapses early|**Mulan38 leading + Josephine30**|Josephine’s **Warcry** combines damage and unit recovery after normal attacks. She already has three stars and Warcry10. Choose her when preserving units is worth more than the damage-support slot.|
+|Compatible fallback when Attila is unavailable|**Mulan38 + Rani25**|**Warrior Queen** grants double attack and Might to the next hero. Check who receives that effect in the actual slot order; it is targeted support, unlike Attila’s all-hero effect. Keep her available without automatically funding another partner to38.|
+|Balanced third-hero formation after TC17|**Mulan + Attila + Josephine**|Combines Mulan’s damage, Attila’s double-attack support and Josephine’s recovery. This is a future recommendation; the third slot is not unlocked yet.|
+
+### Which bonuses make a combination stronger?
+
+1. **Matching bonuses:** use heroes whose unit specialties support your deployed archers. These candidates also share Warrior style. A bonus shared by all three candidate pairs explains why they are compatible; it does not by itself make Attila better than Rani or Josephine. Read the actual troop Bonuses panel and learned masteries before assigning a percentage.
+2. **Skill interactions:** extra normal attacks can create more opportunities for after-normal-attack effects. Recovery can keep more units fighting. A next-hero buff must reach the intended recipient. These interactions distinguish partners even when their matching bonuses are the same.
+3. **Commander scope:** only the leading hero contributes the commander skill. With Mulan leading, count Attila’s Annihilator, not his commander-only Nomadic Strength. An Attila-led formation is a different setup because it changes the active commander skill; do not add both commander skills to one pair’s forecast.
+4. **Current investment:** compare your actual rank, signature level, talents and equipped skills. A guide’s fully developed three-hero formation is not a numerical prediction for a TC14 pair with level25–38 heroes.
+5. **Overlap and conditions:** a second double-attack source is not automatically twice the benefit. Duration overlap, trigger rules, target, immunity/control and the opponent affect useful output. Do not add every displayed percentage as if it were a direct damage multiplier.
+
+**Development order:** use Attila30 as the default damage partner now and price his useful level38 unlock next, after identifying Mulan’s equipped skills and preserving the city/recovery budget. Keep Josephine30 available for sustain; raise her further only for that active job. Hold Rani25 unless she has an assigned role that needs another unlock. Do not spend scarce medals across all three merely to compare them.
+
+**When a battle comparison helps:** only when the recommended pair performs poorly, a special enemy changes the goal, or two costly upgrades remain close after checking their actual effects. Compare that specific alternative under similar conditions. Routine play can supply those reports; exhaustive partner testing is not a prerequisite to progress. These normal-march recommendations do not override Bloodnight’s restricted roster or a minigame’s separate rules.
 
 ### Step 2 — understand Mulan’s talents and choose the next node
 
-Keep **Mulan 38** and her current combat allocation. **Military Tactics Mastery 1/1 and Intrepid Warrior 1/1 are already activated.** Hero Damage is activated in both regions. You do not need to reset or buy either central talent again.
+Keep **Mulan 38**, use Attila as her default damage partner, and retain her current combat allocation. **Military Tactics Mastery 1/1 and Intrepid Warrior 1/1 are already activated.** Hero Damage is activated in both regions. You do not need to reset or buy either central talent again.
 
 The large circles are milestones along the tree. The small circles around them are separate upgrades connected by paths. **The same name can occur at several locations:** Hero Damage near Military Tactics Mastery and Hero Damage beside Intrepid Warrior are separate purchases. Learning the later milestone does not replace the earlier learned nodes. These two regions are not an either/or specialization choice.
 
@@ -263,7 +279,7 @@ The large circles are milestones along the tree. The small circles around them a
 ### Step 3 — pause Mulan XP and confirm the new skill
 
 1. Keep **Mulan at 38** while you inspect the names and effects of her two purple equipped skills. The new rightmost slot is level 1; do not buy an unlock again just because the guide previously named Infuriation as a level-38 candidate.
-2. Compare one useful skill upgrade with improving the chosen partner. Move **Attila 30 or Josephine 30 toward 38** only after the partner test; if Rani wins, price her 25 → 38 route instead.
+2. Compare one useful skill upgrade with improving the chosen partner. Prioritize **Attila30 → 38** for the default damage formation when his next useful unlock is funded. Choose **Josephine30 → 38** instead only when recovery is the active need; keep Rani25 as fallback.
 3. Keep Darius, Narses, Cleopatra and Nino at 25. Their current formation screens show gathering bonuses of **51%** for Darius/Narses and **56%** for Cleopatra/Nino; compare useful whole-trip returns before further economy investment.
 4. Hold Axel at 15 and the seven level-1 reserves. Mulan’s actual cap remains **55**, so level-56 skills wait.
 5. Keep Mulan at **Rank I** until you have enough medals for a useful advance. The next displayed step needs **8 Hua Mulan Medals**, with **0 available**. Rank II’s listed troop-damage benefit is still locked; do not count it as active or assume eight medals completes the whole rank.
@@ -391,7 +407,7 @@ Only when you can open Mercenary Camp research, Castle Facilities, War Horse Ins
 |Hero cap before a level-56 investment|Mulan’s cap is already55 and she is already38. Show an updated hero level/cap only after a cap-raising upgrade, when considering a level56 skill.|Decide whether later skills are reachable; no cap screenshot is needed to keep improving the current level38 build.|
 |Any talent that differs from the named route|Mulan’s Mastery and Intrepid Warrior are already active, and both early Hero Damage copies are known. Show the tooltip for an unlearned combat candidate beside Intrepid Warrior or Strength in Numbers’ lock, including next-rank effect and requirements. Show the blue-star tooltip only to confirm which balance pays for talents. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
 |Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 52.1K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
-|Partner performance|Comparable Mulan fights with Rani, Attila and Josephine: same target, tier and starting troops; include damage, wounds and healing cost.|Which partner deserves scarce XP, skill points and medals.|
+|Only if a recommended partner performs poorly|One representative battle report showing the enemy, starting troops, damage and wounds; show the relevant signature tooltip only if its recipient or effect differs.|Diagnose a specific matchup or close upgrade decision. No report or partner-testing rotation is required to choose the default Mulan + Attila damage pair.|
 
 ### Only when the decision becomes relevant
 

@@ -175,3 +175,11 @@ When you share your heroes, the next plan will specify:
 5. Which medals, scrolls and XP books stay saved, plus the next milestone that releases them.
 
 Include hero levels and ranks, equipped skill levels, available talent points, the current talent trees and your XP/skill-material totals. That is enough to replace broad directions with an affordable personal sequence.
+
+## Choose partners from mechanics before testing
+
+Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan38 + Attila30 is the recommended normal-march archer damage pair; Mulan + Josephine30 is the recovery alternative; Rani25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC17. This recommendation is separate from the latest actually deployed Mulan/Rani formation.
+
+Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
+
+Battle comparisons are optional targeted verification for a poor outcome, a special matchup or a close expensive investment. Do not require trying every partner before adopting a sound published combination or funding its useful reachable unlock.
