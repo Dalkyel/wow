@@ -22,6 +22,7 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |An upgrade would consume recovery resources|Wait, gather or choose a cheaper useful step|
 |A hero plan needs level 56|The current cap is 55. Check the cap-raising requirement; use reachable level-38 choices meanwhile|
 |No useful funded follow-up is ready|Let the current timer run; save speedups|
+|Construction queue is free, but immediate TC requirements cannot advance|Check future Hospital/Market prerequisites, then an actual archer/research lock, then useful wood/stone production. Preserve the TC15 and recovery budget; leave it idle if those purchases would be delayed.|
 |Training queues are idle|Train or promote only troops needed for a useful formation|
 
 ## Next city session

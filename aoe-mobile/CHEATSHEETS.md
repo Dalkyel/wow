@@ -186,3 +186,16 @@ The displayed 52.1K is a rounded shared balance. Upgrade prices and book/scroll/
 |Island40: timeout|Target focus, damage-card timing and a damage partner if normal pairings are allowed.|A total talent reset is needed.|
 |Any PvE: upgrade proposed|Read the mode’s stat rules, relevant effect and exact quote.|Normal levels, gear, skills and University research apply equally to every minigame.|
 |Gear suggested at TC14|Continue TC15 and inspect Smithy access then.|Locked gear is available to equip now.|
+
+## Spare construction queue priorities
+
+|Priority|Use the free builder for|Skip when|
+|---|---|---|
+|1|Other ready House/University or Tavern/Walls requirement for TC15.|The prerequisite is running or the purchase is unfunded.|
+|2|Affordable Hospital prerequisites for TC16, then Market prerequisites for TC17.|Current city cap blocks it or spending would postpone TC15.|
+|3|Actual research/promotion building lock; useful Archery Range benefit for your main force.|No current activity uses the next level’s benefit.|
+|4|Lumber Camp for repeated wood shortages; Quarry for repeated stone shortages.|The gain is small for the cost or new worker capacity cannot be staffed.|
+|5|Hospital, Warehouse or Embassy for a current recovery, protection or alliance need.|The next level has no useful benefit for your current activity.|
+|6|Wait and gather.|Waiting is the right choice when optional spending delays the main plan.|
+
+Keep the next main-path purchase and healing funded before optional construction. Do not spend coins or speedups merely to occupy all builders.

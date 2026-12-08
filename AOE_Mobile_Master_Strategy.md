@@ -62,6 +62,27 @@ Build a requirement for the next Town Center or the building blocking your next 
 
 From Town Center 15 through 17, the Town Centers alone cost **5.5M of each resource, 22M combined**. Budget the prerequisite buildings separately. Use the current upgrade panel’s final requirements and price before opening chests.
 
+### When a construction queue is free — choose a useful fallback
+
+**A free builder is an opportunity, not a spending requirement.** First protect the resources for the next University, Walls or Town Center purchase and for healing. At your recorded balances, wood is scarce; do not start an optional wood-heavy building merely to fill a queue.
+
+1. **Check the other Town Center branch.** If University is upgrading, check whether the Tavern → Walls branch can advance, and vice versa. Complete a required House upgrade when it blocks the next University level. A running prerequisite can make its next step temporarily unavailable without making unrelated spending worthwhile.
+2. **Prepare the following Town Center.** If neither immediate branch can advance, inspect Hospital and its prerequisites for the TC16 path, then Market and its prerequisites for TC17. Buy an affordable required level now only if your current city cap permits it and it will not delay TC15. Do not assume Hospital15 or Market16 is already available at TC14.
+3. **Remove a real army or research building lock.** Check the next research or promotion panel. Upgrade the named blocking building if needed. For your archer focus, give the Archery Range priority over unrelated troop buildings when its next level provides a useful training/promotion benefit you will use. Do not take it automatically to the city cap.
+4. **Improve the repeated resource shortage.** Compare a Lumber Camp upgrade first while wood repeatedly blocks purchases; compare Quarry when stone becomes the repeated shortage. Read the actual production or worker-slot gain and assign workers to any new capacity. Choose the useful gain relative to its cost, not the building with the shortest timer. Houses are useful for a required gate or worker capacity you can actually put to work.
+5. **Buy safety or alliance capacity only for a current need.** Consider Hospital when upcoming combat needs more recovery capacity, Warehouse when its next protection gain matters for resources you must expose, or Embassy when its next displayed benefit helps your alliance activity. Check the actual benefit and quote before choosing one over the resource economy.
+6. **At TC15, inspect newly available systems.** Check Smithy access and the first useful archer-gear requirements. A new unlock can deserve a builder; it does not justify upgrading every new building immediately.
+7. **Leave the queue idle if no option earns its cost.** Keep gathering, let the blocking prerequisite finish and start the next planned step when ready. Do not spend Empire Coins, open extra chests or use speedups simply to keep a construction icon busy.
+
+|Situation|Your next choice|
+|---|---|
+|House or Tavern is still blocking the next TC15 step|Prepare the other ready branch; otherwise preserve its budget and wait.|
+|TC15 branches are both running and an extra builder is free|Inspect affordable Hospital prerequisites for TC16, then a genuine archer/research lock.|
+|Future prerequisites are capped and there is no army lock|Price Lumber Camp or Quarry only for the resource you repeatedly lack.|
+|An optional upgrade would postpone University, Walls or TC15|Keep the builder idle and gather the shortage.|
+
+**Move on when:** the spare builder produces a useful unlock, prepares an affordable future requirement or improves a measured bottleneck. Idle time is acceptable when it preserves the next important purchase.
+
 ## Economy — fund your next unlock
 
 Your bank has about **51.6K wood, 661K food, 722K stone and 346K gold**. Wood is the lowest balance. Gather to match the next prerequisite’s quote and check remaining chest stock before allocating it.
