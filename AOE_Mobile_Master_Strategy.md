@@ -250,15 +250,16 @@ Keep **Mulan 38** leading archers with Rani. Her skills are **15 / 8 / 8 / 1**; 
 
 ## Missing information — make the next upgrade clearer
 
-The next city steps are established: **House 13 → University 13 → University 14**, alongside **Tavern 14 → Walls 14**, then TC15. Swords and pikes Defense are 3/5, archers 2/5, and cavalry is upgrading from 2/5. Continue those steps while filling the remaining gaps below.
+The next city steps are established: **House 13 → University 13 → University 14**, alongside **Tavern 14 → Walls 14**, then TC15. Swords and pikes Defense are 3/5, archers 2/5, and cavalry is upgrading from 2/5. The University dependency route and planning costs are already defined. Use this checklist to fill account-state gaps or resolve a requirement that differs in your game; missing screenshots do not block the established next steps.
 
-### First — fill the remaining construction and research gaps
+### First — confirm progress and fund the next step
 
-1. **University 13 → 14 upgrade panel, after University 13 completes.** Show all costs and requirements. If it needs House 14, open that House upgrade panel too. This completes the budget and order for the remaining University branch; House 13 and University 13 prices are already known.
-2. **Archers’ Defense 1 rank-3 upgrade and Skilled Archers lock panels.** Show resource costs, time and any building requirement. The tree ranks are already known; these panels determine when research can start and whether a city upgrade blocks it.
-3. **Queue results when a planned step finishes.** Confirm House 13, Tavern 14 or Cavalry Defense 3 when collected, then show the newly started task if the plan changes. Current queue occupancy and help are already recorded; no repeat capture is needed just to show the same running work.
+1. **Confirm completed work when you collect it.** A short update or Manage Queues view can confirm House 13, Tavern 14 or Cavalry Defense 3 and the task started next. Do not resend the same running queues solely to update a countdown.
+2. **Show remaining resource packs and speedups when choosing the next purchase.** These account balances determine whether to fund University 13, the archer unlock or a useful speedup transition. The tree alone cannot establish available stock.
+3. **Open a research lock only if it differs from the route.** Archer Defense 3 and Skilled Archers have a University 10 planning gate; Health 1 rank 3 and Deployable Troops 1 list University 12. Your recorded University 12 clears those listed gates. Share the blocking panel if your game requires something else; otherwise follow the named steps without another screenshot.
+4. **Check University 14’s final panel when you reach University 13.** Plan for House 14 and 450K of each resource for University 14, then verify the final requirement and price before spending. Share a differing panel or the House 14 quote if you want its exact budget added. This is part of the TC15 building path; it is not a reason to wait on the early military route.
 
-**Enough to choose the next city step:** finish the paid House upgrade, then fund University 13; finish the paid Tavern upgrade, then fund Walls 14. University 14’s panel is needed to complete the later branch.
+**Enough to choose the next step:** the construction and research paths are defined. Confirm completions, check available resources and start the next funded task. Ask for a new route only when a lock or requirement differs.
 
 ### Next — price a useful purchase
 
@@ -267,19 +268,20 @@ The next city steps are established: **House 13 → University 13 → University
 |Remaining resource packs and chest stock|Resource inventory with item names, quantities and output amounts; include the use preview for a shared choice chest without confirming use. Also show the resource bar.|How much of the next upgrade can be funded, which resource to gather and how many packs to open.|
 |Speedup stock|Inventory showing construction, research, training, healing and universal speedups, with durations and counts.|Whether bringing forward a prerequisite or T3 unlock is affordable.|
 |Troop availability and promotion quote|Troop overview with available/wounded archers and the Archery Range promotion panel after T3 unlock. Mulan/Rani’s displayed capacity is already 20,000.|Whether to replenish the current archer force and how large a promotion batch is affordable.|
-|A fourth-march gate that differs, or unknown current ranks|Show current Health 1 ranks and Deployable Troops 1. Open a requirement panel if it differs from the listed all-Skilled → Health3 → deployment route.|Adjust the remaining work without repeating completed research.|
+|Remaining fourth-march ranks, when the Skilled unlocks are finished|Show the four Health 1 ranks and Deployable Troops 1 when ready to work on them. Share a lock panel only if the all-Skilled → all Health3 → deployment route differs.|Calculate the actual remaining purchases without assuming unshown ranks are zero.|
+|Value of a speed-research detour|When comparing Research Speed 1 or Building Speed 1 rank5, show the upgrade quote, current total speed bonus and the useful queues planned next. The planning gate is University13.|Judge whether the future time saved justifies delaying the military unlock or spending its resources.|
 
 **Enough to fund a step:** its current price, banked resources and usable inventory are visible. Leave gathering cargo out of the bank until it returns.
 
 ### When another progression tree unlocks
 
-Show its name, current branch/stage, purchased ranks, currency balance and the next node’s requirements/price. For Alliance Science, show the alliance-selected donation target; for a kingdom buff, show its actual active window. This turns a later-system reference into an affordable account plan without assuming your server has unlocked every system.
+Only when you can open Mercenary Camp research, Castle Facilities, War Horse Insights or Imperial Strategy, show the actual system name, current branch/stage, relevant purchased ranks, currency balance and one useful next node’s requirements/price. Their database entries have partial coverage; a listed system does not establish that your account has unlocked it. For Alliance Science, show the alliance-selected donation target now if you want a donation budget; officers choose that tree. For a kingdom buff, show its actual active window only when timing an activity around it. Do not collect every later-system screen before continuing TC15 or T3 archers.
 
 ### Before changing hero investment
 
 |Missing detail|Screenshot to share|Decision it improves|
 |---|---|---|
-|Hero cap after Tavern 14|Completed Tavern level and a hero’s level/cap display.|Whether the current level-38 plan remains the next useful reachable unlock.|
+|Hero cap before a level-56 investment|Mulan’s cap is already55 and she is already38. Show an updated hero level/cap only after a cap-raising upgrade, when considering a level56 skill.|Decide whether later skills are reachable; no cap screenshot is needed to keep improving the current level38 build.|
 |Any talent that differs from the named route|Show Mulan’s selected name and the tooltip only for a mismatched node or a locked Intrepid Warrior, including requirements and remaining points. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
 |Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 52.1K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
 |Partner performance|Comparable Mulan fights with Rani, Attila and Josephine: same target, tier and starting troops; include damage, wounds and healing cost.|Which partner deserves scarce XP, skill points and medals.|
