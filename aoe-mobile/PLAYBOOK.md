@@ -2,7 +2,25 @@
 
 Derived from the supplied V7 baseline, December 7, 2026. **Your preference: free-to-play only, covering city and hero development, stronger PvP/alliance combat, and Town Center progression.** Earned Empire Coins may fund verified permanent milestones; no real-money packs, paid queues, subscriptions or paid hero acquisition are recommended. The original V7 spending discussion is retained as history. These are recommendations; completion requires new account evidence.
 
-To serve all three goals, develop the gathering economy and TC prerequisites alongside the fourth-march research path, while concentrating combat investment in one effective archer formation. PvP readiness depends on sustainable healing and alliance objectives. Do not exhaust the economy to chase a Town Center level or displayed power. Reassess the next bottleneck after each milestone rather than promising simultaneous maximum progress.
+Use [Cheat sheets](#cheatsheets) for item-by-item spend/save decisions and [Tips & tricks](#tips) for techniques that make the same resources go further. This section makes the account’s priorities explicit.
+
+## Recommended priorities for this account
+
+|Horizon|Recommendation|Why this comes first|
+|---|---|---|
+|Now: combat|Keep Mulan/Rani archers operational. Put discretionary combat development into Mulan and a selected archer partner|Provides useful PvE/alliance participation without funding the entire roster|
+|Now: economy|Run Darius/Narses on gold and Cleopatra/Nino on stone; renew villagers and useful queues|Gold and stone were the limiting resources for the next city purchase|
+|Next: military research|Reach Skilled Archers, then work through the fourth-march dependencies; fund a useful T3 archer batch when affordable|Improves the formation and opens an additional economic dispatch|
+|In parallel: city|Keep required city buildings moving toward TC17; favor prerequisites over optional city-wide maxing|TC17’s third hero slot gives the existing archer roster a meaningful new use|
+|Hero choice|Attila is the next archer partner to evaluate; keep Rani usable and avoid funding Attila, Rani and Josephine equally|Attila’s double-attack support is a plausible fit, while Josephine can retain the sword role. This remains an account recommendation, not a verified best pairing|
+|Later: expansion|Prepare a complete third gathering pair as the fourth march approaches; then reassess T4 and the fifth march|New capacity pays off only when there are heroes, troops and safe nodes to use it|
+|Always: free-to-play discipline|Protect earned coins, universal medals and recovery resources; pursue attainable event tiers|Steady city and combat growth should survive the next alliance fight|
+
+**What I would hold back:** real-money offers; mass T2 recruitment; promoting every reserve unit; XP for idle heroes; legendary medals for gatherers; premature advanced gathering skills; and routine Empire Coin purchases of resources, stamina or speedups.
+
+**When priorities change:** if an alliance objective needs immediate recovery, heal the useful force before an optional city push. If research is waiting on a University requirement, fund that building before unrelated upgrades. If gold stops being the shortage, reassign gathering rather than following the old allocation indefinitely.
+
+This recommendation balances all three requested goals. It does not promise maximum city speed, maximum PvP and maximum hero growth from the same finite inventory.
 
 ## Your next session
 
@@ -43,7 +61,17 @@ TC14–17 direct TC costs total **6.6M of each resource / 26.4M combined**, with
 
 ## Heroes without wasted XP
 
-**Combat:** keep Mulan30 as the starting archer lead. Compare Rani25, Attila25 and Josephine25 in controlled pairs before raising all of them. Improve the chosen formation toward a specific skill or talent gate, subject to Tavern cap and the inventory actually available.
+|Decision|Recommendation|Release condition for more investment|
+|---|---|---|
+|Main XP recipient|Mulan first; maintain the active partner close enough to perform its job|Tavern cap allows the next level and the next capacity/talent/skill benefit is worth the XP|
+|Next combat skill points|Inspect Starchaser first, then Annihilator if Attila is selected; Warcry remains relevant if Josephine takes the archer slot|The skill is active in the intended role and the actual upgrade preview is affordable|
+|Partner change|Evaluate Mulan/Attila against the functioning Mulan/Rani pair before more partner spending|Repeated similar fights show better damage/wounds or a useful alliance role|
+|Josephine|Preserve her as a flexible sword/archer option|A three-hero archer comparison or current task justifies moving her from swords|
+|Universal medals|Hold until one chosen core hero reaches a worthwhile next breakpoint with the available stock|Use hero-specific medals first where applicable; inspect partial rank and the reward|
+|Gatherer XP|Buy only the connected path to a useful economic benefit|The current tree, spent-point gates, Tavern cap and XP inventory establish the cost|
+|Gatherer scrolls|Consider a useful equipped economic skill after main combat needs|The improvement is visible and the cost does not delay a more valuable core upgrade|
+
+**Combat targets are selective.** Mulan30 to38 and Attila25 to30–38 are V7 candidates, not an instruction to buy eight levels or level both automatically. A smaller upgrade reaching a useful node can be the better choice. Rani and Josephine remain alternatives, not simultaneous XP obligations.
 
 **Gathering:** inspect Cleopatra, Darius, Narses and Nino at their recorded level25. Trace a desired talent backwards through connected prerequisites and spent-point gates. Spend XP only after confirming the resulting level reaches that path. Level36 is not a universally verified gathering unlock; level56 guidance concerns later progression and must be checked against the current tree.
 

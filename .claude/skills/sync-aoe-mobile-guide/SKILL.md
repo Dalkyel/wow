@@ -12,6 +12,8 @@ Maintain the local page at `aoe-mobile/index.html` and its Markdown sources. Thi
 - `AOE_Mobile_Master_Strategy_V7.md`: original user baseline; preserve it unchanged.
 - `aoe-mobile/GUIDE.md`: complete maintained consolidation, initialized with all 18 V7 sections. Update relevant sections as evidence arrives, keeping the full reference useful; preserve displaced account history in the progress log.
 - `aoe-mobile/PLAYBOOK.md`: next session, milestone roadmap, tips and cheat sheets derived from the consolidation and research. Keep recommendations aligned with the current bottleneck and free-to-play goals.
+- `aoe-mobile/CHEATSHEETS.md`: quick item/policy reference, speedups, hero investment, research, formations, shops and event decisions. Keep spend/save/release rules synchronized with recommendations.
+- `aoe-mobile/TIPS.md`: concrete techniques for queues, gathering, heroes, stamina, events and alliance play, with supporting sources and applicability limits.
 - `aoe-mobile/RESEARCH.md`: dated claim-level sources, conflicts, applicability and open mechanics. It qualifies disputed claims in the consolidation.
 - `aoe-mobile/PROGRESS.md`: dated evidence history, last observed fields, user preferences, outstanding screenshots and update notes.
 - `scripts/sync-aoe-mobile.cjs`: deterministic Markdown-to-static-page generator. `guide.css` and `guide.js` provide styling, search, disclosure and print. Edit the Markdown first; regenerate HTML with `npm run aoe:sync`.
@@ -37,6 +39,8 @@ Track coverage explicitly: corroborated by community sources, contradictory, out
 Known conflicts to revisit only with suitable evidence:
 
 - VIP conversion: V7 reports an actual 1:1 purchase; an external guide says 1:10. Use the account-observed rate until the current purchase preview establishes otherwise.
+- VIP thresholds also conflict: the external F2P blueprint lists VIP6 at 90,000 versus V7’s 52,500. Use the current account preview; do not silently substitute external thresholds.
+- Promotion/event advice conflicts: an older community promotion page says no MGE points; the publisher’s 2024 event explanation and newer community MGE page include promotion. Use current event rules. Wheel stage/day and chest thresholds are also version-dependent.
 - Gathering25–36 versus 56+: recommendations refer to different stages; neither proves a particular node is unlocked. Trace the current connected talent tree, required spent points, explicit level gates, Tavern cap and XP cost.
 - Talent resets: old FAQ 100 coins versus newer free reset. Inspect confirmation; do not spend just to test.
 - Skill percentages: a level 40 database effect is not the account’s current level 1 effect.
@@ -45,6 +49,10 @@ Known conflicts to revisit only with suitable evidence:
 - Promotion costs must come from the current promotion panel, not subtraction of training prices. University/season gates remain separate from research dependencies.
 
 ## Reconcile and derive actions
+
+The user explicitly prefers actionable decision tables like the attached inventory/spending reference. Keep **Cheat sheets**, **Recommendations** and **Tips & tricks** separately accessible. The main inventory table uses two columns: item and recommended policy. Cover resource types/packs, each speedup category, scrolls, medals, XP, skill points, earned coins, stamina and other relevant inventory. State what to spend/save and what useful milestone releases it. Do not replace the reference with prose summaries, historical deficit calculations or generic requests for screenshots.
+
+Recommendations name who/what receives priority for this roster and stage, why, what waits and when priorities change. Tips give an action and benefit, rather than rephrasing the master guide. Research their mechanics while distinguishing strategy judgment from sourced facts. Mark untested timing, eligibility or item behavior as conditional. A reference image of a guide establishes requested format/content, not current game-state evidence.
 
 Update the consolidation’s changed fields, retaining qualifiers where evidence is incomplete. Recalculate dependent numbers: resource-specific deficits including prerequisites, shared choice-pack pools counted once, earned-coin reserve, VIP XP gap, troop capacities and speedup totals. Specialized speedups cannot substitute for another category. Do not add displayed bonuses twice or confuse percentage points with relative gain. Use observed gathering return per whole round trip and comparable combat reports to evaluate results.
 

@@ -39,3 +39,11 @@ Created a separate Age of Empires Mobile page, preserved the entire V7 consolida
 ## Future update record
 
 Append a dated entry for each new evidence batch: source filename or message, capture date (or unknown), fields visibly established, ambiguous readings, changes from the preceding state, calculations, research conflicts and revised next actions. Importing the same screenshot again must not create another level-up, purchase or inventory gain.
+
+## Cheat sheet revision · December 7, 2026
+
+**Source:** user feedback and `Branch · Age Of Empires Strategy Guide.png`, showing an item/recommended-policy table. This is a content and presentation reference, not an account screenshot. No levels, balances, purchases or timers were updated from it.
+
+Added dedicated cheat sheets with item-by-item spend/save rules, speedup use, hero investment, city/research priorities, formations, shops, events and a daily routine. Added practical techniques for queues, gathering load, hero systems, stamina, event rewards and alliance play. Recommendations now begin with explicit account priorities and investment release conditions. The skill maintains these sources and formats on future updates.
+
+Researched supporting techniques and recorded conflicting promotion/event, VIP-threshold and wheel-day advice. The guidance remains free-to-play and uses the same historical V7 account baseline.

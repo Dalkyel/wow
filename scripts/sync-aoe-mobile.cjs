@@ -41,7 +41,7 @@ function markdown(source) {
       const rows = [];
       while (index < lines.length && lines[index].startsWith('|')) rows.push(tableRow(lines[index++]));
       if (rows.some(row => row.length !== headers.length)) throw new Error(`Unequal table widths near: ${line}`);
-      out.push(`<div class="table-scroll" tabindex="0" role="region" aria-label="${escape(headers.join(', '))} table"><table><thead><tr>${headers.map(cell => `<th scope="col">${inline(cell)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(cell => `<td>${inline(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      out.push(`<div class="table-scroll" tabindex="0" role="region" aria-label="${escape(headers.join(', '))} table"><table data-columns="${headers.length}"><thead><tr>${headers.map(cell => `<th scope="col">${inline(cell)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(cell => `<td>${inline(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
       continue;
     }
     const list = listMatch(line);
@@ -65,7 +65,9 @@ function markdown(source) {
 
 function build() {
   const docs = [
-    {id:'playbook', file:'PLAYBOOK.md', label:'Playbook', kicker:'Put it into practice', description:'Your next session, progression roadmap, tips and a spending cheat sheet.'},
+    {id:'cheatsheets', file:'CHEATSHEETS.md', label:'Cheat sheets', kicker:'Keep this open while playing', description:'What to spend, what to save, who to invest in and which unlock comes next.'},
+    {id:'playbook', file:'PLAYBOOK.md', label:'Recommendations', kicker:'A plan for this account', description:'Concrete priorities for your city, archer formation and gathering economy.'},
+    {id:'tips', file:'TIPS.md', label:'Tips & tricks', kicker:'Make each resource go further', description:'Practical techniques, worked examples, event timing and mistakes to avoid.'},
     {id:'master', file:'GUIDE.md', label:'Master guide', kicker:'The complete consolidation', description:'All 18 V7 sections. Historical observations and unresolved mechanics retain their original qualifiers; read the research review for current confidence.'},
     {id:'research', file:'RESEARCH.md', label:'Research review', kicker:'Evidence before investment', description:'Dated sources, corroborated mechanics, conflicts and open questions.'},
     {id:'progress', file:'PROGRESS.md', label:'Progress log', kicker:'A record that grows with you', description:'Account evidence, confirmed preferences and the screenshots needed next.'},
@@ -76,6 +78,7 @@ function build() {
     const parts = source.split(/^## /m);
     const intro = parts.shift().replace(/^# .*\n/, '');
     const ids = new Set();
+    const jumps = [];
     const sections = parts.map((part, index) => {
       const newline = part.indexOf('\n');
       const title = newline < 0 ? part : part.slice(0, newline);
@@ -83,16 +86,18 @@ function build() {
       const id = `${doc.id}-${slug(title)}`;
       if (ids.has(id)) throw new Error(`Duplicate heading: ${id}`);
       ids.add(id);
-      return `<details class="entry" id="${id}"${doc.id === 'playbook' && index < 2 ? ' open' : ''}><summary><h3>${escape(title)}</h3><span class="expand" aria-hidden="true">+</span></summary><div class="entry-body">${markdown(body)}</div></details>`;
+      jumps.push(`<a href="#${id}">${escape(title)}</a>`);
+      const open = index === 0 && ['cheatsheets', 'playbook'].includes(doc.id);
+      return `<details class="entry" id="${id}"${open ? ' open' : ''}><summary><h3>${escape(title)}</h3><span class="expand" aria-hidden="true">+</span></summary><div class="entry-body">${markdown(body)}</div></details>`;
     });
     counts.push(`${doc.label}: ${sections.length} sections`);
-    return `<section class="document" id="${doc.id}" aria-labelledby="${doc.id}-title"><div class="document-heading"><p class="eyebrow">${doc.kicker}</p><h2 id="${doc.id}-title">${doc.label}</h2><p>${doc.description}</p></div><div class="document-intro">${markdown(intro)}</div>${sections.join('\n')}</section>`;
+    return `<section class="document" id="${doc.id}" aria-labelledby="${doc.id}-title"><div class="document-heading"><p class="eyebrow">${doc.kicker}</p><h2 id="${doc.id}-title">${doc.label}</h2><p>${doc.description}</p></div><nav class="section-jumps" aria-label="${doc.label} topics">${jumps.join('')}</nav><div class="document-intro">${markdown(intro)}</div>${sections.join('\n')}</section>`;
   }).join('\n');
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Dalkyel’s Age of Empires Mobile strategy guide, free-to-play progression plan and sourced mechanics review."><title>Age of Empires Mobile · Dalkyel’s Strategy Desk</title><link rel="stylesheet" href="guide.css"><script src="guide.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to guide</a>
 <div class="shell"><aside class="sidebar"><a class="project-link" href="../index.html">Project home</a><div class="brand-mark" aria-hidden="true">A<span>OE</span></div><p class="eyebrow">Age of Empires Mobile</p><p class="sidebar-title">Strategy<br>desk.</p><p class="sidebar-sub">Dalkyel · Empire #499<br>Kyuno</p><nav aria-label="Guide sections">${docs.map(doc => `<a href="#${doc.id}">${doc.label}</a>`).join('')}</nav><div class="sidebar-note"><strong>Free-to-play only</strong><p>City growth, alliance combat and the road to TC17.</p></div><a class="source-link" href="https://aoemobile.com/">Official game site</a></aside>
-<main id="main"><header class="hero"><div class="hero-meta"><span>Personal strategy guide</span><span>Updated December 7, 2026</span></div><p class="eyebrow">Build with a purpose</p><h1>A stronger empire.<br><em>One useful unlock at a time.</em></h1><p class="hero-copy">A complete account reference and practical plan for city growth, heroes, gathering and alliance combat. Built from your V7 guide. Ready to grow with your next session.</p><a class="primary-link" href="#playbook-your-next-session">Plan my next session</a></header>
+<main id="main"><header class="hero"><div class="hero-meta"><span>Personal strategy guide</span><span>Updated December 7, 2026</span></div><p class="eyebrow">Free-to-play strategy</p><h1>Spend, save<br><em>and progress.</em></h1><p class="hero-copy">Item-by-item spending policies, hero investment priorities and practical tips for Dalkyel’s city, gathering economy and alliance combat. The full V7 reference sits alongside the advice.</p><a class="primary-link" href="#cheatsheets-inventory-and-spending-cheat-sheet">Open spending cheat sheet</a> <a class="secondary-link" href="#playbook-recommended-priorities-for-this-account">See recommended priorities</a></header>
 <section class="snapshot" aria-label="Last reported account snapshot"><div><span>Town Center</span><strong>12 → 13</strong><small>Upgrade queued · unconfirmed</small></div><div><span>Account power</span><strong>524,686</strong><small>Last V7 observation</small></div><div><span>VIP / earned coins</span><strong>5 / 8,485</strong><small>Historical balance</small></div><div><span>Next strategic unlocks</span><strong>T3 · 4th march</strong><small>Then TC17’s third hero slot</small></div></section>
 <div class="evidence-note"><strong>Know what is known.</strong> Account values are reported by V7, with original capture times unknown. No new screenshots have been reviewed. Research checked December 7, 2026; unresolved mechanics are flagged in the review.</div>
 <div class="toolbar" hidden><label for="guide-search">Find in this guide<input id="guide-search" type="search" placeholder="Try gathering, VIP, Attila…" autocomplete="off"></label><div class="toolbar-actions"><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button><button id="print-guide" type="button">Print guide</button></div><p id="search-status" role="status" aria-live="polite"></p></div>
