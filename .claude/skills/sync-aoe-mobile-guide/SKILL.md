@@ -9,7 +9,7 @@ Maintain the local page at `aoe-mobile/index.html` and its Markdown sources. Thi
 
 ## Maintained sources
 
-- `AOE_Mobile_Master_Strategy_V7.md`: authoritative current saved account guide. Edit it directly when new evidence changes the account. The user explicitly requests current data only; remove superseded values rather than preserving prior-guide data.
+- `../../../AOE_Mobile_Master_Strategy.md`: authoritative current saved account guide. Edit it directly when new evidence changes the account. The user explicitly requests current data only; remove superseded values rather than preserving prior-guide data.
 - `aoe-mobile/GUIDE.md`: generated page-facing copy of the canonical file; `npm run aoe:sync` refreshes it. Do not edit the two copies independently.
 - `aoe-mobile/PLAYBOOK.md`: next session, milestone roadmap, tips and cheat sheets derived from the consolidation and research. Keep recommendations aligned with the current bottleneck and free-to-play goals.
 - `aoe-mobile/CHEATSHEETS.md`: quick item/policy reference, speedups, hero investment, research, formations, shops and event decisions. Keep spend/save/release rules synchronized with recommendations.

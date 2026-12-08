@@ -35,7 +35,7 @@ test('every maintained section is present in the offline page', () => {
   }
   assert.equal((page.match(/class="entry"/g) || []).length, sectionCount);
   assert.equal((fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8').match(/^## /gm) || []).length, 18);
-  assert.equal(fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8'), fs.readFileSync(path.join(root, 'AOE_Mobile_Master_Strategy_V7.md'), 'utf8'));
+  assert.equal(fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8'), fs.readFileSync(path.join(root, 'AOE_Mobile_Master_Strategy.md'), 'utf8'));
   assert.doesNotMatch(page, /<script[^>]+src="https?:/);
   assert.match(page, /Free-to-play only/);
 });

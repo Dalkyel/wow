@@ -65,7 +65,7 @@ function markdown(source) {
 
 function build() {
   // The user-maintained V7 file is authoritative; GUIDE.md is its page-facing copy.
-  fs.copyFileSync(path.join(root, 'AOE_Mobile_Master_Strategy_V7.md'), path.join(root, 'aoe-mobile', 'GUIDE.md'));
+  fs.copyFileSync(path.join(root, 'AOE_Mobile_Master_Strategy.md'), path.join(root, 'aoe-mobile', 'GUIDE.md'));
   const docs = [
     {id:'cheatsheets', file:'CHEATSHEETS.md', label:'Cheat sheets', kicker:'Keep this open while playing', description:'What to spend, what to save, who to invest in and which unlock comes next.'},
     {id:'playbook', file:'PLAYBOOK.md', label:'Recommendations', kicker:'A plan for this account', description:'Concrete priorities for your city, archer formation and gathering economy.'},
