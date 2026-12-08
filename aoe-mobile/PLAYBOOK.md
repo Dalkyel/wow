@@ -6,9 +6,9 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 |Priority|Action|Next milestone|
 |---|---|---|
-|Construction|Finish Town Center 14; work through Walls 14 and University 14|Town Center 15|
-|Military research|Finish swords Defense 3, then archer Defense 3 and Skilled Archers|A useful T3 archer march|
-|Economy|Gather wood and stone; open chests only for the next ready purchase|Continuous useful queues|
+|Construction|Use freed queues for Walls 14 and University 14; let paid upgrades finish|Town Center 15|
+|Military research|Finish current cavalry research, then archer Defense 3 if needed and Skilled Archers|A useful T3 archer march|
+|Economy|Keep wood gathering active; redirect returning marches to the next shortage; check chest stock|Continuous useful queues|
 |Heroes|Test Mulan 30 with Attila 30, Josephine 30 and Rani 25; assign useful talents; target Mulan 38 first|One proven archer pair and a usable second pool skill|
 |Expansion|Finish the other Skilled unlocks, Health 1 rank 3 for all classes, then Deployable Troops 1|Fourth march|
 
@@ -23,6 +23,16 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |A hero plan needs level 56|The current cap is 55. Check the cap-raising requirement; use reachable level-38 choices meanwhile|
 |No useful funded follow-up is ready|Let the current timer run; save speedups|
 |Training queues are idle|Train or promote only troops needed for a useful formation|
+
+## Next city session
+
+1. Check Gold Mine 12, Archery Range 11 and Tavern 14 for completion; request remaining Tavern help while it runs.
+2. Open TC15 and inspect Walls and University requirements. Put the first free queue on an available requirement, then use another queue for a parallel prerequisite if allowed.
+3. Check the next quote against the bank. Wood is lowest; keep a wood march active. Reassign the returning gold march to wood or stone according to the remaining gap.
+4. Let Cavalry’s Defense 1 finish, check its rank and move research toward Skilled Archers. Confirm swords Defense before paying for more ranks.
+5. Recheck hero cap after Tavern 14; retain the level-38 hero plan unless a useful later unlock is actually available.
+
+**Move on when:** construction is advancing the TC15 chain, research is advancing T3 archers, and the next purchase is funded.
 
 ## Next hero session
 

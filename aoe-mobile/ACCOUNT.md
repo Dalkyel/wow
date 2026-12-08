@@ -9,19 +9,17 @@ Your account numbers and research ranks in one place. Queue statuses are saved v
 |Governor|Dalkyel|
 |Civilization / age|Egyptians / Castle Age|
 |Alliance / region|[FLG] MajorLeague / Kyuno|
-|Town Center|13; upgrade to 14 running|
-|Power|553,116|
+|Town Center|14|
+|Power|695,311|
 |VIP / XP|5 / about 27.9K toward 52.5K|
-|Empire Coins|9,160; reserve 6,000; available above reserve 3,160|
+|Empire Coins|13,695; reserve 6,000; available above reserve 7,695|
 |Marches / heroes|3 marches; 2 heroes each; third hero at TC17|
-|Stamina / merits|100/100 / 11|
-|Wood|6.96K|
-|Food|873K|
-|Stone|18.7K|
-|Gold|441K|
-|Warehouse protection cap|620K per resource|
-|Exposed food|253K|
-|Safe stone included in bank|2.3K|
+|Stamina / merits|71/100 / 11|
+|Wood|240K|
+|Food|743K|
+|Stone|804K|
+|Gold|429K|
+|Warehouse protection / safe balances|Recheck after city progression; current exposed amounts unknown|
 
 Resource abbreviations are approximate. Current XP books, speedups, skill materials, safety-item stock and promotion prices need checking before a specific spending amount is set.
 
@@ -29,38 +27,50 @@ Resource abbreviations are approximate. Current XP books, speedups, skill materi
 
 |Task|Status|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Town Center 13 → 14|Running; paid|18:42:44|0/12|
-|Archery Range 9 → 10|Running|01:00:50|5/12|
-|War Hall 8 → 9|Running|00:29:56|12/12|
-|Swordsmen’s Defense 1|Two ranks complete; upgrading toward rank 3|01:02:40|11/12|
+|Archery Range 10 → 11|Running; paid|00:34:42|12/12|
+|Gold Mine 11 → 12|Running; paid|00:10:20|12/12|
+|Tavern 13 → 14|Running; paid|05:12:19|4/12|
+|Cavalry’s Defense 1|Running; completed and target ranks not shown|00:33:12|12/12|
 |Training|All four queues idle|—|—|
 
-Embassy is level 13. Walls, University and Tavern levels need checking when following their next requirements. A saved countdown is not a live clock.
+Construction is 3/3 occupied; research is 1/1 occupied; training is 0/4. Embassy is last confirmed at level 13. Walls and University levels need checking; Tavern is level 13, upgrading to 14. War Hall’s current level is unconfirmed. A saved countdown is not a live clock.
 
 ## Resource chests and production
 
-|Chest type|Count|Shared value|
-|---|---:|---:|
-|10K Resource Chest|604|6,040,000|
-|Safe 50K Resource Chest|2|100,000|
-|Safe 100K Resource Chest|7|700,000|
-|500K Resource Chest|1|500,000|
-|Safe 500K Resource Chest|4|2,000,000|
-|Safe 1M Resource Chest|5|5,000,000|
-|Safe 2M Resource Chest|6|12,000,000|
-|Shared pool total|629|26,340,000|
+Current unopened chest quantities are unconfirmed after the paid construction and research changes. Check the inventory before allocating a new budget. Shared choice chests remain one pool across resource tabs.
 
-The shared pool is at least 26.34M: 6.54M ordinary and 19.8M safe. These chests can be allocated across resource types; they are not four separate inventories. Other unopened pack quantities may add to this total.
+|Resource|Buildings/hour|Villagers/hour|Other/hour|Total city/hour|Gross city/day|
+|---|---:|---:|---:|---:|---:|
+|Wood|13,400|4,560|1,500|19,460|467,040|
+|Food|14,200|9,880|0|24,080|577,920|
+|Stone|9,000|3,040|1,500|13,540|324,960|
+|Gold|4,140|1,520|1,500|7,160|171,840|
+|Total|40,740|19,000|4,500|64,240|1,541,760|
 
-|Resource|Buildings/hour|Villagers/hour|Combined/hour|Gross/day|
+Daily income assumes unchanged rates for 24 hours, before spending. Bonuses below are already reflected where applicable; do not apply them to displayed production again. The source of Other income is not shown.
+
+|Production modifier|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
-|Wood|13,400|4,560|17,960|431,040|
-|Food|13,200|9,880|23,080|553,920|
-|Stone|7,860|3,040|10,900|261,600|
-|Gold|4,140|1,520|5,660|135,840|
-|Total|38,600|19,000|57,600|1,382,400|
+|Buildings total|17%|17%|14%|9%|
+|University contribution|10%|10%|2%|2%|
+|VIP contribution|7%|7%|7%|7%|
+|Other contribution|0%|0%|5%|0%|
+|Villager output per worker/hour|380|380|380|380|
+|University portion of worker output|100|100|100|100|
+|Other portion of worker output|280|280|280|280|
+|World gathering bonus|20%|22%|14%|14%|
+|University gathering contribution|8%|10%|2%|2%|
+|VIP gathering contribution|7%|7%|7%|7%|
+|Monument gathering contribution|5%|5%|5%|5%|
 
-Daily income assumes the same rates for 24 hours, before spending. Recheck production after upgrades or worker changes. Do not add VIP bonuses to these totals again.
+World gathering rates: wood 292K/hour, food 231K/hour, stone 0/hour, gold 265K/hour. These are finite active trips, separate from city production and cargo already collected. Hero formation bonuses are separate reference values; do not combine them with these world totals without the relevant tooltip.
+
+|Visible gathering trip|Collected / displayed target|Saved remaining time|Location / distance|
+|---|---|---|---|
+|Wood level 4|484K / 912K|01:27:37|1346,200 / 19km|
+|Gold level 3|444K / 540K|00:21:40|1364,172 / 14km|
+
+Food has a nonzero world rate, but its node, cargo and timer are not visible. No heroes are identified on these trips. Do not count cargo as banked resources or infer that a trip has finished.
 
 ## Villagers and codes
 
@@ -87,7 +97,7 @@ The Market’s +24% increases the daily exchange limit. Three free Farm slots ca
 
 ## Military research
 
-Military progress: 14/71.
+Military completion count needs checking after the current research.
 
 |Technology|Rank|
 |---|---|
@@ -95,11 +105,11 @@ Military progress: 14/71.
 |All four Attack 1 technologies|5/5 each|
 |All four Trainee unit unlocks|1/1 each|
 |Hospital Capacity 1|5/5|
-|Swordsmen’s Defense 1|2/5; upgrading toward 3|
-|Pikemen’s Defense 1|2/5|
-|Cavalry’s Defense 1|2/5|
-|Archers’ Defense 1|2/5|
-|All four Skilled unit unlocks|0/1, locked|
+|Swordsmen’s Defense 1|Completed rank unconfirmed; check the tree before further spending|
+|Pikemen’s Defense 1|Last observed 2/5; check before spending|
+|Cavalry’s Defense 1|Running; current and target ranks unshown|
+|Archers’ Defense 1|Last observed 2/5; check before spending|
+|All four Skilled unit unlocks|Last observed 0/1, locked; check before spending|
 |Health 1 / Deployable Troops 1|Check later branches|
 
 ## Economy research
@@ -126,21 +136,15 @@ Economy progress: 13/41.
 
 ## Troops and formations
 
-|Unit|In city|Deployed|Total|
-|---|---:|---:|---:|
-|T2 archers|10,224|17,400|27,624|
-|T2 swordsmen|15,173|7,827|23,000|
-|T2 pikemen|23,250|0|23,250|
-|T2 cavalry|13,282|13,218|26,500|
-|Total|61,929|38,445|100,374|
+Current troop totals and city/deployed split need checking. Active gathering includes wood, food and gold, so no earlier deployment split is treated as current. The working hero allocations below remain recommendations until the troop editor confirms assignments.
 
-|Formation|Units / capacity|Load|Gathering bonus|
-|---|---|---:|---|
-|Mulan 30 / Rani 25, archers|17,400 /17,400|1,200,600|7%|
-|Darius 25 / Narses 25, cavalry|13,218 /16,400|912,042|31%|
-|Cleopatra 25 / Nino 25, swords|7,827 /16,400|540,063|31%|
+|Working pair|Recommended job|
+|---|---|
+|Mulan 30 / Rani 25, archers|Combat; safe gathering when available|
+|Darius 25 / Narses 25, cavalry|Gather the next resource shortage|
+|Cleopatra 25 / Nino 25, swords|Gather wood or the next resource shortage|
 
-Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed bonus is 11%. Training capacity is swords 730, pikes 830, cavalry 680 and archers 680, with 28% training speed bonus. Hospital space does not remove healing costs or casualty risk.
+Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed bonus is 11%. Training batch capacities need checking after building upgrades; the last confirmed training speed bonus is 28%. Hospital space does not remove healing costs or casualty risk.
 
 ## Hero roster
 
@@ -184,6 +188,6 @@ Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed b
 |Axel|4,000/40,500|3,200|
 |All seven level-1 heroes|0/500 each|400 each|
 
-Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. The recorded Mulan/Rani formation remains the last confirmed deployment; no partner swap is recorded as completed.
+Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. No partner swap is recorded as completed. Check current march assignment, capacity and troop count before fighting or promoting.
 
 Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Current tree routes, points already spent and remaining talent-point counts are unknown. A notification indicator does not establish the point count. Exact XP-book, medal and scroll inventory, next upgrade prices and reset costs remain unknown. The current cap blocks level-56 skill options; level 38 is reachable within it.

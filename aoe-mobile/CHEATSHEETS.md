@@ -23,7 +23,7 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Hero-specific medals|Use when that hero’s next rank helps the plan; time to events when convenient.|
 |Hero XP tomes|Mulan first, then the selected archer partner; gatherers for a specific economic unlock.|
 |Skill points|About 48.1K shared. Compare Mulan first, then the selected partner; retain budget for level 38.|
-|Empire Coins|Preserve 6,000. Spend the remaining 3,160 only for a clear useful milestone.|
+|Empire Coins|Preserve 6,000. Spend the remaining 7,695 only for a clear useful milestone.|
 |Stamina items|Save non-expiring items for worthwhile rewards; spend natural regeneration regularly.|
 |Recruitment tokens|Take free pulls; time optional tokens to attainable rewards when waiting is cheap.|
 |Teleports|Keep an emergency or coordinated alliance relocation option.|
@@ -60,14 +60,24 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 |Keep fighting when healing consumes the development budget|Choose easier targets or stop the poor trade.|
 |Assume hospital space makes every fight affordable|Budget healing resources and judge the result before increasing difficulty.|
 
+## Current construction decisions
+
+|Queue|Next action|
+|---|---|
+|Gold Mine 11 → 12|Let it finish; use the freed queue for a TC15 prerequisite.|
+|Archery Range 10 → 11|Let it finish; use the freed queue for Walls or University requirements.|
+|Tavern 13 → 14|Request remaining help; let it finish and check the hero cap before new XP spending.|
+|Cavalry’s Defense 1|Let it finish; check rank, then resume the T3 archer path.|
+|Wood, food and gold gathering|Keep trips productive; retarget returns to the next quote’s shortage. Stone has no active gatherer.|
+
 ## Next unlocks
 
 |Goal|Order|
 |---|---|
-|Town Center 15|Finish TC14 → Walls 14 and University 14 → fund 1.4M each resource → TC15|
+|Town Center 15|At TC14: Walls 14 and University 14 → fund 1.4M each resource → TC15|
 |Town Center 16|Walls 15 and Hospital 15 → fund 1.8M each → TC16|
 |Town Center 17|Walls 16 and Market 16 → fund 2.3M each → TC17 → add third hero|
-|T3 archers|Finish current swords research → Archer Defense 1 rank 3 → Skilled Archers → useful promotion batch|
+|T3 archers|Finish current cavalry research → check Archer Defense 1 rank 3 → Skilled Archers → useful promotion batch|
 |Fourth march|All Defense 1 rank 3 → all Skilled unlocks → all Health 1 rank 3 → Deployable Troops 1|
 
 Complete lower-level building requirements as they appear. Keep construction and research working in parallel.

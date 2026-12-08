@@ -9,11 +9,11 @@ Small habits that make the progression plan easier to sustain.
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. After the current Gold Mine or Archery Range upgrade, use the freed builder for the Walls or University chain toward TC15.
 
 ## Get more from gathering
 
-1. Gather the resource blocking your next purchase.
+1. Gather the resource blocking your next purchase. Keep wood active now; send a returning march to stone when the next quote needs it.
 2. Match node size to carrying capacity. At 69 load per T2 unit, divide resources by 69 and round up.
 3. Use suitable nearby nodes when travel makes a distant node inefficient.
 4. Compare resources returned over the entire trip, including travel and downtime.

@@ -4,9 +4,9 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 ## Start here — your next session
 
-1. **Check the work already running.** Town Center 14, Archery Range 10, War Hall 9 and Swordsmen’s Defense 1 are in progress. Collect finished upgrades; request any remaining alliance help for unfinished work.
+1. **Check the work already running.** Town Center is level 14. Archery Range 10 → 11, Gold Mine 11 → 12 and Tavern 13 → 14 occupy all three construction queues; Cavalry’s Defense 1 occupies research. Collect finished work and request the Tavern’s remaining alliance help.
 2. **Prepare the next construction.** Open Town Center 15 and follow its requirements for Walls 14 and University 14. Complete any lower-level prerequisites first. Use a free construction queue for the next available requirement.
-3. **Prepare the next research.** Once Swordsmen’s Defense finishes, research Archers’ Defense 1 to rank 3, then Skilled Archers. If a building requirement blocks either node, upgrade that building first.
+3. **Prepare the next research.** Once Cavalry’s Defense finishes, check Archers’ Defense 1 and bring it to rank 3 if needed, then research Skilled Archers. If a building requirement blocks either node, upgrade that building first.
 4. **Fund only the next purchase.** Gather wood and stone, use banked resources, then open enough resource chests to cover the remaining cost. Keep the rest closed for later requirements and healing.
 5. **Keep your main army useful.** Use Mulan and Rani with archers for affordable tribe fights and alliance tasks. Use natural stamina before it stays full for long.
 6. **Before logging out,** put available marches on safe resource nodes, start useful long queues and leave the next research or construction purchase planned.
@@ -17,15 +17,15 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 Keep the Egyptians as your civilization for this plan. Changing civilization is not needed to unlock T3 troops, the fourth march or the third hero slot. Your immediate progression comes from buildings and research.
 
-### Step 1 — finish Town Center 14
+### Step 1 — direct your Town Center 14 queues
 
-1. Let the current Town Center upgrade run. Its resource cost is already paid.
-2. Collect alliance help before spending construction speedups.
-3. As Archery Range and War Hall finish, use their freed queues for useful prerequisites. Open Town Center 15 to see the chain leading to Walls 14 and University 14.
-4. If a requirement cannot yet be upgraded because it needs Town Center 14, prepare its resources and work on an available earlier requirement meanwhile.
-5. Speed up Town Center 14 only when finishing it lets you immediately start a useful, funded upgrade. Otherwise let it finish naturally.
+1. Open Town Center 15 and check the requirements leading to Walls 14 and University 14. Inspect their current levels and any lower-level requirements.
+2. Let the paid Archery Range, Gold Mine and Tavern upgrades continue. Request the Tavern’s remaining alliance help; the other two already have 12/12.
+3. Use the first freed construction queue for the next available Walls or University requirement. Use a second queue for another requirement when the game allows it.
+4. Let Tavern 14 finish alongside the city path. Check its hero cap afterward before changing your XP plan; do not assume it unlocks level-56 skills.
+5. Use construction speedups only when they release a queue into a funded prerequisite. Avoid another optional production upgrade while the TC15 chain is ready.
 
-**Move on when:** Town Center is level 14 and you can work through the requirements for level 15.
+**Move on when:** a freed queue is working on the TC15 requirement chain and you know the next building’s cost.
 
 ### Step 2 — reach Town Center 15
 
@@ -62,13 +62,13 @@ From Town Center 15 through 17, the Town Centers alone cost **5.5M of each resou
 
 ## Economy — fund your next unlock
 
-Your bank has **6.96K wood, 873K food, 18.7K stone and 441K gold**. Your resource chests contain at least **26.34M** in shared resources. The immediate issue is allocating those reserves well while replenishing wood and stone.
+Your bank has about **240K wood, 743K food, 804K stone and 429K gold**. Wood is the lowest balance. Gather to match the next prerequisite’s quote and check remaining chest stock before allocating it.
 
 ### Step 1 — give each economic march a job
 
-1. Send Cleopatra and Nino to wood.
-2. Send Darius and Narses to stone while the next building or research needs it. Switch resources when the next purchase changes the shortage.
-3. Use Mulan’s march for gathering when it has no combat job and the route is safe.
+1. Keep a wood march working while wood is the largest gap for your next purchase. Use Cleopatra and Nino for an available economic march.
+2. Let the current wood, food and gold trips finish when safe. No march is gathering stone; send the next available economic march there if the next quote makes stone a shortage. Check the assigned heroes before redirecting a march.
+3. When Mulan has no combat job, use her march for the next shortage on a safe route. Prioritize wood rather than automatically repeating the same resource.
 4. Check the amount left in the node against the march’s carrying capacity. Send enough troops to bring home the useful amount.
 5. Renew gathering after each return. Count the resources in your spending budget after they reach your bank.
 
@@ -83,9 +83,9 @@ At your current T2 load, each unit carries **69 resources**. A 540K node needs 7
 5. Check the selected resource before confirming. The same chest stack appears in different resource tabs; it is one pool.
 6. Start the purchase and leave the remaining chests closed.
 
-**Example:** a purchase needs 200K wood and you have about 7K. The gap is about 193K. Twenty 10K chests cover it with a small remainder. You do not need to open a 2M chest for that purchase.
+**For TC15 itself:** with 1.4M needed per resource, the bank leaves gaps of about **1.160M wood, 657K food, 596K stone and 971K gold**. Prerequisites, research and healing cost extra. Recheck the bank after those purchases and gathering returns before opening chests.
 
-Safe chests are available for worthwhile upgrades and recovery. Save flexibility, but do not leave a useful unlock blocked just to preserve every chest. With these reserves, routine resource purchases using Empire Coins are unnecessary.
+Use available safe chests for worthwhile upgrades and recovery. Save flexibility, but do not leave a useful unlock blocked just to preserve every chest. Use gathering and available chests for these purchases; keep Empire Coins for a useful milestone.
 
 ### Step 3 — keep villagers productive
 
@@ -109,18 +109,18 @@ Food Gathering 1, Troop Load, Resource Protection 1 and the first Mill, Lumber C
 
 ## Army — unlock and field T3 archers
 
-Your main formation is **Mulan 30 + Rani 25 with 17,400 T2 archers**. You have 100,374 T2 troops overall, so prioritize a stronger usable formation over recruiting more basic troops.
+Keep **Mulan 30 + Rani 25** as the working archer pair until the partner tests justify a change. Check current troops and capacity before promotion; prioritize a stronger usable formation over mass basic recruitment.
 
 ### Step 1 — finish the current research
 
-1. Let Swordsmen’s Defense 1 finish its current upgrade. It has two completed ranks and is upgrading toward rank 3.
-2. Collect the result and confirm the new rank.
-3. Keep the research queue moving into the archer path below. Do not cancel useful paid research just to change the order.
+1. Let the paid Cavalry’s Defense 1 research finish; its alliance help is already 12/12.
+2. Collect the result and check its completed rank. Check Swordsmen’s Defense too before budgeting the fourth-march path.
+3. Move into the archer path below. Do not cancel paid research just to change the order.
 
 ### Step 2 — unlock Skilled Archers
 
-1. Open Archers’ Defense 1, currently 2/5, and research rank 3.
-2. Open Skilled Archers, currently 0/1 and locked.
+1. Open Archers’ Defense 1 and research to rank 3 if it has not reached that rank.
+2. Open Skilled Archers and check whether it still needs unlocking.
 3. Complete any University or other requirement listed by the lock.
 4. Fund and research Skilled Archers.
 
@@ -131,7 +131,7 @@ The unlock path needs Defense rank 3. You do not need to max that Defense node t
 1. Open the Archery Range’s promotion option after Skilled Archers is unlocked.
 2. Check the actual promotion cost and time. Reserve enough for construction, the next research and healing.
 3. Promote an affordable batch of existing T2 archers.
-4. Continue toward enough T3 archers to fill your main march. Its current capacity is 17,400; check capacity again after city and hero upgrades.
+4. Continue toward enough T3 archers to fill your main march. Check its current capacity in the troop editor after city and hero upgrades.
 5. Use training speedups only for a batch you need. Pair it with an attainable event reward when convenient.
 
 Do not promote the entire army at once. Idle training queues are acceptable while you prepare a useful tier unlock.
@@ -150,8 +150,8 @@ Do not promote the entire army at once. Idle training queues are acceptable whil
 
 Do this alongside the Town Center path, after securing your first useful T3 archer formation.
 
-1. Finish Swordsmen’s Defense 1 to rank 3 and Archers’ Defense 1 to rank 3.
-2. Raise Pikemen’s Defense 1 and Cavalry’s Defense 1 from rank 2 to rank 3.
+1. Check all four Defense 1 ranks after the current cavalry research. Bring Archers’ Defense 1 to rank 3 first and unlock Skilled Archers.
+2. Bring swords, pikes and cavalry Defense 1 to rank 3 where still needed; do not repeat a completed rank.
 3. Research all four Skilled unit unlocks: archers, swordsmen, pikemen and cavalry. Unlocking a troop type does not require promoting every unit of that type.
 4. Open the four Health 1 technologies. Work each to rank 3, completing any listed requirements first.
 5. Research Deployable Troops 1.
@@ -219,4 +219,4 @@ Do this alongside the Town Center path, after securing your first useful T3 arch
 3. Keep enough resources for recovery and your next planned purchase.
 4. Follow the alliance’s safety and relocation plan.
 
-**Coin rule:** keep 6,000 of your 9,160 Empire Coins in reserve. The remaining 3,160 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.
+**Coin rule:** keep 6,000 of your 13,695 Empire Coins in reserve. The remaining 7,695 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.
