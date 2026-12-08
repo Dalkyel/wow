@@ -1,8 +1,8 @@
-# Age of Empires Mobile — Master Strategy Guide V8.1
-**December 7, 2026 | Current account from 36 screenshots | Empire #499, Kyuno**
+# Age of Empires Mobile — Master Strategy Guide V8.2
+**December 7, 2026 | Current account from 41 screenshots | Empire #499, Kyuno**
 
 ## 1. Scope and evidence rules
-Current saved account reference, revision V8.1, based on the 36 supplied screenshots IMG_7643.PNG through IMG_7678.PNG. Reviewed December 7, 2026; capture date/time and server build are not established. Keep one latest value per field with no history or old/new comparisons. The filename remains stable for project links.
+Current saved account reference, revision V8.2, based on the 41 supplied screenshots IMG_7643.PNG through IMG_7683.PNG. Reviewed December 7, 2026; capture date/time and server build are not established. Keep one latest value per field with no history or old/new comparisons. The filename remains stable for project links.
 
 Photographed values, calculated values, recommendations and unresolved data are distinguished. Resource bars and 27.9K VIP XP are rounded displays, not exact balances. Visible inventory rows establish a minimum, not a complete bag. Do not add in-flight gathering to banked resources or count choice packs more than once. Do not infer queue completion, technology ranks, skill upgrades or buildings from elapsed time or aggregate power. Free-to-play only; earned Empire Coin reserve 6,000.
 
@@ -35,19 +35,19 @@ Power categories sum to the displayed total. They do not establish exact researc
 ## 3. Infrastructure and queues
 TC13 is complete and **TC14 is actively upgrading**, not complete. IMG_7677 shows **18:42:44 remaining and 0/12 alliance helps** at capture. Embassy 13/13 is directly confirmed. The upgrade screen lists a paid cost of 1.1M each resource; red resource labels compare the remaining bank with that cost and do not mean the running upgrade needs paying again. Do not cancel or re-fund the active build. No completion time is inferred from elapsed time.
 
-The Town Center panel shows its capacity contribution changing 6K → 7K and building power +21,113 → +30,039 (a calculated +8,926 on completion). These are Town Center values, not the whole march capacity or account power. Other current building panels, research ranks and Tavern cap remain unshown. Current construction/research occupancy is recorded below.
+The Town Center panel shows its capacity contribution changing 6K → 7K and building power +21,113 → +30,039 (a calculated +8,926 on completion). These are Town Center values, not the whole march capacity or account power. Other current building panels, later later research ranks and Tavern cap remain unshown. Current construction/research occupancy is recorded below.
 
 |Queue|Current task|Remaining at capture|Alliance help|
 |---|---|---|---|
 |Construction|Archery Range 9 → 10|01:00:50|5/12|
 |Construction|War Hall 8 → 9|00:29:56|12/12|
 |Construction|Town Center 13 → 14|18:42:44|0/12|
-|Research|Swordsmen’s Defense 1; rank not shown|01:09:29|11/12|
+|Research|Swordsmen’s Defense 1; displayed 2/5, upgrading|01:02:40|11/12 last shown|
 |Training|All four queues idle|0/4 occupied|Not inferred|
 
-Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The newest research timer comes from IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
+Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The latest research timer is IMG_7683; the 11/12 help count was last shown in IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
 
-Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. Check the next Swordsmen’s Defense rank and Archer Defense/Skilled Archers path when research clears; the current queue does not reveal a rank. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
+Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. After Swordsmen’s Defense finishes, confirm rank 3, then prioritize Archers’ Defense 1 from 2/5 to 3 and Skilled Archers, subject to the live University gate and quote. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
 
 Walls must satisfy the active upgrade’s prerequisites under the researched tree, but an exact current Walls level is not directly visible.
 
@@ -73,18 +73,18 @@ Task Mobilization reduces all current building queues by 2h when activated, requ
 
 |Resource|Displayed bank balance|Safe balance|Warehouse protected / cap|Exposed|
 |---|---|---|---|---|
-|Wood|1.73K|0|1.73K /620K|0|
+|Wood|6.96K|Not refreshed|620K cap last measured; current split unshown|Not refreshed|
 |Food|873K|0|620K /620K|253K|
 |Stone|18.7K|2.3K|16.4K /620K|0|
 |Gold|441K|0|441K /620K|0|
 
-Source: IMG_7672–7676. Bank total is approximately 1,334,430; abbreviated labels are not exact balances. Only food is exposed in these screens, at 253K. Safe stone is already included in the bank; unopened safe chests are separate. The photographed looting-limit display is 0/1.38M; no reset, eligibility or protection rule is inferred from that label.
+Source: IMG_7679–7683 for bank balances; IMG_7673–7676 for last measured protection. Wood protection/safe split is not refreshed in the technology screens. Bank total is approximately 1,339,660; abbreviated labels are not exact balances. Only food is exposed in these screens, at 253K. Safe stone is already included in the bank; unopened safe chests are separate. The photographed looting-limit display is 0/1.38M; no reset, eligibility or protection rule is inferred from that label.
 
 ### Active-build budget and next purchase
 
 **TC14 has been paid. Do not subtract its 1.1M-per-resource cost from the bank again.** Low wood and stone affect new purchases, not the running build. Name the next useful prerequisite or research purchase, obtain its quote, subtract banked resources and confirmed returns, then open only the required chest amounts. Keep recovery resources available. Prefer gathering wood/stone while their liquid balances are low, adjusting to the next actual quote rather than a fixed resource priority.
 
-For later planning only, TC15’s direct cost is 1.4M each. Against the displayed bank, its approximate gaps would be wood 1,398,270; food 527,000; stone 1,381,300; gold 959,000, or 4,265,570 combined. These are not amounts to open now: TC14 is unfinished, and Walls/University, research and recovery must be budgeted separately.
+For later planning only, TC15’s direct cost is 1.4M each. Against the displayed bank, its approximate gaps would be wood 1,393,040; food 527,000; stone 1,381,300; gold 959,000, or 4,260,340 combined. These are not amounts to open now: TC14 is unfinished, and Walls/University, research and recovery must be budgeted separately.
 
 ### Visible shared resource chests
 
@@ -172,13 +172,52 @@ A partial gatherer fill can be deliberate:7,827 troops carry 540,063, enough for
 Recommended active setup: retain Mulan/Rani for affordable PvE, replenish wood/stone with economic marches according to the next purchase quote, and retarget shortages after each purchase. Use all three gathering when safe/offline. Current 31% versus 7% gathering bonuses differ by 24 percentage points; under a simple additive-only model 1.31/1.07 is about 22.43% faster, not a measured gain or a 5× multiplier. Keep speed, yield and load separate.
 
 ## 7. Research priorities and current limits
-Research is 1/1 occupied by Swordsmen’s Defense 1 (01:09:29, 11/12 helps at capture, IMG_7678). Its target rank and the rest of the current research tree are not supplied; do not cancel useful research merely to change the plan. The city statistics show+16% research speed, attack+10% for each troop class, defense+4% except pikes+9%, and health 0%; these aggregate bonuses do not prove a particular node’s rank. Gold Gathering 1 completion, Skilled Archers’ current lock and the University gate remain unconfirmed. All photographed units are T2; that alone does not prove T3 research is locked.
+Research counters show **Military 14/71 and Economy 13/41** (IMG_7679–7683). These are category progress labels, not a count of remaining upgrades or completed ranks. Swordsmen’s Defense 1 is actively researching with **2/5 displayed**; latest timer **01:02:40** in IMG_7683. Rank 3 is the expected result of the ongoing upgrade; confirm completion in game before counting it as achieved. The latest help observation remains 11/12 from IMG_7678.
 
-**Next useful check:** open Archers’ Defense 1 and Skilled Archers. The reported path is Defense 1 rank 3 → Skilled Archers. Unlock T3 if affordable, then promote enough for the active archer formation using the actual quote.
+### Confirmed military research
+
+|Technology group|Photographed status|Planning consequence|
+|---|---|---|
+|All Unit Types’ Training Speed 1|5/5|Finished; no further rank in this node|
+|Attack 1: swords, pikes, cavalry, archers|5/5 each|Finished; do not spend here for T3|
+|Trainee: swords, pikes, cavalry, archers|1/1 each|All four T2 unlocks complete|
+|Hospital Capacity 1|5/5|Finished; the early prerequisite is met|
+|Swordsmen’s Defense 1|2/5 displayed; upgrading|Let the paid research finish and confirm rank 3|
+|Pikemen’s / Cavalry’s / Archers’ Defense 1|2/5 each|One additional rank each reaches the reported rank-3 T3 gate|
+|Skilled swords / pikes / cavalry / archers|0/1 each; locked|No T3 unlock completed; inspect the live lock tooltip for building/other requirements|
+|Health 1 and Deployable Troops 1|Not pictured|Do not invent an exact total remaining queue count|
+
+Source: IMG_7679–7680. The recommendation icon by a T3 portrait does not mean the unit is unlocked. Technology ranks are now observed directly; do not derive them by dividing aggregate city bonuses.
+
+### Confirmed economy research
+
+|Technology|Photographed rank|
+|---|---|
+|Resource Protection 1|5/5|
+|Production of Mills 1|5/5|
+|Production of Villagers 1|5/5|
+|Production of Lumber Camps 1|5/5|
+|Troop Load|5/5|
+|Food Gathering 1|5/5|
+|Wood Gathering 1|4/5|
+|Building Speed 1|4/5|
+|Research Speed 1|4/5|
+|Production of Quarries 1|1/5|
+|Production of Gold Mines 1|1/5|
+|Stone Gathering 1|1/5|
+|Gold Gathering 1|1/5|
+|Gathering Troops’ Attack / Defense|0/5, locked|
+|Production of Mills / Lumber Camps / Quarries / Gold Mines 2|0/5, locked|
+
+Source: IMG_7681–7683. Gold Gathering 1 is complete at rank 1; do not recommend starting it from zero. The pictured nodes do not establish every branch or University level.
+
+**Recommended next sequence:** finish the current Swordsmen’s Defense research, then **Archers’ Defense 1 rank 3 → Skilled Archers → a useful, affordable T3 archer promotion batch**. Check the Skilled Archers lock tooltip and current promotion quote before spending. Continue pike/cavalry Defense 1 to rank 3 and the other Skilled unlocks for the fourth-march path; swords’ rank 3 is counted only after completion. Do not max every Defense node to 5 simply to reach a rank-3 gate.
+
+Economy alternatives: Research Speed 1 rank 5, Building Speed 1 rank 5 and Wood Gathering 1 rank 5 are candidates, not automatic purchases. Compare each actual incremental benefit, price and payback with delaying T3/fourth march. Food Gathering, Troop Load and the pictured first mill/lumber/villager production nodes are already maxed. Stone/Gold Gathering 1 are at rank 1, so consider additional ranks only for a measured shortage. Gathering combat stats are not gathering-speed upgrades. A new Building Speed rank is not assumed to shorten the already-running TC14 queue; inspect the client effect before budgeting any retroactive saving.
 
 |Goal|Reported dependency path|Account planning limit|
 |---|---|---|
-|Fourth march|All four Defense 1 rank 3 → all four Skilled T3 unlocks → all four Health 1 rank 3 → Deployable Troops 1|Three marches confirmed; remaining research count cannot be exact without current ranks.|
+|Fourth march|All four Defense 1 rank 3 → all four Skilled T3 unlocks → all four Health 1 rank 3 → Deployable Troops 1|Three marches confirmed; all four Defense 1 show 2/5; swords is upgrading. Health 1 and Deployable Troops ranks are not shown, so the total remaining count stays conditional.|
 |T4|Deployable Troops 1 → Attack 2 rank 3 for the relevant type → Advanced T4|Verify current University gate and costs when reached.|
 |Fifth march|All four Advanced T4 unlocks → Deployable Troops 2|Later goal; do not divert the TC13 economy into an unbudgeted rush.|
 
@@ -289,7 +328,7 @@ Use affordable resource donations, assists, gifts and suitable alliance tasks. C
 2. Keep the 17,400 Mulan/Rani archer march useful. Inspect Mulan’s next talent/skill and Tavern cap before a targeted XP investment; evaluate Attila as a partner without funding all alternatives at once.
 3. Let the paid TC14 queue run and collect available alliance help; the capture shows 0/12. Confirm its live timer before any acceleration. Do not pay for it again or mark it complete from elapsed time.
 4. Inspect Walls 14/University 14 for TC15 and the next useful research quote. Replenish wood/stone and allocate the shared 26.34M visible chest pool once, opening only what a ready purchase needs. No routine coin resources; preserve recovery stock.
-5. Inspect Skilled Archers and current Defense 1 rank, University gate and promotion quote. Reach the useful T3 archer unlock, then continue the verified fourth-march path.
+5. Finish Swordsmen’s Defense 1 (2/5 displayed, upgrading); next prioritize Archers’ Defense 1 rank 3 then Skilled Archers. Confirm the live University gate and promotion quote; continue the remaining T3/fourth-march chain without maxing unnecessary ranks.
 6. Use Task Mobilization when actually ready and several useful queues are running; 6 villagers and 3-day cooldown are explicit. Check worker release and do not count the cooldown as elapsed.
 7. Keep the 3,160 discretionary coin budget intact until a specific permanent unlock justifies spending. VIP6 is not currently affordable at the working exchange rate.
 8. Prepare a complete extra gathering pair near the fourth march. Keep gatherer XP at targeted economic gates; no automatic rush of all four to 56.
@@ -298,7 +337,7 @@ Follow-up evidence needed for exact spending: TC15 prerequisite panels; research
 
 ## 17. Source library and verification priorities
 Mechanics references: https://aoemdb.com/en/buildings/town-center/ ; https://aoemdb.com/en/research/university/ ; https://aoemdb.com/en/heroes/ ; https://aoemdb.com/en/lineups/ ; https://aoemdb.com/en/units/ ; https://aoemdb.com/en/guides/combat-mechanics/ ; https://aoemdb.com/en/civilizations/ ; https://aoemobileguides.com/age-of-empires-mobile-vip-store/ ; https://theriagames.com/guide/age-of-empires-mobile-vip-guide/ ; https://aoemobile.com/ .
-Additional research references: https://aoemdb.com/en/guides/talent-trees/ ; https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/ ; https://aoem357.com/guides/ultimate-gathering.html ; https://aoemdb.com/en/heroes/cleopatra-vii/ ; https://aoemdb.com/en/heroes/darius-the-great/ ; https://aoemdb.com/en/skills/efficient-harvest/ ; https://aoemdb.com/en/skills/rapid-gathering/ ; https://aoemdb.com/en/skills/windfall/ ; https://aoemdb.com/en/skills/supplies-transportation/ ; https://aoemobileguides.com/cleopatra-talent-tree-build-skills-and-guide/ ; https://aoemobileguides.com/narses-talent-tree-build-skills-and-guide/ ; https://aoemdb.com/en/guides/economy-and-vip/ ; https://aoemdb.com/en/guides/civilizations/ . Community sources unofficial, newer data includes advanced seasons; use own UI for conflicting values. Current evidence establishes TC13 → TC14 running, Embassy 13, all queue occupancy, shared chest stock, resource protection and measured production, villager codes, VIP5 benefits, troop statistics and formation capacities. Remaining unknowns: TC15 prerequisite panels, research ranks, connected talents, skill prices, Tavern cap, XP/speedup/medal stock, promotion costs and battle/gathering completion reports. No claim that exact node-by-node talent builds have been solved.
+Additional research references: https://aoemdb.com/en/guides/talent-trees/ ; https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/ ; https://aoem357.com/guides/ultimate-gathering.html ; https://aoemdb.com/en/heroes/cleopatra-vii/ ; https://aoemdb.com/en/heroes/darius-the-great/ ; https://aoemdb.com/en/skills/efficient-harvest/ ; https://aoemdb.com/en/skills/rapid-gathering/ ; https://aoemdb.com/en/skills/windfall/ ; https://aoemdb.com/en/skills/supplies-transportation/ ; https://aoemobileguides.com/cleopatra-talent-tree-build-skills-and-guide/ ; https://aoemobileguides.com/narses-talent-tree-build-skills-and-guide/ ; https://aoemdb.com/en/guides/economy-and-vip/ ; https://aoemdb.com/en/guides/civilizations/ . Community sources unofficial, newer data includes advanced seasons; use own UI for conflicting values. Current evidence establishes TC13 → TC14 running, Embassy 13, all queue occupancy, shared chest stock, resource protection and measured production, villager codes, VIP5 benefits, troop statistics and formation capacities. Remaining unknowns: TC15 prerequisite panels, later Health/deployment ranks, connected talents, skill prices, Tavern cap, XP/speedup/medal stock, promotion costs and battle/gathering completion reports. No claim that exact node-by-node talent builds have been solved.
 
 ## 18. Update instruction
 Use this guide as the current saved reference for Dalkyel’s Age of Empires Mobile account. Analyze new screenshots, replace changed fields and remove superseded values from every page section. Keep one latest value per field; no account history, timeline, old/new comparisons or update log. Mark unknown or pending data explicitly instead of carrying obsolete numbers forward. Research mechanics as needed, reconcile current source conflicts and preserve free-to-play milestone-driven recommendations. Calculate dependency costs before recommending scarce-resource spending.

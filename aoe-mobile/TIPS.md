@@ -91,3 +91,5 @@ References: [alliance help, donations and gifts](https://aoemobileguides.com/age
 Queue-specific limit: IMG_7677 shows Archery Range with 1:00:50 and War Hall with 0:29:56, so three occupied builds do not imply a full 6h reduction. Task Mobilization was shown cooling down; do not plan an immediate activation without checking readiness. It affects building queues, not Swordsmen’s Defense research.
 
 Source: the supplied IMG_7656–7666 and IMG_7677–7678 screenshots. The code effects, allocations and income are observed; the proposed timing and worker decisions are recommendations.
+
+Research-specific technique: the pictured Food Gathering 1 and Troop Load are already 5/5, while Wood Gathering 1, Building Speed 1 and Research Speed 1 are 4/5. Compare only the next incremental rank with the T3 unlock it would delay. All four Defense 1 nodes show 2/5 and Skilled units 0/1 locked; rank 3 is the reported T3 prerequisite, so maxing Defense to 5 is not required solely for that gate. Sources: IMG_7679–7683 and the [University research database](https://aoemdb.com/en/research/university/).

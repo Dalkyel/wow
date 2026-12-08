@@ -1,15 +1,15 @@
-# Dalkyel’s field playbook · V8.1
+# Dalkyel’s field playbook · V8.2
 
-Free-to-play recommendations based on 36 supplied screenshots. **TC14 is paid and upgrading**, with 18:42:44 and 0/12 helps shown at capture. Embassy 13 is confirmed. Replenish liquid wood/stone for the next useful quote while keeping Mulan’s archer formation and research useful. Use [Cheat sheets](#cheatsheets) for item policies and [Tips & tricks](#tips) for techniques.
+Free-to-play recommendations based on 41 supplied screenshots. **TC14 is paid and upgrading**, with 18:42:44 and 0/12 helps shown at capture. Embassy 13 is confirmed. Replenish liquid wood/stone for the next useful quote while keeping Mulan’s archer formation and research useful. Use [Cheat sheets](#cheatsheets) for item policies and [Tips & tricks](#tips) for techniques.
 
 ## Recommended priorities for this account
 
 |Priority|What I recommend|Why|
 |---|---|---|
 |Immediate free progress|Use some natural stamina on affordable tribes; it is 100/100|Avoid wasting regeneration; do not add potions to a full bar|
-|Immediate economy|Replenish wood and stone according to the next prerequisite/research quote; verify current trips|Banked wood is 1.73K and stone 18.7K; the shared chest pool can cover a ready purchase|
+|Immediate economy|Replenish wood and stone according to the next prerequisite/research quote; verify current trips|Banked wood is 6.96K and stone 18.7K; the shared chest pool can cover a ready purchase|
 |City|Collect TC14 help and prepare Walls 14/University 14 for TC15|TC14 is running, Embassy 13 is met, and the capture shows 0/12 helps; do not pay the build twice|
-|Military research|Inspect current Archers’ Defense 1, Skilled Archers and University gate; unlock a useful T3 archer formation if affordable|T2 bodies are ample; a meaningful tier unlock is more useful than mass T2 recruitment|
+|Military research|After swords’ running research, take Archers’ Defense 1 from 2 to 3, then Skilled Archers if its live gate/quote permits|T2 bodies are ample; a meaningful tier unlock is more useful than mass T2 recruitment|
 |Hero leveling|Mulan is first for targeted combat XP; keep Rani useful and assess Attila before committing a partner’s scarce items|The current 17,400-archer pair is full; benefits should come from an actual level/talent/skill gate|
 |Extra march|Continue the fourth-deployment dependencies after the first useful combat unlock|Three marches confirmed; an additional gathering dispatch can support the city plan|
 |Construction technique|When Task Mobilization is ready, use it with multiple useful queues already running|The published code removes 2h from every current building queue; it is cooling down in the photos|
@@ -24,7 +24,7 @@ Current queues are fully recorded below; **training 0/4 is acceptable**, given t
 1. **Spend natural stamina productively.** Use the full Mulan/Rani formation against affordable targets; check wounded and rewards before choosing harder tribes.
 2. **Check the running TC14 queue.** Collect available alliance help before acceleration; inspect Walls 14/University 14 and the next useful purchase, rather than re-funding TC14. Add prerequisite costs before opening packs.
 3. **Replenish wood and stone.** Verify current trips, then renew according to the next quote. Open only needed amounts from the shared chest pool; do not count four resource tabs as four inventories.
-4. **Prepare the next research.** Swordsmen’s Defense 1 is running (rank unshown); let it finish unless a funded follow-up warrants acceleration. Current tree ranks are not shown. Confirm the Defense 1 requirement and University level, then the actual promotion quote.
+4. **Prepare the next research.** Let Swordsmen’s Defense 1 finish (2/5 displayed, upgrading), then prioritize Archers’ Defense 1 rank 3 → Skilled Archers. All Skilled unlocks are 0/1 locked; check the University requirement and actual promotion quote.
 5. **Check hero cap and current bag.** Identify a useful Mulan gate before spending XP; inspect the next equipped skill upgrade instead of buying a fixed quota.
 6. **Use the code when ready.** Task Mobilization is published, requires 6 villagers, has a 3-day cooldown and removes 2h from current building queues. Read its current readiness, not the old countdown.
 
@@ -35,34 +35,48 @@ Current queues are fully recorded below; **training 0/4 is acceptable**, given t
 |Construction|Archery Range 9 → 10|01:00:50|5/12|
 |Construction|War Hall 8 → 9|00:29:56|12/12|
 |Construction|Town Center 13 → 14|18:42:44|0/12|
-|Research|Swordsmen’s Defense 1; rank not shown|01:09:29|11/12|
+|Research|Swordsmen’s Defense 1; displayed 2/5, upgrading|01:02:40|11/12 last shown|
 |Training|All four queues idle|0/4 occupied|Not inferred|
 
-Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The newest research timer comes from IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
+Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The latest research timer is IMG_7683; the 11/12 help count was last shown in IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
 
-Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. Check the next Swordsmen’s Defense rank and Archer Defense/Skilled Archers path when research clears; the current queue does not reveal a rank. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
+Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. After Swordsmen’s Defense finishes, confirm rank 3, then prioritize Archers’ Defense 1 from 2/5 to 3 and Skilled Archers, subject to the live University gate and quote. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
 
 ## Progression roadmap
 
 |Milestone|Next action|Gate to verify|
 |---|---|---|
 |TC14 completion|Already paid/running; collect available help and use the live remaining timer|Do not mark complete from the screenshot countdown; speed up only with a useful funded follow-up|
-|First useful T3 archers|Current Archer Defense 1 rank 3 if required → Skilled Archers → promote a useful active batch|University lock, troop inventory and promotion quote|
-|Fourth march|All four Defense 1 rank 3 → all four Skilled → all four Health 1 rank 3 → Deployable Troops 1|Actual remaining ranks; no exact remaining-count claim from aggregate stats|
+|First useful T3 archers|Archers’ Defense 1 at 2/5 → rank 3 → Skilled Archers → promote a useful active batch|University lock, troop inventory and promotion quote|
+|Fourth march|All four Defense 1 rank 3 → all four Skilled → all four Health 1 rank 3 → Deployable Troops 1|Defense 1 at 2/5 each and Skilled at 0/1; later Health/deployment panels and building gates still needed|
 |TC15–17|Walls 14/University 14; Walls 15/Hospital 15; Walls 16/Market 16|Full prerequisite budget and live timers|
 |TC17 three-hero archers|Compare Mulan/Attila/Rani and Mulan/Josephine/Attila when the slot opens|The locked slot is explicit in the photos; no early three-hero formation assumed|
 |Later T4 / fifth march|Inspect Attack 2/Advanced and deployment dependencies when funded|Current season, University gates and economy|
 
-References: [TC prerequisites](https://aoemdb.com/en/buildings/town-center/), [research dependencies](https://aoemdb.com/en/research/university/). These sources do not establish the account’s current research ranks.
+References: [TC prerequisites](https://aoemdb.com/en/buildings/town-center/), [research dependencies](https://aoemdb.com/en/research/university/). The screenshots establish the visible ranks; these references supply the reported dependency chain.
+
+### Confirmed research at a glance
+
+|Group|Current status|Next decision|
+|---|---|---|
+|Military|14/71 displayed; Training Speed 1, all Attack 1 and Hospital Capacity 1 at 5/5; all Trainee unlocks 1/1|Skip those completed nodes|
+|Defense 1|All four 2/5; swords upgrading, latest 01:02:40|Finish swords, then prioritize Archers’ Defense rank 3|
+|Skilled T3 units|All four 0/1 and locked|Skilled Archers after its rank-3 gate and live building requirements|
+|Maxed economy|Protection 1, Mills 1, Villagers 1, Lumber Camps 1, Troop Load, Food Gathering 1 all 5/5|No further ranks in these nodes|
+|Near-max economy|Wood Gathering 1, Building Speed 1, Research Speed 1 all 4/5|Rank 5 only if its quoted benefit justifies delaying military unlocks|
+|Early economy|Quarries 1, Gold Mines 1, Stone Gathering 1, Gold Gathering 1 all 1/5|Already researched; add ranks selectively for a measured need|
+|Locked economy|Gathering Troops’ Attack/Defense and all four pictured Production 2 nodes at 0/5|Do not mistake combat stats for gathering speed|
+
+Source: IMG_7679–7683. Economy counter is 13/41. Later Health/deployment ranks, University level, exact costs and the lock tooltip remain unshown. Category counters do not sum researched ranks. Do not assume a speed-research purchase changes an already-running timer.
 
 ## Resource cheat sheet
 
 |Current bank, rounded|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
-|Banked|1.73K|873K|18.7K|441K|
+|Banked|6.96K|873K|18.7K|441K|
 |Safe included in bank|0|0|2.3K|0|
 |Exposed|0|253K|0|0|
-|Later TC15 direct gap at 1.4M each|1,398,270|527,000|1,381,300|959,000|
+|Later TC15 direct gap at 1.4M each|1,393,040|527,000|1,381,300|959,000|
 
 **TC14 is already paid.** The last row is a later planning estimate, not an instruction to open packs now. TC15 prerequisites, research, promotion and recovery are extra. Only food is currently exposed; spend it on useful planned purchases.
 
@@ -124,4 +138,4 @@ Do not treat the screenshot’s gathering/cooldown timers as live clocks. Confir
 
 ## Screenshots that unlock the next recommendation
 
-Next useful images are Walls/University levels and TC15 prerequisite quotes, the current research tree and Skilled Archers lock, Tavern cap, XP/scroll/medal/speedup inventory, connected hero trees and the actual promotion quote. They allow exact spending amounts and a verified talent route. The 36 reviewed images establish TC14 running, Embassy 13, queue occupancy, current banks/shared chests, recorded production/formations and villager-code effects; no need to re-establish those facts from an old guide.
+Next useful images are Walls/University levels and TC15 prerequisite quotes, the Skilled Archers prerequisite tooltip and later Health/deployment branches, Tavern cap, XP/scroll/medal/speedup inventory, connected hero trees and the actual promotion quote. They allow exact spending amounts and a verified talent route. The 41 reviewed images establish TC14 running, Embassy 13, queue occupancy, current banks/shared chests, recorded production/formations and villager-code effects; no need to re-establish those facts from an old guide.

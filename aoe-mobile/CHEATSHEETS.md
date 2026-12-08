@@ -76,14 +76,28 @@ Current skill-point, scroll, medal and XP-book quantities are not shown in the s
 |---|---|---|
 |Next city requirement|TC14 is paid/running. Collect help; inspect Walls 14/University 14 for TC15 and Tavern cap|Other prerequisite quotes and current building levels need checking|
 |Keep economy working|Gather wood first; inspect current wood gathering and useful research|Optional ranks delay a required city/T3/deployment step|
-|First T3 combat unlock|Archer Defense 1 rank 3, then Skilled Archers, subject to University gate|You cannot afford the useful promotion batch or the next research|
-|Fourth march|All four Defense 1 rank 3 → all four Skilled → all four Health 1 rank 3 → Deployable Troops 1|Current ranks are unknown; do not claim an exact remaining upgrade count|
+|First T3 combat unlock|Finish running swords research; Archer Defense 1 from 2/5 to rank 3, then Skilled Archers (0/1 locked), subject to University gate|You cannot afford the useful promotion batch or the next research|
+|Fourth march|All four Defense 1 rank 3 → all four Skilled → all four Health 1 rank 3 → Deployable Troops 1|All Defense 1 are 2/5; swords upgrading; all Skilled 0/1 locked. Later Health/deployment ranks are unshown|
 |TC14|Already upgrading; Embassy 13 confirmed; 18:42:44 and 0/12 helps at capture|Do not re-fund, cancel or mark complete from elapsed time|
 |TC15|Walls 14 and University 14|House/University prerequisites add an unbudgeted cost|
 |TC16|Walls 15 and Hospital 15|Healing/recovery needs make the push unaffordable|
 |TC17|Walls 16 and Market 16; then test the third hero slot|You have no plan to use the new slot or have exhausted recovery resources|
 
 References: [University research](https://aoemdb.com/en/research/university/), [Town Center](https://aoemdb.com/en/buildings/town-center/). University gates must be checked in the client. The fourth march and TC17’s third hero are different unlocks.
+
+### Confirmed research at a glance
+
+|Group|Current status|Next decision|
+|---|---|---|
+|Military|14/71 displayed; Training Speed 1, all Attack 1 and Hospital Capacity 1 at 5/5; all Trainee unlocks 1/1|Skip those completed nodes|
+|Defense 1|All four 2/5; swords upgrading, latest 01:02:40|Finish swords, then prioritize Archers’ Defense rank 3|
+|Skilled T3 units|All four 0/1 and locked|Skilled Archers after its rank-3 gate and live building requirements|
+|Maxed economy|Protection 1, Mills 1, Villagers 1, Lumber Camps 1, Troop Load, Food Gathering 1 all 5/5|No further ranks in these nodes|
+|Near-max economy|Wood Gathering 1, Building Speed 1, Research Speed 1 all 4/5|Rank 5 only if its quoted benefit justifies delaying military unlocks|
+|Early economy|Quarries 1, Gold Mines 1, Stone Gathering 1, Gold Gathering 1 all 1/5|Already researched; add ranks selectively for a measured need|
+|Locked economy|Gathering Troops’ Attack/Defense and all four pictured Production 2 nodes at 0/5|Do not mistake combat stats for gathering speed|
+
+Source: IMG_7679–7683. Economy counter is 13/41. Later Health/deployment ranks, University level, exact costs and the lock tooltip remain unshown. Category counters do not sum researched ranks. Do not assume a speed-research purchase changes an already-running timer.
 
 ### Recorded queue decisions
 
@@ -92,12 +106,12 @@ References: [University research](https://aoemdb.com/en/research/university/), [
 |Construction|Archery Range 9 → 10|01:00:50|5/12|
 |Construction|War Hall 8 → 9|00:29:56|12/12|
 |Construction|Town Center 13 → 14|18:42:44|0/12|
-|Research|Swordsmen’s Defense 1; rank not shown|01:09:29|11/12|
+|Research|Swordsmen’s Defense 1; displayed 2/5, upgrading|01:02:40|11/12 last shown|
 |Training|All four queues idle|0/4 occupied|Not inferred|
 
-Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The newest research timer comes from IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
+Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The latest research timer is IMG_7683; the 11/12 help count was last shown in IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
 
-Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. Check the next Swordsmen’s Defense rank and Archer Defense/Skilled Archers path when research clears; the current queue does not reveal a rank. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
+Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. After Swordsmen’s Defense finishes, confirm rank 3, then prioritize Archers’ Defense 1 from 2/5 to 3 and Skilled Archers, subject to the live University gate and quote. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
 
 ## Formation and troop cheat sheet
 
