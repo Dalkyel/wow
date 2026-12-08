@@ -41,7 +41,7 @@ test('every action section is present in the offline page', () => {
 
 test('progression paths are readable in order without provenance clutter', () => {
   const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
-  assert.doesNotMatch(page, /IMG_\d+|screenshot|photograph|cross-reference audit|Research review/i);
+  assert.doesNotMatch(page, /IMG_\d+|photograph|cross-reference audit|Research review/i);
   for (const id of ['master-civilization-reach-town-center-17', 'master-economy-fund-your-next-unlock', 'master-army-unlock-and-field-t3-archers']) {
     assert.ok(page.includes(`href="#${id}"`));
     const start = page.indexOf(`id="${id}" open`);

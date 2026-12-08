@@ -194,6 +194,49 @@ Do this alongside the Town Center path, after securing your first useful T3 arch
 
 **Move on when:** you have selected a working partner, assigned useful reachable talents on the active pair and gatherers, and funded Mulan’s next usable skill slot. Exact node clicks depend on each connected tree; exact upgrade quantities depend on the live prices.
 
+## Missing information — make the next upgrade clearer
+
+Use this checklist when sharing your next game screenshots. Start with the first two items: they decide the next building and research. You can continue the current plan while filling the remaining gaps.
+
+### First — confirm the city and research route
+
+1. **Town Center 15 upgrade panel.** Show all requirements, their completion indicators and each resource cost. Open any unmet requirement, especially Walls and University, and show its current level and upgrade panel too. This identifies the next available prerequisite and the resources needed to start it.
+2. **University military research.** Show the four Defense 1 ranks, Skilled unit unlocks and the requirements panel for Skilled Archers. Open the current Cavalry’s Defense research so its target rank is visible. This avoids repeating completed ranks and establishes the shortest remaining T3 archer route.
+3. **Manage Queues after collecting finished work.** Show current building levels or upgrade targets, research, alliance help and training. This determines which queue can take the next useful task and whether speedups would advance the plan.
+
+**Enough to choose the next city step:** the TC15 requirements, the first unmet building’s upgrade quote and an available construction queue are clear.
+
+### Next — price a useful purchase
+
+|Missing detail|Screenshot to share|Decision it improves|
+|---|---|---|
+|Remaining resource packs and chest stock|Resource inventory with item names, quantities and output amounts; include the use preview for a shared choice chest without confirming use. Also show the resource bar.|How much of the next upgrade can be funded, which resource to gather and how many packs to open.|
+|Speedup stock|Inventory showing construction, research, training, healing and universal speedups, with durations and counts.|Whether bringing forward a prerequisite or T3 unlock is affordable.|
+|Current troop counts, capacity and promotion quote|Troop overview; Mulan’s formation with heroes, tier and count; Archery Range promotion panel after T3 unlock.|Which existing archers to promote, the useful batch size and its resource/time cost.|
+|Fourth-march requirements|University panels for the four Health 1 technologies and Deployable Troops 1, showing ranks and unmet requirements.|The remaining research sequence and its priority against TC upgrades.|
+
+**Enough to fund a step:** its current price, banked resources and usable inventory are visible. Leave gathering cargo out of the bank until it returns.
+
+### Before changing hero investment
+
+|Missing detail|Screenshot to share|Decision it improves|
+|---|---|---|
+|Hero cap after Tavern 14|Completed Tavern level and a hero’s level/cap display.|Whether the current level-38 plan remains the next useful reachable unlock.|
+|Connected talents and available points|Mulan and the selected partner’s talent trees, including connected nodes, remaining points and relevant node tooltips; gatherers next.|Which nodes can actually be selected and which improve the assigned job.|
+|Upgrade materials and actual prices|XP books, skill points, scrolls and medals; next skill upgrade and level-38 skill acquisition panels.|How far to develop Mulan and one partner without spending the same shared stock twice.|
+|Partner performance|Comparable Mulan fights with Rani, Attila and Josephine: same target, tier and starting troops; include damage, wounds and healing cost.|Which partner deserves scarce XP, skill points and medals.|
+
+### Only when the decision becomes relevant
+
+|Decision|Information to share|
+|---|---|
+|Buy a complete VIP level|Current VIP level/XP, next benefit and coin-to-XP purchase preview; keep the 6,000-coin reserve.|
+|Plan a PvP or alliance objective|Alliance target and timing, troop requirements, hospital/wounded status, healing quote and available safety items.|
+|Spend for an event reward|Current event rules, stage, score, reward thresholds and remaining time.|
+|Change gathering assignments or economy talents|Active marches with heroes, troop load and nodes; gathering skill tooltips; current villager assignments.|
+
+Keep labels, requirements and costs readable; use more than one image for a scrolling panel. A preview is enough for pricing—you do not need to buy, activate, reset or spend anything to fill a gap. Completed items can leave this checklist when the guide has enough information; new blockers should replace them.
+
 ## Daily routine — keep progress moving
 
 ### On login
