@@ -204,6 +204,35 @@ After securing a useful T3 archer formation, complete the shared military path. 
 
 **Move on when:** the fourth march is unlocked and working. TC17’s third hero slot is separate. T4 and a fifth march come later: Deployable Troops 1 → matching Attack 2 rank 3 → Advanced units; all four Advanced unlocks → Deployable Troops 2. Finish the current T3/economy goals before funding that route.
 
+## Army — backup troops for alliance rallies
+
+Keep **Mulan38 + Attila30 with archers** as the main combat formation. When those heroes are already committed, choose a different available formation matching the rally request. The requested troop class and minimum tier come before the hero recommendation. Check whether the rally permits an additional contribution from your account; a spare formation does not establish that you may join the same rally twice.
+
+### Pick the requested backup class
+
+|Requested troops|Recommended available pair|Why and what it costs your other jobs|
+|---|---|---|
+|**Pikemen**|**Joan25 leading + Wu Wei25**|First backup to maintain. Both are pike Warriors with counterattack skills; Joan already has two stars and signature8, Wu Wei signature4. Uses neither main archer hero nor either dedicated gathering pair. Their counterattack value depends on taking normal attacks; this is not proof those skills transfer across a joined rally.|
+|**Swordsmen**|**Josephine30 leading + Gao Meng25**|Both are sword Warriors. Warcry supplies damage/recovery and Gao’s Bulwark gives defensive support. No dedicated gatherer is displaced. Josephine is unavailable as Mulan’s recovery partner while committed; Gao’s signature is only1.|
+|**Cavalry**|**Rani25 leading + Narses25**|Both are cavalry Warriors. Rani provides a cavalry commander skill and next-hero double-attack/Might support; Narses contributes his normal-attack follow-up signature6. This uses Narses from the Darius/Narses gathering pair, so plan a temporary economy interruption. Rani’s support is directed toward Narses in this pair; do not count it as an all-rally buff.|
+|**Cavalry fallback**|**Darius25 leading + Narses25**, if Rani is unavailable|Existing compatible cavalry pair with developed innate skills. It is an emergency eligible contribution, not a reason to rebuild gatherer talents or invest heavily in combat Darius. Both heroes leave the economic job temporarily.|
+
+These are **two-hero formations available from the saved roster**, not completed new deployments, elite PvP meta teams or a guarantee the rally will accept the currently owned units. Keep a suitable number of healthy troops of the requested tier; do not send an under-tier force simply because both heroes match.
+
+### Build the backups without weakening the main plan
+
+1. **Prepare pikes first by default.** Joan/Wu Wei already have useful development and do not disrupt the dedicated gatherers. If alliance requests consistently favor another class, prepare that class first instead.
+2. **Keep swords as the second low-disruption option.** Josephine is already useful; inspect Gao’s Bulwark upgrade quote if this becomes a regular active formation. No need to raise all reserve sword heroes.
+3. **Prepare cavalry when actually requested.** Use Rani/Narses without resetting gathering talents. A one-off request does not justify leveling both to38. Narses’ Rapid Gathering does nothing for combat, and his other early slot is currently locked; do not pretend the existing gathering loadout is a full combat build.
+4. If repeated cavalry calls justify a permanent second combat army, price Narses’ useful level38 combat-slot unlock and Rani’s relevant support upgrades against the main archer and city budget. Check learned skills and replacement costs first. Preserve the economy by planning a replacement gatherer only when this role is sustained; do not raise every level1 candidate now.
+5. Unlock a matching **Skilled** type if the alliance requires T3 and it fits the ongoing fourth-march research path. Fund an affordable promotion batch only after the actual class, troop availability, minimum tier and recovery cost are known. Do not max all troop buildings or mass-promote all classes for hypothetical rallies.
+6. Use a free existing march slot. If all slots are working, recall the least disruptive gathering march when the alliance objective warrants it. A different hero pair does not unlock another march; **Deployable Troops1** remains the separate fourth-march goal.
+7. After the call, return borrowed gathering heroes to their economy job and verify the correct troops, skill loadout and node. Do not assume the game automatically restores a prior preset.
+
+**Before sending:** confirm target, class/tier, leader’s lineup instructions, troop count, free march slot, allowed contribution count and hospital/recovery budget. At TC14, retain two heroes per formation; TC17’s third slot is still pending. Do not assume Josephine heals all rally participants or a normal-march signature applies alliance-wide.
+
+**Move on when:** you can supply the requested eligible class using a distinct available pair without duplicating committed heroes, and the recovery cost is affordable. No exhaustive partner testing is required.
+
 ## University — choose your next research
 
 Use the exact technology names below. Check a rank’s final price before starting it; the amounts are planning estimates and exclude prerequisite purchases.

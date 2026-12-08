@@ -101,3 +101,11 @@ Select these in Island’s own deployment editor first. Preserve Darius/Narses a
 3. Collect earned activity rewards, available alliance gifts/land claims, mode income and reward mail. Use the in-game countdown for reset timing.
 4. Give/request eligible helps and make affordable science donations. Keep the next city purchase, healing resources and6,000 Empire Coins protected.
 5. If an alliance move or combat call is planned, check the destination/target, needed troop tier, free hospital space and current recovery quote first.
+
+## Prepare a second rally contribution
+
+1. Ask which class and minimum tier the rally needs; check additional-contribution rules if your archers are already in the same rally.
+2. Default backup: Joan25 + Wu Wei25 with pikemen. If swords are requested, use Josephine30 + Gao Meng25. Both options preserve the dedicated gathering heroes.
+3. For cavalry, use Rani25 + Narses25; use Darius25 + Narses25 if Rani is unavailable. Account for the interruption to Darius/Narses gathering and keep economy talents intact for occasional calls.
+4. Check actual healthy troop stock, free formation slot and healing budget. Unlock/promote a matching T3 batch only when the actual rally requirement warrants it.
+5. Resume the displaced economy job afterward. Build cavalry permanently only when repeated alliance demand earns the investment; keep Mulan/Attila as the main damage priority.

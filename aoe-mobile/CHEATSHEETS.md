@@ -246,3 +246,14 @@ Use this roster if Island offers three two-hero formations. Place for the enemy 
 |Alliance relocates|Check safe destination, eligibility and free/alliance option before using a targeted item; recall only as required.|
 |Fog or slowing terrain|Allow for hidden threats and changed travel time; do not assume an apparently empty route is safe.|
 |Alliance Treasury purchase|Keep a needed safety/relocation allowance; compare useful skill points or critical-path speedups with current prices.|
+
+## Rally backup roster when archers are committed
+
+|Class requested|Commander + partner|Economy or lineup conflict|
+|---|---|---|
+|Pikemen — first backup|Joan25 + Wu Wei25|No main-archer or dedicated-gatherer overlap.|
+|Swordsmen|Josephine30 + Gao Meng25|Josephine cannot also serve in another formation; Gao’s signature is only1.|
+|Cavalry|Rani25 + Narses25|Borrows Narses from Darius/Narses gathering; Rapid Gathering is not a combat effect.|
+|Cavalry fallback|Darius25 + Narses25|Interrupts that gathering team; retain economy talents rather than resetting for a one-off contribution.|
+
+Check the rally’s minimum tier and whether multiple contributions are permitted. Use available healthy matching troops and a free march slot. No duplicate heroes, third hero before TC17, new march from merely assembling a pair, or automatic restoration of gathering presets. Fund extra cavalry development only for a recurring alliance job.
