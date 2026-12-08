@@ -1,40 +1,59 @@
-# Current account
+# Current account · V8.1
 
-One latest recorded value per field. Updated December 7, 2026. This is a saved reference, not live account access; exact capture times are unknown. Unconfirmed completions and missing current measurements remain explicit.
+Reviewed December 7, 2026 from 36 supplied game screenshots. Capture timestamps and game build are unknown. This is the current saved state, with no timeline or old/new comparisons. Rounded displays remain rounded; unobserved fields are not inferred from power.
 
 ## Account overview
 
-|Field|Latest recorded value|
+|Field|Current saved value|
 |---|---|
-|Governor / server|Dalkyel · Empire #499, Kyuno|
-|Civilization / alliance|Egyptians · [FLG] MajorLeague|
-|Town Center|12; upgrade to 13 queued, completion unconfirmed|
-|Power|524,686|
-|VIP|5 · 27,500/52,500 XP toward VIP6; verify purchase preview|
-|Empire Coins|8,485; working reserve 6,000|
-|Heroes|15 total · 8 legendary / 7 epic; Mulan30, ten at25, Axel15, three at1|
-|Marches|3 available; 2 heroes per march|
-|Troops|97,575 T2; current deployment split unknown|
-|Resources|Wood 1.41M / food 1.02M / stone 728K / gold 400K, rounded|
-|Gold Gathering1|Rank 0; rank 1 queued, completion unconfirmed|
+|Governor / server reference|Dalkyel · Empire #499, Kyuno; server number remains reported, not visible in this batch|
+|Civilization / alliance / age|Egyptians · [FLG] MajorLeague · Castle Age|
+|Queue occupancy|Construction 3/3; research 1/1 Swordsmen’s Defense 1; training 0/4|
+|Town Center / power|13 → 14 upgrading; 18:42:44 and 0/12 helps at capture · power last photographed 553,116, not refreshed|
+|Stamina / merits|100/100 · 11|
+|VIP / XP|5 · 27.9K/52.5K displayed; approximate gap 24.6K|
+|Coins / reserve / discretionary|9,160 /6,000 /3,160|
+|Villagers / codes|60; 54 regular, 6 limited-time, 0 idle · 3/14 codes|
+|Marches / hero slots|3 /2; third hero unlocks at TC17|
+|Army|100,374 T2:61,929 in citadel, 38,445 deployed|
+|Shown heroes|Mulan 30; Rani 25; Darius 25; Narses 25; Cleopatra 25; Nino 25|
+|Bank balances, rounded|Wood 1.73K / food 873K / stone 18.7K / gold 441K|
+|Warehouse protection|620K cap per resource; 253K food exposed, others 0; safe stone 2.3K|
+|Measured city production|Last measured approximately 57,600/hour; 1,382,400/day only if unchanged; not refreshed after prerequisite builds|
+|Visible unopened packs|At least 26,340,000 shared face value: 6.54M ordinary +19.8M safe; count once across tabs|
+|Current economy focus|TC14 paid/running; replenish wood/stone for quoted TC15 prerequisites, useful research and recovery|
 
 ## Preferences and goals
 
-Free-to-play only. Develop the city and heroes, improve PvP/alliance strength and progress toward Town Center milestones. Earned Empire Coins remain scarce; the working reserve is 6,000. Concentrate combat investment on the archer core while developing the gathering economy.
+Free-to-play only. Develop city/heroes, improve alliance/PvP strength and work toward TC17 and the fourth deployment through their separate gates. Main combat: Mulan/Rani archers while assessing a targeted partner upgrade. Economic marches: Darius/Narses last shown on stone; Cleopatra/Nino last shown on wood; current trips not refreshed. Keep the 6,000-coin reserve.
 
 ## Current unknowns
 
-|Missing current evidence|Decision it resolves|
+|Missing evidence|Why it matters|
 |---|---|
-|City queue completions and refreshed balances|Which construction can start now|
-|University level and Skilled Archers lock|Whether T3 is reachable|
-|Tavern cap, XP inventory and connected gathering trees|Minimum level and XP for a useful node|
-|Resource-pack inventory, production and warehouse protection|Actual available budget and resource exposure|
-|Current formation capacity, load and bonuses|Dispatch size and actual gathering throughput|
-|VIP purchase preview, skill prices and reset confirmation|Current exchange rate, threshold and spending value|
-|Promotion quote and current troop counts|Affordable T3 formation size|
-|Current season/build, gathering and battle reports|Mechanics applicability and effective formation choices|
+|Walls/University and other building panels|TC15 prerequisite budget; Embassy 13 and all current queue occupancy are confirmed|
+|Research tree, Skilled Archers lock and Gold Gathering rank|Actual T3/fourth-march path and remaining costs|
+|Tavern cap, XP books and connected talents|Costed hero leveling and gathering unlocks|
+|Skill points, scrolls, medals and equipped skill levels|Actual affordable combat upgrades|
+|Speedups, safety items and current shop prices|No obsolete item total or store quote can serve as a spending budget|
+|Promotion quote and battle reports|Affordable T3 batch and measured pairing improvement|
+|Unseen inventory rows, dedicated packs and chest-use preview|Complete bag and confirmed output choice beyond the shared pool counted once|
+|Task Mobilization readiness and worker release behavior|When the next activation and reassignment are possible|
 
-## Update policy
+## Current evidence coverage
 
-Replace superseded values in the master guide, this account overview and dependent recommendations. Keep no past account snapshots, old/new comparisons or progress log. Retain useful mechanics sources and research dates. A reference image of another guide defines desired content/presentation; it is not a new account observation.
+|Screenshot files|Observed information|
+|---|---|
+|IMG_7643.PNG|Identity, stamina, power, merits, civilization, age, TC13|
+|IMG_7644.PNG–IMG_7651.PNG|Power breakdown; economy, research, troop, training, hospital and wall statistics|
+|IMG_7652.PNG–IMG_7653.PNG|VIP5, rounded XP/threshold, benefits, claimed daily reward|
+|IMG_7654.PNG–IMG_7655.PNG|Troop totals, tier and deployment split|
+|IMG_7656.PNG–IMG_7661.PNG|All 60 workers, assignments, code effects and conditions|
+|IMG_7663.PNG|Last measured production/gathering rates; not a live income forecast|
+|IMG_7672.PNG|TC13 → 14 running, Embassy 13, paid quote and upgrade effects|
+|IMG_7677.PNG–IMG_7678.PNG|Three running builds/levels/timers/help, Swordsmen’s Defense 1 research, all four training queues idle|
+|IMG_7673.PNG–IMG_7676.PNG|Current bank/protection, visible shared chest pool and coin resource quotes|
+|IMG_7667.PNG–IMG_7668.PNG|Alliance membership/online count, rank, contribution and land-power display|
+|IMG_7669.PNG–IMG_7671.PNG|Three formations, hero levels, filled/max capacity, load, bonuses and TC17 slot lock|
+
+The master file keeps its existing filename for access, with revision V8.1 in its title. This coverage map is provenance for the current values, not an account history. Data beyond these photographed fields is retained only as explicitly unrefreshed reported roster/mechanics information or marked unknown.

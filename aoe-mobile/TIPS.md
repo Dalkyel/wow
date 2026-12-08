@@ -1,6 +1,6 @@
 # Practical tips and tricks
 
-Actions that save time, currency or troops—not another summary of the consolidation. Recommendations apply to the current saved account stage and remain free-to-play. Sources were checked December 7, 2026; named techniques with uncertain current rules are marked as conditional.
+Actions that save time, currency or troops—not another summary of the consolidation. Recommendations apply to the photographed TC13 → TC14 account and remain free-to-play. Sources were checked December 7, 2026; named techniques with uncertain current rules are marked as conditional.
 
 ## Get more progress from the same speedups
 
@@ -18,14 +18,14 @@ The last technique is conditional: do not hold T3 or a new march idle for days j
 
 |Technique|How to use it|Watch for|
 |---|---|---|
-|Gather the missing resource|Use Darius/Narses for gold and Cleopatra/Nino for stone as the starting allocation; switch when the next purchase changes|A total balance can look healthy while one resource blocks everything|
-|Fill the node, not every dispatch slot|Check the dispatch’s total load against the resource amount; send enough to carry the useful target|Current load depends on troop tier and bonuses; read the dispatch panel|
+|Gather the missing resource|Verify the recorded wood/stone trips; replenish the low liquid wood and stone balances according to the next actual quote|A total balance can look healthy while one resource blocks everything|
+|Fill the node, not every dispatch slot|Check the dispatch’s total load against the resource amount; send enough to carry the useful target|All photographed T2 formations carry 69 per unit; recheck after any tier/bonus change|
 |Use all safe offline capacity|Send the combat march gathering when it has no immediate job and the route is safe|Recall before changing formation or needing it for combat|
 |Compare the whole trip|Time departure to return, then divide returned resources by elapsed hours|A distant rich node can be worse than repeated nearby trips|
 |Test one economic upgrade at a time|Compare similar nodes and distance before/after changing a skill or talent|Otherwise you cannot tell which investment produced the gain|
 |Keep flexible packs flexible|Open a dedicated pack for the exact shortage first; use choice packs only for the leftover gap|Choice chests appearing in four tabs are still one shared pool|
 
-For node sizing, divide the target resource amount by the current per-troop load and round up. Current formation capacity and load are unconfirmed; do not substitute an obsolete divisor.
+For node sizing, divide the target resource amount by the current per-troop load and round up. The photographed divisor is 69 per current T2 unit:540K needs 7,827 troops. Full capacity is 17,400 archers and 16,400 each for the two economic marches; more troops are useful only when more load is needed.
 
 The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) supports specialist heroes and economic talents. Node-sizing, bottleneck allocation and round-trip comparisons above are account calculations and practical recommendations, not claims of a universal best lineup.
 
@@ -37,7 +37,7 @@ The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gatherin
 |Check the signature before spending scrolls|Inspect Mulan’s Starchaser and the upgrade preview alongside equipped customizable skills|Treating every skill upgrade as having the same material cost|
 |Invest in the skill that can trigger|Use a useful commander skill on the lead; check signature/custom skill conditions for partners|Funding a secondary hero’s commander skill expecting it to trigger from that slot|
 |Judge the next upgrade, not sunk cost|Compare the next benefit from Attila’s Annihilator with the next benefit from Josephine’s Warcry and Rani’s skill|Assuming the hero with the most previous investment must receive everything next|
-|Trace before levelling gatherers|Work backwards from the economic node through connections and gates, then check Tavern cap and XP|Levelling all four gatherers to36 or56 without a confirmed payoff|
+|Trace before levelling gatherers|Work backwards from the economic node through connections and gates, then check Tavern cap and XP|Levelling all four gatherers to 36 or 56 without a confirmed payoff|
 |Plan a complete extra march|Prepare two compatible gatherers as the fourth deployment approaches|Spending heavily on Léo alone before there is a usable partner|
 
 [Hero skills and slot rules](https://aoemobileguides.com/age-of-empires-mobile-hero-guide/) support checking the primary commander and customizable skills separately. The [starter guide](https://age-of-empires-mobile.fandom.com/wiki/Starter_Guide) search record recommends inspecting signatures for their skill-point costs, but the page could not be fully opened in this pass; **the actual upgrade quote decides the material cost**. No fixed skill-spending quota is inferred.
@@ -77,3 +77,17 @@ There is a real guide conflict on promotions: the [older promotion page](https:/
 |Ask for the useful help|For an alliance event or hard fight, use the assistance the rules allow instead of repeatedly losing solo|Shared progress can beat spending speedups to repair repeated failed attempts|
 
 References: [alliance help, donations and gifts](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/), [rally troop discipline](https://aoemdb.com/en/guides/alliance-and-wonders/). Safety and healing budgets are recommendations. No universal claim about shielded field marches, rally loss rules or free healing is made.
+
+## Use the photographed villager codes well
+
+|Technique|How to apply it|Limit|
+|---|---|---|
+|Multiply useful code savings across queues|When Task Mobilization is ready, start several funded prerequisite builds before activating it|2h off each current queue; at most 2N queue-hours with N queues and enough time remaining. Do not create useless builds for the reduction.|
+|Treat the cooldown as a readiness check|Read the current panel before planning activation|The code has a 3-day cooldown and 6-worker requirement; the screenshot’s countdown is not a live timer.|
+|Evaluate Market worker opportunity cost|Keep the 4 Market workers if the extra exchange limit is needed|The +24% is daily capacity, not rate. Only 3 free Farm slots are shown, so moving all 4 is not a valid production plan.|
+|Use measured income|Base the budget on actual building+villager output|57,600/hour is approximate gross; do not add the separate 249K/252K active gathering rates as permanent daily income.|
+|Spend protection-aware|Use the 253K exposed food on required purchases before opening more packs|Wood/stone/gold show no exposed balance; do not buy unwanted upgrades merely to reduce exposure.|
+
+Queue-specific limit: IMG_7677 shows Archery Range with 1:00:50 and War Hall with 0:29:56, so three occupied builds do not imply a full 6h reduction. Task Mobilization was shown cooling down; do not plan an immediate activation without checking readiness. It affects building queues, not Swordsmen’s Defense research.
+
+Source: the supplied IMG_7656–7666 and IMG_7677–7678 screenshots. The code effects, allocations and income are observed; the proposed timing and worker decisions are recommendations.

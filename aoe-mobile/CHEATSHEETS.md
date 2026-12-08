@@ -1,6 +1,6 @@
 # Spend, save and prioritize
 
-Fast decisions for Dalkyel’s free-to-play account. **These are recommended policies**, based on the latest recorded position: TC12 upgrading to 13, three marches, a Mulan archer core and two gathering pairs. Use the item tables during play; open Recommendations for the reasoning and Research review for conflicting mechanics. No new account inventory is implied.
+Fast decisions for Dalkyel’s free-to-play account. **These are recommended policies**, based on the latest recorded position: TC13 → 14 upgrading, three marches, a Mulan archer core and two gathering pairs. Use the item tables during play; open Recommendations for the reasoning and Research review for conflicting mechanics. No new account inventory is implied.
 
 ## Inventory and spending cheat sheet
 
@@ -11,7 +11,7 @@ Fast decisions for Dalkyel’s free-to-play account. **These are recommended pol
 |Ordinary resources|Spend on required buildings, useful research and the main formation.|
 |Exposed resources|Spend first on planned progression.|
 |Dedicated resource packs|Open only for the specific shortage blocking a ready purchase.|
-|Flexible resource packs|Save for gaps after dedicated packs; gold first in the saved budget.|
+|Flexible resource packs|Save for gaps after dedicated packs; allocate once across resources for the next quoted prerequisite/research purchase.|
 |Safe resource packs|Preserve for major unlocks or recovery; release only what is needed.|
 |Building speedups|Required construction that enables the next useful queue; alliance help first.|
 |Research speedups|T3 and fourth-march technologies; economic research when it is the bottleneck.|
@@ -43,13 +43,13 @@ Basis: Current saved inventory and account goals; allocation is this guide’s s
 
 |Speedup type|Best use for this account|Avoid|
 |---|---|---|
-|Construction|Finish a required Wall/Embassy/University step when the next important build can start immediately|Speeding every resource building to the city cap|
-|Research|Finish T3 or deployment prerequisites when the next node is affordable|Optional rank5 upgrades that postpone the fourth march|
+|Construction|Use TC14 or a required prerequisite only when a useful funded follow-up justifies accelerating|Speeding every resource building to the city cap|
+|Research|Finish T3 or deployment prerequisites when the next node is affordable|Optional rank 5 upgrades that postpone the fourth march|
 |Training|Complete a useful T3 archer batch, ideally with an achievable matching reward|Mass T2 production or buying rank points with troops you do not need|
 |Healing|Recover a needed force for a meaningful alliance objective|Rushing routine recovery when no fight or dispatch needs it|
 |Universal|Cover the remaining critical timer after the category stock is used|Using universal while the correct specialized stock is still available|
 
-**Latest recorded speedup stock:** construction 138h28m; research 40h; training 20h55m visible; universal 168h25m. Combined 367h48m, with healing unknown. This is not one freely interchangeable 367-hour budget. A six-hour research shortage cannot use construction items.
+**Current speedup counts are unknown.** The 720-minute construction condition on Task Mobilization proves an unlock requirement was met, not that 720 minutes remain. Read the bag before setting any spending quota. Specialized categories are not interchangeable.
 
 [Alliance help reference](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/) supports help reducing building/research timers. This policy does not assume every queue type accepts help. Category priorities and keeping universal for last are resource-allocation recommendations.
 
@@ -57,45 +57,59 @@ Basis: Current saved inventory and account goals; allocation is this guide’s s
 
 |Hero or group|Recommended investment now|What to save or verify|
 |---|---|---|
-|Mulan30|Keep as the archer lead; inspect Starchaser8 and the next useful talent/skill gate|No automatic push to38 without the Tavern cap and next benefit|
-|Attila25|Test with Mulan; Annihilator1 is a candidate for focused skill points if the pair earns its place|Do not commit universal medals before deciding his core role|
-|Josephine25|Test as archer partner while preserving the option of Josephine/Gao Meng swords|Warcry10 is already invested; compare the marginal improvement, not just rarity|
-|Rani25|Keep the existing Mulan/Rani pair usable while comparing alternatives|Do not level every possible archer partner in parallel|
-|Cleopatra25 / Darius25|Maintain the economic pairs and inspect reachable gathering nodes and equipped skills|Advanced economic skills must earn back XP, coin and scroll costs; no legendary-medal priority|
-|Narses25 / Nino25|Use as working gathering partners; consider a useful economic upgrade before an idle hero|Verify current skill level/effect and next rank benefit|
-|Joan25 / Wu Wei25|Maintain a serviceable pike backup when needed|Secondary combat investment waits behind the main formation and economy|
-|Gao Meng25|Use with Josephine when a sword formation has a job|No blanket catch-up spending|
-|Léo1|Keep as a candidate for the future extra gathering march|Prepare a compatible partner before investing; one hero is not a complete new gathering pair|
-|Sejong1 / Cui Ruyi1 / Axel15|Hold discretionary XP unless a specific job requires them|Roster collection is not an upgrade priority|
+|Mulan 30|Keep as the archer lead; inspect the current Starchaser quote and the next useful talent/skill gate|No automatic push to 38 without the Tavern cap and next benefit|
+|Attila 25|Test with Mulan; Annihilator is a candidate for focused skill points if the pair earns its place|Do not commit universal medals before deciding his core role|
+|Josephine 25|Test as archer partner while preserving the option of Josephine/Gao Meng swords|Current Warcry level is not photographed; compare the next quoted improvement|
+|Rani 25|Keep the existing Mulan/Rani pair usable while comparing alternatives|Do not level every possible archer partner in parallel|
+|Cleopatra 25 / Darius 25|Maintain the economic pairs and inspect reachable gathering nodes and equipped skills|Advanced economic skills must earn back XP, coin and scroll costs; no legendary-medal priority|
+|Narses 25 / Nino 25|Use as working gathering partners; consider a useful economic upgrade before an idle hero|Verify current skill level/effect and next rank benefit|
+|Joan 25 / Wu Wei 25|Maintain a serviceable pike backup when needed|Secondary combat investment waits behind the main formation and economy|
+|Gao Meng 25|Use with Josephine when a sword formation has a job|No blanket catch-up spending|
+|Léo 1|Keep as a candidate for the future extra gathering march|Prepare a compatible partner before investing; one hero is not a complete new gathering pair|
+|Sejong 1 / Cui Ruyi 1 / Axel 15|Hold discretionary XP unless a specific job requires them|Roster collection is not an upgrade priority|
 
-Latest recorded upgrade materials: 23,400 skill points; 19 legendary scrolls; 30 epic scrolls; 6 universal legendary medals; 27 universal epic medals. These do not authorize a fixed spending quota. The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) also cautions against expensive early gatherer skills; the exact account allocation above is our recommendation.
+Current skill-point, scroll, medal and XP-book quantities are not shown in the supplied screenshots. No fixed spending quota is justified. The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) also cautions against expensive early gatherer skills; the exact account allocation above is our recommendation.
 
 ## Construction and research cheat sheet
 
 |Priority|Do this|Stop or reassess when|
 |---|---|---|
-|Confirm current city|Check TC13, Embassy/Warehouse completion, University and Tavern cap|A queued upgrade has not yet been confirmed complete|
-|Keep economy working|Gold Gathering1 if still pending; selective Gold/Stone ranks for the shortage|An optional rank delays a required T3 or deployment step|
-|First T3 combat unlock|Archer Defense1 rank3, then Skilled Archers, subject to University gate|You cannot afford the useful promotion batch or the next research|
-|Fourth march|All four Defense1 rank3 → all four Skilled → all four Health1 rank3 → Deployable Troops1|A changed rank or building gate requires recalculating the path|
-|TC14|Walls13 and Embassy13, including their current prerequisites|A required building or next purchase is not funded|
-|TC15|Walls14 and University14|House/University prerequisites add an unbudgeted cost|
-|TC16|Walls15 and Hospital15|Healing/recovery needs make the push unaffordable|
-|TC17|Walls16 and Market16; then test the third hero slot|You have no plan to use the new slot or have exhausted recovery resources|
+|Next city requirement|TC14 is paid/running. Collect help; inspect Walls 14/University 14 for TC15 and Tavern cap|Other prerequisite quotes and current building levels need checking|
+|Keep economy working|Gather wood first; inspect current wood gathering and useful research|Optional ranks delay a required city/T3/deployment step|
+|First T3 combat unlock|Archer Defense 1 rank 3, then Skilled Archers, subject to University gate|You cannot afford the useful promotion batch or the next research|
+|Fourth march|All four Defense 1 rank 3 → all four Skilled → all four Health 1 rank 3 → Deployable Troops 1|Current ranks are unknown; do not claim an exact remaining upgrade count|
+|TC14|Already upgrading; Embassy 13 confirmed; 18:42:44 and 0/12 helps at capture|Do not re-fund, cancel or mark complete from elapsed time|
+|TC15|Walls 14 and University 14|House/University prerequisites add an unbudgeted cost|
+|TC16|Walls 15 and Hospital 15|Healing/recovery needs make the push unaffordable|
+|TC17|Walls 16 and Market 16; then test the third hero slot|You have no plan to use the new slot or have exhausted recovery resources|
 
 References: [University research](https://aoemdb.com/en/research/university/), [Town Center](https://aoemdb.com/en/buildings/town-center/). University gates must be checked in the client. The fourth march and TC17’s third hero are different unlocks.
+
+### Recorded queue decisions
+
+|Queue|Current task|Remaining at capture|Alliance help|
+|---|---|---|---|
+|Construction|Archery Range 9 → 10|01:00:50|5/12|
+|Construction|War Hall 8 → 9|00:29:56|12/12|
+|Construction|Town Center 13 → 14|18:42:44|0/12|
+|Research|Swordsmen’s Defense 1; rank not shown|01:09:29|11/12|
+|Training|All four queues idle|0/4 occupied|Not inferred|
+
+Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The newest research timer comes from IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
+
+Collect available help for TC14 (0/12) and Archery Range (5/12); research shows one help remaining, while War Hall is already 12/12. Let the short builds/research finish naturally unless a funded useful follow-up justifies specialized speedups. Check the next Swordsmen’s Defense rank and Archer Defense/Skilled Archers path when research clears; the current queue does not reveal a rank. Training idle is acceptable while the existing T2 army covers current needs; use it for an actually needed batch or unlocked promotion, not mass recruitment for occupancy.
 
 ## Formation and troop cheat sheet
 
 |Job|Starting setup|Quick rule|
 |---|---|---|
 |Main combat|Mulan/Rani archers; test Attila or Josephine as partner|One strong, affordable formation before several expensive weak ones|
-|Gold|Darius/Narses cavalry|Match dispatch load to the node; gold is the largest saved-budget shortage|
-|Stone|Cleopatra/Nino swords|Collect the next prerequisite shortage; inspect any extra-yield report|
+|Current stone march|Darius/Narses cavalry, 13,218/16,400|912,042 load; 31% gather. Preserve useful stone cargo, then retarget the next shortage|
+|Current wood march|Cleopatra/Nino swords, 7,827/16,400|540,063 load; 31% gather. Replenish liquid wood for the next quoted purchase; verify current trip|
 |Backup pikes|Joan/Wu Wei|Use for a specific task or matchup|
 |Backup swords|Josephine/Gao Meng|Avoid assigning Josephine to two simultaneous jobs|
 |Safe offline gathering|All available marches on suitable nodes|Load for the full trip and follow alliance safety guidance|
-|First T3 promotion|Enough archers to improve the active combat formation|Read the actual quote; do not automatically promote 97,575 recorded T2 troops|
+|First T3 promotion|Enough archers to improve the active combat formation|Read the actual quote; do not automatically promote 100,374 T2 troops|
 |Alliance rally|Troop type/count requested by leadership|Do not insert the wrong troop class just to fill space|
 
 **Counter loop:** archers → swords → pikes → cavalry → archers. A favorable counter does not overcome every troop, tier or skill gap. [Combat reference](https://aoemdb.com/en/guides/combat-mechanics/). Rally discipline: [alliance warfare reference](https://aoemdb.com/en/guides/alliance-and-wonders/).
@@ -114,7 +128,7 @@ References: [University research](https://aoemdb.com/en/research/university/), [
 |Other mode currencies|Compare rare permanent upgrades against replenishable consumables|Use the current shop’s exchange rates and reset/expiry rules|
 |Merchant speedup priced in ordinary resources|Consider, not automatic|Payment does not delay the next milestone and the time saved is worth the resources|
 
-**Saved coin budget:** 8,485 coins − 6,000 reserve= 2,485 available for a justified choice. VIP6 remains 25,000 XP away under the account’s displayed 52,500 threshold. Both conversion rate and threshold conflict with current external tables; use the account’s purchase preview. A discount label does not establish good value.
+**Current coin budget:**9,160 −6,000 reserve=3,160 discretionary. VIP5 shows 27.9K/52.5K XP, leaving approximately 24.6K. The 52.5K threshold is account-confirmed; the current conversion preview remains missing. At a confirmed 1:1 rate with coins fixed, 49,340 XP would make VIP6 affordable while preserving the reserve. It is not affordable now. A discount label does not establish good value.
 
 References: [F2P focus and saving](https://aoemdb.com/en/guides/f2p-blueprint/), [alliance shop options](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/), [speedup shop discussion](https://aoemobileguides.com/how-to-get-speedups-in-age-of-empires-mobile/). We do not adopt the external VIP figures or universal wheel thresholds.
 
@@ -136,7 +150,7 @@ Stage names are the standard MGE pattern, not a live calendar. The [publisher’
 
 |Moment|Quick actions|
 |---|---|
-|On login|Check threats/hospital; claim free VIP/mail/recruitment/gifts; inspect the active event stage|
+|On login|Use some 100/100 natural stamina productively; check threats/recovery, free rewards and the actual event stage|
 |Before starting a queue|Confirm next unlock, costs, useful buffs and available alliance help|
 |During play|Keep useful research/building work active; refresh gathering; collect production and renew timed villagers|
 |Before spending scarce items|Name the unlock, check the price and event, preserve the reserve, and fund the follow-up|
@@ -147,7 +161,7 @@ Stage names are the standard MGE pattern, not a live calendar. The [publisher’
 
 |Problem|Recommended response|
 |---|---|
-|Gold keeps blocking every purchase|Direct the strongest useful gathering pair to gold, allocate flexible packs only for the funded purchase, and inspect Gold Gathering research|
+|Liquid wood/stone blocks the next purchase|TC14 is paid. Subtract current bank from the next actual quote and open only the gap from the shared chest pool|
 |You finish an upgrade but cannot start anything useful|Stop accelerating; gather the next purchase first|
 |Gatherers return half-empty|Compare node size with dispatch load and time away; use a larger suitable node or fewer troops|
 |A skill appears in the pool but gives no economic benefit|Check whether it is unlocked, equipped and relevant to that hero’s current job|
@@ -155,3 +169,19 @@ Stage names are the standard MGE pattern, not a live calendar. The [publisher’
 |Healing erases event rewards|Lower the fight difficulty or stop the exchange; preserve the force for a useful alliance objective|
 |A new legendary appears|Record it; invest only when it improves the chosen formation enough to justify the cost|
 |An event asks for a large spend|Take an attainable tier or skip it; a limited free-to-play bag is not a leaderboard budget|
+
+## Current production and villager-code cheat sheet
+
+|Decision|Current rule|
+|---|---|
+|City income|Last measured 57,600/hour gross; wood 17,960, food 23,080, stone 10,900, gold 5,660. Recheck after builds; no double-counted VIP bonus.|
+|Warehouse|620K cap per resource; safe resources are separate. Only food is exposed: 253K.|
+|Visible resource packs|At least 26.34M shared face value: 6.54M ordinary +19.8M safe. Count each stack once across tabs; unseen dedicated packs unknown.|
+|Task Mobilization|6 villagers, 3-day cooldown, 2h off each current building queue. Published and cooling down; check readiness.|
+|Best code use|Several useful queues running with at least 2h remaining each; maximum 2N queue-hours across N queues.|
+|Trading Team|4 Market workers currently provide+24% daily exchange limit, not a better rate.|
+|Free Farm slots|3 slots, but 0 idle villagers. Move at most 3 Market workers if exchange capacity is unneeded; adds 1,140 food/hour.|
+|Collective Project|Instant first construction of a building type; do not treat all upgrades/copies as instant.|
+|Worker availability|54 regular +6 limited-time=60 assigned. Do not count cooldown workers as immediately free.|
+
+Source: IMG_7656–7666 for code/production; IMG_7673–7676 for current resource protection/chests. These are recorded observations, not live values.

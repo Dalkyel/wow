@@ -1,6 +1,6 @@
 # Mechanics research and corrections
 
-Checked December 7, 2026. **This review covers the guide’s mechanics; it does not establish every mechanic as verified.** No live account or original screenshot was available. Account values use the current saved reference. Public mechanics remain community-corroborated or pending unless stronger evidence is supplied.
+Checked December 7, 2026. **This review covers the guide’s mechanics; it does not establish every mechanic as verified.** Account values are supported by 36 supplied screenshots; capture timestamps and client build are unknown. This is not live account access. Public mechanics remain community-corroborated or pending unless stronger evidence is supplied.
 
 ## Read this before using the consolidation
 
@@ -13,15 +13,15 @@ The master guide contains only the latest saved account values and current strat
 |Mechanic or planning claim|Review result|How to use it|
 |---|---|---|
 |TC13–21 costs and prerequisites|Community-corroborated by the [Town Center database](https://aoemdb.com/en/buildings/town-center/)|Useful planning estimates; current requirement panel decides|
-|TC14–17: 6.6M each resource, 114h base|Arithmetic checked against that schedule|Exclude prerequisites; do not interpret base time as wall-clock prediction|
+|Remaining TC15–17: 5.5M each resource, 94h base|Arithmetic checked against that schedule; TC14 is already paid/running|Exclude prerequisites; do not interpret base time as wall-clock prediction|
 |Third hero at TC17 and TC capacity values|The [independent TC guide](https://aoemobileguides.com/age-of-empires-mobile-town-center-guide-and-requirements/) reports the TC17 slot and early capacities|Distinguish heroes per march from number of deployable marches|
 |Exact upgrade times / maximum TC level|Sources disagree: the older TC guide gives different times and cap 30; the newer database lists 40|Retain database times as estimates; do not average or assert either as account facts|
 |University12 cost 250K each, 4h48m, House12 / TC12|Matches the [University database](https://aoemdb.com/en/buildings/university/)|Inspect current screen and prerequisites before budgeting|
-|Fourth march dependency chain|[University research](https://aoemdb.com/en/research/university/) supports Defense1 rank 3 to Skilled, all Skilled to Health1, all Health1 rank 3 to Deployable Troops1|The 21 remaining ranks are calculated from the saved starting ranks; University level gates are still pending|
-|Skilled Archers and Deployable Troops1 estimates|Same research source lists 390K combined/4h and 1.48M combined/16h|Combined means all resources summed, not the cost of each resource|
-|T4 and fifth march route|Same source connects Attack2 rank 3 to Advanced per type, then all four Advanced to Deployable Troops2|Keep for later; check building gates, costs and season when reached|
+|Fourth march dependency chain|[University research](https://aoemdb.com/en/research/university/) supports Defense1 rank 3 to Skilled, all Skilled to Health1, all Health1 rank 3 to Deployable Troops1|Three marches are photographed; current ranks are not. Recalculate the remaining path from the actual tree|
+|Skilled Archers and Deployable Troops 1 estimates|Same research source lists 390K combined/4h and 1.48M combined/16h|Combined means all resources summed, not the cost of each resource|
+|T4 and fifth march route|Same source connects Attack 2 rank 3 to Advanced per type, then all four Advanced to Deployable Troops 2|Keep for later; check building gates, costs and season when reached|
 
-Queue completions, University/Tavern current levels, production building unlocks, exact Walls/Tavern dependencies, all intermediate economic-tech ranks and current economic bonuses remain **pending account evidence**. A matching database entry does not establish account completion.
+TC13 → TC14 running and Embassy 13 are account-confirmed. All three construction queues and Swordsmen’s Defense 1 research are shown in IMG_7677–7678. Walls/University/Tavern panels and research ranks remain **pending account evidence**. A matching database entry does not establish account completion.
 
 ## Heroes, talents and gathering
 
@@ -42,15 +42,15 @@ Exact pools and current scaling for every hero, primary talent gates, nonstackin
 
 The [combat database guide](https://aoemdb.com/en/guides/combat-mechanics/) supports the four-way counter loop, reports a base 30% counter damage modifier, and lists T1–T4 attack/defense/health/power values. Treat these as community game-data claims. The account-specific outcome still needs battle reports.
 
-T3 versus T2 arithmetic checks out under those values: attack and health rise 20%; defense 80/66−1 is about21.21%. Promotion cost, tier-specific wounded/dead behavior, current training batches, hospital limits, siege recovery and exact damage formulas have not been verified for this account. The training-cost difference model is not a promotion quote.
+T3 versus T2 arithmetic checks out under those values: attack and health rise 20%; defense 80/66−1 is about 21.21%. Promotion cost, tier-specific wounded/dead behavior and exact damage formulas remain unverified for this account. Current training batches, hospital capacity and wall recovery are photographed below. The training-cost difference model is not a promotion quote.
 
-Resource deficits, the 26.4M TC14–17 subtotal, roster counts, the 367h48m recorded speedup sum and VIP reserve calculations use the **latest saved inputs**. Recalculate dependent values when a field changes. Resource safety behavior, policy opportunity costs, current production and load modifiers require client evidence. A production rate is gross income before spending.
+TC14 is already paid/running. Current bank is wood 1.73K, food 873K, stone 18.7K and gold 441K; coins 9,160 with 3,160 above reserve. Visible generic chests total at least 26.34M when each shared pool is counted once across tabs. Production and 69 load per current T2 unit are established by the images. Speedup/XP/scroll/medal stock remains unknown. Recalculate after each purchase or modifier change. A production rate is gross income before spending.
 
 ## VIP, civilization and recurring modes
 
 **VIP exchange conflict remains open.** The [current economy guide](https://aoemdb.com/en/guides/economy-and-vip/) says 1 coin gives 10 XP. The account-observed conversion is 1:1. Keep that rate for this account and request a current purchase preview before revising it. Neither observation establishes a rate for every server.
 
-The [older VIP store guide](https://aoemobileguides.com/age-of-empires-mobile-vip-store/) explains VIP-dependent stock, but does not corroborate every saved price or limit. Saved store quotes and thresholds are account-specific; recheck before spending. Current bonuses and reset times are unconfirmed. “Do not partially buy VIP” and the 6,000-coin reserve are strategy choices.
+The [older VIP store guide](https://aoemobileguides.com/age-of-empires-mobile-vip-store/) explains VIP-dependent stock, but does not corroborate every saved price or limit. The photographed VIP6 threshold is 52.5K and VIP5 benefits are confirmed. Current store quotes, resets and exchange preview are missing; do not carry forward an unverified shopping budget. “Do not partially buy VIP” and the 6,000-coin reserve are strategy choices.
 
 The [civilization guide](https://aoemdb.com/en/guides/civilizations/) supports Egypt’s 5% gathering loss prevention, not immunity. Current civilization switch costs and whether a switch beats this account’s existing bonuses remain unverified. Keep Egypt until a measured reason to change appears.
 
@@ -58,11 +58,11 @@ Alliance actions and listed recurring modes remain a **checklist of candidates**
 
 ## Coverage and remaining uncertainty
 
-The 18 master-guide sections cover current account data, mechanics, recommendations and update rules. Superseded account values are removed. Current production, pack inventory, deployment split and formation modifiers remain unknown where the available data does not establish them. The source library supports discovery; a listed link does not mean it was newly verified.
+The 18 master-guide sections cover current account data, mechanics, recommendations and update rules. Superseded account values are removed. Production, visible pack quantities, deployment split and formation modifiers are now photographed. Unseen inventory, research target ranks and other building panels remain unknown; current queue occupancy is recorded. The source library supports discovery; a listed link does not mean it was newly verified.
 
 The [official game site](https://aoemobile.com/) was checked but exposed no readable detailed mechanics in this research tool. No publisher confirmation is claimed. AOEMDB advertises data version 1.15.103.10017 dated December 4, 2026; that is its reported version, not Dalkyel’s verified build. Two pages on the same domain are not two independent sources.
 
-Next research should start with new screenshots: the T3 University gate, complete connected gathering paths, skill acquisition prices, current VIP conversion and actual promotion costs. Record observed values separately from public expectations and resolve each material discrepancy before revising a recommendation.
+Next research should start with new screenshots: TC15 prerequisite panels, the T3 University gate, connected talents, XP/skill stock, current VIP conversion and actual promotion costs. Record observed values separately from public expectations and resolve each material discrepancy before revising a recommendation.
 
 ## Practical advice research · December 7, 2026
 
@@ -77,9 +77,30 @@ The sources below support the item-policy cheat sheets and practical techniques.
 |[Alliance guide](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/) · community, October 22, 2024|Help reduces building/research timers; resource donations earn alliance currency; gifts and shops support free progression|No exact help percentage, universal donation quota or measured 50% advantage adopted|
 |[Speedup sources and shops](https://aoemobileguides.com/how-to-get-speedups-in-age-of-empires-mobile/) · community, May 6, 2024|Compares sources, shop currencies and resource-priced merchant offers|“Buy all resource-priced offers” is too broad for this account. Compare opportunity cost instead|
 |[Hero guide](https://aoemobileguides.com/age-of-empires-mobile-hero-guide/) · community, January 2, 2026|Primary commander skill is slot-dependent; skill ownership, slots and upgrades are distinct|Current upgrade quote determines materials. Do not extrapolate its old level cap or conflicting synergy percentages|
-|[F2P blueprint](https://aoemdb.com/en/guides/f2p-blueprint/) · community, reported build 1.15.103.10017|Supports concentrating one formation and planning discretionary event spending|Reject its paid-pack section. VIP6 is listed at 90,000 versus the account’s 52,500; blanket late-tier training/hoarding advice does not fit T2/T3 progression|
+|[F2P blueprint](https://aoemdb.com/en/guides/f2p-blueprint/) · community, reported build 1.15.103.10017|Supports concentrating one formation and planning discretionary event spending|Reject its paid-pack section. VIP6 is listed at 90,000, but the account screen directly confirms 52.5K; blanket late-tier training/hoarding advice does not fit T2/T3 progression|
 |[Recurring modes](https://aoemdb.com/en/guides/game-modes/) · community, same reported build|Reports an Island Tactics idle cap of 12h|Use the actual mode screen before setting a claim rhythm; attempts and unlocks remain account-dependent|
 
-**Resulting recommendations:** give every scarce item a default policy and a reason to release it; use specialized speedups before universal; preserve core hero resources; let useful natural queues run between events; aim for attainable reward tiers; avoid applying T6/T8 stockpiling advice to a TC12/13 account. These are account-specific judgments, not newly observed inventory or guaranteed optimality.
+**Resulting recommendations:** give every scarce item a default policy and a reason to release it; use specialized speedups before universal; preserve core hero resources; let useful natural queues run between events; aim for attainable reward tiers; avoid applying T6/T8 stockpiling advice to this TC13 → TC14 account. These are account-specific judgments, not newly observed inventory or guaranteed optimality.
 
 **Conditional tips:** shared-tribe XP/stamina behavior, gathering’s scoring instant, buff snapshot timing, shield restrictions and current event thresholds require client evidence. The Fandom starter page was discoverable but failed to open fully; its skill-cost advice remains unconfirmed beyond the client’s upgrade preview.
+
+## Current photographed mechanics and recommendation basis
+
+Reviewed December 7, 2026 from IMG_7643–7678. These observations replace uncertainty where the account UI now supplies evidence; they do not prove unshown purchases or technology completions.
+
+|Mechanic|Current evidence|Planning consequence|
+|---|---|---|
+|TC14 queue and third hero|IMG_7672/7677 show 13 → 14 upgrading, latest 18:42:44 and 0/12 helps; Embassy 13 confirmed; third hero at 17|Do not pay TC14 twice or call it complete. Prepare TC15 prerequisites while it runs.|
+|Queue occupancy|IMG_7677–7678: construction 3/3, research 1/1, training 0/4; research rank absent|Collect remaining help, queue a useful funded follow-up; no mass T2 just to occupy training.|
+|Shared resource chests|Same generic names/counts across resource tabs; output description changes by selected tab; unique visible rows total 26.34M|Budget as one shared pool and confirm the use preview; do not multiply by four or add stale pack rows.|
+|VIP threshold / benefits|27.9K/52.5K, VIP5; building 2%, production/gathering 7%, training capacity 280|Threshold conflict resolved for this account. 27.9K is rounded; conversion remains unphotographed.|
+|Protection|620K cap per resource; stone 2.3K safe separately|Do not equate safe balances with protection or unopened packs.|
+|Formation load|1,200,600/17,400 =912,042/13,218 =540,063/7,827 =69|Current T2 load verified; partial gatherer fill can match a target.|
+|Task Mobilization|6 workers; 3-day cooldown; removes 2h from all current building queues; published/cooling|Coordinate useful queues, but verify readiness and worker release; do not assert repeatable immediate reductions.|
+|Trading Team|Market 4/4, +24% daily limit; effect text explicitly says daily exchange limit|No claim of better exchange rate; inspect actual quote before food-to-wood trading.|
+|Collective Project|First construction of a building type is instant after unlock|Do not generalize to upgrades or every building copy.|
+|Measured economy|Buildings+villagers sum 57,600/hour; active world rates 249K wood/252K stone|Production extrapolation is approximate gross; gathering includes finite nodes/downtime.|
+
+Reference [TC costs/prerequisites](https://aoemdb.com/en/buildings/town-center/) and [T3/deployment dependencies](https://aoemdb.com/en/research/university/) were checked in the mechanics review; the new queue and inventory observations come directly from the supplied images. The [Mulan skill pool](https://aoemdb.com/en/heroes/hua-mulan/) and [Attila support guide](https://aoemobileguides.com/attila-the-hun-talent-tree-build-skills-and-guide/) support selective leveling candidates, not a verified account-optimal pairing. [Gathering guidance](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) supports avoiding expensive blanket gatherer investment at this stage. No exact connected talent path is established by a formation portrait.
+
+Collecting TC14 help, budgeting the next quote from one shared chest pool, deferring VIP6, avoiding mass T2 recruitment and timing useful code activations are recommendations derived from the photographed account. No need to claim official corroboration for an effect already readable in its own client tooltip. Keep source disagreements distinct from account history.
