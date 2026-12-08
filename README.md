@@ -2,7 +2,13 @@
 
 An interactive timeline (D3) tracking figures, factions, places, and events for a readthrough of Blizzard's *World of Warcraft Chronicle* (Volumes 1–4). Events are plotted along one of two switchable axes — in-universe chronology (by era) or reading order (by volume/section) — instead of the force-graph "clue map" this project's sibling, [tSotG](../tSotG), uses. Each entity's narrative state is updated as the volumes are read.
 
-## Running locally
+## Age of Empires Mobile
+
+Open **More → Age of Empires Mobile** for [Dalkyel’s separate strategy desk](aoe-mobile/index.html). It contains the complete 18-section V7 consolidation, a free-to-play playbook for city/hero growth, PvP/alliance strength and Town Center progression, a dated mechanics review, and an account evidence log. The page works offline, including when opened directly. Search, expand/collapse and print controls enhance the static content.
+
+The original `AOE_Mobile_Master_Strategy_V7.md` remains unchanged. Maintained sources are `aoe-mobile/GUIDE.md`, `PLAYBOOK.md`, `RESEARCH.md` and `PROGRESS.md`. After editing them, run `npm run aoe:sync` to regenerate the page. Use the [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) for screenshot, progress and research updates so historical values, uncertain mechanics and dependent recommendations stay aligned. No new account screenshots have yet been imported; research dates do not establish current account values.
+
+## Running the journal
 
 No build step is needed. For automatic character updates, start the local server:
 
