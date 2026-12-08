@@ -105,8 +105,8 @@ Complete lower-level building requirements as they appear. Keep construction and
 |Attila 30|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Prioritize a useful level38 unlock when funded.|
 |Josephine 30, three stars|Choose for recovery and repeated fights; Warcry is already10. Planned sustain third hero at TC17.|
 |Rani 25|Compatible fallback; Warrior Queen targets the next hero. Hold at25 without a specific assigned unlock.|
-|Darius 25 + Narses 25, cavalry|Gather stone or the current shortage. Assign reachable economy talents; hold XP without a specific payoff.|
-|Cleopatra 25 + Nino 25, swords|Gather wood or the current shortage. Upgrade economy effects only when they improve useful trips.|
+|Darius 25 + Narses 25, cavalry|Dedicated gathering pair: Efficient Harvest on Darius, Rapid Gathering on Narses. Recorded total51%. Choose the next shortage; keep25.|
+|Cleopatra 25 + Nino 25, swords|Dedicated gathering pair: Efficient Harvest on Cleopatra, Rapid Gathering on Nino. Recorded editor total56%; confirm dispatch. Wood first while scarce; keep25.|
 |Joan 25 + Wu Wei 25, pikes|Backup for a favorable matchup or a fourth-march job. Save core archer materials.|
 |Gao Meng 25|Hold further XP and skill spending until a sword formation needs his support.|
 |Axel 15|Hold now. Reach 20 for talents only if an assigned compatible formation needs him.|
@@ -199,3 +199,16 @@ The displayed 52.1K is a rounded shared balance. Upgrade prices and book/scroll/
 |6|Wait and gather.|Waiting is the right choice when optional spending delays the main plan.|
 
 Keep the next main-path purchase and healing funded before optional construction. Do not spend coins or speedups merely to occupy all builders.
+
+## Hero pair by activity
+
+|Activity|Send or do|
+|---|---|
+|Routine affordable tribes|Mulan38 + Attila30 with archers.|
+|Repeated tribes with costly wounds|Mulan + Josephine30, or reduce target level.|
+|Timed normal-formation PvE damage|Mulan + Attila; protect survival enough to keep dealing damage.|
+|Join a PvP rally requesting eligible archers|Mulan + Attila unless the leader specifies another lineup; satisfy minimum tier.|
+|Join a PvP rally requesting another troop class|Use a compatible eligible formation of that class; do not force Mulan into the wrong troop type.|
+|Lead a PvP rally|Use the designated alliance leader unless assigned. A target-specific rally plan needs target, capacity, tier and current rules; no universal strongest pair is assumed.|
+
+Choosing recovery is about the limiting factor, not a blanket rule that PvE needs healing and PvP needs damage. Joining a rally does not establish that a hero’s recovery affects every allied march.

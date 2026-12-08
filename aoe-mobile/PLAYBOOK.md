@@ -72,3 +72,18 @@ Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enou
 5. Return to the TC15/T3 plan while waiting on a meaningful improvement. Keep 6,000 Empire Coins and recovery resources; do not reset a working talent build to guess at a separate mode.
 
 **Move on when:** a target stage is cleared or the next useful adjustment is identified. Repeating the same loss without a change is not progression.
+
+## Gathering team defaults
+
+1. Use Cleopatra25 + Nino25 with swordsmen for wood while wood is the main shortage; equip Efficient Harvest and Rapid Gathering on their respective owners. The recorded56% setup was shown in the editor, so confirm it is sent.
+2. Keep Darius25 + Narses25 with cavalry as the second dedicated gathering team; use Efficient Harvest and Rapid Gathering on their respective owners. Send them to the next needed resource. Their recorded total is51%.
+3. Use Mulan’s combat formation for extra safe gathering only while it has no combat job. Keep its combat talents.
+4. Keep the four gatherers at25; choose reachable Gathering Speed/Gather Resources talents and useful economy-skill ranks before more XP. No partner-testing rotation or reset is required.
+5. Prepare a further economy pair only as the fourth march unlock approaches; do not raise every level1 gathering candidate now.
+
+## Choose the combat pair by activity
+
+1. For routine affordable tribes, use Mulan + Attila with archers. Use Mulan + Josephine when repeated wounds make the activity costly; lowering the tribe level is also a valid fix.
+2. For alliance PvP rallies, read the requested troop class and minimum tier. Submit Mulan + Attila if eligible archers are wanted and no specific lineup is requested; otherwise use a compatible eligible formation or a different rally.
+3. Contribute to the designated rally leader while developing this account. If assigned to lead, check the exact enemy, rally capacity, troop tiers and applicable rules before investing in a lead build.
+4. Use a battle report only for a specific unresolved performance problem. No every-partner comparison is needed to follow these defaults.

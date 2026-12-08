@@ -97,6 +97,27 @@ Your bank has about **51.6K wood, 661K food, 722K stone and 346K gold**. Wood is
 
 At your current T2 load, each unit carries **69 resources**. A 540K node needs 7,827 units; 16,400 units carry 1,131,600. More carrying capacity helps with a larger node; it does not by itself increase gathering speed.
 
+### Your recommended gathering teams
+
+Keep these two dedicated pairs. **No partner-testing rotation is needed:** each combines two heroes with an early gathering skill, compatible troops and an already useful level25 investment.
+
+|Team|Troops|Economy skills to use|Job now|
+|---|---|---|---|
+|**Cleopatra25 + Nino25**|Swordsmen|Cleopatra: **Efficient Harvest**; Nino: **Rapid Gathering**|First dedicated team for wood while wood blocks the next purchase. Its recorded editor shows56% gathering bonus; confirm deployment before counting it as active.|
+|**Darius25 + Narses25**|Cavalry|Darius: **Efficient Harvest**; Narses: **Rapid Gathering**|Second dedicated team for the next shortage, including stone when needed. Its recorded formation shows51% gathering bonus.|
+|**Mulan + Attila**, when combat is idle|Archers|Keep the combat build|Use the spare march on a safe resource node; bring it back when combat needs it. Do not reset their talents for temporary gathering.|
+
+**Why these members:** the first hero in each dedicated pair has Efficient Harvest in its early skill pool; the partner has Rapid Gathering. Equip the actual gathering skill on each hero rather than buying a combat signature upgrade for economy. Cleopatra/Nino share swordsmen and Tactician style; Darius/Narses share cavalry and Warrior style. Those matches help formation compatibility, but combat attribute bonuses are not gathering speed. Hero rarity or a higher combat-power number alone does not make a better economic pair.
+
+1. Keep all four dedicated gatherers at25. Confirm their named economy skill is equipped and use reachable **Gathering Speed**, then **Gather Resources** talents on each hero’s own connected route.
+2. Price an economy-skill rank or reachable gathering talent before more hero XP. Keep shared skill points available for the main combat pair; do not level a combat signature simply to increase the hero’s power display.
+3. Assign resources by your next shortage. These economy skills affect **all resources**; Cleopatra is not inherently a wood specialist and Darius is not inherently a stone specialist. Redirect them when the budget changes.
+4. Send enough troops to carry the useful amount left in the node. More load does not itself increase gathering speed; avoid excess troops when their capacity is unused.
+5. Use the formation’s displayed total once. Do not add its component skills or talents to that total again. Compare full-trip useful returns only if a displayed effect is unclear; no routine reshuffling is required.
+6. For the fourth march, inspect available unused heroes’ gathering pools and the cost of reaching their useful unlock. Léo, Queen Dido and Yi Sun-shin are owned but only level1; do not raise all three now. Fund one compatible pair only when the fourth formation is close to deployment. TC17’s third hero slot is a different unlock; plan each team’s extra economy member after it opens.
+
+**Read the three economy effects separately:** gathering speed reduces time at a node; extra gathered resources improve yield under that effect’s rules; carrying capacity limits the load you can bring home. Travel time also affects resources per hour. The recorded56% versus51% totals are five percentage points apart, not proof of five-percent more whole-trip income or a reason to dismantle a functioning team.
+
 ### Step 2 — open chests for one ready purchase
 
 1. Choose the building, research or promotion you will start next.
@@ -228,6 +249,20 @@ Use the exact technology names below. Check a rank’s final price before starti
 |Recovery, repeated fights or a formation that collapses early|**Mulan38 leading + Josephine30**|Josephine’s **Warcry** combines damage and unit recovery after normal attacks. She already has three stars and Warcry10. Choose her when preserving units is worth more than the damage-support slot.|
 |Compatible fallback when Attila is unavailable|**Mulan38 + Rani25**|**Warrior Queen** grants double attack and Might to the next hero. Check who receives that effect in the actual slot order; it is targeted support, unlike Attila’s all-hero effect. Keep her available without automatically funding another partner to38.|
 |Balanced third-hero formation after TC17|**Mulan + Attila + Josephine**|Combines Mulan’s damage, Attila’s double-attack support and Josephine’s recovery. This is a future recommendation; the third slot is not unlocked yet.|
+
+### Which pair should you send to each activity?
+
+|Activity|Default decision for your account|When to change it|
+|---|---|---|
+|Routine world-map tribes you can comfortably beat|**Mulan38 leading + Attila30, archers.** Prioritize efficient damage and useful rewards.|If normal farming leaves costly wounds, use **Mulan + Josephine30**, or lower the tribe level. Recovery is not needed simply because an activity is PvE.|
+|Harder tribe fights or several fights without returning|**Mulan + Josephine**, when maintaining unit strength is the limiting factor.|Use Attila instead when you already survive comfortably and faster damage is the useful improvement. Do not push a costly target solely because recovery is available.|
+|Timed PvE damage objective|**Mulan + Attila**, if the mode uses normal formations and supports archers.|Use Josephine only if the formation dies too early to deliver useful damage. Separate minigame rules still apply.|
+|Joining an alliance PvP rally|**Follow the rally leader’s requested troop type and minimum tier first.** If your archers qualify and no special lineup is requested, Mulan + Attila is your default archer submission.|If the rally requests another class, send a compatible formation of that class or another eligible rally. Do not put cavalry under Mulan merely to keep the pair, substitute Josephine automatically because it is PvP, or assume your support skill affects every allied march.|
+|Leading an alliance PvP rally|Let the alliance’s designated developed rally leader lead. Your current plan is to contribute eligible troops while developing the TC14 archer army.|If the alliance assigns you the lead, choose for that exact target and rally rules. Mulan + Attila is the starting archer damage pair, not proof that this account is ready to lead against a particular defense. Check target, troop tier, rally capacity and applicable bonuses first.|
+
+**Your quick rule:** ordinary tribes → **Mulan + Attila**; costly repeated tribe fights → **Mulan + Josephine**; PvP rally participation → **the requested eligible troops first**, then your default compatible pair. No rotation through every partner is required. The PvE/PvP label alone does not select a partner: killing speed, survival, counters and your role do.
+
+For rally-specific advice, only the rally’s requested class/tier, target and whether you lead or join are needed first. Do not spend for a separate rally build before those are defined. Detailed carryover of joining heroes’ skills and attributes must follow the actual rally rules; a normal-march skill tooltip alone does not establish an alliance-wide effect.
 
 ### Which bonuses make a combination stronger?
 
