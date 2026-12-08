@@ -82,6 +82,21 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 
 Complete lower-level building requirements as they appear. Keep construction and research working in parallel.
 
+## University research decisions
+
+|Technology / target|Do this now|
+|---|---|
+|Archers’ Defense 1: 2 → 3|Next after current cavalry research; plan51K wood/51K food/76K stone.|
+|Skilled Archers: 0 → 1|Next after archer Defense3; plan110K wood/110K food/170K stone.|
+|Other Skilled types: 0 → 1|After the useful archer unlock; prerequisite for all Health1 nodes.|
+|All four Health 1: target3|After all four Skilled unlocks; archers first. University12 is the planning gate for rank3.|
+|Deployable Troops 1: target1|After all four Health1 reach3; adds a march.|
+|Research Speed 1 / Building Speed 1: 4 → 5|After University13; compare future time saved with the delay and cost.|
+|Wood Gathering 1: 4 → 5|Reachable planning gate at University11; take only for a persistent wood bottleneck.|
+|Stone / Gold Gathering 1: 1 → 2|Planning gate University12; take the resource you will gather.|
+|Gathering Troops’ Attack / Defense → Production2 → Speed2|Hold while this long chain delays T3 archers or the fourth march.|
+|Mercenary / Castle / Warhorse / Imperial Strategy|Inspect unlock and currency first; later reference is not permission to spend now.|
+
 ## Hero and formation priorities
 
 |Hero or formation|Next recommendation|

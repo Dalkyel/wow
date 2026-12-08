@@ -34,6 +34,16 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 **Move on when:** construction is advancing the TC15 chain, research is advancing T3 archers, and the next purchase is funded.
 
+## Next research session
+
+1. Finish the paid cavalry Defense rank; choose Archers’ Defense 1 rank 3, then Skilled Archers. Plan 161K wood, 161K food and 246K stone for these two new purchases; check the final quotes.
+2. Build a useful T3 archer batch. Then unlock the other three Skilled types without promoting every troop.
+3. After all Skilled unlocks, bring all four Health 1 nodes to rank 3, archers first; then research Deployable Troops 1.
+4. Keep University construction on the TC15 path. The fourth-march planning gate is University12; rank5 Research/Building Speed1 instead lists University13. Verify a differing lock in the client.
+5. Fit Wood Gathering1 rank5 or a useful Stone/Gold Gathering rank only when it solves a repeated shortage. Keep the longer Production2/Speed2 chain behind the current unlocks.
+
+**Move on when:** the next named research is funded, the current lock is understood and its queue is advancing a useful unlock.
+
 ## Next hero session
 
 1. Keep Mulan at 38. Keep Military Tactics Mastery1/1; follow connected Might Increase, Normal Attack Damage, Skill Damage and Hero Damage toward Intrepid Warrior1/1 when available. No reset is justified by the visible early branch.

@@ -1,0 +1,1895 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-08",
+  "sources": {
+    "university": {
+      "url": "https://aoemdb.com/en/research/university/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "castle": {
+      "url": "https://aoemdb.com/en/research/advanced-castle/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "mercenary": {
+      "url": "https://aoemdb.com/en/research/mercenary/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "warhorse": {
+      "url": "https://aoemdb.com/en/research/warhorse/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "alliance": {
+      "url": "https://aoemdb.com/en/research/alliance/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "systems": {
+      "url": "https://aoemdb.com/en/technologies/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "buildings": {
+      "url": "https://aoemdb.com/en/buildings/university/",
+      "checked": "2026-12-08",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10017",
+      "confidence": "Client requirements take precedence; not publisher confirmation."
+    }
+  },
+  "coverage": "Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean unreviewed, not root. No account rank is inferred from these definitions; ACCOUNT.md owns progress.",
+  "trees": [
+    {
+      "id": "military",
+      "name": "University — Military",
+      "scope": "personal",
+      "currency": "Resources; later Torch of Enlightenment",
+      "coverage": "Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.",
+      "policy": "Now: T3 archers, then fourth march.",
+      "source": "university"
+    },
+    {
+      "id": "economy",
+      "name": "University — Economy",
+      "scope": "personal",
+      "currency": "Resources",
+      "coverage": "First and second production/speed chains; selected rank quotes.",
+      "policy": "Support the current shortage; rank5 speed nodes wait for University13.",
+      "source": "university"
+    },
+    {
+      "id": "imperial",
+      "name": "University — Imperial Strategy",
+      "scope": "personal",
+      "currency": "Check current panel",
+      "coverage": "Branch presence confirmed; individual dependencies not imported.",
+      "policy": "Hold until its current unlock panel and account branch are supplied.",
+      "source": "university"
+    },
+    {
+      "id": "castle",
+      "name": "Advanced Castle / Castle Facilities",
+      "scope": "personal",
+      "currency": "Technique Points",
+      "coverage": "Selected foundation dependencies only. Terminology/unlock needs client confirmation.",
+      "policy": "Later: compare economy/recovery with the active troop class after unlock.",
+      "source": "castle"
+    },
+    {
+      "id": "mercenary",
+      "name": "Mercenary Camp research",
+      "scope": "personal",
+      "currency": "Resources; Mercenary Knowledge Points by stage",
+      "coverage": "StageI archer node names; later stage registry only. Full costs/edges not imported.",
+      "policy": "Later: inspect eligibility; retain archer focus; no knowledge exchange now.",
+      "source": "mercenary"
+    },
+    {
+      "id": "warhorse",
+      "name": "War Horse Insights",
+      "scope": "personal",
+      "currency": "Insight Points",
+      "coverage": "First breeding dependency cluster only; repeated later names intentionally excluded.",
+      "policy": "Later: only when mounts/breeding and point income are actually unlocked.",
+      "source": "warhorse"
+    },
+    {
+      "id": "alliance",
+      "name": "Alliance Science",
+      "scope": "alliance",
+      "currency": "Donated resources / Alliance Coins",
+      "coverage": "First Politics cluster; branch names and reference source.",
+      "policy": "Now: follow alliance-selected donations within the city budget. Officers choose the tree.",
+      "source": "alliance"
+    },
+    {
+      "id": "hero",
+      "name": "Hero talents, skill pools and rank advancement",
+      "scope": "personal",
+      "currency": "Talent points / skill points / medals / XP are separate",
+      "coverage": "Maintained in hero-catalog.json, HEROES.md and ACCOUNT.md.",
+      "policy": "Now: Mulan38 combat and four level25 gatherers; use named routes.",
+      "source": "systems"
+    },
+    {
+      "id": "villagers",
+      "name": "Villager codes",
+      "scope": "personal",
+      "currency": "Workers; inspect code unlock cost",
+      "coverage": "Three owned code names/effects in ACCOUNT.md; full unlock graph unknown.",
+      "policy": "Now: check Task Mobilization readiness; no assumed immediate reuse.",
+      "source": "systems"
+    },
+    {
+      "id": "kingdom",
+      "name": "Alliance active skills / kingdom decrees",
+      "scope": "officer / kingdom",
+      "currency": "Check activating role and system",
+      "coverage": "Reference registry, not a personal research graph.",
+      "policy": "Coordinate announced windows; never budget a kingdom buff as permanently active.",
+      "source": "systems"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "mil.train1",
+      "name": "All Unit Types' Training Speed 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [],
+      "source": "university",
+      "source_anchor": "n10101"
+    },
+    {
+      "id": "mil.swords.attack1",
+      "name": "Swordsmen's Attack 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.train1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10201"
+    },
+    {
+      "id": "mil.swords.trainee",
+      "name": "Trainee Swordsmen",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.swords.attack1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10301"
+    },
+    {
+      "id": "mil.pikes.attack1",
+      "name": "Pikemen's Attack 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.train1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10202"
+    },
+    {
+      "id": "mil.pikes.trainee",
+      "name": "Trainee Pikemen",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.pikes.attack1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10302"
+    },
+    {
+      "id": "mil.cavalry.attack1",
+      "name": "Cavalry's Attack 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.train1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10203"
+    },
+    {
+      "id": "mil.cavalry.trainee",
+      "name": "Trainee Cavalry",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.cavalry.attack1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10303"
+    },
+    {
+      "id": "mil.archers.attack1",
+      "name": "Archers's Attack 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.train1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10204"
+    },
+    {
+      "id": "mil.archers.trainee",
+      "name": "Trainee Archers",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.archers.attack1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10304"
+    },
+    {
+      "id": "mil.hospital1",
+      "name": "Hospital Capacity 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.swords.trainee",
+          "rank": 1
+        },
+        {
+          "id": "mil.pikes.trainee",
+          "rank": 1
+        },
+        {
+          "id": "mil.cavalry.trainee",
+          "rank": 1
+        },
+        {
+          "id": "mil.archers.trainee",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10401"
+    },
+    {
+      "id": "mil.swords.defense1",
+      "name": "Swordsmen's Defense 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.hospital1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10501"
+    },
+    {
+      "id": "mil.swords.skilled",
+      "name": "Skilled Swordsmen",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.swords.defense1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10601",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 110000,
+            "food": 110000,
+            "stone": 170000,
+            "gold": 0
+          },
+          "base_minutes": 240,
+          "building_gates": {
+            "University": 10
+          },
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.pikes.defense1",
+      "name": "Pikemen's Defense 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.hospital1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10502"
+    },
+    {
+      "id": "mil.pikes.skilled",
+      "name": "Skilled Pikemen",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.pikes.defense1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10602",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 110000,
+            "food": 110000,
+            "stone": 170000,
+            "gold": 0
+          },
+          "base_minutes": 240,
+          "building_gates": {
+            "University": 10
+          },
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.cavalry.defense1",
+      "name": "Cavalry's Defense 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.hospital1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10503"
+    },
+    {
+      "id": "mil.cavalry.skilled",
+      "name": "Skilled Cavalry",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.cavalry.defense1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10603",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 110000,
+            "food": 110000,
+            "stone": 170000,
+            "gold": 0
+          },
+          "base_minutes": 240,
+          "building_gates": {
+            "University": 10
+          },
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.archers.defense1",
+      "name": "Archers's Defense 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.hospital1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10504",
+      "rank_quotes": [
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 51000,
+            "food": 51000,
+            "stone": 76000,
+            "gold": 0
+          },
+          "base_minutes": 169,
+          "building_gates": {
+            "University": 10
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.archers.skilled",
+      "name": "Skilled Archers",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.archers.defense1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10604",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 110000,
+            "food": 110000,
+            "stone": 170000,
+            "gold": 0
+          },
+          "base_minutes": 240,
+          "building_gates": {
+            "University": 10
+          },
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.swords.health1",
+      "name": "Swordsmen's Health 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.swords.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.pikes.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.cavalry.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.archers.skilled",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10701",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 60000,
+            "food": 60000,
+            "stone": 90000,
+            "gold": 0
+          },
+          "base_minutes": 204,
+          "building_gates": {
+            "University": 10
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 2,
+          "resources": {
+            "wood": 90000,
+            "food": 90000,
+            "stone": 130000,
+            "gold": 0
+          },
+          "base_minutes": 307,
+          "building_gates": {
+            "University": 11
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 130000,
+            "food": 130000,
+            "stone": 200000,
+            "gold": 0
+          },
+          "base_minutes": 460,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.pikes.health1",
+      "name": "Pikemen's Health 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.swords.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.pikes.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.cavalry.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.archers.skilled",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10702",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 60000,
+            "food": 60000,
+            "stone": 90000,
+            "gold": 0
+          },
+          "base_minutes": 204,
+          "building_gates": {
+            "University": 10
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 2,
+          "resources": {
+            "wood": 90000,
+            "food": 90000,
+            "stone": 130000,
+            "gold": 0
+          },
+          "base_minutes": 307,
+          "building_gates": {
+            "University": 11
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 130000,
+            "food": 130000,
+            "stone": 200000,
+            "gold": 0
+          },
+          "base_minutes": 460,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.cavalry.health1",
+      "name": "Cavalry's Health 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.swords.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.pikes.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.cavalry.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.archers.skilled",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10703",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 60000,
+            "food": 60000,
+            "stone": 90000,
+            "gold": 0
+          },
+          "base_minutes": 204,
+          "building_gates": {
+            "University": 10
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 2,
+          "resources": {
+            "wood": 90000,
+            "food": 90000,
+            "stone": 130000,
+            "gold": 0
+          },
+          "base_minutes": 307,
+          "building_gates": {
+            "University": 11
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 130000,
+            "food": 130000,
+            "stone": 200000,
+            "gold": 0
+          },
+          "base_minutes": 460,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.archers.health1",
+      "name": "Archers's Health 1",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.swords.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.pikes.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.cavalry.skilled",
+          "rank": 1
+        },
+        {
+          "id": "mil.archers.skilled",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10704",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 60000,
+            "food": 60000,
+            "stone": 90000,
+            "gold": 0
+          },
+          "base_minutes": 204,
+          "building_gates": {
+            "University": 10
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 2,
+          "resources": {
+            "wood": 90000,
+            "food": 90000,
+            "stone": 130000,
+            "gold": 0
+          },
+          "base_minutes": 307,
+          "building_gates": {
+            "University": 11
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 130000,
+            "food": 130000,
+            "stone": 200000,
+            "gold": 0
+          },
+          "base_minutes": 460,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.deploy1",
+      "name": "Deployable Troops 1",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.swords.health1",
+          "rank": 3
+        },
+        {
+          "id": "mil.pikes.health1",
+          "rank": 3
+        },
+        {
+          "id": "mil.cavalry.health1",
+          "rank": 3
+        },
+        {
+          "id": "mil.archers.health1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10801",
+      "rank_quotes": [
+        {
+          "rank": 1,
+          "resources": {
+            "wood": 370000,
+            "food": 310000,
+            "stone": 400000,
+            "gold": 400000
+          },
+          "base_minutes": 960,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 3,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "mil.swords.attack2",
+      "name": "Swordsmen's Attack 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10901"
+    },
+    {
+      "id": "mil.swords.advanced",
+      "name": "Advanced Swordsmen",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.swords.attack2",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n11001"
+    },
+    {
+      "id": "mil.pikes.attack2",
+      "name": "Pikemen's Attack 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10902"
+    },
+    {
+      "id": "mil.pikes.advanced",
+      "name": "Advanced Pikemen",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.pikes.attack2",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n11002"
+    },
+    {
+      "id": "mil.cavalry.attack2",
+      "name": "Cavalry's Attack 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10903"
+    },
+    {
+      "id": "mil.cavalry.advanced",
+      "name": "Advanced Cavalry",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.cavalry.attack2",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n11003"
+    },
+    {
+      "id": "mil.archers.attack2",
+      "name": "Archers's Attack 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy1",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n10904"
+    },
+    {
+      "id": "mil.archers.advanced",
+      "name": "Advanced Archers",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.archers.attack2",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n11004"
+    },
+    {
+      "id": "mil.deploy2",
+      "name": "Deployable Troops 2",
+      "tree": "military",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "mil.swords.advanced",
+          "rank": 1
+        },
+        {
+          "id": "mil.pikes.advanced",
+          "rank": 1
+        },
+        {
+          "id": "mil.cavalry.advanced",
+          "rank": 1
+        },
+        {
+          "id": "mil.archers.advanced",
+          "rank": 1
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n11101"
+    },
+    {
+      "id": "eco.protect1",
+      "name": "Resource Protection 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [],
+      "source": "university",
+      "source_anchor": "n20101"
+    },
+    {
+      "id": "eco.mill1",
+      "name": "Production of Mills 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.protect1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20201"
+    },
+    {
+      "id": "eco.villagers1",
+      "name": "Production of Villagers 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.protect1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20202"
+    },
+    {
+      "id": "eco.lumber1",
+      "name": "Production of Lumber Camps 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.protect1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20203"
+    },
+    {
+      "id": "eco.load",
+      "name": "Troop Load",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.mill1",
+          "rank": 3
+        },
+        {
+          "id": "eco.villagers1",
+          "rank": 3
+        },
+        {
+          "id": "eco.lumber1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20301"
+    },
+    {
+      "id": "eco.food1",
+      "name": "Food Gathering 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.load",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20401"
+    },
+    {
+      "id": "eco.wood1",
+      "name": "Wood Gathering 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.load",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20402",
+      "rank_quotes": [
+        {
+          "rank": 5,
+          "resources": {
+            "wood": 38000,
+            "food": 25000,
+            "stone": 25000,
+            "gold": 0
+          },
+          "base_minutes": 123,
+          "building_gates": {
+            "University": 11
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "eco.building1",
+      "name": "Building Speed 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.wood1",
+          "rank": 3
+        },
+        {
+          "id": "eco.food1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20501",
+      "rank_quotes": [
+        {
+          "rank": 5,
+          "resources": {
+            "wood": 110000,
+            "food": 76000,
+            "stone": 76000,
+            "gold": 0
+          },
+          "base_minutes": 386,
+          "building_gates": {
+            "University": 13
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "eco.research1",
+      "name": "Research Speed 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.wood1",
+          "rank": 3
+        },
+        {
+          "id": "eco.food1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20502",
+      "rank_quotes": [
+        {
+          "rank": 5,
+          "resources": {
+            "wood": 110000,
+            "food": 76000,
+            "stone": 76000,
+            "gold": 0
+          },
+          "base_minutes": 386,
+          "building_gates": {
+            "University": 13
+          },
+          "minimum_age_number": 2,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "eco.quarry1",
+      "name": "Production of Quarries 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.research1",
+          "rank": 3
+        },
+        {
+          "id": "eco.building1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20601"
+    },
+    {
+      "id": "eco.mine1",
+      "name": "Production of Gold Mines 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.research1",
+          "rank": 3
+        },
+        {
+          "id": "eco.building1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20602"
+    },
+    {
+      "id": "eco.stone1",
+      "name": "Stone Gathering 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.research1",
+          "rank": 3
+        },
+        {
+          "id": "eco.building1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20603",
+      "rank_quotes": [
+        {
+          "rank": 2,
+          "resources": {
+            "wood": 65000,
+            "food": 44000,
+            "stone": 44000,
+            "gold": 44000
+          },
+          "base_minutes": 290,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 3,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 98000,
+            "food": 65000,
+            "stone": 65000,
+            "gold": 65000
+          },
+          "base_minutes": 436,
+          "building_gates": {
+            "University": 13
+          },
+          "minimum_age_number": 3,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "eco.gold1",
+      "name": "Gold Gathering 1",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.research1",
+          "rank": 3
+        },
+        {
+          "id": "eco.building1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20604",
+      "rank_quotes": [
+        {
+          "rank": 2,
+          "resources": {
+            "wood": 65000,
+            "food": 44000,
+            "stone": 44000,
+            "gold": 44000
+          },
+          "base_minutes": 290,
+          "building_gates": {
+            "University": 12
+          },
+          "minimum_age_number": 3,
+          "status": "community estimate; confirm client quote"
+        },
+        {
+          "rank": 3,
+          "resources": {
+            "wood": 98000,
+            "food": 65000,
+            "stone": 65000,
+            "gold": 65000
+          },
+          "base_minutes": 436,
+          "building_gates": {
+            "University": 13
+          },
+          "minimum_age_number": 3,
+          "status": "community estimate; confirm client quote"
+        }
+      ]
+    },
+    {
+      "id": "eco.gather-attack",
+      "name": "Gathering Troops' Attack",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.gold1",
+          "rank": 3
+        },
+        {
+          "id": "eco.stone1",
+          "rank": 3
+        },
+        {
+          "id": "eco.mine1",
+          "rank": 3
+        },
+        {
+          "id": "eco.quarry1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20701"
+    },
+    {
+      "id": "eco.gather-defense",
+      "name": "Gathering Troops' Defense",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.gold1",
+          "rank": 3
+        },
+        {
+          "id": "eco.stone1",
+          "rank": 3
+        },
+        {
+          "id": "eco.mine1",
+          "rank": 3
+        },
+        {
+          "id": "eco.quarry1",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20702"
+    },
+    {
+      "id": "eco.mill2",
+      "name": "Production of Mills 2",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.gather-defense",
+          "rank": 3
+        },
+        {
+          "id": "eco.gather-attack",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20801"
+    },
+    {
+      "id": "eco.lumber2",
+      "name": "Production of Lumber Camps 2",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.gather-defense",
+          "rank": 3
+        },
+        {
+          "id": "eco.gather-attack",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20802"
+    },
+    {
+      "id": "eco.quarry2",
+      "name": "Production of Quarries 2",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.gather-defense",
+          "rank": 3
+        },
+        {
+          "id": "eco.gather-attack",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20803"
+    },
+    {
+      "id": "eco.mine2",
+      "name": "Production of Gold Mines 2",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.gather-defense",
+          "rank": 3
+        },
+        {
+          "id": "eco.gather-attack",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20804"
+    },
+    {
+      "id": "eco.building2",
+      "name": "Building Speed 2",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.mine2",
+          "rank": 3
+        },
+        {
+          "id": "eco.quarry2",
+          "rank": 3
+        },
+        {
+          "id": "eco.lumber2",
+          "rank": 3
+        },
+        {
+          "id": "eco.mill2",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20901"
+    },
+    {
+      "id": "eco.research2",
+      "name": "Research Speed 2",
+      "tree": "economy",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "eco.mine2",
+          "rank": 3
+        },
+        {
+          "id": "eco.quarry2",
+          "rank": 3
+        },
+        {
+          "id": "eco.lumber2",
+          "rank": 3
+        },
+        {
+          "id": "eco.mill2",
+          "rank": 3
+        }
+      ],
+      "source": "university",
+      "source_anchor": "n20902"
+    },
+    {
+      "id": "castle.camp",
+      "name": "Mercenary Camp",
+      "tree": "castle",
+      "max_rank": 12,
+      "requires": null,
+      "source": "castle",
+      "note": "Foundation gates need client confirmation; distinct from same-named city building."
+    },
+    {
+      "id": "castle.training",
+      "name": "Training Ground",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.camp",
+          "rank": 1
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.hall",
+      "name": "Training Hall",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.camp",
+          "rank": 1
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.wood",
+      "name": "Wood Workshop",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.camp",
+          "rank": 1
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.mill",
+      "name": "Milling Workshop",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.camp",
+          "rank": 1
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.armament",
+      "name": "Armament Enhancement",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.training",
+          "rank": 5
+        },
+        {
+          "id": "castle.hall",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.evasion",
+      "name": "Tactical Evasion",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.training",
+          "rank": 5
+        },
+        {
+          "id": "castle.hall",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.stone",
+      "name": "Stone Workshop",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.wood",
+          "rank": 5
+        },
+        {
+          "id": "castle.mill",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.gold",
+      "name": "Gold Workshop",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.wood",
+          "rank": 5
+        },
+        {
+          "id": "castle.mill",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.armory",
+      "name": "Armory",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.armament",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.armor",
+      "name": "Armor Depot",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.evasion",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.care",
+      "name": "Emergency Care",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.stone",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.infirmary",
+      "name": "Infirmary Expansion",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.gold",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.shelter",
+      "name": "Shelter",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.armory",
+          "rank": 5
+        },
+        {
+          "id": "castle.armor",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "castle.harvest",
+      "name": "Chamber of Harvest",
+      "tree": "castle",
+      "max_rank": 10,
+      "requires": [
+        {
+          "id": "castle.care",
+          "rank": 5
+        },
+        {
+          "id": "castle.infirmary",
+          "rank": 5
+        }
+      ],
+      "source": "castle"
+    },
+    {
+      "id": "merc.attack",
+      "name": "Archers' Attack Bonus",
+      "tree": "mercenary",
+      "max_rank": 5,
+      "requires": null,
+      "source": "mercenary",
+      "stage": 1,
+      "note": "Branch membership verified; dependency edges and per-rank costs not imported."
+    },
+    {
+      "id": "merc.defense",
+      "name": "Archers' Defense Bonus",
+      "tree": "mercenary",
+      "max_rank": 5,
+      "requires": null,
+      "source": "mercenary",
+      "stage": 1,
+      "note": "Branch membership verified; dependency edges and per-rank costs not imported."
+    },
+    {
+      "id": "merc.health",
+      "name": "Archers' Health Bonus",
+      "tree": "mercenary",
+      "max_rank": 5,
+      "requires": null,
+      "source": "mercenary",
+      "stage": 1,
+      "note": "Branch membership verified; dependency edges and per-rank costs not imported."
+    },
+    {
+      "id": "horse.keen",
+      "name": "Keen Eye for Steeds",
+      "tree": "warhorse",
+      "max_rank": 5,
+      "requires": null,
+      "source": "warhorse"
+    },
+    {
+      "id": "horse.natural",
+      "name": "Natural Advantage",
+      "tree": "warhorse",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "horse.keen",
+          "rank": 1
+        }
+      ],
+      "source": "warhorse",
+      "stage": "first occurrence"
+    },
+    {
+      "id": "horse.legacy",
+      "name": "Legacy Inheritance",
+      "tree": "warhorse",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "horse.keen",
+          "rank": 1
+        }
+      ],
+      "source": "warhorse",
+      "stage": "first occurrence"
+    },
+    {
+      "id": "horse.talent",
+      "name": "Exceptional Talent",
+      "tree": "warhorse",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "horse.keen",
+          "rank": 1
+        }
+      ],
+      "source": "warhorse",
+      "stage": "first occurrence"
+    },
+    {
+      "id": "horse.blood",
+      "name": "Bloodline Stability",
+      "tree": "warhorse",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "horse.natural",
+          "rank": 1
+        },
+        {
+          "id": "horse.legacy",
+          "rank": 1
+        },
+        {
+          "id": "horse.talent",
+          "rank": 1
+        }
+      ],
+      "source": "warhorse"
+    },
+    {
+      "id": "alliance.great1",
+      "name": "Great Alliance",
+      "tree": "alliance",
+      "max_rank": 1,
+      "requires": null,
+      "source": "alliance",
+      "stage": "first Politics node"
+    },
+    {
+      "id": "alliance.defense",
+      "name": "Central Defense",
+      "tree": "alliance",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "alliance.great1",
+          "rank": 1
+        }
+      ],
+      "source": "alliance",
+      "stage": "first Politics occurrence"
+    },
+    {
+      "id": "alliance.construction",
+      "name": "Alliance Construction",
+      "tree": "alliance",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "alliance.great1",
+          "rank": 1
+        }
+      ],
+      "source": "alliance",
+      "stage": "first Politics occurrence"
+    },
+    {
+      "id": "alliance.wall",
+      "name": "Wall Reinforcement",
+      "tree": "alliance",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "alliance.great1",
+          "rank": 1
+        }
+      ],
+      "source": "alliance",
+      "stage": "first Politics occurrence"
+    },
+    {
+      "id": "alliance.valor",
+      "name": "Valor in Combat",
+      "tree": "alliance",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "alliance.great1",
+          "rank": 1
+        }
+      ],
+      "source": "alliance",
+      "stage": "first Politics occurrence"
+    },
+    {
+      "id": "alliance.great2",
+      "name": "Great Alliance",
+      "tree": "alliance",
+      "max_rank": 1,
+      "requires": [
+        {
+          "id": "alliance.defense",
+          "rank": 1
+        },
+        {
+          "id": "alliance.construction",
+          "rank": 1
+        },
+        {
+          "id": "alliance.wall",
+          "rank": 1
+        },
+        {
+          "id": "alliance.valor",
+          "rank": 1
+        }
+      ],
+      "source": "alliance",
+      "stage": "second Politics occurrence"
+    }
+  ],
+  "account_reference": "ACCOUNT.md",
+  "unknowns": [
+    "Current rank-specific in-game research quotes and local building/season gates",
+    "Unshown Health1 and Deployable Troops1 ranks",
+    "Alliance science progress and officer priorities",
+    "Mercenary, castle, warhorse and Imperial Strategy account availability"
+  ],
+  "building_reference": [
+    {
+      "name": "University14",
+      "requires": {
+        "Town Center": 14,
+        "House": 14
+      },
+      "resources": {
+        "wood": 450000,
+        "food": 450000,
+        "stone": 450000,
+        "gold": 450000
+      },
+      "base_minutes": 480,
+      "status": "community estimate; not an account purchase",
+      "source": "buildings"
+    }
+  ]
+}

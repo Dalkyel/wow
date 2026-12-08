@@ -24,6 +24,8 @@ The index page is an **action-only playbook for this account**. Render only the 
 - `aoe-mobile/HEROES.md`: Markdown-only general reference for leveling, talent and skill-point procedures, practical early options, gathering choices and hero-specific spending mistakes.
 - `aoe-mobile/HERO_LIBRARY.md`: Markdown-only generated individual hero entries; edit `hero-catalog.json` and rerun sync instead of editing the generated file independently.
 - `aoe-mobile/TIPS.md`: concrete techniques for queues, gathering, heroes, stamina, events and alliance play, with clear actions and concise applicability limits; supporting sources stay in RESEARCH.md.
+- `aoe-mobile/tree-catalog.json`: curated research dependencies, required ranks, selected rank-specific resource/time/building gates and source confidence; unknown prerequisites stay null. ACCOUNT.md owns account progress.
+- `aoe-mobile/TREE_LIBRARY.md`: generated Markdown-only progression-tree reference. `scripts/sync-aoe-trees.cjs` builds it during normal sync; do not render it on the action-only page or edit it independently. Keep graph integrity and partial-coverage labels honest.
 - `aoe-mobile/RESEARCH.md`: dated claim-level sources, conflicts, applicability and open mechanics. Keep it outside the generated reading page; use it internally to qualify disputed mechanics.
 - `aoe-mobile/ACCOUNT.md`: Markdown-only current account overview, preferences, current unknowns and replacement policy. No progress log, timeline, historical snapshots or old/new comparisons.
 - `scripts/sync-aoe-mobile.cjs`: deterministic Markdown-to-static-page generator. `guide.css` and `guide.js` provide styling, search, disclosure and print. Edit the Markdown first; regenerate HTML with `npm run aoe:sync`.

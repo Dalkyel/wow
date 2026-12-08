@@ -102,8 +102,8 @@ Use available safe chests for worthwhile upgrades and recovery. Save flexibility
 Food Gathering 1, Troop Load, Resource Protection 1 and the first Mill, Lumber Camp and Villager Production nodes are already 5/5.
 
 1. Keep the T3 archer unlock as your next military research goal.
-2. Consider Research Speed 1 from 4 to 5 when its cost and time saved on upcoming research justify the delay.
-3. Consider Building Speed 1 from 4 to 5 for your construction plan. Do not budget a reduction to an already-running timer unless the game applies it.
+2. After University 13, compare Research Speed 1 from 4 → 5 with the next military unlock. Take it before a long run of research only if its extra speed repays the delay.
+3. After University 13, consider Building Speed 1 from 4 → 5 for the TC15–17 construction plan. Do not budget a reduction to an already-running timer unless the game applies it.
 4. Consider Wood Gathering 1 from 4 to 5 if wood gathering remains the bottleneck.
 5. Add Stone or Gold Gathering ranks when those resources repeatedly block useful purchases. Both are already rank 1.
 
@@ -123,7 +123,7 @@ Keep **Mulan 38 + Rani 25** as the working archer pair until the partner tests j
 
 1. Research Archers’ Defense 1 from 2/5 to rank 3.
 2. Open Skilled Archers, currently 0/1 and locked.
-3. Complete any University or other requirement listed by the lock.
+3. Check the lock panel. The planning gate is University 10, which your level-12 University exceeds; upgrade another building only if the current panel actually requires it.
 4. Fund and research Skilled Archers.
 
 The unlock path needs Defense rank 3. You do not need to max that Defense node to rank 5 solely to unlock T3.
@@ -150,18 +150,50 @@ Do not promote the entire army at once. Idle training queues are acceptable whil
 
 ## Army — unlock the fourth march
 
-Do this alongside the Town Center path, after securing your first useful T3 archer formation.
+After securing a useful T3 archer formation, complete the shared military path. Keep the TC15 building branches working alongside it.
 
-1. Finish Cavalry’s Defense 1 from rank 2 toward 3, then raise Archers’ Defense 1 from 2 to 3 and unlock Skilled Archers.
-2. Keep Swordsmen’s and Pikemen’s Defense 1 at their completed rank 3; no further Defense ranks are needed for their Skilled unlocks.
-3. Research all four Skilled unit unlocks: archers, swordsmen, pikemen and cavalry. Unlocking a troop type does not require promoting every unit of that type.
-4. Open the four Health 1 technologies. Work each to rank 3, completing any listed requirements first.
-5. Research Deployable Troops 1.
-6. Create a fourth formation with two compatible heroes and a clear job. Start with gathering if that best supports the city plan.
+1. Finish Cavalry’s Defense 1 toward rank 3, then Archers’ Defense 1 from 2 → 3 and **Skilled Archers 1/1**. Swordsmen’s and Pikemen’s Defense 1 are already 3/5; leave them there.
+2. Research **Skilled Swordsmen**, **Skilled Pikemen** and **Skilled Cavalry**, each to **1/1**. Start a node only when its matching Defense rank 3 is complete. Unlocking a troop type does not mean promoting the entire army.
+3. Once all four Skilled unlocks are complete, research **Archers’ Health 1 to rank 3** first, then the swordsmen, pikemen and cavalry **Health 1 technologies to rank 3 each**. Check the actual current ranks first. These Health nodes share the all-four-Skilled gate; one Skilled unlock alone is insufficient.
+4. Research **Deployable Troops 1 to 1/1** only after all four Health 1 nodes reach rank 3.
+5. Confirm a fourth formation can deploy, then assign two compatible available heroes and a useful gathering job. Price their needed upgrades before investing in reserves.
 
-**Before spending on the new pair:** make sure the march is close to unlocking, you have compatible heroes available and you can afford their useful upgrades. Do not heavily level a lone reserve hero without a partner.
+**Building gate:** University 12 is the planning minimum for Health 1 rank 3 and Deployable Troops 1. Check the game’s requirement panel if a lock differs. Continue University 14 for TC15; do not wait for it solely because the fourth march is research-based.
 
-**What this unlocks:** another deployable march. Town Center 17’s third hero slot is a separate upgrade.
+**Move on when:** the fourth march is unlocked and working. TC17’s third hero slot is separate. T4 and a fifth march come later: Deployable Troops 1 → matching Attack 2 rank 3 → Advanced units; all four Advanced unlocks → Deployable Troops 2. Finish the current T3/economy goals before funding that route.
+
+## University — choose your next research
+
+Use the exact technology names below. Check a rank’s final price before starting it; the amounts are planning estimates and exclude prerequisite purchases.
+
+### Step 1 — take the short archer unlock
+
+1. Collect Cavalry’s Defense 1 when it finishes; do not pay its running rank twice.
+2. Buy **Archers’ Defense 1 rank 3**: plan **51K wood, 51K food and 76K stone**. Your recorded University level clears the listed gate.
+3. Buy **Skilled Archers**: plan **110K wood, 110K food and 170K stone**. Together, these two new purchases need **161K wood, 161K food and 246K stone** before any income or other spending.
+4. Promote a useful archer batch, then resume the fourth-march path. Keep resources for TC prerequisites and recovery.
+
+**Move on when:** Skilled Archers is complete and the promotion panel is available.
+
+### Step 2 — decide whether economy research earns its delay
+
+1. If the archer unlock is ready and funded, finish it first.
+2. If a building gate blocks the next military node, use the research queue for a useful reachable economy step rather than unrelated combat ranks.
+3. At University 12, **Wood Gathering 1 rank 5** is a reachable option if wood keeps blocking purchases. **Stone Gathering 1 rank 2** or **Gold Gathering 1 rank 2** are alternatives for repeated shortages; choose the resource you will actually gather.
+4. At University 13, compare **Research Speed 1 rank 5** and **Building Speed 1 rank 5** against their costs and the queues they would accelerate. Do not treat one additional percentage point of speed as a one-percent cut to the whole timer.
+5. Delay **Gathering Troops’ Attack/Defense** and the **Production 2 → Speed 2** chain while their prerequisites compete with the T3/fourth-march plan. Gatherer combat bonuses do not directly increase gathering speed.
+
+**Move on when:** an economy purchase addresses a repeated bottleneck or saves enough useful future time to justify occupying the research queue.
+
+### Step 3 — know which other trees deserve attention
+
+1. **Alliance Science:** donate toward the alliance-selected technology within your resource budget. Let officers set priorities; alliance research is not your personal University queue.
+2. **Hero talents and skill pools:** keep Mulan’s combat route and the four gatherers’ economy routes aligned with their jobs. Use the named hero instructions below.
+3. **Villager codes:** check Task Mobilization’s readiness when useful construction queues are running. Keep worker assignments productive.
+4. **Mercenary Camp, Castle Facilities and War Horse Insights:** when one actually unlocks, inspect its current tree, currency and stock before planning a route. Keep the scarce materials until there is a useful affordable target.
+5. **Imperial Strategy, later troop tiers, alliance active skills and kingdom decrees:** check eligibility and the current objective before budgeting them. Use an announced buff window when convenient; continue useful progress between windows.
+
+**Move on when:** your currently available systems have a job. Later trees do not require spending now.
 
 ## Heroes — your next upgrades
 
@@ -235,9 +267,13 @@ The next city steps are established: **House 13 → University 13 → University
 |Remaining resource packs and chest stock|Resource inventory with item names, quantities and output amounts; include the use preview for a shared choice chest without confirming use. Also show the resource bar.|How much of the next upgrade can be funded, which resource to gather and how many packs to open.|
 |Speedup stock|Inventory showing construction, research, training, healing and universal speedups, with durations and counts.|Whether bringing forward a prerequisite or T3 unlock is affordable.|
 |Troop availability and promotion quote|Troop overview with available/wounded archers and the Archery Range promotion panel after T3 unlock. Mulan/Rani’s displayed capacity is already 20,000.|Whether to replenish the current archer force and how large a promotion batch is affordable.|
-|Fourth-march requirements|University panels for the four Health 1 technologies and Deployable Troops 1, showing ranks and unmet requirements.|The remaining research sequence and its priority against TC upgrades.|
+|A fourth-march gate that differs, or unknown current ranks|Show current Health 1 ranks and Deployable Troops 1. Open a requirement panel if it differs from the listed all-Skilled → Health3 → deployment route.|Adjust the remaining work without repeating completed research.|
 
 **Enough to fund a step:** its current price, banked resources and usable inventory are visible. Leave gathering cargo out of the bank until it returns.
+
+### When another progression tree unlocks
+
+Show its name, current branch/stage, purchased ranks, currency balance and the next node’s requirements/price. For Alliance Science, show the alliance-selected donation target; for a kingdom buff, show its actual active window. This turns a later-system reference into an affordable account plan without assuming your server has unlocked every system.
 
 ### Before changing hero investment
 

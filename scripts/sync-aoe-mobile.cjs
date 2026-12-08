@@ -65,6 +65,7 @@ function markdown(source) {
 
 function build() {
   require('./sync-aoe-heroes.cjs').buildHeroLibrary();
+  require('./sync-aoe-trees.cjs').buildTreeLibrary();
   // The master guide is authoritative; GUIDE.md is its page-facing copy.
   fs.copyFileSync(path.join(root, 'AOE_Mobile_Master_Strategy.md'), path.join(root, 'aoe-mobile', 'GUIDE.md'));
   const docs = [
