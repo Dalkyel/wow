@@ -24,7 +24,7 @@ test('tables and lists retain all cells and reject uneven table input', () => {
 test('every maintained section is present in the offline page', () => {
   const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
   let sectionCount = 0;
-  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md', 'RESEARCH.md', 'ACCOUNT.md']) {
+  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md', 'ACCOUNT.md']) {
     const source = fs.readFileSync(path.join(root, 'aoe-mobile', file), 'utf8');
     assert.match(page, new RegExp(markdown(source.split(/^## /m)[0].replace(/^# .*\n/, '')).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
     for (const part of source.split(/^## /m).slice(1)) {
@@ -34,8 +34,20 @@ test('every maintained section is present in the offline page', () => {
     }
   }
   assert.equal((page.match(/class="entry"/g) || []).length, sectionCount);
-  assert.equal((fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8').match(/^## /gm) || []).length, 19);
   assert.equal(fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8'), fs.readFileSync(path.join(root, 'AOE_Mobile_Master_Strategy.md'), 'utf8'));
   assert.doesNotMatch(page, /<script[^>]+src="https?:/);
   assert.match(page, /Free-to-play only/);
+});
+
+test('progression paths are readable in order without provenance clutter', () => {
+  const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
+  assert.doesNotMatch(page, /IMG_\d+|screenshot|photograph|cross-reference audit|Research review/i);
+  for (const id of ['master-civilization-reach-town-center-17', 'master-economy-fund-your-next-unlock', 'master-army-unlock-and-field-t3-archers']) {
+    assert.ok(page.includes(`href="#${id}"`));
+    const start = page.indexOf(`id="${id}" open`);
+    assert.ok(start >= 0, `Path should be open without JavaScript: ${id}`);
+    const end = page.indexOf('</details>', start);
+    assert.match(page.slice(start, end), /<ol><li>/);
+  }
+  assert.ok(page.indexOf('id="master"') < page.indexOf('id="cheatsheets"'));
 });

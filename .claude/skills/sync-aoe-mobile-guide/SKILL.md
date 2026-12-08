@@ -7,6 +7,12 @@ description: Update Dalkyel’s Age of Empires Mobile guide, account progress, r
 
 Maintain the local page at `aoe-mobile/index.html` and its Markdown sources. This is a separate game inside the existing project. The user is **free-to-play only** and wants city/hero growth, stronger PvP/alliance combat and Town Center progression. No real-money packs, paid subscriptions, paid queues or paid hero acquisition recommendations. Earned Empire Coins are limited; the working reserve is 6,000 unless the user changes it.
 
+## Reader-facing format — user preference
+
+The user wants a human-readable progression guide, not an evidence audit. Put step-by-step civilization (TC14–17), economy and army paths first, with next actions and completion conditions. Keep the main paths expanded by default. Include practical hero and fourth-march sequences. Use tables for reference data and spending policies, not as a substitute for ordered instructions.
+
+Do not put screenshot filenames, image references, provenance, citations, source disagreements, audit/math-verification sections or capture commentary in the master guide, playbook, cheat sheets, tips, account reference or generated page. Keep research notes and citations privately in `aoe-mobile/RESEARCH.md`; do not render it in the reading page. Preserve honest limits with short instructions such as “check the current cost” instead of evidence narration. Do not infer completion from elapsed timers. This explicit user preference supersedes earlier instructions below to preserve a visible audit structure or inline sourcing.
+
 ## Maintained sources
 
 - `../../../AOE_Mobile_Master_Strategy.md`: authoritative current saved account guide. Edit it directly when new evidence changes the account. The user explicitly requests current data only; remove superseded values rather than preserving prior-guide data.

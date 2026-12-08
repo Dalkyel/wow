@@ -64,15 +64,14 @@ function markdown(source) {
 }
 
 function build() {
-  // The user-maintained V7 file is authoritative; GUIDE.md is its page-facing copy.
+  // The master guide is authoritative; GUIDE.md is its page-facing copy.
   fs.copyFileSync(path.join(root, 'AOE_Mobile_Master_Strategy.md'), path.join(root, 'aoe-mobile', 'GUIDE.md'));
   const docs = [
-    {id:'cheatsheets', file:'CHEATSHEETS.md', label:'Cheat sheets', kicker:'Keep this open while playing', description:'What to spend, what to save, who to invest in and which unlock comes next.'},
-    {id:'playbook', file:'PLAYBOOK.md', label:'Recommendations', kicker:'A plan for this account', description:'Concrete priorities for your city, archer formation and gathering economy.'},
-    {id:'tips', file:'TIPS.md', label:'Tips & tricks', kicker:'Make each resource go further', description:'Practical techniques, worked examples, event timing and mistakes to avoid.'},
-    {id:'master', file:'GUIDE.md', label:'Master guide', kicker:'The current account reference', description:'Latest saved account data, mechanics and strategy. Superseded account values are replaced, not retained.'},
-    {id:'research', file:'RESEARCH.md', label:'Research review', kicker:'Evidence before investment', description:'Dated sources, corroborated mechanics, conflicts and open questions.'},
-    {id:'account', file:'ACCOUNT.md', label:'Current account', kicker:'Your saved state', description:'Latest recorded values, preferences and current unknowns.'},
+    {id:'master', file:'GUIDE.md', label:'Progression guide', kicker:'Follow these steps', description:'Start here, then follow the civilization, economy and army paths in order.'},
+    {id:'cheatsheets', file:'CHEATSHEETS.md', label:'Cheat sheets', kicker:'Quick decisions while playing', description:'What to spend, what to save and which unlock comes next.'},
+    {id:'playbook', file:'PLAYBOOK.md', label:'Priorities', kicker:'When upgrades compete', description:'Choose what comes first and what to do when a requirement blocks you.'},
+    {id:'tips', file:'TIPS.md', label:'Tips & tricks', kicker:'Make each resource go further', description:'Useful habits for speedups, gathering, events and affordable combat.'},
+    {id:'account', file:'ACCOUNT.md', label:'Account reference', kicker:'Your numbers in one place', description:'Resources, research ranks, villagers, troops and heroes.'},
   ];
   const counts = [];
   const content = docs.map(doc => {
@@ -89,23 +88,23 @@ function build() {
       if (ids.has(id)) throw new Error(`Duplicate heading: ${id}`);
       ids.add(id);
       jumps.push(`<a href="#${id}">${escape(title)}</a>`);
-      const open = index === 0 && ['cheatsheets', 'playbook'].includes(doc.id);
+      const open = doc.id === 'master' || (index === 0 && doc.id === 'cheatsheets');
       return `<details class="entry" id="${id}"${open ? ' open' : ''}><summary><h3>${escape(title)}</h3><span class="expand" aria-hidden="true">+</span></summary><div class="entry-body">${markdown(body)}</div></details>`;
     });
     counts.push(`${doc.label}: ${sections.length} sections`);
     return `<section class="document" id="${doc.id}" aria-labelledby="${doc.id}-title"><div class="document-heading"><p class="eyebrow">${doc.kicker}</p><h2 id="${doc.id}-title">${doc.label}</h2><p>${doc.description}</p></div><nav class="section-jumps" aria-label="${doc.label} topics">${jumps.join('')}</nav><div class="document-intro">${markdown(intro)}</div>${sections.join('\n')}</section>`;
   }).join('\n');
   const html = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Dalkyel’s Age of Empires Mobile strategy guide, free-to-play progression plan and sourced mechanics review."><title>Age of Empires Mobile · Dalkyel’s Strategy Desk</title><link rel="stylesheet" href="guide.css"><script src="guide.js" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Dalkyel’s Age of Empires Mobile strategy guide, step-by-step civilization, economy and army progression plan."><title>Age of Empires Mobile · Dalkyel’s Strategy Desk</title><link rel="stylesheet" href="guide.css"><script src="guide.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to guide</a>
-<div class="shell"><aside class="sidebar"><a class="project-link" href="../index.html">Project home</a><div class="brand-mark" aria-hidden="true">A<span>OE</span></div><p class="eyebrow">Age of Empires Mobile</p><p class="sidebar-title">Strategy<br>desk.</p><p class="sidebar-sub">Dalkyel · Empire #499<br>Kyuno</p><nav aria-label="Guide sections">${docs.map(doc => `<a href="#${doc.id}">${doc.label}</a>`).join('')}</nav><div class="sidebar-note"><strong>Free-to-play only</strong><p>City growth, alliance combat and the road to TC17.</p></div><a class="source-link" href="https://aoemobile.com/">Official game site</a></aside>
-<main id="main"><header class="hero"><div class="hero-meta"><span>Strategy guide · V8.2</span><span>Updated December 7, 2026</span></div><p class="eyebrow">Free-to-play strategy</p><h1>Spend, save<br><em>and progress.</em></h1><p class="hero-copy">Item-by-item spending policies, hero investment priorities and practical tips for Dalkyel’s city, gathering economy and alliance combat. The full V8.2 reference sits alongside the advice.</p><a class="primary-link" href="#cheatsheets-inventory-and-spending-cheat-sheet">Open spending cheat sheet</a> <a class="secondary-link" href="#playbook-recommended-priorities-for-this-account">See recommended priorities</a></header>
-<section class="snapshot" aria-label="Current saved account"><div><span>Town Center</span><strong>13 → 14</strong><small>Upgrading · 18:42:44 at capture</small></div><div><span>Account power</span><strong>553,116</strong><small>Last photographed; not refreshed</small></div><div><span>VIP / earned coins</span><strong>5 / 9,160</strong><small>Latest recorded balance</small></div><div><span>Next strategic unlocks</span><strong>T3 · 4th march</strong><small>Then TC17’s third hero slot</small></div></section>
-<div class="evidence-note"><strong>Current saved data only.</strong> Each field keeps its latest recorded value; superseded values are removed. This is not live account access. Missing measurements and unconfirmed completions remain marked. V8.2 reviewed from 41 screenshots on December 7, 2026. Banked resources, cargo and visible pack totals are kept separate.</div>
+<div class="shell"><aside class="sidebar"><a class="project-link" href="../index.html">Project home</a><div class="brand-mark" aria-hidden="true">A<span>OE</span></div><p class="eyebrow">Age of Empires Mobile</p><p class="sidebar-title">Strategy<br>desk.</p><p class="sidebar-sub">Dalkyel · Empire #499<br>Kyuno</p><nav aria-label="Guide sections">${docs.map(doc => `<a href="#${doc.id}">${doc.label}</a>`).join('')}</nav><div class="sidebar-note"><strong>Free-to-play only</strong><p>City growth, alliance combat and the road to TC17.</p></div></aside>
+<main id="main"><header class="hero"><div class="hero-meta"><span>Your progression plan</span><span>Updated December 8, 2026</span></div><p class="eyebrow">Free-to-play strategy</p><h1>Build your city.<br><em>Strengthen your army.</em></h1><p class="hero-copy">Reach Town Center 17, field T3 archers and unlock your fourth march. Follow the steps below, with a clear next action for your city, economy and army.</p><a class="primary-link" href="#master-start-here-your-next-session">Start with your next session</a></header>
+<section class="snapshot" aria-label="Your progression goals"><div><span>City</span><strong>TC14 → TC17</strong><small>Finish TC14, then its next prerequisites</small></div><div><span>Main army</span><strong>T3 archers</strong><small>Archer Defense 3 → Skilled Archers</small></div><div><span>Economy</span><strong>Wood + stone</strong><small>Gather and fund one useful purchase at a time</small></div><div><span>Coin reserve</span><strong>6,000</strong><small>3,160 available above reserve</small></div></section>
+<nav class="path-links" aria-label="Choose a progression path"><a href="#master-civilization-reach-town-center-17"><strong>1. Civilization</strong><span>Town Center 14 through 17</span></a><a href="#master-economy-fund-your-next-unlock"><strong>2. Economy</strong><span>Gather, assign villagers and use chests</span></a><a href="#master-army-unlock-and-field-t3-archers"><strong>3. Army</strong><span>T3 archers, then a fourth march</span></a></nav>
 <div class="toolbar" hidden><label for="guide-search">Find in this guide<input id="guide-search" type="search" placeholder="Try gathering, VIP, Attila…" autocomplete="off"></label><div class="toolbar-actions"><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button><button id="print-guide" type="button">Print guide</button></div><p id="search-status" role="status" aria-live="polite"></p></div>
-<noscript><p class="evidence-note">All content is available offline. Open any section below to read it. Search and print controls require JavaScript.</p></noscript>
+<noscript><p>Read the steps below. The guide works offline; search and print controls need JavaScript.</p></noscript>
 ${content}<p id="no-results" hidden>No matching sections. Try a hero name or a shorter search.</p>
-<footer><strong>Your account is the reference.</strong><p>New screenshots update the evidence, the consolidation and the next actions. Community sources guide questions; they do not establish your account’s current state.</p><a href="#main">Back to top</a></footer></main></div></body></html>\n`;
+<footer><strong>Keep the next useful step funded.</strong><p>Build prerequisites, develop one strong formation and let your economy support both.</p><a href="#main">Back to top</a></footer></main></div></body></html>\n`;
   fs.writeFileSync(path.join(root, 'aoe-mobile', 'index.html'), html);
   console.log(counts.join('\n'));
   return html;

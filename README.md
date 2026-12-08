@@ -4,9 +4,9 @@ An interactive timeline (D3) tracking figures, factions, places, and events for 
 
 ## Age of Empires Mobile
 
-Open **More → Age of Empires Mobile** for [Dalkyel’s strategy desk](aoe-mobile/index.html): current saved account data, free-to-play recommendations, item-by-item cheat sheets, practical tips and sourced mechanics. The page keeps one latest value per field, with no account history, progress log or timeline. Unknowns and unconfirmed completions remain explicit. It works offline; JavaScript adds search, disclosure and print controls.
+Open **More → Age of Empires Mobile** for [Dalkyel’s progression guide](aoe-mobile/index.html). The reading page starts with ordered civilization, economy and army paths, followed by spending cheat sheets, priorities, practical tips and account tables. Main progression paths are expanded by default. It works offline, with search, disclosure and print controls.
 
-Edit `AOE_Mobile_Master_Strategy.md` as the authoritative master guide. `npm run aoe:sync` copies it to `aoe-mobile/GUIDE.md` and regenerates the page. Other sources are `CHEATSHEETS.md`, `PLAYBOOK.md`, `TIPS.md`, `RESEARCH.md` and `ACCOUNT.md` inside `aoe-mobile/`. The [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) replaces superseded account values and updates dependent advice. Mechanics citations and check dates are retained; reference images of guides are not treated as account observations.
+Edit `AOE_Mobile_Master_Strategy.md` as the authoritative guide. `npm run aoe:sync` copies it to `aoe-mobile/GUIDE.md` and regenerates the page. Other reader-facing files are `CHEATSHEETS.md`, `PLAYBOOK.md`, `TIPS.md` and `ACCOUNT.md`. Keep image references, source citations and verification notes in `aoe-mobile/RESEARCH.md`, which is not included in the reading page. The [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) preserves this format during future updates.
 
 ## Running the journal
 
