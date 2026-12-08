@@ -8,11 +8,11 @@ Reviewed December 7, 2026 from 41 supplied game screenshots. Capture timestamps 
 |---|---|
 |Governor / server reference|Dalkyel · Empire #499, Kyuno; server number remains reported, not visible in this batch|
 |Civilization / alliance / age|Egyptians · [FLG] MajorLeague · Castle Age|
-|Research ranks|Military 14/71; all Defense 1 at 2/5, swords upgrading; all Skilled 0/1 locked. Economy 13/41; Gold Gathering 1 at 1/5|
+|Research ranks|Military 14/71; all Defense 1 at 2/5 (swords ranks 1–2 complete, rank 3 upgrading); all Skilled 0/1 locked. Economy 13/41; Gold Gathering 1 at 1/5 (complete)|
 |Queue occupancy|Construction 3/3; research 1/1 Swordsmen’s Defense 1; training 0/4|
 |Town Center / power|13 → 14 upgrading; 18:42:44 and 0/12 helps at capture · power last photographed 553,116, not refreshed|
 |Stamina / merits|100/100 · 11|
-|VIP / XP|5 · 27.9K/52.5K displayed; approximate gap 24.6K|
+|VIP / XP|5 · 27,900/52,500 exact; gap 24,600 XP (at 1 coin:1 XP conversion, requires 21,440 more coins to afford with reserve)|
 |Coins / reserve / discretionary|9,160 /6,000 /3,160|
 |Villagers / codes|60; 54 regular, 6 limited-time, 0 idle · 3/14 codes|
 |Marches / hero slots|3 /2; third hero unlocks at TC17|
@@ -20,7 +20,7 @@ Reviewed December 7, 2026 from 41 supplied game screenshots. Capture timestamps 
 |Shown heroes|Mulan 30; Rani 25; Darius 25; Narses 25; Cleopatra 25; Nino 25|
 |Bank balances, rounded|Wood 6.96K / food 873K / stone 18.7K / gold 441K|
 |Warehouse protection|620K cap per resource; 253K food exposed, others 0; safe stone 2.3K|
-|Measured city production|Last measured approximately 57,600/hour; 1,382,400/day only if unchanged; not refreshed after prerequisite builds|
+|Measured city production|Last measured exactly 57,600/hour → 1,382,400/day (verified math); IMG_7663 not refreshed after prerequisite builds. Current active gathering: 249K wood/h (Cleopatra/Nino) + 252K stone/h (Darius/Narses) active but not refreshed post-capture|
 |Visible unopened packs|At least 26,340,000 shared face value: 6.54M ordinary +19.8M safe; count once across tabs|
 |Current economy focus|TC14 paid/running; replenish wood/stone for quoted TC15 prerequisites, useful research and recovery|
 

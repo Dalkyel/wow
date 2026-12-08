@@ -1,0 +1,98 @@
+# index.html - Regeneration Required
+
+## Status
+The index.html file is a compiled/static version of the markdown files and **does NOT auto-update** when GUIDE.md, ACCOUNT.md, PLAYBOOK.md, RESEARCH.md, TIPS.md, or CHEATSHEETS.md are edited.
+
+## Changes That Need Syncing to index.html
+
+The following values have been updated in the markdown files and must be reflected in index.html:
+
+### 1. VIP Budget Exact Values
+- OLD: "27.9K/52.5K displayed; approximate gap 24.6K"
+- NEW: "27,900/52,500 exact; gap 24,600 XP"
+- NEW: "3,160 liquid coins buys only 3,160 XP → 31,060 total (21,440 short of VIP6)"
+- Locations in index.html to update:
+  * Lines 20, 32, 64, 87, 155 (VIP budget sections)
+
+### 2. Research Display Clarification  
+- OLD: "Swordsmen's Defense 1; displayed 2/5, upgrading"
+- NEW: "Swordsmen's Defense 1; ranks 1–2 complete, rank 3 upgrading (2/5 displayed)"
+- Locations in index.html to update:
+  * Lines 20 (cheatsheets), 25 (playbook), 45 (playbook), 93 (master account dashboard), 133 (master military research)
+
+### 3. Hero Progression & Skill Pools (Major Addition)
+- NEW: Skill pool unlock confirmed at Lv 45 (NOT Lv 56)
+- NEW: Gathering talent minimum Lv 56 confirmed
+- NEW: All gatherers at Lv 25 cannot access Lv 45 pool (+20 XP needed)
+- NEW: Talent formula verified: TP = 1 + floor((L − 20) / 2)
+- Locations in index.html: Sections 10-11 of MASTER guide, CHEATSHEETS hero investment
+
+### 4. Production Math Verification
+- NEW: Verification statement "57,600 × 24h = **1,382,400/day** ✓"
+- NEW: Gathering income breakdown (249K wood/h, 252K stone/h active)
+- NEW: VIP5 +7% production already included in displayed rates
+- Locations in index.html: Section 4 (Economy), Account section
+
+### 5. New Section 18/19: Cross-Reference Audit (MAJOR ADDITION)
+- Not present in index.html - this is entirely new content
+- Includes:
+  * Math verification tables
+  * Critical resource dependencies
+  * Hero progression critical path
+  * Research & building queue reconciliation
+  * Infrastructure capacity & marching
+  * VIP and coin trajectory  
+  * Unresolved dependencies table
+- This must be added after Section 17 in MASTER guide
+
+## Options to Regenerate
+
+### Option A: Manual Find & Replace (Time-intensive, error-prone)
+- Use text editor's find/replace on 155K+ HTML file
+- Risk of missing instances or breaking HTML structure
+- Not recommended
+
+### Option B: Use a Build Tool/Script (If one exists)
+- Check if there's a build/compile script in the project
+- Look for Markdown-to-HTML converter (Jekyll, Pandoc, custom tool)
+- Run the build process to regenerate index.html from updated markdown files
+- RECOMMENDED if a build script exists
+
+### Option C: Manual Rebuild from Markdown (Cleanest)
+- Use a Markdown-to-HTML converter to rebuild from scratch
+- Example: `pandoc *.md -o index.html` (if Pandoc is available)
+- Ensures consistency and captures all updates
+- RECOMMENDED if a build script doesn't exist
+
+### Option D: Keep HTML Stale, Use Markdown as Source of Truth
+- Leave index.html as-is for archival/offline reference
+- Use GUIDE.md, PLAYBOOK.md, etc. as the living documents
+- Accept that index.html will show older values
+- OK if users primarily reference markdown files
+
+## Recommendation
+
+**Immediate Action:** Determine which approach makes sense for this project:
+1. Is there a build script or CI/CD pipeline that regenerates index.html?
+2. Do users primarily access the HTML or markdown files?
+3. How frequently is the guide updated?
+
+**Short-term:** If no build process exists and HTML is used, run a fresh Markdown-to-HTML conversion.
+
+**Long-term:** Consider adding a build step to automatically regenerate HTML whenever markdown files change.
+
+## Files Involved
+- Source files (updated ✓):
+  * GUIDE.md (45.6K) 
+  * ACCOUNT.md (4.9K)
+  * PLAYBOOK.md (15.0K)
+  * RESEARCH.md (17.9K)
+  * TIPS.md (12.2K)
+  * CHEATSHEETS.md (19.6K)
+
+- Compiled file (stale ✗):
+  * index.html (155K - needs regeneration)
+
+- Supporting files (unchanged):
+  * guide.css (8.2K)
+  * guide.js (3.0K)

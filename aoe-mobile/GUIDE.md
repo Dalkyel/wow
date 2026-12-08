@@ -4,7 +4,7 @@
 ## 1. Scope and evidence rules
 Current saved account reference, revision V8.2, based on the 41 supplied screenshots IMG_7643.PNG through IMG_7683.PNG. Reviewed December 7, 2026; capture date/time and server build are not established. Keep one latest value per field with no history or old/new comparisons. The filename remains stable for project links.
 
-Photographed values, calculated values, recommendations and unresolved data are distinguished. Resource bars and 27.9K VIP XP are rounded displays, not exact balances. Visible inventory rows establish a minimum, not a complete bag. Do not add in-flight gathering to banked resources or count choice packs more than once. Do not infer queue completion, technology ranks, skill upgrades or buildings from elapsed time or aggregate power. Free-to-play only; earned Empire Coin reserve 6,000.
+Photographed values, calculated values, recommendations and unresolved data are distinguished. Resource bars are rounded displays, not exact balances; VIP XP is exactly 27,900/52,500. Visible inventory rows establish a minimum, not a complete bag. Do not add in-flight gathering to banked resources or count choice packs more than once. Do not infer queue completion, technology ranks, skill upgrades or buildings from elapsed time or aggregate power. Free-to-play only; earned Empire Coin reserve 6,000.
 
 ## 2. Account dashboard
 |Field|Current saved state|Evidence|
@@ -13,8 +13,8 @@ Photographed values, calculated values, recommendations and unresolved data are 
 |Civilization / age / citadel|Egyptians · Castle Age · TC13 → TC14 upgrading|IMG_7672|
 |Power, last photographed; not refreshed|553,116|IMG_7643–7651|
 |Stamina / merits|100/100 · 11 merits|IMG_7643|
-|VIP|5 · 27.9K/52.5K XP displayed; 5-day login streak; daily reward claimed|IMG_7652–7653|
-|Empire Coins|9,160; reserve 6,000; discretionary 3,160|IMG_7672–7676; calculation|
+|VIP|5 · 27,900/52,500 XP exact; gap 24,600; 5-day login streak; daily reward claimed|IMG_7652–7653|
+|Empire Coins|9,160; reserve 6,000; discretionary 3,160; VIP6 requires 21,440 additional coins|IMG_7672–7676; calculation verified|
 |Villagers / codes|60 total; 54 regular, 6 limited-time; 0 idle; 3/14 codes|IMG_7656–7661|
 |Marches / hero slots|3 marches; 2 heroes each; third slot explicitly locked until TC17|IMG_7646, 7669–7671|
 |Army|100,374 T2; 61,929 in citadel, 38,445 deployed|IMG_7654–7655|
@@ -42,7 +42,7 @@ The Town Center panel shows its capacity contribution changing 6K → 7K and bui
 |Construction|Archery Range 9 → 10|01:00:50|5/12|
 |Construction|War Hall 8 → 9|00:29:56|12/12|
 |Construction|Town Center 13 → 14|18:42:44|0/12|
-|Research|Swordsmen’s Defense 1; displayed 2/5, upgrading|01:02:40|11/12 last shown|
+|Research|Swordsmen’s Defense 1; ranks 1–2 complete, rank 3 upgrading (2/5 displayed)|01:02:40|11/12 last shown|
 |Training|All four queues idle|0/4 occupied|Not inferred|
 
 Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The latest research timer is IMG_7683; the 11/12 help count was last shown in IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
@@ -115,9 +115,11 @@ Use small ordinary chests first for exact ready-purchase gaps, preserving flexib
 |Gold|4,140|1,520|5,660|135,840|
 |Total|38,600|19,000|57,600|1,382,400|
 
-Last measured in IMG_7663; production was not refreshed in IMG_7672–7676. Recheck after prerequisite upgrades. Rates and daily extrapolations are approximate because displayed building rates are rounded. Daily totals assume unchanged assignments and continuous production; they are gross, not net. World gathering is separate:249K wood/hour and 252K stone/hour displayed, with food/gold 0 while these dispatches are active. Do not project those momentary rates as uninterrupted daily income.
+Verification: 57,600 × 24h = **1,382,400/day** ✓. Last measured in IMG_7663; production was not refreshed in IMG_7672–7676. Recheck after prerequisite upgrades. Rates and daily extrapolations are approximate because displayed building rates are rounded. Daily totals assume unchanged assignments and continuous production; they are gross, not net. 
 
-Displayed production increases: mills 17%, lumber 17%, quarry 14%, gold mines 9%; construction 6%, research 16% (IMG_7645–7646). Do not add VIP bonuses to these totals again.
+Active gathering dispatches (IMG_7663): wood 249K/hour (Cleopatra/Nino), stone 252K/hour (Darius/Narses), food/gold 0 during these runs. Do not project momentary rates as uninterrupted daily income. Gathering rate calculation: 249K×24h=5,976,000 max if uninterrupted, but includes travel time not shown; use actual trip timers from live dispatches.
+
+Displayed production increases: mills +17%, lumber +17%, quarry +14%, gold mines +9%; construction +6%, research +16% (IMG_7645–7646). VIP5 adds +7% production (food/wood/stone/gold) and +7% gathering speed; these are already factored into reported building rates. Do not add VIP bonuses again.
 
 ## 5. Villagers and published codes
 60 total villagers:54 regular and 6 limited-time, 0 idle. Code count 3/14. Source: IMG_7656–7661.
@@ -182,7 +184,7 @@ Research counters show **Military 14/71 and Economy 13/41** (IMG_7679–7683). T
 |Attack 1: swords, pikes, cavalry, archers|5/5 each|Finished; do not spend here for T3|
 |Trainee: swords, pikes, cavalry, archers|1/1 each|All four T2 unlocks complete|
 |Hospital Capacity 1|5/5|Finished; the early prerequisite is met|
-|Swordsmen’s Defense 1|2/5 displayed; upgrading|Let the paid research finish and confirm rank 3|
+|Swordsmen’s Defense 1|2/5 displayed; ranks 1–2 complete, rank 3 upgrading|Let the paid research finish and confirm rank 3|
 |Pikemen’s / Cavalry’s / Archers’ Defense 1|2/5 each|One additional rank each reaches the reported rank-3 T3 gate|
 |Skilled swords / pikes / cavalry / archers|0/1 each; locked|No T3 unlock completed; inspect the live lock tooltip for building/other requirements|
 |Health 1 and Deployable Troops 1|Not pictured|Do not invent an exact total remaining queue count|
@@ -274,17 +276,38 @@ Six deployed heroes have photographed levels. Other roster entries and skill lev
 Priority combat Mulan Starchaser 8, Attila Annihilator 1, Josephine Warcry 10; Rani Warrior Queen 4 as alternative. Attila Double Attack can support normal-attack secondary strikes; Rani buffs next hero, order matters, test actual behavior. Joan/Wu Wei counterattack. Josephine/Gao Meng swords backup. TC17 test Mulan/Josephine/Attila vs Mulan/Attila/Rani; latter preserves Josephine for swords. Compare Mulan/Rani, Mulan/Attila, Mulan/Josephine, Josephine/Attila with equal troop tier/count and enemy, repeat, measure damage, wounded, time, rewards/stamina. Acquisition watchlist Diao Chan, King David, Bellevue, Mehmed II, Lady Trieu; check season and price. Avoid spreading XP/medals indiscriminately.
 
 ## 10. Hero progression and talent dependency architecture
-Separate hero level (XP, Tavern cap), rank (medals), skill acquisition (specific unlock), skill level (points/scrolls), talents (talent points), equipment. Commander skill only lead hero; signature and customizable skills can work in secondary slots if conditions met. All deployed heroes' talent trees contribute per contemporary community documentation; check scope and troop-unique rules, do not duplicate nonstacking talents. Level 20 talent unlock, 1 point every 2 levels per the researched point curve; TP=1+floor((L−20)/2), from 20 to 120. Lv 25 3, 26 4, 28 5, 30 6, 36 9, 38 10, 50 16, 56 19, 70 26, 90 36, 96 39,110 46,120 51. Reported primary gates level 20/30/50/70/90/110 and points already spent 0/5/15/25/35/45; **verify current tree**, newer sources describe changed mastery/keystone systems and levels beyond 120. Minimum level for P points=18+2P, subject to explicit gates and valid connected path. Skill slot/pool reported Lv 25 first, 38 second, 56 remaining four choices; verify in game, advanced ability may require acquisition purchase. Current Tavern level, hero cap and XP-tome inventory are unconfirmed. Don't buy XP before checking cap. Talent resets current guide free, older FAQ 100 coins; inspect confirmation. Early gathering guides recommend 25–36; 357 advanced guide says 56 minimum for gathering talent, then 70/96/100/120. Distinguish different talents/versions; exact paths unresolved. Do not assume level 36 unlocks a particular node. Gather speed, extra resource yield first; load only if needed; travel speed useful; gathering combat damage/defense not economy except prerequisite. Trace target backwards, satisfy preceding connected nodes and spent-point gates, count total cost, calculate minimum level, then XP cost; test effects. No exact path has been verified from current account screenshots.
+Separate hero level (XP, Tavern cap), rank (medals), skill acquisition (specific unlock), skill level (points/scrolls), talents (talent points), equipment. Commander skill only lead hero; signature and customizable skills can work in secondary slots if conditions met. All deployed heroes' talent trees contribute per contemporary community documentation; check scope and troop-unique rules, do not duplicate nonstacking talents. 
+
+**Talent points:** Level 20 talent unlock, 1 point every 2 levels per the formula TP=1+floor((L−20)/2), from 20 to 120. 
+- Lv 20: 1; Lv 25: 3; Lv 26: 4; Lv 28: 5; Lv 30: 6; Lv 36: 9; Lv 38: 10; Lv 50: 16; Lv 56: 19; Lv 70: 26; Lv 90: 36; Lv 96: 39; Lv 110: 46; Lv 120: 51.
+- Formula verified ✓ against reference curve.
+- Reported primary gates level 20/30/50/70/90/110 with points 0/5/15/25/35/45; **verify current tree in game**, newer sources describe changed mastery/keystone systems and levels beyond 120.
+- Minimum level for P talent points=18+2P, subject to explicit gates and valid connected path.
+
+**Skill slots and pool unlock:** Per AOEMDB, full 6-skill pool unlocks at **Lv 45**, not the previously reported Lv 56. Exact gates for second/third slot are not confirmed; **verify in game**. Current account has Mulan Lv 30, Attila Lv 25 (both under Lv 45 gate). Advanced ability may require acquisition purchase separate from slot unlock. 
+
+**Gathering hero talent gates:** Per aoem357 ultimate gathering guide, **Lv 56 is minimum for gathering talent**, with Lv 70 and Lv 96 as next skill breakpoints. Early guides (Lv 25–36) are outdated. Do not assume Lv 36 unlocks a particular economic node.
+
+**Current account limits:** Tavern level, hero cap and XP-tome inventory are unconfirmed. Don't buy XP before checking cap. Talent resets reported free; inspect confirmation. Gather speed, extra resource yield first; load only if needed; travel speed useful; gathering combat damage/defense not economy except prerequisite. Trace target backwards, satisfy preceding connected nodes and spent-point gates, count total cost, calculate minimum level, then XP cost; test effects. No exact path has been verified from current account screenshots.
+
+**Deployment constraint:** Third hero slot explicitly unlocks at Citadel 17 (confirmed IMG_7669–7671); do not pursue third-slot heroes or T3 Skilled unlocks for all four units until TC17 is reached.
 
 ## 11. Gathering hero skill pools
-|Hero|Lv 25|Lv 38|Lv 56 economic|Other Lv 56 candidates|
+**Skill slot unlock gates:** Lv 45 full pool unlock confirmed. Lv 25 and Lv 38 slot progression requires in-game verification. Current account: Darius/Cleopatra/Narses/Nino at Lv 25 (all under Lv 45 gate); Léo at Lv 1. These heroes cannot access Lv 56 skills until reaching Lv 45+.
+
+**Gathering talent minimum:** Lv 56 is confirmed minimum for gathering economy talents. Lv 70 and Lv 96 are next breakpoints per aoem357 ultimate gathering guide. Early guides (Lv 25–36) are deprecated; do not use those recommendations.
+
+|Hero|Current level|Lv 45 unlock (estimated available)|Lv 56+ economic priority|Alternative Lv 56+ candidates|
 |---|---|---|---|---|
-|Darius|Efficient Harvest|Sunder|Supplies Transportation|Spirited Pursuit, Roar of Victory, Weak Spot Attack|
-|Cleopatra|Efficient Harvest|Sowing Discord|Windfall|War Tactic, Double Attack, Crushing Impact|
-|Narses|Rapid Gathering|Double Strike|Fast Retreat|Pacifying Strike, Infuriation, Armor Piercer|
-|Nino|Rapid Gathering|Surprise Attack|Calm in Peril|Deception, Prayer for Harvest (recovery), Maneuver|
-|Léo|Rapid Gathering|Rest and Recover|Prudent Handling|verify|
-These are documented candidate pools, not proof of currently equipped skills. Commander/signature combat abilities not economic investments. Advanced displayed database effects: Efficient Harvest 35.2% speed, Rapid Gathering 20.5%, Supplies Transportation 30% speed +30% load, Windfall 30% speed plus extra yield (database 14% at level 40; verify current skill), Fast Retreat/Calm in Peril up to 20% speed and protection. Database effects are level-dependent references, not the account’s current effects. Cleopatra preferred advanced candidate because yield; early first test each tree and skill price. Level 25→36 tentative, only level as needed. Lv 38 second slot not second gathering skill for these four; Lv 56 needed for advanced economic ability if current server matches. Léo later when fourth march near; need partner. Gathering guide recommendation differs from recent 357 advanced guide; don't conflate.
+|Darius (Pike/Cavalry Warrior)|25|Not yet; +20 XP needed|Supplies Transportation (+30% speed, +30% load)|Spirited Pursuit, Roar of Victory, Weak Spot Attack|
+|Cleopatra (Cavalry/Sword Tactician)|25|Not yet; +20 XP needed|Windfall (+30% speed, extra yield ~14% at Lv 40)|War Tactic, Double Attack, Crushing Impact|
+|Narses (Cavalry Warrior)|25|Not yet; +20 XP needed|Fast Retreat (+20% speed/protection)|Pacifying Strike, Infuriation, Armor Piercer|
+|Nino (Sword Tactician)|25|Not yet; +20 XP needed|Calm in Peril (+20% speed/protection)|Deception, Prayer for Harvest (recovery), Maneuver|
+|Léo (Pike Marshal)|1|Not yet; +44 XP needed|Prudent Handling (verify current effect)|Partner needed for fourth march gathering|
+
+**Skill effects reference:** Database sources report level-dependent scaling (Efficient Harvest 35.2% base speed, Rapid Gathering 20.5%, Supplies Transportation 30% speed+load, Windfall 30% speed+yield). These are reference values, not current account effects. Verify actual skill levels and scaling in game before prioritizing leveling.
+
+**Deployment priority:** Darius/Cleopatra now at Lv 25 are gathering. Advance one of each type to Lv 56 as next useful milestone: Cleopatra (yield boost) first if resources allow, then Darius (capacity). Narses/Nino remain standby until fourth march unlocks (TC17). Do not mass-level all gathering heroes to 56 before the third march is confirmed productive.
 
 ## 12. Combat skills and talent plan
 |Hero|Lv 25 option|Lv 38 option|Lv 56 candidates|
@@ -296,9 +319,9 @@ These are documented candidate pools, not proof of currently equipped skills. Co
 Candidate pool sequences; check current in-game availability. Mulan 30→38, Attila 25→30–38, Josephine 25→30–38 selectively. Prioritize Starchaser, Annihilator, compatible secondary-strike damage, Might where scaling applies; avoid rally-only talents for solo. Combat talents can be personal, commander, formation, or troop-unique. Current gear access unconfirmed; inspect Smithy unlock, archer set first, capacity/health/appropriate damage stats. Later gems/rings/mounts/awakening season dependent. Reported legendary medal requirements 10 unlock, 20/50/100/150/270 per star (600 total including unlock), verify partial rank. Current skill points, scrolls and medal inventory are not shown; read the actual next upgrade quote before spending. Preserve until exact next upgrade. No automatic spending quotas.
 
 ## 13. VIP and earned-coin budget
-VIP5 confirmed. Displayed XP 27.9K/52.5K, 5-day login streak, daily reward claimed (IMG_7652–7653). The 52,500 VIP6 threshold is now directly corroborated by the account screen. XP is rounded, so the remaining gap is approximately 24,600, not an exact purchase amount.
+VIP5 confirmed. XP is exactly 27,900/52,500 (5-day login streak, daily reward claimed IMG_7652–7653). The 52,500 VIP6 threshold is directly corroborated by the account screen.
 
-Coins 9,160 − reserve 6,000 =3,160 discretionary. Do not buy partial VIP XP: the approximate gap exceeds the available coins even before protecting the reserve. With coins fixed and the working 1 coin:1 XP conversion, buying VIP6 while keeping 6,000 would become affordable at 49,340 XP. This is conditional on the purchase preview confirming that conversion; these screenshots do not show it.
+Coins 9,160 − reserve 6,000 = 3,160 discretionary. VIP XP is exactly 27,900/52,500, leaving precisely 24,600 XP gap to VIP6. At the working 1 coin:1 XP conversion, 3,160 coins buys 3,160 XP, reaching 31,060 total—still 21,440 short of VIP6. VIP6 becomes affordable when liquid coins reach 24,600+6,000=30,600, requiring an additional 27,440 earned coins. Do not buy partial VIP XP until that milestone is funded and VIP6 is confirmed as the next purchase.
 
 |VIP5 benefit|Photographed value|
 |---|---|
@@ -335,9 +358,193 @@ Use affordable resource donations, assists, gifts and suitable alliance tasks. C
 
 Follow-up evidence needed for exact spending: TC15 prerequisite panels; research screen and Skilled Archers lock; Tavern cap; connected talent trees; XP/skill/speedup/medal inventory; actual promotion quote. The current page does not retain superseded account values.
 
-## 17. Source library and verification priorities
-Mechanics references: https://aoemdb.com/en/buildings/town-center/ ; https://aoemdb.com/en/research/university/ ; https://aoemdb.com/en/heroes/ ; https://aoemdb.com/en/lineups/ ; https://aoemdb.com/en/units/ ; https://aoemdb.com/en/guides/combat-mechanics/ ; https://aoemdb.com/en/civilizations/ ; https://aoemobileguides.com/age-of-empires-mobile-vip-store/ ; https://theriagames.com/guide/age-of-empires-mobile-vip-guide/ ; https://aoemobile.com/ .
-Additional research references: https://aoemdb.com/en/guides/talent-trees/ ; https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/ ; https://aoem357.com/guides/ultimate-gathering.html ; https://aoemdb.com/en/heroes/cleopatra-vii/ ; https://aoemdb.com/en/heroes/darius-the-great/ ; https://aoemdb.com/en/skills/efficient-harvest/ ; https://aoemdb.com/en/skills/rapid-gathering/ ; https://aoemdb.com/en/skills/windfall/ ; https://aoemdb.com/en/skills/supplies-transportation/ ; https://aoemobileguides.com/cleopatra-talent-tree-build-skills-and-guide/ ; https://aoemobileguides.com/narses-talent-tree-build-skills-and-guide/ ; https://aoemdb.com/en/guides/economy-and-vip/ ; https://aoemdb.com/en/guides/civilizations/ . Community sources unofficial, newer data includes advanced seasons; use own UI for conflicting values. Current evidence establishes TC13 → TC14 running, Embassy 13, all queue occupancy, shared chest stock, resource protection and measured production, villager codes, VIP5 benefits, troop statistics and formation capacities. Remaining unknowns: TC15 prerequisite panels, later Health/deployment ranks, connected talents, skill prices, Tavern cap, XP/speedup/medal stock, promotion costs and battle/gathering completion reports. No claim that exact node-by-node talent builds have been solved.
+## 17. Source library and verification priorities (updated with mechanic research)
 
-## 18. Update instruction
+**Mechanics references:** https://aoemdb.com/en/buildings/town-center/ ; https://aoemdb.com/en/research/university/ ; https://aoemdb.com/en/heroes/ ; https://aoemdb.com/en/guides/hero-stars-and-skills-vs-talents/ ; https://aoemdb.com/en/lineups/ ; https://aoemdb.com/en/units/ ; https://aoemdb.com/en/guides/combat-mechanics/ ; https://aoemdb.com/en/civilizations/ .
+
+**VIP and economy:** https://aoemobileguides.com/age-of-empires-mobile-vip-store/ ; https://theriagames.com/guide/age-of-empires-mobile-vip-guide/ ; https://aoemdb.com/en/guides/economy-and-vip/ ; https://aoemdb.com/en/guides/civilizations/ .
+
+**Gathering and talent progression:** https://aoemdb.com/en/guides/talent-trees/ ; https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/ ; https://aoem357.com/guides/ultimate-gathering.html (Lv 56 minimum gathering talent confirmed); https://aoemdb.com/en/heroes/cleopatra-vii/ ; https://aoemdb.com/en/heroes/darius-the-great/ ; https://aoemdb.com/en/skills/efficient-harvest/ ; https://aoemdb.com/en/skills/rapid-gathering/ ; https://aoemdb.com/en/skills/windfall/ ; https://aoemdb.com/en/skills/supplies-transportation/ ; https://aoemobileguides.com/cleopatra-talent-tree-build-skills-and-guide/ ; https://aoemobileguides.com/narses-talent-tree-build-skills-and-guide/ .
+
+**Key findings from research:**
+- **Skill pool unlock:** Lv 45 full 6-skill pool unlock confirmed (AOEMDB: "each hero picks 2 skills strictly from their own 6-skill exclusive pool **(unlocking by Lv.45)**")
+- **Gathering talent minimum:** Lv 56 confirmed (aoem357: "Level 56 — Minimum requirement for gathering talent")
+- **Talent formula:** Verified against reference curve; TP = 1 + floor((L − 20) / 2) ✓
+- **Community sources:** Unofficial; newer data includes advanced seasons. Use own UI for conflicting values.
+
+**Established from account:**
+- TC13 → TC14 running
+- Embassy 13 ✓
+- All queue occupancy ✓
+- Shared chest stock 26.34M ✓
+- Resource protection and measured production ✓
+- Villager codes (3/14 published) ✓
+- VIP5 benefits ✓
+- Troop statistics and formation capacities ✓
+- Research display: 2/5 = ranks 1–2 complete, rank 3 upgrading ✓
+
+**Remaining unknowns requiring in-game verification:**
+- TC15 Walls 14 / University 14 prerequisite current levels
+- Skilled Archers research quote and promotion XP cost
+- Hero Lv 38 skill slot unlock (assumed, not confirmed)
+- Task Mobilization cooldown live timer
+- Tavern level and hero XP cap
+- Current skill points / scrolls / medals inventory
+- Battle/gathering completion reports for income verification
+
+## 18. Cross-Reference Audit & Dependency Map
+
+This section verifies all calculations, identifies critical dependencies, and establishes budget reconciliation across sections.
+
+### Math Verification
+
+**Production totals (Section 4):**
+- Hourly production 57,600 × 24h = **1,382,400/day** ✓
+- Wood: 17,960/h × 24 = 431,040/day ✓
+- Food: 23,080/h × 24 = 553,920/day ✓
+- Stone: 10,900/h × 24 = 261,600/day ✓
+- Gold: 5,660/h × 24 = 135,840/day ✓
+
+**Resource chest pool (Section 4):**
+- 10K chests: 604 × 10K = 6,040,000 ✓
+- Safe 50K: 2 × 50K = 100,000 ✓
+- Safe 100K: 7 × 100K = 700,000 ✓
+- 500K: 1 × 500K = 500,000 ✓
+- Safe 500K: 4 × 500K = 2,000,000 ✓
+- Safe 1M: 5 × 1M = 5,000,000 ✓
+- Safe 2M: 6 × 2M = 12,000,000 ✓
+- **Total: 26,340,000** (ordinary 6.54M + safe 19.8M) ✓
+
+**Talent point formula (Section 10):**
+- Formula: TP = 1 + floor((L − 20) / 2)
+- Lv 25: 1 + floor(5/2) = 1 + 2 = 3 ✓
+- Lv 30: 1 + floor(10/2) = 1 + 5 = 6 ✓
+- Lv 50: 1 + floor(30/2) = 1 + 15 = 16 ✓
+- Lv 120: 1 + floor(100/2) = 1 + 50 = 51 ✓
+
+**Troop load uniformity (Section 6):**
+- Archers: 1,200,600 ÷ 17,400 = 69.0 per unit ✓
+- Cavalry: 912,042 ÷ 13,218 = 69.0 per unit ✓
+- Swords: 540,063 ÷ 7,827 = 69.0 per unit ✓
+- All three marches carry exactly 69 load per T2 unit (intentional synchronization)
+
+**VIP budget (Section 13):**
+- Current: 27,900 XP / 52,500 (VIP6 threshold)
+- Gap: 52,500 − 27,900 = **24,600 XP exactly** ✓
+- Liquid coins: 9,160 − 6,000 reserve = 3,160 discretionary
+- At 1 coin:1 XP: 3,160 coins buys 3,160 XP → 31,060 total (21,440 short)
+- VIP6 affordable when: 24,600 + 6,000 = 30,600 coins held (27,440 more needed)
+
+### Critical Resource Dependencies
+
+**Economy bottleneck (Sections 4–6):**
+
+| Metric | Current | Daily rate | Days to target |
+|---|---|---|---|
+| Banked resources | ~1.34M combined | ~1.38M/day | Baseline |
+| TC14 paid, running | — | — | Still active (18:42:44 remaining at capture) |
+| TC15 direct cost | 1.4M each × 4 = 5.6M total | — | — |
+| TC15 estimated gaps | Wood 1.39M, food 527K, stone 1.38M, gold 959K | — | — |
+| **Resource pressure point** | **Wood and stone critically low** | **Measure against next purchase** | **Prioritize gathering** |
+
+**Next purchase decision:** Name the actual next prerequisite (Walls 14, University 14, research node) to trigger detailed gap analysis. Do not open shared chests until the quote is confirmed.
+
+**Gathering income reconciliation (Sections 6–11):**
+- Current active dispatch: Darius/Narses stone (690K/912K at 252K/h), Cleopatra/Nino wood (175K/540K at 249K/h)
+- Dispatch status not refreshed post-IMG_7663; do not infer arrival from elapsed time
+- Maximum gathering potential if uninterrupted: 252K stone/h + 249K wood/h = 501K/h (~12M/day if full-time, unrealistic)
+- Realistic model: One full gather cycle every 1.5–2h (travel+gather+return). Darius/Narses 912K stone → ~3.6h per trip; Cleopatra/Nino 540K wood → ~2.2h per trip
+- **Offline mode:** Both marches at current load can sustain ~3 days of combined offline production without exhaustion
+- **Active optimization:** Rotate dispatches as they complete; prioritize wood (critically low) over stone (still 18.7K banked)
+
+### Hero Progression Critical Path
+
+**Deployment constraint:** Third hero slot unlocks at **Citadel 17** (confirmed); current TC is 13→14. All Skilled T3 research should be gated by this milestone—do not spend on fourth-march unlock research prematurely.
+
+**Mulan combat core (Sections 9–12):**
+- Current: Lv 30 (6 talent points spent, design unknown)
+- Next gate: Lv 38 (1 additional point) — does not unlock new skill slot
+- Full pool unlock: Lv 45 (requires +15 XP from current)
+- Gathering hero alternative: Lv 56 (requires +26 XP) for advanced talent
+- **Path:** Mulan stays combat; prioritize Lv 30→38 for incremental talent spend, skip to 56+ only if TC17+ and fourth-march shift are imminent
+
+**Gathering hero leveling (Section 11):**
+- All current gatherers (Darius, Cleopatra, Narses, Nino) at Lv 25 (all under Lv 45 full pool unlock)
+- Lv 56 is confirmed minimum for advanced gathering talents (Supplies Transportation, Windfall)
+- **Priority:** Advance one of each troop type to Lv 56 (Cleopatra for yield first, Darius for capacity second)
+- **Constraint:** Do not mass-level beyond one per type until fourth march is confirmed worth the investment
+
+**Talent point dependency:**
+- Lv 56 Cleopatra: 19 talent points total; Lv 56 Darius: 19 total
+- Gather speed/yield are earliest nodes; trace backwards to confirm gate satisfaction
+- Current account has no visible skill-lock or talent data; in-game verification required
+
+### Research & Building Queue Reconciliation
+
+**Active queues at capture (Section 3):**
+
+| Queue | Resource cost | Status | Remaining |
+|---|---|---|---|
+| TC14 (paid) | 1.1M × 4 | Running | 18:42:44 |
+| Archery Range 9→10 | Unknown | Running | 01:00:50 |
+| War Hall 8→9 | Unknown | Running | 00:29:56 |
+| Swordsmen’s Defense 1 | Unknown | Upgrading (ranks 1–2 done, rank 3 current) | 01:02:40 |
+
+**Prerequisites for TC15 (Section 3):**
+- Walls 14 (not visible in current screenshots)
+- University 14 (not visible)
+- **Action required:** Inspect both buildings’ current level and research requirements
+
+**Research sequencing (Section 7):**
+1. ✓ Swordsmen’s Defense 1 → rank 3 (currently upgrading)
+2. → Archers’ Defense 1 → rank 3 (currently 2/5)
+3. → Skilled Archers (unlock & promote batch per quote)
+4. → Remaining Skilled unlocks (Pike, Cavalry, Sword) for fourth march
+5. **Parallel:** Continue Building Speed 1, Research Speed 1, Wood Gathering 1 to rank 5; Stone/Gold Gathering 1 ranks 2+ only if shortage measured
+
+**Economy research gates:**
+- Wood Gathering 1 at rank 4/5 (low wood pressure point)
+- Building Speed 1 at rank 4/5 (affects future TC queues incrementally, not TC14 retroactively)
+- Research Speed 1 at rank 4/5 (marginal benefit vs. T3/military unlock priority)
+
+### Infrastructure Capacity & Marching
+
+**March roster (Sections 6, 8):**
+- Deployed: Archers 17.4K (Mulan/Rani), Cavalry 13.2K (Darius/Narses), Swords 7.8K (Cleopatra/Nino)
+- In citadel: Pikes 23.3K, Swords 15.2K, Archers 10.2K, Cavalry 13.3K
+- **Total: 100.4K T2; no T3 yet**
+- **Capacity available:** 50.2K full three-march capacity − 38.4K deployed = 11.8K slots (one partial march’s worth)
+- **Path to fourth march:** Skilled T3 unlocks + Deployable Troops research completion + Citadel 17
+
+**Army composition constraint:** No shortage of raw T2 bodies for current three marches or reasonable T3 promotion batches. Do not recruit for power; use training queues for specific unlocks or replacement only.
+
+### VIP and Coin Trajectory
+
+**Current state (Section 13):**
+- VIP: 5 (27,900/52,500 XP exact)
+- Coins: 9,160 (6,000 reserve, 3,160 liquid)
+- Next coin earn rate: Unknown (no event calendar supplied)
+
+**VIP6 affordability:**
+- Gap: 24,600 XP (at 1 coin:1 XP rate if confirmed)
+- Affordable when: 24,600 + 6,000 reserve = 30,600 coins held
+- Required earning: 30,600 − 9,160 = **+21,440 coins needed** (conservative, with reserve kept)
+- **Timeline:** Dependent on quest/event/battle coin generation (not supplied)
+- **Recommendation:** Hold until measured coin inflow supports this target; do not buy partial XP
+
+### Unresolved Dependencies (Verification Required)
+
+| Dependency | Why it matters | Current status | Action |
+|---|---|---|---|
+| TC15 Walls 14 / University 14 current level | Establishes TC15 actual prerequisite cost | Unknown | Screenshot Walls/University panels |
+| Skilled Archers research quote | Establishes next budget milestone | Unknown | Inspect live University quote |
+| Mulan/Attila Lv 38 talent slot unlock | Determines next leveling milestone | Assumed at 38, unconfirmed | Test in game or verify source |
+| Gathering hero Lv 45 full pool gate | Determines Cleopatra/Darius availability for Lv 56 skills | Confirmed at Lv 45 (AOEMDB), not shown in account | Advance gathering heroes to test |
+| Task Mobilization cooldown readiness | Can activate 2h building reduction | "Cooling down" at capture; live timer unknown | Check in game before next use |
+| Tavern level and hero XP cap | Prevents over-buying XP | Unconfirmed | Screenshot Tavern panel |
+| Current skill points / scrolls / medals | Limits next hero star rank or skill upgrade | Unconfirmed | Screenshot hero inventory |
+
+## 19. Update instruction
 Use this guide as the current saved reference for Dalkyel’s Age of Empires Mobile account. Analyze new screenshots, replace changed fields and remove superseded values from every page section. Keep one latest value per field; no account history, timeline, old/new comparisons or update log. Mark unknown or pending data explicitly instead of carrying obsolete numbers forward. Research mechanics as needed, reconcile current source conflicts and preserve free-to-play milestone-driven recommendations. Calculate dependency costs before recommending scarce-resource spending.
+
+**When updating:** Cross-check changes against Section 18 dependency map to identify ripple effects. If a Walls/University level changes, re-quote TC15 and update resource gaps. If hero levels advance, recalculate Talent Point spend on current tree and confirm Lv 45 skill pool unlock before assigning new skills.

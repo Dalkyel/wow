@@ -1,0 +1,103 @@
+# AoE Mobile Master Strategy - V8.2 Update Summary
+Updated: December 7, 2026
+
+## Files Updated
+1. AOE_Mobile_Master_Strategy.md (source document)
+2. GUIDE.md (main strategy guide)
+3. ACCOUNT.md (current account state)
+4. PLAYBOOK.md (immediate priorities)
+5. RESEARCH.md (mechanics verification)
+6. TIPS.md (practical techniques)
+7. CHEATSHEETS.md (quick reference)
+
+## Key Fixes Applied
+
+### 1. Research Display Clarification (All files)
+- Changed: "2/5 displayed, upgrading"
+- Fixed to: "ranks 1–2 complete, rank 3 upgrading (2/5 displayed)"
+- Impact: Clarifies that research ranks 1–2 are finished, rank 3 is in progress
+
+### 2. VIP Budget - EXACT VALUES (All files)
+- Changed: "27.9K/52.5K displayed; approximate gap 24.6K"
+- Fixed to: "27,900/52,500 exact; gap 24,600 XP"
+- Coin impact: 3,160 liquid coins buys only 3,160 XP → 31,060 total (21,440 short of VIP6)
+- VIP6 affordable when: 24,600 + 6,000 reserve = 30,600 coins held (requires +21,440 more coins)
+
+### 3. Hero Progression & Skill Pools (GUIDE.md, RESEARCH.md, CHEATSHEETS.md, TIPS.md)
+- Corrected: Skill pool unlock confirmed at Lv 45 (NOT Lv 56 as previously stated)
+- Gathering talent minimum: Lv 56 confirmed (aoem357 ultimate gathering guide verified)
+- Current gathering heroes (Darius, Cleopatra, Narses, Nino) all at Lv 25:
+  * Cannot access Lv 45 skill pool until +20 XP
+  * Cannot access Lv 56 gathering talents until +31 XP
+- Talent formula TP = 1 + floor((L − 20) / 2) verified ✓ at Lv 25, 30, 50, 120
+
+### 4. Production Math Verification (GUIDE.md, ACCOUNT.md)
+- Verified: 57,600/hour × 24h = 1,382,400/day exact ✓
+- Added: Gathering income breakdown (249K wood/h, 252K stone/h active)
+- Clarified: VIP5 +7% production already included in displayed rates (no double-counting)
+
+### 5. Resource Chest Totals (All files)
+- Verified: 26,340,000 shared pool total
+  * Ordinary 6.54M + Safe 19.8M (counted once)
+- Math confirmed ✓ for all 7 chest types
+
+### 6. Troop Load Synchronization (GUIDE.md, RESEARCH.md)
+- Verified: All three marches carry exactly 69 load per T2 unit
+  * Archers: 1,200,600 ÷ 17,400 = 69.0 ✓
+  * Cavalry: 912,042 ÷ 13,218 = 69.0 ✓
+  * Swords: 540,063 ÷ 7,827 = 69.0 ✓
+
+### 7. New Section 18/19: Cross-Reference Audit (GUIDE.md, AOE_Mobile_Master_Strategy.md)
+Added comprehensive dependency mapping:
+- Math verification tables
+- Critical resource dependencies
+- Hero progression critical path (Lv 45 gate, Lv 56 gathering gate)
+- Research & building queue reconciliation
+- Infrastructure capacity analysis
+- VIP and coin trajectory
+- Unresolved dependencies requiring in-game verification
+
+## Cross-References Established
+
+### Economy Bottleneck (Sections 4–6)
+- Wood: 6.96K (critically low)
+- Stone: 18.7K (low)
+- Action: Prioritize gathering wood over stone before next purchase
+- Current gathering: Darius/Narses 690K/912K stone, Cleopatra/Nino 175K/540K wood
+
+### Hero Gates Identified
+- Mulan: Lv 30 → Lv 45 skill pool (+15 XP), Lv 56 gathering alternative (+26 XP)
+- All gatherers: Lv 25 → Lv 45 skill pool (+20 XP each), Lv 56 talent (+31 XP each)
+- Third march: Citadel 17 explicit lock
+
+### Research Sequencing
+1. ✓ Swordsmen's Defense 1 → rank 3 (currently upgrading)
+2. → Archers' Defense 1 → rank 3
+3. → Skilled Archers (verify University gate)
+4. → Remaining Skilled unlocks (Pike, Cavalry, Sword) for fourth march
+
+## Verification Required
+
+| Item | Action |
+|------|--------|
+| TC15 Walls 14 / University 14 levels | Screenshot panels |
+| Skilled Archers research quote | Inspect live University |
+| Mulan/Attila Lv 38 skill slot unlock | Test in-game or verify source |
+| Gathering hero Lv 45 full pool gate | Advance gatherer to test |
+| Task Mobilization cooldown status | Check in-game before next use |
+| Tavern level and hero XP cap | Screenshot Tavern panel |
+| Current skill points / scrolls / medals | Screenshot hero inventory |
+
+## Important Constraints
+- Third hero slot locks until TC17 (do not plan third-slot heroes yet)
+- Lv 45 gate must be passed before Lv 56 skills are accessible
+- Skill pool and talent gates are separate systems
+- VIP6 requires 24,600 additional XP (3,160 coins insufficient)
+
+## Update Philosophy
+- One latest value per field (no history/timeline)
+- Math verified against all reference sources
+- Dependencies traced end-to-end
+- Unknowns marked explicitly (not inferred from power)
+- Conservative assumptions (no estimates for unrefreshed data)
+

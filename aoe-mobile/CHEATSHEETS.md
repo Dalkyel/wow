@@ -57,12 +57,12 @@ Basis: Current saved inventory and account goals; allocation is this guide’s s
 
 |Hero or group|Recommended investment now|What to save or verify|
 |---|---|---|
-|Mulan 30|Keep as the archer lead; inspect the current Starchaser quote and the next useful talent/skill gate|No automatic push to 38 without the Tavern cap and next benefit|
+|Mulan 30|Keep as the archer lead; inspect the current Starchaser quote and the next useful talent/skill gate; Lv 45 skill pool unlocks full set (not before Lv 38)|No automatic push to 38 without Tavern cap and next benefit; full skill pool at Lv 45 (requires +15 XP from current)|
 |Attila 25|Test with Mulan; Annihilator is a candidate for focused skill points if the pair earns its place|Do not commit universal medals before deciding his core role|
 |Josephine 25|Test as archer partner while preserving the option of Josephine/Gao Meng swords|Current Warcry level is not photographed; compare the next quoted improvement|
 |Rani 25|Keep the existing Mulan/Rani pair usable while comparing alternatives|Do not level every possible archer partner in parallel|
-|Cleopatra 25 / Darius 25|Maintain the economic pairs and inspect reachable gathering nodes and equipped skills|Advanced economic skills must earn back XP, coin and scroll costs; no legendary-medal priority|
-|Narses 25 / Nino 25|Use as working gathering partners; consider a useful economic upgrade before an idle hero|Verify current skill level/effect and next rank benefit|
+|Cleopatra 25 / Darius 25|Maintain the economic pairs and inspect reachable gathering nodes and equipped skills; DO NOT level to 56 until they reach Lv 45 skill pool unlock|All current gatherers Lv 25, below Lv 45 gate; advanced economic skills (Lv 56+) not accessible yet. Test one skill path at a time|
+|Narses 25 / Nino 25|Use as working gathering partners (standby until fourth march); consider a useful economic upgrade before an idle hero|Verify current skill level/effect and next rank benefit; Lv 56 gathering talents unavailable until Lv 45|
 |Joan 25 / Wu Wei 25|Maintain a serviceable pike backup when needed|Secondary combat investment waits behind the main formation and economy|
 |Gao Meng 25|Use with Josephine when a sword formation has a job|No blanket catch-up spending|
 |Léo 1|Keep as a candidate for the future extra gathering march|Prepare a compatible partner before investing; one hero is not a complete new gathering pair|

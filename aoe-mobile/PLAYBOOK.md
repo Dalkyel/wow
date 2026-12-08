@@ -35,7 +35,7 @@ Current queues are fully recorded below; **training 0/4 is acceptable**, given t
 |Construction|Archery Range 9 → 10|01:00:50|5/12|
 |Construction|War Hall 8 → 9|00:29:56|12/12|
 |Construction|Town Center 13 → 14|18:42:44|0/12|
-|Research|Swordsmen’s Defense 1; displayed 2/5, upgrading|01:02:40|11/12 last shown|
+|Research|Swordsmen’s Defense 1; ranks 1–2 complete, rank 3 upgrading (2/5 displayed)|01:02:40|11/12 last shown|
 |Training|All four queues idle|0/4 occupied|Not inferred|
 
 Sources: IMG_7677–7678. Construction is 3/3 occupied; research 1/1. The latest research timer is IMG_7683; the 11/12 help count was last shown in IMG_7678. These are capture-time observations, not live clocks. Archery Range is still level 9 and War Hall still level 8 until completion is confirmed. Do not treat three occupied construction queues as a purchase recommendation or proof of permanent queue entitlement.
