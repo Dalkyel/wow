@@ -1362,6 +1362,8 @@ Use the Hero development guide for the talent directions and spending sequence. 
 
 **Legendary · Cavalry · Marshal · Season 1**
 
+**Other names:** Sejong.
+
 **Job:** Armor-scaled recovery and damage reduction at a personal damage penalty.
 
 **Talent direction:** Armor support. Follow the matching direction in the Hero development guide.

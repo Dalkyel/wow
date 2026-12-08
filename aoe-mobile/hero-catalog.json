@@ -1897,7 +1897,9 @@
       "route": "Armor support",
       "role": "Armor-scaled recovery and damage reduction at a personal damage penalty.",
       "note": "",
-      "aliases": []
+      "aliases": [
+        "Sejong"
+      ]
     },
     {
       "name": "Suleiman I",
