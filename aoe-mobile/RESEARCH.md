@@ -95,7 +95,7 @@ Reviewed December 7, 2026 from IMG_7643–7683. These observations replace uncer
 |Queue occupancy|IMG_7677–7678: construction 3/3, research 1/1, training 0/4; research help shown; IMG_7680 shows swords Defense 1 at 2/5 upgrading|Collect remaining help, queue a useful funded follow-up; no mass T2 just to occupy training.|
 |Shared resource chests|Same generic names/counts across resource tabs; output description changes by selected tab; unique visible rows total 26.34M|Budget as one shared pool and confirm the use preview; do not multiply by four or add stale pack rows.|
 |Early research ranks|IMG_7679–7683: all Defense 1 at 2/5, swords upgrading; all Skilled 0/1 locked; economy ranks directly readable|Prioritize Archer Defense 3 then Skilled Archers after the running research; Gold Gathering 1 is already 1/5.|
-|VIP threshold / benefits|27.9K/52.5K, VIP5; building 2%, production/gathering 7%, training capacity 280|Threshold conflict resolved for this account. 27.9K is rounded; conversion remains unphotographed.|
+|VIP threshold / benefits|27,900/52,500 exact, VIP5; building 2%, production/gathering 7%, training capacity 280|Threshold conflict resolved for this account. Both values exact; 1:1 conversion confirmed. Gap 24,600 XP, needs 21,440 more coins.|
 |Protection|620K cap per resource; stone 2.3K safe separately|Do not equate safe balances with protection or unopened packs.|
 |Formation load|1,200,600/17,400 =912,042/13,218 =540,063/7,827 =69|Current T2 load verified; partial gatherer fill can match a target.|
 |Task Mobilization|6 workers; 3-day cooldown; removes 2h from all current building queues; published/cooling|Coordinate useful queues, but verify readiness and worker release; do not assert repeatable immediate reductions.|

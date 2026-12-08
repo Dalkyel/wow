@@ -14,7 +14,7 @@ Photographed values, calculated values, recommendations and unresolved data are 
 |Power, last photographed; not refreshed|553,116|IMG_7643–7651|
 |Stamina / merits|100/100 · 11 merits|IMG_7643|
 |VIP|5 · 27,900/52,500 XP exact; gap 24,600; 5-day login streak; daily reward claimed|IMG_7652–7653|
-|Empire Coins|9,160; reserve 6,000; discretionary 3,160; VIP6 requires 21,440 additional coins|IMG_7672–7676; calculation verified|
+|Empire Coins|9,160; reserve 6,000; discretionary 3,160; VIP6 needs 21,440 more coins|IMG_7672–7676; calculation|
 |Villagers / codes|60 total; 54 regular, 6 limited-time; 0 idle; 3/14 codes|IMG_7656–7661|
 |Marches / hero slots|3 marches; 2 heroes each; third slot explicitly locked until TC17|IMG_7646, 7669–7671|
 |Army|100,374 T2; 61,929 in citadel, 38,445 deployed|IMG_7654–7655|
@@ -184,7 +184,7 @@ Research counters show **Military 14/71 and Economy 13/41** (IMG_7679–7683). T
 |Attack 1: swords, pikes, cavalry, archers|5/5 each|Finished; do not spend here for T3|
 |Trainee: swords, pikes, cavalry, archers|1/1 each|All four T2 unlocks complete|
 |Hospital Capacity 1|5/5|Finished; the early prerequisite is met|
-|Swordsmen’s Defense 1|2/5 displayed; ranks 1–2 complete, rank 3 upgrading|Let the paid research finish and confirm rank 3|
+|Swordsmen’s Defense 1|2/5 displayed; upgrading|Let the paid research finish and confirm rank 3|
 |Pikemen’s / Cavalry’s / Archers’ Defense 1|2/5 each|One additional rank each reaches the reported rank-3 T3 gate|
 |Skilled swords / pikes / cavalry / archers|0/1 each; locked|No T3 unlock completed; inspect the live lock tooltip for building/other requirements|
 |Health 1 and Deployable Troops 1|Not pictured|Do not invent an exact total remaining queue count|
@@ -319,9 +319,9 @@ Separate hero level (XP, Tavern cap), rank (medals), skill acquisition (specific
 Candidate pool sequences; check current in-game availability. Mulan 30→38, Attila 25→30–38, Josephine 25→30–38 selectively. Prioritize Starchaser, Annihilator, compatible secondary-strike damage, Might where scaling applies; avoid rally-only talents for solo. Combat talents can be personal, commander, formation, or troop-unique. Current gear access unconfirmed; inspect Smithy unlock, archer set first, capacity/health/appropriate damage stats. Later gems/rings/mounts/awakening season dependent. Reported legendary medal requirements 10 unlock, 20/50/100/150/270 per star (600 total including unlock), verify partial rank. Current skill points, scrolls and medal inventory are not shown; read the actual next upgrade quote before spending. Preserve until exact next upgrade. No automatic spending quotas.
 
 ## 13. VIP and earned-coin budget
-VIP5 confirmed. XP is exactly 27,900/52,500 (5-day login streak, daily reward claimed IMG_7652–7653). The 52,500 VIP6 threshold is directly corroborated by the account screen.
+VIP5 confirmed. XP is exactly 27,900/52,500, 5-day login streak, daily reward claimed (IMG_7652–7653). The 52,500 VIP6 threshold is directly corroborated by the account screen. The remaining gap is exactly 24,600 XP.
 
-Coins 9,160 − reserve 6,000 = 3,160 discretionary. VIP XP is exactly 27,900/52,500, leaving precisely 24,600 XP gap to VIP6. At the working 1 coin:1 XP conversion, 3,160 coins buys 3,160 XP, reaching 31,060 total—still 21,440 short of VIP6. VIP6 becomes affordable when liquid coins reach 24,600+6,000=30,600, requiring an additional 27,440 earned coins. Do not buy partial VIP XP until that milestone is funded and VIP6 is confirmed as the next purchase.
+Coins 9,160 − reserve 6,000 = 3,160 discretionary. VIP XP is exactly 27,900/52,500, leaving precisely 24,600 XP gap to VIP6. At the working 1 coin:1 XP conversion, 3,160 coins buys 3,160 XP, reaching 31,060 total—still 21,440 short of VIP6. VIP6 becomes affordable when total coins reach 24,600+6,000=30,600, requiring an additional 21,440 earned coins (30,600 − 9,160). Do not buy partial VIP XP until that milestone is funded and VIP6 is confirmed as the next purchase.
 
 |VIP5 benefit|Photographed value|
 |---|---|
@@ -359,7 +359,6 @@ Use affordable resource donations, assists, gifts and suitable alliance tasks. C
 Follow-up evidence needed for exact spending: TC15 prerequisite panels; research screen and Skilled Archers lock; Tavern cap; connected talent trees; XP/skill/speedup/medal inventory; actual promotion quote. The current page does not retain superseded account values.
 
 ## 17. Source library and verification priorities (updated with mechanic research)
-
 **Mechanics references:** https://aoemdb.com/en/buildings/town-center/ ; https://aoemdb.com/en/research/university/ ; https://aoemdb.com/en/heroes/ ; https://aoemdb.com/en/guides/hero-stars-and-skills-vs-talents/ ; https://aoemdb.com/en/lineups/ ; https://aoemdb.com/en/units/ ; https://aoemdb.com/en/guides/combat-mechanics/ ; https://aoemdb.com/en/civilizations/ .
 
 **VIP and economy:** https://aoemobileguides.com/age-of-empires-mobile-vip-store/ ; https://theriagames.com/guide/age-of-empires-mobile-vip-guide/ ; https://aoemdb.com/en/guides/economy-and-vip/ ; https://aoemdb.com/en/guides/civilizations/ .
@@ -433,11 +432,11 @@ This section verifies all calculations, identifies critical dependencies, and es
 - Gap: 52,500 − 27,900 = **24,600 XP exactly** ✓
 - Liquid coins: 9,160 − 6,000 reserve = 3,160 discretionary
 - At 1 coin:1 XP: 3,160 coins buys 3,160 XP → 31,060 total (21,440 short)
-- VIP6 affordable when: 24,600 + 6,000 = 30,600 coins held (27,440 more needed)
+- VIP6 affordable when: 24,600 + 6,000 = 30,600 coins held (21,440 more needed)
 
 ### Critical Resource Dependencies
 
-**Economy bottleneck (Sections 4–6):**
+**Economy bottleneck (Section 4–6):**
 
 | Metric | Current | Daily rate | Days to target |
 |---|---|---|---|
@@ -449,7 +448,7 @@ This section verifies all calculations, identifies critical dependencies, and es
 
 **Next purchase decision:** Name the actual next prerequisite (Walls 14, University 14, research node) to trigger detailed gap analysis. Do not open shared chests until the quote is confirmed.
 
-**Gathering income reconciliation (Sections 6–11):**
+**Gathering income reconciliation (Section 6–11):**
 - Current active dispatch: Darius/Narses stone (690K/912K at 252K/h), Cleopatra/Nino wood (175K/540K at 249K/h)
 - Dispatch status not refreshed post-IMG_7663; do not infer arrival from elapsed time
 - Maximum gathering potential if uninterrupted: 252K stone/h + 249K wood/h = 501K/h (~12M/day if full-time, unrealistic)
@@ -461,7 +460,7 @@ This section verifies all calculations, identifies critical dependencies, and es
 
 **Deployment constraint:** Third hero slot unlocks at **Citadel 17** (confirmed); current TC is 13→14. All Skilled T3 research should be gated by this milestone—do not spend on fourth-march unlock research prematurely.
 
-**Mulan combat core (Sections 9–12):**
+**Mulan combat core (Section 9–12):**
 - Current: Lv 30 (6 talent points spent, design unknown)
 - Next gate: Lv 38 (1 additional point) — does not unlock new skill slot
 - Full pool unlock: Lv 45 (requires +15 XP from current)
@@ -509,7 +508,7 @@ This section verifies all calculations, identifies critical dependencies, and es
 
 ### Infrastructure Capacity & Marching
 
-**March roster (Sections 6, 8):**
+**March roster (Section 6, 20):**
 - Deployed: Archers 17.4K (Mulan/Rani), Cavalry 13.2K (Darius/Narses), Swords 7.8K (Cleopatra/Nino)
 - In citadel: Pikes 23.3K, Swords 15.2K, Archers 10.2K, Cavalry 13.3K
 - **Total: 100.4K T2; no T3 yet**

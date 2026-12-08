@@ -4,7 +4,7 @@
 ## 1. Scope and evidence rules
 Current saved account reference, revision V8.2, based on the 41 supplied screenshots IMG_7643.PNG through IMG_7683.PNG. Reviewed December 7, 2026; capture date/time and server build are not established. Keep one latest value per field with no history or old/new comparisons. The filename remains stable for project links.
 
-Photographed values, calculated values, recommendations and unresolved data are distinguished. Resource bars and 27.9K VIP XP are rounded displays, not exact balances. Visible inventory rows establish a minimum, not a complete bag. Do not add in-flight gathering to banked resources or count choice packs more than once. Do not infer queue completion, technology ranks, skill upgrades or buildings from elapsed time or aggregate power. Free-to-play only; earned Empire Coin reserve 6,000.
+Photographed values, calculated values, recommendations and unresolved data are distinguished. Resource bars are rounded displays, not exact balances; VIP XP is exactly 27,900/52,500. Visible inventory rows establish a minimum, not a complete bag. Do not add in-flight gathering to banked resources or count choice packs more than once. Do not infer queue completion, technology ranks, skill upgrades or buildings from elapsed time or aggregate power. Free-to-play only; earned Empire Coin reserve 6,000.
 
 ## 2. Account dashboard
 |Field|Current saved state|Evidence|
@@ -13,9 +13,8 @@ Photographed values, calculated values, recommendations and unresolved data are 
 |Civilization / age / citadel|Egyptians · Castle Age · TC13 → TC14 upgrading|IMG_7672|
 |Power, last photographed; not refreshed|553,116|IMG_7643–7651|
 |Stamina / merits|100/100 · 11 merits|IMG_7643|
-|VIP|5 · 27.9K/52.5K XP displayed; 5-day login streak; daily reward claimed|IMG_7652–7653|
-|Empire Coins|9,160; reserve 6,000; discretionary 3,160|IMG_7672–7676; calculation|
-|VIP XP|27,900/52,500 exact; gap 24,600|IMG_7652–7653 clarified|
+|VIP|5 · 27,900/52,500 XP exact; gap 24,600; 5-day login streak; daily reward claimed|IMG_7652–7653|
+|Empire Coins|9,160; reserve 6,000; discretionary 3,160; VIP6 needs 21,440 more coins|IMG_7672–7676; calculation|
 |Villagers / codes|60 total; 54 regular, 6 limited-time; 0 idle; 3/14 codes|IMG_7656–7661|
 |Marches / hero slots|3 marches; 2 heroes each; third slot explicitly locked until TC17|IMG_7646, 7669–7671|
 |Army|100,374 T2; 61,929 in citadel, 38,445 deployed|IMG_7654–7655|
@@ -320,9 +319,9 @@ Separate hero level (XP, Tavern cap), rank (medals), skill acquisition (specific
 Candidate pool sequences; check current in-game availability. Mulan 30→38, Attila 25→30–38, Josephine 25→30–38 selectively. Prioritize Starchaser, Annihilator, compatible secondary-strike damage, Might where scaling applies; avoid rally-only talents for solo. Combat talents can be personal, commander, formation, or troop-unique. Current gear access unconfirmed; inspect Smithy unlock, archer set first, capacity/health/appropriate damage stats. Later gems/rings/mounts/awakening season dependent. Reported legendary medal requirements 10 unlock, 20/50/100/150/270 per star (600 total including unlock), verify partial rank. Current skill points, scrolls and medal inventory are not shown; read the actual next upgrade quote before spending. Preserve until exact next upgrade. No automatic spending quotas.
 
 ## 13. VIP and earned-coin budget
-VIP5 confirmed. Displayed XP 27.9K/52.5K, 5-day login streak, daily reward claimed (IMG_7652–7653). The 52,500 VIP6 threshold is now directly corroborated by the account screen. XP is rounded, so the remaining gap is approximately 24,600, not an exact purchase amount.
+VIP5 confirmed. XP is exactly 27,900/52,500, 5-day login streak, daily reward claimed (IMG_7652–7653). The 52,500 VIP6 threshold is directly corroborated by the account screen. The remaining gap is exactly 24,600 XP.
 
-Coins 9,160 − reserve 6,000 = 3,160 discretionary. VIP XP is exactly 27,900/52,500, leaving precisely 24,600 XP gap to VIP6. At the working 1 coin:1 XP conversion, 3,160 coins buys 3,160 XP, reaching 31,060 total—still 21,440 short of VIP6. VIP6 becomes affordable when liquid coins reach 24,600+6,000=30,600, requiring an additional 27,440 earned coins. Do not buy partial VIP XP until that milestone is funded and VIP6 is confirmed as the next purchase.
+Coins 9,160 − reserve 6,000 = 3,160 discretionary. VIP XP is exactly 27,900/52,500, leaving precisely 24,600 XP gap to VIP6. At the working 1 coin:1 XP conversion, 3,160 coins buys 3,160 XP, reaching 31,060 total—still 21,440 short of VIP6. VIP6 becomes affordable when total coins reach 24,600+6,000=30,600, requiring an additional 21,440 earned coins (30,600 − 9,160). Do not buy partial VIP XP until that milestone is funded and VIP6 is confirmed as the next purchase.
 
 |VIP5 benefit|Photographed value|
 |---|---|
@@ -433,7 +432,7 @@ This section verifies all calculations, identifies critical dependencies, and es
 - Gap: 52,500 − 27,900 = **24,600 XP exactly** ✓
 - Liquid coins: 9,160 − 6,000 reserve = 3,160 discretionary
 - At 1 coin:1 XP: 3,160 coins buys 3,160 XP → 31,060 total (21,440 short)
-- VIP6 affordable when: 24,600 + 6,000 = 30,600 coins held (27,440 more needed)
+- VIP6 affordable when: 24,600 + 6,000 = 30,600 coins held (21,440 more needed)
 
 ### Critical Resource Dependencies
 

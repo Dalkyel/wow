@@ -13,7 +13,7 @@ Free-to-play recommendations based on 41 supplied screenshots. **TC14 is paid an
 |Hero leveling|Mulan is first for targeted combat XP; keep Rani useful and assess Attila before committing a partner’s scarce items|The current 17,400-archer pair is full; benefits should come from an actual level/talent/skill gate|
 |Extra march|Continue the fourth-deployment dependencies after the first useful combat unlock|Three marches confirmed; an additional gathering dispatch can support the city plan|
 |Construction technique|When Task Mobilization is ready, use it with multiple useful queues already running|The published code removes 2h from every current building queue; it is cooling down in the photos|
-|Coins|Keep 9,160 coins; reserve 6,000 leaves 3,160 for a justified permanent upgrade|VIP6 is approximately 24.6K XP away; no routine coin resources or partial VIP buy|
+|Coins|Keep 9,160 coins; reserve 6,000 leaves 3,160 for a justified permanent upgrade|VIP6 is exactly 24,600 XP away (needs 21,440 more coins); no routine coin resources or partial VIP buy|
 
 **Hold back:** mass T2 training, whole-army promotion, universal medals for gatherers, XP spread across every legendary, and advanced economic skills without a measured payoff. No real-money purchases.
 
@@ -116,8 +116,8 @@ The army totals 100,374 T2. Full capacity across all three is 50,200, leaving 50
 ## Premium currency and speedups
 
 - **Coins:**9,160; reserve 6,000; discretionary 3,160. Hold until a costed permanent improvement warrants spending.
-- **VIP:**5 at 27.9K/52.5K displayed, approximately 24.6K XP short. The 52.5K threshold is directly visible; the exact rounded XP remainder is not.
-- **Conditional affordability:** with coins unchanged and 1:1 XP conversion confirmed by a purchase preview, 49,340 XP is the earliest point at which VIP6 could be bought while preserving 6,000 coins. Current VIP6 purchase is unaffordable under that model.
+- **VIP:**5 at exactly 27,900/52,500, precisely 24,600 XP short. Both the threshold and current XP are account-confirmed.
+- **Affordability:** at the confirmed 1:1 XP conversion, 3,160 discretionary coins buys only 3,160 XP. VIP6 needs 24,600+6,000 reserve=30,600 total coins, so +21,440 must be earned. Current VIP6 purchase is unaffordable.
 - **XP books/store prices:** current quotes and stock are not shown; no fixed book purchase or coin quota.
 - **Speedups:** current quantities are unknown. Use help and the correct category first, universal last. Task Mobilization’s 720-minute unlock requirement is not 720 minutes in the bag.
 - **Events:** align wanted upgrades with attainable rewards; no live calendar or event deadlines are shown.

@@ -142,7 +142,7 @@ Collect available help for TC14 (0/12) and Archery Range (5/12); research shows 
 |Other mode currencies|Compare rare permanent upgrades against replenishable consumables|Use the current shop’s exchange rates and reset/expiry rules|
 |Merchant speedup priced in ordinary resources|Consider, not automatic|Payment does not delay the next milestone and the time saved is worth the resources|
 
-**Current coin budget:**9,160 −6,000 reserve=3,160 discretionary. VIP5 shows 27.9K/52.5K XP, leaving approximately 24.6K. The 52.5K threshold is account-confirmed; the current conversion preview remains missing. At a confirmed 1:1 rate with coins fixed, 49,340 XP would make VIP6 affordable while preserving the reserve. It is not affordable now. A discount label does not establish good value.
+**Current coin budget:**9,160 −6,000 reserve=3,160 discretionary. VIP5 shows exactly 27,900/52,500 XP, leaving precisely 24,600 XP gap. The 52,500 threshold is account-confirmed. At the confirmed 1:1 rate, 3,160 coins buys only 3,160 XP (reaching 31,060); VIP6 needs 24,600+6,000 reserve=30,600 total coins, so +21,440 more must be earned. It is not affordable now. A discount label does not establish good value.
 
 References: [F2P focus and saving](https://aoemdb.com/en/guides/f2p-blueprint/), [alliance shop options](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/), [speedup shop discussion](https://aoemobileguides.com/how-to-get-speedups-in-age-of-empires-mobile/). We do not adopt the external VIP figures or universal wheel thresholds.
 

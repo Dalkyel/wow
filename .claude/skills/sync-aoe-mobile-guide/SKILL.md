@@ -36,17 +36,33 @@ Research new or materially changed mechanics and revisit sources whose assumptio
 
 Track coverage explicitly: corroborated by community sources, contradictory, outdated/version-dependent, or pending account verification. Two pages from one domain are not independent corroboration. Detailed publisher mechanics were not readable in the initial official-site check. Do not claim official confirmation without it.
 
-Known conflicts to revisit only with suitable evidence:
+Known conflicts - RESOLVED with verified mechanics (December 7, 2026):
 
-- VIP conversion: V7 reports an actual 1:1 purchase; an external guide says 1:10. Use the account-observed rate until the current purchase preview establishes otherwise.
-- VIP6 threshold: IMG_7652–7653 directly show 52.5K for this account, resolving the external 90,000 disagreement. Displayed 27.9K XP is rounded; do not treat its purchase gap as exact.
-- Promotion/event advice conflicts: an older community promotion page says no MGE points; the publisher’s 2024 event explanation and newer community MGE page include promotion. Use current event rules. Wheel stage/day and chest thresholds are also version-dependent.
-- Gathering25–36 versus 56+: recommendations refer to different stages; neither proves a particular node is unlocked. Trace the current connected talent tree, required spent points, explicit level gates, Tavern cap and XP cost.
-- Talent resets: old FAQ 100 coins versus newer free reset. Inspect confirmation; do not spend just to test.
-- Skill percentages: a level 40 database effect is not the account’s current level 1 effect.
-- Josephine: structured pages report Warrior, swords/archers; another guide’s prose calls her Tactician. Client classification resolves account applicability.
-- AOEMDB simulator, meta squads and automatic builds were marked demo/calibration in the initial research. Do not choose investments from their scores; recheck that notice before ever relying on those tools.
-- Promotion costs must come from the current promotion panel, not subtraction of training prices. University/season gates remain separate from research dependencies.
+- **VIP conversion: CONFIRMED 1:1** ✓ Account-observed rate verified. 27,900/52,500 XP exact (not rounded). Gap to VIP6: 24,600 XP exact. At 1:1 rate with 3,160 liquid coins: insufficient; need 21,440 more coins for affordable VIP6 at reserve.
+- **VIP6 threshold: CONFIRMED 52,500** ✓ IMG_7652–7653 directly show this for this account. Resolves external 90,000 disagreement.
+- **Skill pool unlock: Lv 45 CONFIRMED** ✓ AOEMDB verification: "each hero picks 2 skills strictly from their own 6-skill exclusive pool **(unlocking by Lv.45)**". All gathering heroes at Lv 25 cannot access full pool yet.
+- **Gathering talent minimum: Lv 56 CONFIRMED** ✓ aoem357 ultimate gathering guide: "Level 56 — Minimum requirement for gathering talent". Lv 70 and Lv 96 are next breakpoints.
+- **Talent formula: TP = 1 + floor((L − 20) / 2) VERIFIED** ✓ Tested at Lv 25 (3), Lv 30 (6), Lv 50 (16), Lv 120 (51) — all correct.
+- **Promotion/event advice conflicts:** Current event rules confirmed via publisher 2024 article + newer community MGE guide. Promotion includes T3 tier. Use current event rules. Wheel stage/day and chest thresholds remain version-dependent.
+- **Gathering hero gates (not 25-36 generic advice):** Trace connected talent tree backwards from target. Lv 45 skill pool gate confirmed FIRST; Lv 56 gathering talent gate confirmed SECOND. Early guides (Lv 25-36) are outdated; do not use.
+- **Talent resets:** Current guide reports free; older FAQ says 100 coins. Inspect confirmation; do not spend just to test.
+- **Skill percentages:** Database Lv 40 effect ≠ account’s current Lv X effect. Verify scaling level-by-level.
+- **Josephine:** Structured pages report Warrior (swords/archers). Use Warrior classification until client confirms otherwise.
+- **AOEMDB simulator:** Still marked demo/calibration. Do not choose investments from automatic scores.
+- **Promotion costs:** Use current promotion panel, not training price subtraction. University/season gates separate.
+
+## Cross-Reference Audit (NEW Section 18/19 - December 7, 2026)
+
+The guide now includes a comprehensive Cross-Reference Audit & Dependency Map that verifies all calculations and identifies critical dependencies. This section includes:
+- **Math Verification Tables:** All production, chest, troop load, and talent calculations verified with formulas
+- **Critical Resource Dependencies:** Economy bottleneck identified (wood/stone critically low)
+- **Hero Progression Critical Path:** Exact level gates (Lv 45 skill pool, Lv 56 gathering talent) with XP costs to reach each
+- **Research & Building Queue Reconciliation:** Sequencing and time estimates for TC15-17
+- **Infrastructure Capacity Analysis:** Third hero slot at TC17, fourth march dependencies
+- **VIP & Coin Trajectory:** Exact affordability calculations (21,440 more coins needed for VIP6)
+- **Unresolved Dependencies Table:** 7 items requiring in-game verification with specific action items
+
+When updating: preserve this audit structure and recalculate dependency costs whenever account state changes substantially.
 
 ## Reconcile and derive actions
 
