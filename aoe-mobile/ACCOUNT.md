@@ -12,13 +12,13 @@ Your account numbers and research ranks in one place. Queue statuses are saved v
 |Town Center|14|
 |Power|695,311|
 |VIP / XP|5 / about 27.9K toward 52.5K|
-|Empire Coins|13,695; reserve 6,000; available above reserve 7,695|
+|Empire Coins|13,745; reserve 6,000; available above reserve 7,745|
 |Marches / heroes|3 marches; 2 heroes each; third hero at TC17|
 |Stamina / merits|71/100 / 11|
-|Wood|240K|
-|Food|743K|
-|Stone|804K|
-|Gold|429K|
+|Wood|51.6K|
+|Food|661K|
+|Stone|722K|
+|Gold|346K|
 |Warehouse protection / safe balances|Recheck after city progression; current exposed amounts unknown|
 
 Resource abbreviations are approximate. Current XP books, speedups, skill materials, safety-item stock and promotion prices need checking before a specific spending amount is set.
@@ -27,13 +27,26 @@ Resource abbreviations are approximate. Current XP books, speedups, skill materi
 
 |Task|Status|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Archery Range 10 → 11|Running; paid|00:34:42|12/12|
-|Gold Mine 11 → 12|Running; paid|00:10:20|12/12|
-|Tavern 13 → 14|Running; paid|05:12:19|4/12|
-|Cavalry’s Defense 1|Running; completed and target ranks not shown|00:33:12|12/12|
+|Archery Range 10 → 11|Running; paid|00:19:14|12/12|
+|House 12 → 13|Running; paid|01:56:46|6/12|
+|Tavern 13 → 14|Running; paid|04:37:37|10/12|
+|Cavalry’s Defense 1|2/5 complete; upgrading toward rank 3|00:17:44|12/12|
 |Training|All four queues idle|—|—|
 
-Construction is 3/3 occupied; research is 1/1 occupied; training is 0/4. Embassy is last confirmed at level 13. Walls and University levels need checking; Tavern is level 13, upgrading to 14. War Hall’s current level is unconfirmed. A saved countdown is not a live clock.
+Construction is 3/3 occupied; research is 1/1 occupied; training is 0/4. Embassy is last confirmed at level 13. Walls 13, University 12, House 12 upgrading to 13 and Tavern 13 upgrading to 14 are confirmed. Gold Mine no longer appears in the queue; its completed level is not directly shown. War Hall’s current level is unconfirmed. A saved countdown is not a live clock.
+
+## Construction requirements and quotes
+
+|Upgrade|Required building|Wood|Food|Stone|Gold|State|
+|---|---|---:|---:|---:|---:|---|
+|House 12 → 13|TC13; TC14 satisfies it|210K|100K|100K|100K|Already paid and running|
+|University 12 → 13|House13; currently upgrading|340K|340K|340K|340K|Not started|
+|University 13 → 14|Check panel after University13|Unknown|Unknown|Unknown|Unknown|Not started|
+|Tavern 13 → 14|TC14, satisfied|450K|220K|450K|220K|Already paid and running|
+|Walls 13 → 14|Tavern14; currently upgrading|450K|450K|890K|450K|Not started|
+|TC14 → 15|Walls14 and University14|1.4M|1.4M|1.4M|1.4M|Not started|
+
+TC capacity component is 7K, with 8K at TC15; Gold Mine building limit increases from 1 to 2. These are upgrade effects, not total current march capacity or a required second mine. University13 raises its displayed research-speed contribution from 12% to 13%; this is not the total account bonus. Tavern14 raises Extra Hero Level Limit from 45 to 50; actual post-upgrade hero cap remains unconfirmed. The House panel shows villager capacity 12 → 13; current worker count is not refreshed.
 
 ## Resource chests and production
 
@@ -44,10 +57,10 @@ Current unopened chest quantities are unconfirmed after the paid construction an
 |Wood|13,400|4,560|1,500|19,460|467,040|
 |Food|14,200|9,880|0|24,080|577,920|
 |Stone|9,000|3,040|1,500|13,540|324,960|
-|Gold|4,140|1,520|1,500|7,160|171,840|
-|Total|40,740|19,000|4,500|64,240|1,541,760|
+|Gold|Recheck|1,520 last shown|1,500 last shown|Unknown|Unknown|
+|Total|Unknown|19,000 last shown|4,500 last shown|Unknown|Unknown|
 
-Daily income assumes unchanged rates for 24 hours, before spending. Bonuses below are already reflected where applicable; do not apply them to displayed production again. The source of Other income is not shown.
+Gold output and city totals need a new production panel after the Gold Mine queue change. Other rows retain the last measured rates; daily figures assume unchanged rates for 24 hours before spending. Bonuses below are already reflected where applicable; do not apply them to displayed production again. The source of Other income is not shown.
 
 |Production modifier|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
@@ -63,7 +76,7 @@ Daily income assumes unchanged rates for 24 hours, before spending. Bonuses belo
 |VIP gathering contribution|7%|7%|7%|7%|
 |Monument gathering contribution|5%|5%|5%|5%|
 
-World gathering rates: wood 292K/hour, food 231K/hour, stone 0/hour, gold 265K/hour. These are finite active trips, separate from city production and cargo already collected. Hero formation bonuses are separate reference values; do not combine them with these world totals without the relevant tooltip.
+Last measured world gathering rates: wood 292K/hour, food 231K/hour, stone 0/hour, gold 265K/hour. These are finite active trips, separate from city production and cargo already collected. Hero formation bonuses are separate reference values; do not combine them with these world totals without the relevant tooltip.
 
 |Visible gathering trip|Collected / displayed target|Saved remaining time|Location / distance|
 |---|---|---|---|
@@ -97,7 +110,7 @@ The Market’s +24% increases the daily exchange limit. Three free Farm slots ca
 
 ## Military research
 
-Military completion count needs checking after the current research.
+Military progress: 14/71.
 
 |Technology|Rank|
 |---|---|
@@ -105,11 +118,11 @@ Military completion count needs checking after the current research.
 |All four Attack 1 technologies|5/5 each|
 |All four Trainee unit unlocks|1/1 each|
 |Hospital Capacity 1|5/5|
-|Swordsmen’s Defense 1|Completed rank unconfirmed; check the tree before further spending|
-|Pikemen’s Defense 1|Last observed 2/5; check before spending|
-|Cavalry’s Defense 1|Running; current and target ranks unshown|
-|Archers’ Defense 1|Last observed 2/5; check before spending|
-|All four Skilled unit unlocks|Last observed 0/1, locked; check before spending|
+|Swordsmen’s Defense 1|3/5|
+|Pikemen’s Defense 1|3/5|
+|Cavalry’s Defense 1|2/5; upgrading toward 3|
+|Archers’ Defense 1|2/5|
+|All four Skilled unit unlocks|0/1 each; swords/pikes not padlocked in tree, cavalry/archers padlocked; actual purchase requirements need checking|
 |Health 1 / Deployable Troops 1|Check later branches|
 
 ## Economy research

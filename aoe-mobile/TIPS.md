@@ -9,7 +9,7 @@ Small habits that make the progression plan easier to sustain.
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. After the current Gold Mine or Archery Range upgrade, use the freed builder for the Walls or University chain toward TC15.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. House 13 gates University 13, and Tavern 14 gates Walls 14. Save Archery Range speedups while both branches remain blocked; fund the next required build first.
 
 ## Get more from gathering
 

@@ -17,11 +17,11 @@ The master guide contains only the latest saved account values and current strat
 |Third hero at TC17 and TC capacity values|The [independent TC guide](https://aoemobileguides.com/age-of-empires-mobile-town-center-guide-and-requirements/) reports the TC17 slot and early capacities|Distinguish heroes per march from number of deployable marches|
 |Exact upgrade times / maximum TC level|Sources disagree: the older TC guide gives different times and cap 30; the newer database lists 40|Retain database times as estimates; do not average or assert either as account facts|
 |University12 cost 250K each, 4h48m, House12 / TC12|Matches the [University database](https://aoemdb.com/en/buildings/university/)|Inspect current screen and prerequisites before budgeting|
-|Fourth march dependency chain|[University research](https://aoemdb.com/en/research/university/) supports Defense1 rank 3 to Skilled, all Skilled to Health1, all Health1 rank 3 to Deployable Troops1|Three active resource types are visible. Cavalry Defense 1 is running with no rank shown; swords rank needs reconfirmation. Archer/pike ranks and Skilled locks were not refreshed. Later Health/deployment branches remain unshown|
+|Fourth march dependency chain|[University research](https://aoemdb.com/en/research/university/) supports Defense1 rank 3 to Skilled, all Skilled to Health1, all Health1 rank 3 to Deployable Troops1|IMG_7713 confirms swords/pikes Defense 3, cavalry Defense 2 upgrading, archers Defense 2 and all Skilled 0/1. Later Health/deployment branches and exact purchase gates remain unshown|
 |Skilled Archers and Deployable Troops 1 estimates|Same research source lists 390K combined/4h and 1.48M combined/16h|Combined means all resources summed, not the cost of each resource|
 |T4 and fifth march route|Same source connects Attack 2 rank 3 to Advanced per type, then all four Advanced to Deployable Troops 2|Keep for later; check building gates, costs and season when reached|
 
-IMG_7703 confirms TC14; IMG_7704 confirms Archery Range 10 → 11, Gold Mine 11 → 12, Tavern 13 → 14 and Cavalry’s Defense 1 research running. No research rank is shown. Embassy 13 remains the last confirmed level; Walls/University panels and later Health/deployment ranks remain pending. A matching database entry does not establish account completion.
+IMG_7708–7714 confirm TC14, Walls13, University12, House12 upgrading to13 and Tavern13 upgrading to14. IMG_7714 supplies current queues; IMG_7713 supplies the early military ranks. Embassy13 remains the last confirmed level. University14 purchase requirements and later Health/deployment ranks remain pending. A matching database entry does not establish account completion.
 
 ## Heroes, talents and gathering
 
@@ -45,7 +45,7 @@ The [combat database guide](https://aoemdb.com/en/guides/combat-mechanics/) supp
 
 T3 versus T2 arithmetic checks out under those values: attack and health rise 20%; defense 80/66−1 is about 21.21%. Promotion cost, tier-specific wounded/dead behavior and exact damage formulas remain unverified for this account. Current training batches, hospital capacity and wall recovery are photographed below. The training-cost difference model is not a promotion quote.
 
-TC14 is complete. Current bank is about wood 240K, food 743K, stone 804K and gold 429K; coins 13,695 with 7,695 above reserve. Current chest counts are unknown after paid queue changes; no prior stock total is carried into the new spending budget. Updated production is in the current reconciliation below. Last confirmed T2 load is 69 per unit; no troop/load panel refresh was supplied. Speedup/XP/scroll/medal stock remains unknown. Recalculate after each purchase or modifier change. A production rate is gross income before spending.
+TC14 is complete. Current bank is about wood 51.6K, food 661K, stone 722K and gold 346K; coins 13,745 with 7,745 above reserve. Current chest counts are unknown after paid queue changes; no prior stock total is carried into the new spending budget. Updated production is in the current reconciliation below. Last confirmed T2 load is 69 per unit; no troop/load panel refresh was supplied. Speedup/XP/scroll/medal stock remains unknown. Recalculate after each purchase or modifier change. A production rate is gross income before spending.
 
 ## VIP, civilization and recurring modes
 
@@ -87,27 +87,27 @@ The sources below support the item-policy cheat sheets and practical techniques.
 
 ## Current photographed mechanics and recommendation basis
 
-Reconciled December 8, 2026 using IMG_7703–7707 and relevant unrefreshed fields from IMG_7643–7683. These observations replace uncertainty where the account UI now supplies evidence; they do not prove unshown purchases or technology completions.
+Reconciled December 8, 2026 using IMG_7703–7714 and relevant unrefreshed fields from IMG_7643–7683. These observations replace uncertainty where the account UI now supplies evidence; they do not prove unshown purchases or technology completions.
 
 |Mechanic|Current evidence|Planning consequence|
 |---|---|---|
 |TC14 and third hero|IMG_7703 shows Egyptians / Castle Age / level 14; third hero at 17 remains the existing unlock reference|Start the TC15 requirement chain; do not leave TC14 as a running queue.|
-|Queue occupancy|IMG_7704: construction 3/3, research 1/1, training 0/4. Range 10 → 11, Mine 11 → 12, Tavern 13 → 14; Cavalry Defense 1 running|Only Tavern has remaining help (4/12); use freed building queues for TC15 requirements.|
+|Queue occupancy|IMG_7714: construction3/3, research1/1, training0/4. Range10 → 11 (12/12 help), House12 → 13 (6/12), Tavern13 → 14 (10/12), Cavalry Defense1 (12/12)|Collect remaining House/Tavern help. House13 gates University13; Tavern14 gates Walls14.|
 |Shared resource chests|Shared-pool behavior established in the inventory tabs; current counts not refreshed after new paid upgrades|Check remaining stock and count each stack once; do not treat an old total as current.|
-|Early research ranks|Cavalry Defense 1 is running with no rank displayed. Current swords rank unconfirmed; archer/pike last observed 2/5; Skilled last observed locked|Check Archer Defense and unlock Skilled Archers next; inspect all Defense ranks before budgeting fourth-march research.|
+|Early research ranks|IMG_7713: swords3/5, pikes3/5, cavalry2/5 upgrading, archers2/5; all Skilled0/1|Finish cavalry toward3; archer2 → 3 then Skilled Archers. Swords/pikes need no further Defense ranks for their Skilled unlocks.|
 |VIP threshold / benefits|Last observed 27,900/52,500, VIP5; IMG_7706–7707 confirm production/gathering VIP contribution 7%|Current VIP XP not refreshed. Preserve reserve; no partial VIP purchases or inferred new VIP level.|
 |Protection|Current cap and resource-specific safe balances are not shown after TC14|Do not calculate exposed balances using an unrefreshed protection cap.|
 |Formation load|1,200,600/17,400 =912,042/13,218 =540,063/7,827 =69|Current T2 load verified; partial gatherer fill can match a target.|
 |Task Mobilization|6 workers; 3-day cooldown; removes 2h from all current building queues; published/cooling|Coordinate useful queues, but verify readiness and worker release; do not assert repeatable immediate reductions.|
 |Trading Team|Market 4/4, +24% daily limit; effect text explicitly says daily exchange limit|No claim of better exchange rate; inspect actual quote before food-to-wood trading.|
 |Collective Project|First construction of a building type is instant after unlock|Do not generalize to upgrades or every building copy.|
-|Measured economy|IMG_7705: city totals 64,240/hour including Other; world wood 292K, food 231K, stone 0, gold 265K per hour|City daily gross 1,541,760 assumes unchanged rates; world rates are finite trips with travel/downtime.|
+|Measured economy|IMG_7705 is the last production panel; Gold Mine task has since left the queue without a current level/output panel|Current gold output and total city production are unconfirmed; do not extend a stale daily-income forecast.|
 
 Reference [TC costs/prerequisites](https://aoemdb.com/en/buildings/town-center/) and [T3/deployment dependencies](https://aoemdb.com/en/research/university/) were checked in the mechanics review; the new queue and inventory observations come directly from the supplied images. The [Mulan skill pool](https://aoemdb.com/en/heroes/hua-mulan/) and [Attila support guide](https://aoemobileguides.com/attila-the-hun-talent-tree-build-skills-and-guide/) support selective leveling candidates, not a verified account-optimal pairing. [Gathering guidance](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) supports avoiding expensive blanket gatherer investment at this stage. No exact connected talent path is established by a formation portrait.
 
-Collecting remaining Tavern help, budgeting the next quote from one shared chest pool, deferring optional VIP spending, avoiding mass T2 recruitment and timing useful code activations are recommendations derived from the photographed account. No need to claim official corroboration for an effect already readable in its own client tooltip. Keep source disagreements distinct from account history.
+Collecting remaining House and Tavern help, budgeting the next quote from one shared chest pool, deferring optional VIP spending, avoiding mass T2 recruitment and timing useful code activations are recommendations derived from the photographed account. No need to claim official corroboration for an effect already readable in its own client tooltip. Keep source disagreements distinct from account history.
 
-Research dependency check: the [University database](https://aoemdb.com/en/research/university/) was reopened December 7, 2026 and lists each Skilled unit behind its matching Defense 1 rank 3, then Health 1 behind all four Skilled unlocks. This is a community database, not proof of the account’s unshown University gate or costs. IMG_7680 supplies the last observed early tree ranks; IMG_7704 supersedes its running research task without showing the new rank.
+Research dependency check: the [University database](https://aoemdb.com/en/research/university/) was reopened December 7, 2026 and lists each Skilled unit behind its matching Defense 1 rank 3, then Health 1 behind all four Skilled unlocks. This is a community database, not proof of the account’s unshown University gate or costs. IMG_7713 now supplies current early tree ranks; IMG_7714 supplies the running research timer.
 
 ## Complete hero catalog and development research — December 8, 2026
 
@@ -280,21 +280,21 @@ Editorial recommendation: test Mulan/Attila first, compare Mulan/Josephine and t
 
 ## Current civilization and economy reconciliation — December 8, 2026
 
-IMG_7703–7707 inspected directly from the user’s supplied images. Capture time, season and client build are unknown. These replace the corresponding saved account fields; no elapsed timer is treated as completion.
+IMG_7708–7714 inspected directly. Capture timestamps, season and client build remain unknown. Timers across 7709–7714 establish the final Manage Queues panel as later within this set; no elapsed timer alone establishes completion. Unchanged governor fields retain IMG_7703; production modifiers retain IMG_7706–7707. Current observations replace corresponding saved fields without an account chronology.
 
-|Field|Observed current value / limit|
+|Field|Current evidence and limit|
 |---|---|
-|Governor|Dalkyel; [FLG] MajorLeague; Egyptians; Castle Age; TC14; power 695,311; stamina 71/100; merits 11 (IMG_7703)|
-|Bank / coins|240K wood, 743K food, 804K stone, 429K gold; 13,695 coins (IMG_7705–7707); resource labels are rounded|
-|Construction|Range 10 → 11, 00:34:42, help 12/12; Mine 11 → 12, 00:10:20, help 12/12; Tavern 13 → 14, 05:12:19, help 4/12 (IMG_7704); all paid/running|
-|Research / training|Cavalry’s Defense 1, 00:33:12, help 12/12; rank not displayed. Training 0/4. No swords completion inferred (IMG_7704)|
-|City output|Buildings wood/food/stone/gold 13,400/14,200/9,000/4,140 per hour; workers 4,560/9,880/3,040/1,520; Other 1,500/0/1,500/1,500 (IMG_7705)|
-|Production modifiers|Buildings 17/17/14/9%; University 10/10/2/2%; VIP 7% each; Other stone 5%. Worker flat output 380 each, split University 100 + Other 280 (IMG_7706); these are not villager counts|
-|World modifiers|Gathering 20/22/14/14%; University 8/10/2/2%, VIP 7% each, Monument 5% each (IMG_7707). Do not add modifiers to already displayed rates|
-|World trips|Wood 292K/h, food 231K/h, stone 0/h, gold 265K/h. Wood level 4 at 484K/912K, 01:27:37, 1346,200, 19km; gold level 3 at 444K/540K, 00:21:40, 1364,172, 14km (IMG_7705). Hero assignments and food node not shown|
+|Bank / coins|IMG_7708–7712: 51.6K wood, 661K food, 722K stone, 346K gold; 13,745 coins (also IMG_7714). Resource labels are rounded. IMG_7713’s red/gold token0 is a separate research currency, not Empire Coins.|
+|TC15|IMG_7708: TC14 → 15 preview; 1.4M each resource; University12 needs14; Walls13 needs14. Capacity component7K → 8K and Gold Mine limit1 → 2 are target effects, not completed gains.|
+|Walls14|IMG_7709: Walls13 → 14 preview, Tavern14 required; cost wood450K, food450K, stone890K, gold450K. Not running.|
+|Tavern14|IMG_7710: paid/running13 → 14, extra hero level limit45 → 50; this label is not the total hero cap. Shown cost wood450K, food220K, stone450K, gold220K is already paid. No assumed post-completion cap60 or skill56 access.|
+|University13|IMG_7711: current12, target13; House13 required; 340K each resource; research-speed contribution12% → 13%. Not running; University14 price and requirements not shown.|
+|House13|IMG_7712: paid/running12 → 13, TC13 requirement satisfied by14, capacity12 → 13; displayed wood210K and food/stone/gold100K each are already paid. No extra current villagers inferred.|
+|Queues|IMG_7714: Range10 → 11,00:19:14,12/12 help; House12 → 13,01:56:46,6/12; Tavern13 → 14,04:37:37,10/12. Cavalry Defense1,00:17:44,12/12. Construction3/3,research1/1,training0/4. Gold Mine completion/level is not shown.|
+|Military|IMG_7713: progress14/71, Hospital Capacity1 at5/5; swords/pikes Defense1 at3/5; cavalry2/5 with upgrade running toward3; archers2/5. All Skilled0/1; swords/pikes colored without padlock, cavalry/archers padlocked. Exact purchase quotes/building gates still need panels.|
 
-Internal calculations: coin budget 13,695 − 6,000 = 7,695. City/hour: wood 19,460, food 24,080, stone 13,540, gold 7,160; total 64,240. City/day: 467,040 + 577,920 + 324,960 + 171,840 = 1,541,760 gross. Cargo remains separate from the bank. Remaining wood/gold node amounts are approximately 428K/96K, not additional banked income.
+Internal calculations, in wood/food/stone/gold order: coins13,745 − reserve6,000 = discretionary7,745. University13 gap against rounded bank is288.4K/0/0/0; residual bank if only its wood gap is filled and the purchase made would be0/321K/382K/6K. Therefore advise retaining recovery resources and rechecking gold before spending. Walls14 alone gaps398.4K/0/168K/104K. University13 + Walls14 together cost790K/790K/1,230K/790K and leave gaps738.4K/129K/508K/444K before any new income or other spending. This subtotal excludes University14, any later House prerequisite, TC15, research and healing. TC15 alone leaves1,348.4K/739K/678K/1,054K gaps. Do not charge the running House or Tavern again.
 
-TC15-only planning gaps against the rounded bank: wood 1,160K; food 657K; stone 596K; gold 971K; total 3,384K. This excludes all prerequisite, research and healing purchases and future income. The three current buildings and current research are already paid; no second deficit is charged for them. Unopened chest stock, current protection, troop totals/deployment and research completion count are unconfirmed after these changes. Tavern 14 is a target, not a confirmed completion or cap increase.
+Current chest quantities, speedups, current production after the Gold Mine queue change, troop deployment and exact research purchase quotes remain unconfirmed. Existing production bonus breakdown is retained separately from current output. Last photographed world-gathering rates are not a promise that those finite trips still run. The Tavern extra-limit label partially answers the cap question; only a completed Tavern plus a hero panel resolves total cap.
 
-Reopened the [Town Center database](https://aoemdb.com/en/buildings/town-center/) and [University research database](https://aoemdb.com/en/research/university/) on December 8, 2026. Their primary compiled tables still list TC15 Walls/University14 at 1.4M each resource, TC16 Walls/Hospital15 at 1.8M each, TC17 Walls/Market16 at 2.3M each; matching Defense 1 rank 3 → Skilled; all Skilled → Health 1; all Health 1 rank 3 → Deployable Troops 1. These are community game-data claims for reported version 1.15.103.10017, not publisher or account-panel confirmation. No new hero-mechanics research was performed. Recommendation: finish paid queues, prioritize TC15 requirements with freed builders, keep wood gathering productive, redirect returning marches by the next quote and resume the T3 archer path after current cavalry research.
+The [Town Center database](https://aoemdb.com/en/buildings/town-center/) and [University research database](https://aoemdb.com/en/research/university/) were reopened earlier December8,2026. Community data remains the basis for unshown later levels and fourth-march dependencies; this pass uses account panels directly for the new building requirements, quotes and research ranks. No new external mechanics were adopted. Strategy: finish paid House/Tavern, fund University13, run Walls14 when Tavern14 is complete and funded, inspect University14’s panel, and research Archer Defense3 then Skilled Archers after current cavalry research.

@@ -6,8 +6,8 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 |Priority|Action|Next milestone|
 |---|---|---|
-|Construction|Use freed queues for Walls 14 and University 14; let paid upgrades finish|Town Center 15|
-|Military research|Finish current cavalry research, then archer Defense 3 if needed and Skilled Archers|A useful T3 archer march|
+|Construction|House 13 → University 13 → 14; Tavern 14 → Walls 14|Town Center 15|
+|Military research|Finish current cavalry research, then archer Defense 2 → 3 and Skilled Archers|A useful T3 archer march|
 |Economy|Keep wood gathering active; redirect returning marches to the next shortage; check chest stock|Continuous useful queues|
 |Heroes|Test Mulan 30 with Attila 30, Josephine 30 and Rani 25; assign useful talents; target Mulan 38 first|One proven archer pair and a usable second pool skill|
 |Expansion|Finish the other Skilled unlocks, Health 1 rank 3 for all classes, then Deployable Troops 1|Fourth march|
@@ -26,10 +26,10 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 ## Next city session
 
-1. Check Gold Mine 12, Archery Range 11 and Tavern 14 for completion; request remaining Tavern help while it runs.
-2. Open TC15 and inspect Walls and University requirements. Put the first free queue on an available requirement, then use another queue for a parallel prerequisite if allowed.
-3. Check the next quote against the bank. Wood is lowest; keep a wood march active. Reassign the returning gold march to wood or stone according to the remaining gap.
-4. Let Cavalry’s Defense 1 finish, check its rank and move research toward Skilled Archers. Confirm swords Defense before paying for more ranks.
+1. Collect completed work when available. House 12 → 13, Tavern 13 → 14 and Archery Range 10 → 11 are running; request remaining House and Tavern help.
+2. After House 13, fund University 13 at 340K each resource. Its current wood gap is about 288.4K; retain recovery resources and recheck the bank before spending.
+3. After Tavern 14, fund Walls 14 at 450K wood/food/gold and 890K stone. After University 13, inspect the level-14 quote and any House requirement. Advance these branches in parallel when possible.
+4. Finish cavalry Defense toward 3, then archer Defense 2 → 3 and Skilled Archers. Swords and pikes Defense are already 3; leave those ranks alone.
 5. Recheck hero cap after Tavern 14; retain the level-38 hero plan unless a useful later unlock is actually available.
 
 **Move on when:** construction is advancing the TC15 chain, research is advancing T3 archers, and the next purchase is funded.

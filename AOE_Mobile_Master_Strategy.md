@@ -4,9 +4,9 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 ## Start here — your next session
 
-1. **Check the work already running.** Town Center is level 14. Archery Range 10 → 11, Gold Mine 11 → 12 and Tavern 13 → 14 occupy all three construction queues; Cavalry’s Defense 1 occupies research. Collect finished work and request the Tavern’s remaining alliance help.
-2. **Prepare the next construction.** Open Town Center 15 and follow its requirements for Walls 14 and University 14. Complete any lower-level prerequisites first. Use a free construction queue for the next available requirement.
-3. **Prepare the next research.** Once Cavalry’s Defense finishes, check Archers’ Defense 1 and bring it to rank 3 if needed, then research Skilled Archers. If a building requirement blocks either node, upgrade that building first.
+1. **Check the work already running.** Town Center is level 14. Archery Range 10 → 11, House 12 → 13 and Tavern 13 → 14 occupy all three construction queues; Cavalry’s Defense 1 occupies research. Collect finished work and request the House’s and Tavern’s remaining alliance help.
+2. **Prepare the next construction.** Finish House 13, then upgrade University 12 → 13 → 14. Finish Tavern 14, then upgrade Walls 13 → 14. Use the next available queue for a ready, funded step.
+3. **Prepare the next research.** Once Cavalry’s Defense finishes, raise Archers’ Defense 1 from rank 2 to rank 3, then research Skilled Archers. If a building requirement blocks either node, upgrade that building first.
 4. **Fund only the next purchase.** Gather wood and stone, use banked resources, then open enough resource chests to cover the remaining cost. Keep the rest closed for later requirements and healing.
 5. **Keep your main army useful.** Use Mulan and Rani with archers for affordable tribe fights and alliance tasks. Use natural stamina before it stays full for long.
 6. **Before logging out,** put available marches on safe resource nodes, start useful long queues and leave the next research or construction purchase planned.
@@ -19,18 +19,20 @@ Keep the Egyptians as your civilization for this plan. Changing civilization is 
 
 ### Step 1 — direct your Town Center 14 queues
 
-1. Open Town Center 15 and check the requirements leading to Walls 14 and University 14. Inspect their current levels and any lower-level requirements.
-2. Let the paid Archery Range, Gold Mine and Tavern upgrades continue. Request the Tavern’s remaining alliance help; the other two already have 12/12.
-3. Use the first freed construction queue for the next available Walls or University requirement. Use a second queue for another requirement when the game allows it.
-4. Let Tavern 14 finish alongside the city path. Check its hero cap afterward before changing your XP plan; do not assume it unlocks level-56 skills.
-5. Use construction speedups only when they release a queue into a funded prerequisite. Avoid another optional production upgrade while the TC15 chain is ready.
+1. Let House 12 → 13 and Tavern 13 → 14 continue; both are already paid. Request their remaining alliance help. Let Archery Range 10 → 11 finish naturally unless its builder has a useful funded task.
+2. After House 13 completes, start University 12 → 13. It costs **340K of each resource**; check the bank again before opening packs.
+3. After University 13 completes, open its level-14 panel. Check the cost and any House requirement, complete that requirement, then upgrade University to 14.
+4. After Tavern 14 completes, start Walls 13 → 14 when funded: **450K wood, 450K food, 890K stone and 450K gold**. Keep this branch moving alongside the University chain when queues and resources permit.
+5. Use speedups only when they advance one of these ready steps. Do not rush the Archery Range into an idle builder while House and Tavern still block both branches.
+
+Tavern 14 raises its displayed **Extra Hero Level Limit from 45 to 50**. Check a hero’s actual total cap after completion before funding later skill unlocks; this extra-limit value is not the complete hero cap.
 
 **Move on when:** a freed queue is working on the TC15 requirement chain and you know the next building’s cost.
 
 ### Step 2 — reach Town Center 15
 
-1. Bring Walls to level 14.
-2. Bring University to level 14, completing any requirements it lists along the way.
+1. Complete Tavern 14 → Walls 14.
+2. Complete House 13 → University 13 → University 14, satisfying any requirement shown on the level-14 panel.
 3. Set aside **1.4M wood, 1.4M food, 1.4M stone and 1.4M gold** for the Town Center itself. The prerequisite buildings cost extra.
 4. Start Town Center 15, collect help and use the other available construction queues for the next useful prerequisite.
 
@@ -62,7 +64,7 @@ From Town Center 15 through 17, the Town Centers alone cost **5.5M of each resou
 
 ## Economy — fund your next unlock
 
-Your bank has about **240K wood, 743K food, 804K stone and 429K gold**. Wood is the lowest balance. Gather to match the next prerequisite’s quote and check remaining chest stock before allocating it.
+Your bank has about **51.6K wood, 661K food, 722K stone and 346K gold**. Wood is the lowest balance. Gather to match the next prerequisite’s quote and check remaining chest stock before allocating it.
 
 ### Step 1 — give each economic march a job
 
@@ -83,7 +85,7 @@ At your current T2 load, each unit carries **69 resources**. A 540K node needs 7
 5. Check the selected resource before confirming. The same chest stack appears in different resource tabs; it is one pool.
 6. Start the purchase and leave the remaining chests closed.
 
-**For TC15 itself:** with 1.4M needed per resource, the bank leaves gaps of about **1.160M wood, 657K food, 596K stone and 971K gold**. Prerequisites, research and healing cost extra. Recheck the bank after those purchases and gathering returns before opening chests.
+**Fund University 13 next:** its 340K-each quote leaves a wood gap of about **288.4K** against the bank; food, stone and gold currently cover their portions. House 13 is already paid. Retain a recovery budget, and check balances after research or healing before opening packs. Budget Walls 14, University 14 and TC15 separately.
 
 Use available safe chests for worthwhile upgrades and recovery. Save flexibility, but do not leave a useful unlock blocked just to preserve every chest. Use gathering and available chests for these purchases; keep Empire Coins for a useful milestone.
 
@@ -114,13 +116,13 @@ Keep **Mulan 30 + Rani 25** as the working archer pair until the partner tests j
 ### Step 1 — finish the current research
 
 1. Let the paid Cavalry’s Defense 1 research finish; its alliance help is already 12/12.
-2. Collect the result and check its completed rank. Check Swordsmen’s Defense too before budgeting the fourth-march path.
+2. Collect the result and confirm cavalry Defense rank 3. Swordsmen’s and Pikemen’s Defense 1 are already 3/5; leave them there for the Skilled unlocks.
 3. Move into the archer path below. Do not cancel paid research just to change the order.
 
 ### Step 2 — unlock Skilled Archers
 
-1. Open Archers’ Defense 1 and research to rank 3 if it has not reached that rank.
-2. Open Skilled Archers and check whether it still needs unlocking.
+1. Research Archers’ Defense 1 from 2/5 to rank 3.
+2. Open Skilled Archers, currently 0/1 and locked.
 3. Complete any University or other requirement listed by the lock.
 4. Fund and research Skilled Archers.
 
@@ -150,8 +152,8 @@ Do not promote the entire army at once. Idle training queues are acceptable whil
 
 Do this alongside the Town Center path, after securing your first useful T3 archer formation.
 
-1. Check all four Defense 1 ranks after the current cavalry research. Bring Archers’ Defense 1 to rank 3 first and unlock Skilled Archers.
-2. Bring swords, pikes and cavalry Defense 1 to rank 3 where still needed; do not repeat a completed rank.
+1. Finish Cavalry’s Defense 1 from rank 2 toward 3, then raise Archers’ Defense 1 from 2 to 3 and unlock Skilled Archers.
+2. Keep Swordsmen’s and Pikemen’s Defense 1 at their completed rank 3; no further Defense ranks are needed for their Skilled unlocks.
 3. Research all four Skilled unit unlocks: archers, swordsmen, pikemen and cavalry. Unlocking a troop type does not require promoting every unit of that type.
 4. Open the four Health 1 technologies. Work each to rank 3, completing any listed requirements first.
 5. Research Deployable Troops 1.
@@ -196,15 +198,15 @@ Do this alongside the Town Center path, after securing your first useful T3 arch
 
 ## Missing information — make the next upgrade clearer
 
-Use this checklist when sharing your next game screenshots. Start with the first two items: they decide the next building and research. You can continue the current plan while filling the remaining gaps.
+The next city steps are established: **House 13 → University 13 → University 14**, alongside **Tavern 14 → Walls 14**, then TC15. Swords and pikes Defense are 3/5, archers 2/5, and cavalry is upgrading from 2/5. Continue those steps while filling the remaining gaps below.
 
-### First — confirm the city and research route
+### First — fill the remaining construction and research gaps
 
-1. **Town Center 15 upgrade panel.** Show all requirements, their completion indicators and each resource cost. Open any unmet requirement, especially Walls and University, and show its current level and upgrade panel too. This identifies the next available prerequisite and the resources needed to start it.
-2. **University military research.** Show the four Defense 1 ranks, Skilled unit unlocks and the requirements panel for Skilled Archers. Open the current Cavalry’s Defense research so its target rank is visible. This avoids repeating completed ranks and establishes the shortest remaining T3 archer route.
-3. **Manage Queues after collecting finished work.** Show current building levels or upgrade targets, research, alliance help and training. This determines which queue can take the next useful task and whether speedups would advance the plan.
+1. **University 13 → 14 upgrade panel, after University 13 completes.** Show all costs and requirements. If it needs House 14, open that House upgrade panel too. This completes the budget and order for the remaining University branch; House 13 and University 13 prices are already known.
+2. **Archers’ Defense 1 rank-3 upgrade and Skilled Archers lock panels.** Show resource costs, time and any building requirement. The tree ranks are already known; these panels determine when research can start and whether a city upgrade blocks it.
+3. **Queue results when a planned step finishes.** Confirm House 13, Tavern 14 or Cavalry Defense 3 when collected, then show the newly started task if the plan changes. Current queue occupancy and help are already recorded; no repeat capture is needed just to show the same running work.
 
-**Enough to choose the next city step:** the TC15 requirements, the first unmet building’s upgrade quote and an available construction queue are clear.
+**Enough to choose the next city step:** finish the paid House upgrade, then fund University 13; finish the paid Tavern upgrade, then fund Walls 14. University 14’s panel is needed to complete the later branch.
 
 ### Next — price a useful purchase
 
@@ -262,4 +264,4 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 3. Keep enough resources for recovery and your next planned purchase.
 4. Follow the alliance’s safety and relocation plan.
 
-**Coin rule:** keep 6,000 of your 13,695 Empire Coins in reserve. The remaining 7,695 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.
+**Coin rule:** keep 6,000 of your 13,745 Empire Coins in reserve. The remaining 7,745 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.
