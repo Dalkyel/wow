@@ -64,6 +64,9 @@ Hero level can open a skill choice without paying its acquisition or upgrade cos
 
 ### Useful talent names to recognize
 
+These names are conditional references, not a connected click path. For the current account, use Military Tactics Mastery and Intrepid Warrior as the visible landmarks; the selected hero and their tooltips must be confirmed before allocating more points. Do not treat library labels such as Normal might or Troop matching as names in the game.
+
+
 |If your tree offers it|Use it for|
 |---|---|
 |Intrepid Warrior|Might-damage formations.|

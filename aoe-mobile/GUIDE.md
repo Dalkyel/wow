@@ -111,7 +111,7 @@ Food Gathering 1, Troop Load, Resource Protection 1 and the first Mill, Lumber C
 
 ## Army — unlock and field T3 archers
 
-Keep **Mulan 30 + Rani 25** as the working archer pair until the partner tests justify a change. Check current troops and capacity before promotion; prioritize a stronger usable formation over mass basic recruitment.
+Keep **Mulan 38 + Rani 25** as the working archer pair until the partner tests justify a change. Check current troops and capacity before promotion; prioritize a stronger usable formation over mass basic recruitment.
 
 ### Step 1 — finish the current research
 
@@ -167,34 +167,47 @@ Do this alongside the Town Center path, after securing your first useful T3 arch
 
 ### Step 1 — choose Mulan’s partner before spending
 
-1. Keep **Mulan 30** leading your archers. Test **Attila 30** as the first alternative to Rani 25: his double attacks fit Mulan’s normal-attack follow-ups.
+1. Keep **Mulan 38** leading your archers. Test **Attila 30** as the first alternative to Rani 25: his double attacks fit Mulan’s normal-attack follow-ups.
 2. Test **Josephine 30** as the recovery alternative. She already has three complete stars and Warcry 10; use her when fewer wounds make repeated fights cheaper.
 3. Compare all three partners against the same affordable target with the same starting troop count and tier. Heal between attempts and repeat close results; inspect damage, wounds and healing cost.
 4. Keep the partner that improves the task you actually do. Use Rani if the alternatives do not improve the result. At TC17, test Mulan + Attila + Josephine against a Rani variant before funding the third hero heavily.
 
-### Step 2 — spend talent points already available
+### Step 2 — choose talents by their game names
 
-1. Open Mulan’s tree. Follow connected **archer matching → Might → normal-attack/secondary-strike damage** choices. Take needed damage reduction if wounds make fighting expensive.
-2. Assign the selected partner’s points too. Attila supports the archer follow-up plan; Josephine wants Might for both her damage and recovery; Rani wants Might-scaled support for the intended recipient.
-3. On Darius, Narses, Cleopatra and Nino, follow reachable **gathering speed/yield → travel → necessary load** choices. Leave their combat branches low priority while they gather.
-4. Use only nodes present in that hero’s tree and read their scope. Avoid duplicating a troop effect restricted to one active copy. Check the reset price before changing an existing build.
+**Your level-38 Mulan is a useful upgrade.** Keep her leading archers with Rani for now. Her skills show levels **15 / 8 / 8 / 1**, so the second customizable slot is equipped. Check its name before spending more books or skill points. Keep your current talents while checking the next choices; no reset is justified yet.
 
-### Step 3 — use XP for one reachable unlock
+1. Open **Hua Mulan → Talents** and confirm you are editing Mulan. The blue star balance belongs to the open talent screen; do not treat it as a shared skill-point balance.
+2. Find **Military Tactics Mastery**. If it is already **1/1**, leave it learned while you read its effect. Open the node to see exactly who it affects and under which conditions.
+3. Find **Intrepid Warrior**, the large named node below Military Tactics Mastery in the tree shown. It is **0/1**. Open its tooltip first. If it increases your troop’s Might damage, it is the next named combat target for Mulan’s archer job, provided her tree offers it and the requirements are reachable.
+4. Before buying a connecting node, tap it and read its actual name, current rank, effect and unlock requirement. The upper-right node beside Military Tactics Mastery is **1/2** and the middle-right sword node is **0/2**; neither has a readable name yet. Do not automatically max the 1/2 node or choose the sword icon by appearance.
+5. Spend only the connecting ranks the Intrepid Warrior panel requires. If the panel is locked by level or spent points, keep the remaining points until the route is clear; avoid **Quick Allocate** while checking a specific route.
+6. Review the partner’s tree separately. For Darius, Narses, Cleopatra and Nino, open nodes that explicitly improve gathering and use the tooltip’s exact name before choosing them. Do not copy Mulan’s combat route onto a gathering hero.
 
-1. Make **Mulan 30 → 38** the next XP-book target. Check the total book cost and the unlock price for Infuriation before committing.
-2. After Mulan can use that skill, take the **selected level-30 partner → 38** for its own second choice. If Rani wins the partner test, price her 25 → 38 route instead.
-3. Keep Darius, Narses, Cleopatra and Nino at 25 unless a specific reachable economy benefit justifies the books.
-4. Hold Axel at 15 and the seven level-1 reserves until a complete useful formation needs them. Your current cap is **55**: do not buy a level-56 skill plan yet.
+|Name or label in your game|What to do now|
+|---|---|
+|Military Tactics Mastery, 1/1|Leave learned; inspect its tooltip before deciding whether a reset would help.|
+|Intrepid Warrior, 0/1|Next combat candidate: confirm Might-damage effect and reachable requirements in Mulan’s own tree.|
+|Unnamed nodes showing 1/2 or 0/2|Open their tooltips; their icons and positions alone do not identify the right purchase.|
+|Might, normal attack, Secondary Strike|These describe stats or damage effects to look for in tooltips; they are not a promised sequence of named buttons.|
+|Flying Swallow / Starchaser|Mulan’s commander/signature skills; upgrade them through the skill system, not the talent tree.|
+
+### Step 3 — pause Mulan XP and confirm the new skill
+
+1. Keep **Mulan at 38** while you inspect the names and effects of her two purple equipped skills. The new rightmost slot is level 1; do not buy an unlock again just because the guide previously named Infuriation as a level-38 candidate.
+2. Compare one useful skill upgrade with improving the chosen partner. Move **Attila 30 or Josephine 30 toward 38** only after the partner test; if Rani wins, price her 25 → 38 route instead.
+3. Keep Darius, Narses, Cleopatra and Nino at 25. Their current formation screens show gathering bonuses of **51%** for Darius/Narses and **56%** for Cleopatra/Nino; compare useful whole-trip returns before further economy investment.
+4. Hold Axel at 15 and the seven level-1 reserves. Mulan’s actual cap remains **55**, so level-56 skills wait.
+5. Keep Mulan at **Rank I** until you have enough medals for a useful advance. The next displayed step needs **8 Hua Mulan Medals**, with **0 available**. Rank II’s listed troop-damage benefit is still locked; do not count it as active or assume eight medals completes the whole rank.
 
 ### Step 4 — allocate the shared skill-point stock
 
-1. Treat the **48.1K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
-2. Compare **Mulan’s Starchaser 8 → 9** with her equipped slot 8 → 9. Buy one useful affordable improvement, then compare again.
+1. Treat the **52.1K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
+2. Compare **Mulan’s Starchaser 8 → 9**, her first equipped slot **8 → 9** and the new second slot **1 → 2**. Confirm both equipped names and compare actual effects and prices; level 1 alone does not prove best value.
 3. If using Attila, compare **Annihilator 8 → 9** with his equipped slot 8 → 9. If using Josephine, compare **Warcry 10 → 11** with her equipped slot 2 → 3. The lower slot level alone does not prove better value.
-4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for the chosen level-38 skill and later upgrades; do not divide the balance among all 19 heroes.
+4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for useful equipped-skill improvements and the selected partner; do not divide the balance among all 19 heroes.
 5. Give gatherers’ actual economy skills a budget only when the next gain improves worthwhile trips. Save points on their combat signatures. Skill points, talent points, scrolls and medals are separate resources.
 
-**Move on when:** you have selected a working partner, assigned useful reachable talents on the active pair and gatherers, and funded Mulan’s next usable skill slot. Exact node clicks depend on each connected tree; exact upgrade quantities depend on the live prices.
+**Move on when:** you have selected a working partner, assigned useful reachable talents on the active pair and gatherers, and confirmed the new equipped skill’s name and worthwhile next upgrade. Exact node clicks depend on each connected tree; exact upgrade quantities depend on the live prices.
 
 ## Missing information — make the next upgrade clearer
 
@@ -214,7 +227,7 @@ The next city steps are established: **House 13 → University 13 → University
 |---|---|---|
 |Remaining resource packs and chest stock|Resource inventory with item names, quantities and output amounts; include the use preview for a shared choice chest without confirming use. Also show the resource bar.|How much of the next upgrade can be funded, which resource to gather and how many packs to open.|
 |Speedup stock|Inventory showing construction, research, training, healing and universal speedups, with durations and counts.|Whether bringing forward a prerequisite or T3 unlock is affordable.|
-|Current troop counts, capacity and promotion quote|Troop overview; Mulan’s formation with heroes, tier and count; Archery Range promotion panel after T3 unlock.|Which existing archers to promote, the useful batch size and its resource/time cost.|
+|Troop availability and promotion quote|Troop overview with available/wounded archers and the Archery Range promotion panel after T3 unlock. Mulan/Rani’s displayed capacity is already 20,000.|Whether to replenish the current archer force and how large a promotion batch is affordable.|
 |Fourth-march requirements|University panels for the four Health 1 technologies and Deployable Troops 1, showing ranks and unmet requirements.|The remaining research sequence and its priority against TC upgrades.|
 
 **Enough to fund a step:** its current price, banked resources and usable inventory are visible. Leave gathering cargo out of the bank until it returns.
@@ -224,8 +237,8 @@ The next city steps are established: **House 13 → University 13 → University
 |Missing detail|Screenshot to share|Decision it improves|
 |---|---|---|
 |Hero cap after Tavern 14|Completed Tavern level and a hero’s level/cap display.|Whether the current level-38 plan remains the next useful reachable unlock.|
-|Connected talents and available points|Mulan and the selected partner’s talent trees, including connected nodes, remaining points and relevant node tooltips; gatherers next.|Which nodes can actually be selected and which improve the assigned job.|
-|Upgrade materials and actual prices|XP books, skill points, scrolls and medals; next skill upgrade and level-38 skill acquisition panels.|How far to develop Mulan and one partner without spending the same shared stock twice.|
+|Exact talent effects and connecting-node names|Show the selected hero’s name, then tap Military Tactics Mastery, Intrepid Warrior and the unnamed 1/2 and 0/2 nodes around them. Include each tooltip’s name, effect and requirements.|Confirm whether the current spending fits Mulan and give an exact next-node sequence without guessing icons.|
+|Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 52.1K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
 |Partner performance|Comparable Mulan fights with Rani, Attila and Josephine: same target, tier and starting troops; include damage, wounds and healing cost.|Which partner deserves scarce XP, skill points and medals.|
 
 ### Only when the decision becomes relevant

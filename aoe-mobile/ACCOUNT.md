@@ -78,12 +78,7 @@ Gold output and city totals need a new production panel after the Gold Mine queu
 
 Last measured world gathering rates: wood 292K/hour, food 231K/hour, stone 0/hour, gold 265K/hour. These are finite active trips, separate from city production and cargo already collected. Hero formation bonuses are separate reference values; do not combine them with these world totals without the relevant tooltip.
 
-|Visible gathering trip|Collected / displayed target|Saved remaining time|Location / distance|
-|---|---|---|---|
-|Wood level 4|484K / 912K|01:27:37|1346,200 / 19km|
-|Gold level 3|444K / 540K|00:21:40|1364,172 / 14km|
-
-Food has a nonzero world rate, but its node, cargo and timer are not visible. No heroes are identified on these trips. Do not count cargo as banked resources or infer that a trip has finished.
+Current formation assignments and loads are listed below. Gathering node cargo and remaining timers need checking after the formation changes; no earlier cargo is treated as banked.
 
 ## Villagers and codes
 
@@ -149,23 +144,25 @@ Economy progress: 13/41.
 
 ## Troops and formations
 
-Current troop totals and city/deployed split need checking. Active gathering includes wood, food and gold, so no earlier deployment split is treated as current. The working hero allocations below remain recommendations until the troop editor confirms assignments.
+Total army stock and in-city/wounded split need checking. Current formation panels establish these values; a troop editor with a Save button is not proof that a proposed configuration was saved.
 
-|Working pair|Recommended job|
-|---|---|
-|Mulan 30 / Rani 25, archers|Combat; safe gathering when available|
-|Darius 25 / Narses 25, cavalry|Gather the next resource shortage|
-|Cleopatra 25 / Nino 25, swords|Gather wood or the next resource shortage|
+|Formation|Displayed units / capacity|Load|Gathering bonus|State|
+|---|---|---:|---:|---|
+|Mulan38 / Rani25, T2 archers|13,218 / 20,000|912,042|12%|Gathering at1349,189; power95,616|
+|Darius25 / Narses25, T2 cavalry|13,218 / 17,400|912,042|51%|Gathering at1346,200; power86,878|
+|Cleopatra25 / Nino25, T2 swordsmen|17,400 / 17,400|1,200,600|56%|Editor configuration; power88,186; Save disabled; actual dispatch not shown|
+
+Mulan/Rani’s displayed empty capacity is6,782; fill only from available healthy archers when combat needs it. Do not assume the shortfall means wounded or lost troops. All three panels display40% Troop Bonuses; this is not an extra gathering multiplier.
 
 Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed bonus is 11%. Training batch capacities need checking after building upgrades; the last confirmed training speed bonus is 28%. Hospital space does not remove healing costs or casualty risk.
 
 ## Hero roster
 
-19 owned heroes. Displayed hero cap: **55**. Skill points: **about 48.1K**, shared across heroes. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
+19 owned heroes. Displayed hero cap: **55**. Skill points: **about 52.1K**, shared across heroes. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
 
 |Hero|Rarity|Level / cap|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
-|Hua Mulan|Legendary|30/55|1|15 / 8 / 8 / locked|Archer Warrior|
+|Hua Mulan|Legendary|38/55|1|15 / 8 / 8 / 1|Archer Warrior|
 |Rani Durgavati|Legendary|25/55|0|15 / 4 / 4 / locked|Archer/Cavalry Warrior|
 |Attila the Hun|Legendary|30/55|0|15 / 8 / 8 / locked|Archer/Cavalry Warrior|
 |Josephine|Legendary|30/55|3|15 / 10 / 2 / locked|Sword/Archer Warrior|
@@ -187,7 +184,7 @@ Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed b
 
 |Hero|XP toward next level|Individual unit capacity|
 |---|---|---:|
-|Hua Mulan|18,100/112,500|6,200|
+|Hua Mulan|100/160,500|7,800|
 |Attila the Hun|75,000/112,500|6,200|
 |Josephine|17,800/112,500|6,200|
 |Rani Durgavati|57,900/86,500|5,200|
@@ -203,4 +200,6 @@ Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed b
 
 Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. No partner swap is recorded as completed. Check current march assignment, capacity and troop count before fighting or promoting.
 
-Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Current tree routes, points already spent and remaining talent-point counts are unknown. A notification indicator does not establish the point count. Exact XP-book, medal and scroll inventory, next upgrade prices and reset costs remain unknown. The current cap blocks level-56 skill options; level 38 is reachable within it.
+Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Talent views show Military Tactics Mastery1/1 and Intrepid Warrior0/1, a nearby unnamed1/2 node, an unnamed0/2 node and a blue-star balance5. The selected hero is not labeled on these views; do not assign these points to Mulan without confirmation. Tooltips, complete route and reset quote remain unknown. A notification indicator does not establish the point count. Exact XP-book, medal and scroll inventory, next upgrade prices and reset costs remain unknown. The current cap blocks level-56 skill options; level 38 is reachable within it.
+
+Mulan remains at one completed star (Rank I). The Advance panel previews Rank II, a +2.5 Might step and a locked troop damage+2.5% benefit; it requires8 Hua Mulan Medals with0 available. This is not a completed advance or a quote for the whole rank. Both purple skills are equipped at8 and1; names remain unconfirmed without tooltips.

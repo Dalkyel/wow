@@ -21,8 +21,8 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Universal legendary medals|Concentrate on a chosen core hero’s useful next rank.|
 |Universal epic medals|Use for an active specialist’s worthwhile next rank.|
 |Hero-specific medals|Use when that hero’s next rank helps the plan; time to events when convenient.|
-|Hero XP tomes|Mulan first, then the selected archer partner; gatherers for a specific economic unlock.|
-|Skill points|About 48.1K shared. Compare Mulan first, then the selected partner; retain budget for level 38.|
+|Hero XP tomes|Hold Mulan at 38; fund the selected partner’s useful level-38 unlock next. Keep gatherers at 25 unless a specific benefit pays off.|
+|Skill points|About 52.1K shared. Compare Mulan first, then the selected partner; retain budget for useful equipped skills and the selected partner.|
 |Empire Coins|Preserve 6,000. Spend the remaining 7,745 only for a clear useful milestone.|
 |Stamina items|Save non-expiring items for worthwhile rewards; spend natural regeneration regularly.|
 |Recruitment tokens|Take free pulls; time optional tokens to attainable rewards when waiting is cheap.|
@@ -51,7 +51,7 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 |Promote the whole army at once|Build up the main archer formation while retaining construction, research and healing resources.|
 |Spread XP, universal medals and scrolls across every hero|Develop Mulan and one selected partner; give other heroes a specific job first.|
 |Push the four current gatherers above 25 without a specific payoff|Keep them working and buy only a reachable economy improvement worth the XP.|
-|Buy level-56 skills while the hero cap is 55|Fund Mulan’s reachable level-38 option first.|
+|Buy level-56 skills while the hero cap is 55|Improve Mulan’s equipped skills or a selected partner’s reachable unlock.|
 |Raise all seven level-1 reserves because they are unlocked|Use the existing combat and gathering heroes until a new formation needs a reserve.|
 |Add more gathering troops when carrying capacity already covers the node|Match load to the useful target; improve gathering speed or yield separately.|
 |Treat the Market worker bonus as a better exchange rate|Use it when you need more daily exchange capacity; check the actual trade price.|
@@ -86,7 +86,7 @@ Complete lower-level building requirements as they appear. Keep construction and
 
 |Hero or formation|Next recommendation|
 |---|---|
-|Mulan 30, archers|Keep as working commander. First XP-book target: 38, with the skill unlock funded.|
+|Mulan 38, archers|Keep as working commander at 38. Confirm the new equipped level-1 skill before further XP spending.|
 |Attila 30|First partner to test now; double attacks support Mulan’s follow-ups. No leveling is needed to begin testing.|
 |Josephine 30, three stars|Test for repeated fights and lower healing costs; Warcry is already 10. Keep her available for the TC17 third slot.|
 |Rani 25|Keep as the established partner until a tested replacement improves results. Hold new scarce investment during the comparison.|
@@ -99,9 +99,12 @@ Complete lower-level building requirements as they appear. Keep construction and
 
 ## Your leveling and talent cheat sheet
 
+Only Military Tactics Mastery and Intrepid Warrior are named on the supplied talent views; confirm the selected hero and tooltips. Other descriptions below are effects to look for, not names to click. Never use an unnamed icon as an exact route.
+
+
 |Hero|Next level decision|Talent priority when points are available|
 |---|---|---|
-|Mulan 30|First target 38 for Infuriation; fund acquisition too.|Archer matching → Might → normal-attack and secondary-strike damage → needed survival.|
+|Mulan 38|Hold at 38; both customizable slots are equipped.|Military Tactics Mastery: inspect, keep learned for now. Intrepid Warrior: next candidate if Mulan’s tooltip confirms Might damage and requirements are reachable.|
 |Attila 30|Target 38 after Mulan if selected as partner.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
 |Josephine 30|Target 38 after Mulan if selected; otherwise hold for the third-slot test.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
 |Rani 25|Hold during partner test; target 38 only if she earns the active slot.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
@@ -114,15 +117,15 @@ Complete lower-level building requirements as they appear. Keep construction and
 
 Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **The cap is 55; level-56 options must wait.**
 
-## Your 48.1K skill-point spending cheat sheet
+## Your 52.1K skill-point spending cheat sheet
 
 1. Choose the partner with comparable affordable fights before spending partner materials.
 2. Inspect one upgrade’s point cost, any scroll requirement and its next effect. Buy an affordable improvement that serves the active job, then reassess.
-3. Retain points for Mulan’s level-38 option and the selected partner; do not empty the balance merely because an upgrade is available.
+3. Retain points for Mulan’s useful equipped skills and the selected partner; do not empty the balance merely because an upgrade is available.
 
 |Candidate|Compare next|Spend condition|
 |---|---|---|
-|Mulan|Starchaser 8 → 9 versus equipped slot 8 → 9.|First combat comparison; choose the better useful gain for its cost.|
+|Mulan|Starchaser 8 → 9 versus equipped slots 8 → 9 and 1 → 2; confirm both slot names.|First combat comparison; choose the better useful gain for its cost.|
 |Attila|Annihilator 8 → 9 versus equipped slot 8 → 9.|Only if using him with Mulan; check how the next effect improves the formation.|
 |Josephine|Warcry 10 → 11 versus equipped slot 2 → 3.|Only if active; prioritize worthwhile recovery/damage, not the smallest displayed skill level.|
 |Rani|Signature 4 → 5 versus equipped slot 4 → 5.|Only if she remains the selected partner.|
@@ -133,7 +136,7 @@ Follow the connected tree and spend only the points actually available. Support 
 |Commander skills|Choose position 1 for the effect needed.|Do not budget them as ordinary customizable-skill purchases.|
 |Skill replacement or reset|Check retained levels, refund items and costs.|Do not assume a talent reset refunds skill points, books, scrolls or medals.|
 
-The displayed 48.1K is a rounded shared balance. Upgrade prices and book/scroll/medal stock must be checked before choosing an exact quantity. Talents use their own points; hero stars use medals.
+The displayed 52.1K is a rounded shared balance. Upgrade prices and book/scroll/medal stock must be checked before choosing an exact quantity. Talents use their own points; hero stars use medals.
 
 ## Shops and optional spending
 

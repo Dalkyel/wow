@@ -9,7 +9,7 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |Construction|House 13 → University 13 → 14; Tavern 14 → Walls 14|Town Center 15|
 |Military research|Finish current cavalry research, then archer Defense 2 → 3 and Skilled Archers|A useful T3 archer march|
 |Economy|Keep wood gathering active; redirect returning marches to the next shortage; check chest stock|Continuous useful queues|
-|Heroes|Test Mulan 30 with Attila 30, Josephine 30 and Rani 25; assign useful talents; target Mulan 38 first|One proven archer pair and a usable second pool skill|
+|Heroes|Test Mulan 38 with Attila 30, Josephine 30 and Rani 25; check named talent tooltips and the new equipped level-1 skill|One proven archer pair and a usable second pool skill|
 |Expansion|Finish the other Skilled unlocks, Health 1 rank 3 for all classes, then Deployable Troops 1|Fourth march|
 
 ## When you are blocked
@@ -36,10 +36,10 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 ## Next hero session
 
-1. Assign available archer talents on Mulan and the partner being tested; assign reachable economy talents on the four working gatherers.
+1. Keep Mulan at 38. Open Military Tactics Mastery and Intrepid Warrior in her tree; read their effects and connecting requirements before spending or resetting. Do not infer the unnamed nodes from icons.
 2. Test Attila first, then Josephine against the same affordable target as Rani, with equal starting troops and tier. Repeat close results and compare healing costs too.
-3. Keep the better working pair. Compare one Mulan skill upgrade, then a useful upgrade on the selected partner; treat 48.1K as one shared stock.
-4. Save XP toward Mulan 38 and price Infuriation before buying the unlock. Develop the selected partner toward 38 next.
+3. Keep the better working pair. Compare one Mulan skill upgrade, then a useful upgrade on the selected partner; treat 52.1K as one shared stock.
+4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop the selected partner toward 38 next when funded.
 5. Keep gatherers at 25 and reserves unfunded until a specific reachable benefit or new formation requires them.
 
 ## What can wait

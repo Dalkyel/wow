@@ -88,8 +88,7 @@ function build() {
       if (ids.has(id)) throw new Error(`Duplicate heading: ${id}`);
       ids.add(id);
       jumps.push(`<a href="#${id}">${escape(title)}</a>`);
-      const open = doc.id === 'master' || (index === 0 && doc.id === 'cheatsheets');
-      return `<details class="entry" id="${id}"${open ? ' open' : ''}><summary><h3>${escape(title)}</h3><span class="expand" aria-hidden="true">+</span></summary><div class="entry-body">${markdown(body)}</div></details>`;
+      return `<details class="entry" id="${id}"><summary><h3>${escape(title)}</h3><span class="expand" aria-hidden="true">+</span></summary><div class="entry-body">${markdown(body)}</div></details>`;
     });
     counts.push(`${doc.label}: ${sections.length} sections`);
     return `<section class="document" id="${doc.id}" aria-labelledby="${doc.id}-title"><div class="document-heading"><p class="eyebrow">${doc.kicker}</p><h2 id="${doc.id}-title">${doc.label}</h2><p>${doc.description}</p></div><nav class="section-jumps" aria-label="${doc.label} topics">${doc.id === 'hero-library' ? '' : jumps.join('')}</nav><div class="document-intro">${markdown(intro)}</div>${sections.join('\n')}</section>`;

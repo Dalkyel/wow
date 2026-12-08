@@ -44,11 +44,12 @@ test('progression paths are readable in order without provenance clutter', () =>
   assert.doesNotMatch(page, /IMG_\d+|photograph|cross-reference audit|Research review/i);
   for (const id of ['master-civilization-reach-town-center-17', 'master-economy-fund-your-next-unlock', 'master-army-unlock-and-field-t3-archers']) {
     assert.ok(page.includes(`href="#${id}"`));
-    const start = page.indexOf(`id="${id}" open`);
-    assert.ok(start >= 0, `Path should be open without JavaScript: ${id}`);
+    const start = page.indexOf(`id="${id}">`);
+    assert.ok(start >= 0, `Path should exist while collapsed: ${id}`);
     const end = page.indexOf('</details>', start);
     assert.match(page.slice(start, end), /<ol><li>/);
   }
+  assert.doesNotMatch(page, /<details\b[^>]*\bopen(?:[\s=>])/);
   assert.ok(page.indexOf('id="master"') < page.indexOf('id="cheatsheets"'));
 });
 
