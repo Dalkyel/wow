@@ -1,6 +1,6 @@
 # Practical tips and tricks
 
-Actions that save time, currency or troops—not another summary of the consolidation. Recommendations apply to the V7 account stage and remain free-to-play. Sources were checked December 7, 2026; named techniques with uncertain current rules are marked as conditional.
+Actions that save time, currency or troops—not another summary of the consolidation. Recommendations apply to the current saved account stage and remain free-to-play. Sources were checked December 7, 2026; named techniques with uncertain current rules are marked as conditional.
 
 ## Get more progress from the same speedups
 
@@ -19,13 +19,13 @@ The last technique is conditional: do not hold T3 or a new march idle for days j
 |Technique|How to use it|Watch for|
 |---|---|---|
 |Gather the missing resource|Use Darius/Narses for gold and Cleopatra/Nino for stone as the starting allocation; switch when the next purchase changes|A total balance can look healthy while one resource blocks everything|
-|Fill the node, not every dispatch slot|Check the dispatch’s total load against the resource amount; send enough to carry the useful target|V7’s 69 load per troop is historical and changes with tier/bonuses|
+|Fill the node, not every dispatch slot|Check the dispatch’s total load against the resource amount; send enough to carry the useful target|Current load depends on troop tier and bonuses; read the dispatch panel|
 |Use all safe offline capacity|Send the combat march gathering when it has no immediate job and the route is safe|Recall before changing formation or needing it for combat|
 |Compare the whole trip|Time departure to return, then divide returned resources by elapsed hours|A distant rich node can be worse than repeated nearby trips|
 |Test one economic upgrade at a time|Compare similar nodes and distance before/after changing a skill or talent|Otherwise you cannot tell which investment produced the gain|
 |Keep flexible packs flexible|Open a dedicated pack for the exact shortage first; use choice packs only for the leftover gap|Choice chests appearing in four tabs are still one shared pool|
 
-Example from the V7 load observation: a 500,000-resource target at 69 per troop needs 7,247 troops, rounded up. It does not require filling a 16,400-capacity march. Recheck the actual dispatch load instead of applying this divisor to T3.
+For node sizing, divide the target resource amount by the current per-troop load and round up. Current formation capacity and load are unconfirmed; do not substitute an obsolete divisor.
 
 The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) supports specialist heroes and economic talents. Node-sizing, bottleneck allocation and round-trip comparisons above are account calculations and practical recommendations, not claims of a universal best lineup.
 
@@ -73,7 +73,7 @@ There is a real guide conflict on promotions: the [older promotion page](https:/
 |Take the free cooperative gains|Help, make affordable resource donations to the selected technology, and claim available alliance gifts|Builds benefits without buying personal packs|
 |Join the requested rally correctly|Check troop class, minimum tier, timing and leader instructions before sending|A full but unsuitable march may contribute less than a smaller appropriate one|
 |Spend troops on a useful objective|Fight with allies and retreat from bad trades; compare wounds and repair cost with the task’s value|Healing can consume the same gold and resources needed for development|
-|Keep safety items usable|Know current shield duration and teleport availability before logging out during conflict|An emergency plan needs stock and knowledge, not just a historical inventory entry|
+|Keep safety items usable|Know current shield duration and teleport availability before logging out during conflict|An emergency plan needs stock and knowledge, rather than assuming an unconfirmed item count|
 |Ask for the useful help|For an alliance event or hard fight, use the assistance the rules allow instead of repeatedly losing solo|Shared progress can beat spending speedups to repair repeated failed attempts|
 
 References: [alliance help, donations and gifts](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/), [rally troop discipline](https://aoemdb.com/en/guides/alliance-and-wonders/). Safety and healing budgets are recommendations. No universal claim about shielded field marches, rally loss rules or free healing is made.

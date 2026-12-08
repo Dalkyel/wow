@@ -1,6 +1,6 @@
 # Dalkyel’s field playbook
 
-Derived from the supplied V7 baseline, December 7, 2026. **Your preference: free-to-play only, covering city and hero development, stronger PvP/alliance combat, and Town Center progression.** Earned Empire Coins may fund verified permanent milestones; no real-money packs, paid queues, subscriptions or paid hero acquisition are recommended. The original V7 spending discussion is retained as history. These are recommendations; completion requires new account evidence.
+Based on the current saved account reference, December 7, 2026. **Your preference: free-to-play only, covering city and hero development, stronger PvP/alliance combat, and Town Center progression.** Earned Empire Coins may fund verified permanent milestones; no real-money packs, paid queues, subscriptions or paid hero acquisition are recommended. These are recommendations; completion requires new account evidence.
 
 Use [Cheat sheets](#cheatsheets) for item-by-item spend/save decisions and [Tips & tricks](#tips) for techniques that make the same resources go further. This section makes the account’s priorities explicit.
 
@@ -24,7 +24,7 @@ This recommendation balances all three requested goals. It does not promise maxi
 
 ## Your next session
 
-1. **Check what actually finished.** Open Town Center, Embassy, Warehouse, University and Tavern. V7 ends at TC12 upgrading to 13; elapsed time does not establish TC13. Check Gold Gathering 1 as well.
+1. **Check what actually finished.** Open Town Center, Embassy, Warehouse, University and Tavern. The current saved state is TC12 upgrading to13; elapsed time does not establish TC13. Check Gold Gathering 1 as well.
 2. **Refresh your budget.** Separate ordinary, safe and unopened resources. The last rounded balances suggest gold first, stone second, food as needed. Recalculate after every prerequisite purchase.
 3. **Keep useful queues moving.** Request alliance help. If University12 is still pending, inspect its House12 gate and cost. Prepare Embassy13 and the Tavern/Walls path for TC14; follow the current requirement panels.
 4. **Inspect the archer research gate.** If Defense1 remains rank2, rank3 is the next step toward Skilled Archers. Capture its University requirement and the actual promotion quote before allocating resources.
@@ -45,19 +45,19 @@ Roadmap references: [Town Center database](https://aoemdb.com/en/buildings/town-
 
 ## Resource cheat sheet
 
-These are **calculations from V7’s rounded, historical balances**, before later spending. They are not a live budget. Costs exclude prerequisite buildings, research, healing and training.
+These are **calculations from the latest recorded rounded balances**. They are not a live budget. Costs exclude prerequisite buildings, research, healing and training.
 
 |Target|Wood needed|Food needed|Stone needed|Gold needed|Total shortage|
 |---|---:|---:|---:|---:|---:|
 |TC14 alone, 1.1M each|0|80,000|372,000|700,000|1,152,000|
 |TC14 plus University12, 1.35M each|0|330,000|622,000|950,000|1,902,000|
 
-TC14–17 direct TC costs total **6.6M of each resource / 26.4M combined**, with **114 hours base construction** under the V7/database schedule. This excludes every prerequisite and speed bonus; it is not a completion forecast.
+TC14–17 direct TC costs total **6.6M of each resource / 26.4M combined**, with **114 hours base construction** under the researched database schedule. This excludes every prerequisite and speed bonus; it is not a completion forecast.
 
 - Use exposed ordinary resources first where applicable; open dedicated packs only for the purchase, then cover remaining gaps with flexible packs.
 - A shared choice chest is one pool. Selecting a resource tab does not create another copy of it.
 - Compare a production upgrade’s cost with its added hourly output. A mandatory prerequisite can still be worthwhile without a quick economic payback.
-- Recheck warehouse protection; V7’s 460K per resource is historical. Safe resources and warehouse-protected resources are different categories.
+- Current warehouse protection is unknown. Safe resources and warehouse-protected resources are different categories; inspect the current protection panel.
 
 ## Heroes without wasted XP
 
@@ -71,7 +71,7 @@ TC14–17 direct TC costs total **6.6M of each resource / 26.4M combined**, with
 |Gatherer XP|Buy only the connected path to a useful economic benefit|The current tree, spent-point gates, Tavern cap and XP inventory establish the cost|
 |Gatherer scrolls|Consider a useful equipped economic skill after main combat needs|The improvement is visible and the cost does not delay a more valuable core upgrade|
 
-**Combat targets are selective.** Mulan30 to38 and Attila25 to30–38 are V7 candidates, not an instruction to buy eight levels or level both automatically. A smaller upgrade reaching a useful node can be the better choice. Rani and Josephine remain alternatives, not simultaneous XP obligations.
+**Combat targets are selective.** Mulan30 to38 and Attila25 to30–38 are candidate targets, not an instruction to buy eight levels or level both automatically. A smaller upgrade reaching a useful node can be the better choice. Rani and Josephine remain alternatives, not simultaneous XP obligations.
 
 **Gathering:** inspect Cleopatra, Darius, Narses and Nino at their recorded level25. Trace a desired talent backwards through connected prerequisites and spent-point gates. Spend XP only after confirming the resulting level reaches that path. Level36 is not a universally verified gathering unlock; level56 guidance concerns later progression and must be checked against the current tree.
 
@@ -92,15 +92,15 @@ TC14–17 direct TC costs total **6.6M of each resource / 26.4M combined**, with
 
 Counter reminder: **archers beat swords; swords beat pikes; pikes beat cavalry; cavalry beat archers.** Community data reports a base +30% counter damage modifier; actual outcomes also depend on skills, troop count, tier and bonuses. [Combat reference](https://aoemdb.com/en/guides/combat-mechanics/).
 
-Unlocking all four T3 research nodes does not mean promoting the whole army. V7’s 97,575 T2 is a historical inventory, and the 1.74M promotion estimate uses an unverified cost-difference model. Obtain the promotion quote first. No simulator score establishes the best account formation: the source currently marks those tools as under calibration.
+Unlocking all four T3 research nodes does not mean promoting the whole army. The latest recorded army totals 97,575 T2. Obtain the current promotion quote and formation capacity before budgeting a batch. No simulator score establishes the best account formation: the source currently marks those tools as under calibration.
 
 ## Premium currency and speedups
 
-- **Working reserve: 6,000 coins.** V7’s last 8,485 coins leave 2,485 discretionary. This is a personal budget policy.
+- **Working reserve: 6,000 coins.** The latest recorded 8,485 coins leave 2,485 discretionary. This is a personal budget policy.
 - **VIP6:** last recorded XP 27,500 against 52,500 leaves 25,000 XP. At the observed 1:1 rate, buying the entire gap would cost 25,000 coins. With coins fixed at 8,485, the earliest affordable XP point preserving 6,000 is 50,015. Recalculate after free XP, income or purchases.
 - **Do not use the external 1:10 conversion for this account.** Check the current purchase preview if considering VIP XP. Avoid partial VIP purchases without a useful immediate milestone.
 - **XP books:** the recorded store quote gives 20 × 50K = 1M XP for 300 coins. Check current stock, price, Tavern cap and actual XP shortage before buying. No standing shopping quota.
-- **Speedups:** collect alliance help first, use the relevant specialized type before universal, and spend only the remaining time. V7’s 367h48m total is historical, with healing stock unknown.
+- **Speedups:** collect alliance help first, use the relevant specialized type before universal, and spend only the remaining time. The latest recorded total is 367h48m, with healing stock unknown.
 - **Events:** align an upgrade you already want with useful rewards. Extra points alone do not make an unnecessary purchase profitable.
 
 ## Daily and offline routine
@@ -116,7 +116,7 @@ Unlocking all four T3 research nodes does not mean promoting the whole army. V7�
 - **Measure the whole trip.** Effective resources/hour = returned resources ÷ hours for travel, gathering and return. A faster tooltip can lose to a distant node.
 - **Separate speed, yield and load.** Speed changes time; yield changes payout; load sets carrying capacity. More load does not automatically make a small node faster.
 - **Use percentage points correctly.** A 30% versus 6% speed bonus differs by 24 percentage points. With only those additive bonuses, the speed ratio is 1.30/1.06 = 1.2264, about 22.64% faster.
-- **Size gathering troops from current load.** V7 observed 69 per unit: 500K then needed ceil(500,000/69) = 7,247 units. Tier changes and bonuses invalidate that divisor; check dispatch load.
+- **Size gathering troops from current load.** Minimum troops=ceil(target resources/current load per troop). Read the dispatch panel; current load modifiers are unconfirmed.
 - **Keep comparisons fair.** Match troop tier/count, enemy, distance and temporary buffs. Repeat combat tests and record wounded, fight duration and rewards rather than displayed power alone.
 - **Treat new systems as gated.** Equipment, gems, mounts, rings and awakening become relevant when available; their later-season guides do not justify spending at TC12/13.
 
@@ -124,4 +124,4 @@ Unlocking all four T3 research nodes does not mean promoting the whole army. V7�
 
 Send a city overview plus Town Center, University research locks, Tavern cap, current resource breakdown and hero roster. For gathering builds, include the full connected talent tree and each locked target’s tooltip, skill pool, equipped skill levels and XP-book stock. A gathering or battle report helps measure actual gains.
 
-Capture the date and server/season where possible. Purchase previews are enough to check costs; you do not need to buy anything to provide evidence. The progress log lists what is still unknown.
+Capture the date and server/season where possible. Purchase previews are enough to check costs; you do not need to buy anything to provide evidence. Current account lists the remaining unknowns.

@@ -24,7 +24,7 @@ test('tables and lists retain all cells and reject uneven table input', () => {
 test('every maintained section is present in the offline page', () => {
   const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
   let sectionCount = 0;
-  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md', 'RESEARCH.md', 'PROGRESS.md']) {
+  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md', 'RESEARCH.md', 'ACCOUNT.md']) {
     const source = fs.readFileSync(path.join(root, 'aoe-mobile', file), 'utf8');
     assert.match(page, new RegExp(markdown(source.split(/^## /m)[0].replace(/^# .*\n/, '')).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
     for (const part of source.split(/^## /m).slice(1)) {
@@ -35,6 +35,7 @@ test('every maintained section is present in the offline page', () => {
   }
   assert.equal((page.match(/class="entry"/g) || []).length, sectionCount);
   assert.equal((fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8').match(/^## /gm) || []).length, 18);
+  assert.equal(fs.readFileSync(path.join(root, 'aoe-mobile/GUIDE.md'), 'utf8'), fs.readFileSync(path.join(root, 'AOE_Mobile_Master_Strategy_V7.md'), 'utf8'));
   assert.doesNotMatch(page, /<script[^>]+src="https?:/);
   assert.match(page, /Free-to-play only/);
 });

@@ -9,26 +9,26 @@ Maintain the local page at `aoe-mobile/index.html` and its Markdown sources. Thi
 
 ## Maintained sources
 
-- `AOE_Mobile_Master_Strategy_V7.md`: original user baseline; preserve it unchanged.
-- `aoe-mobile/GUIDE.md`: complete maintained consolidation, initialized with all 18 V7 sections. Update relevant sections as evidence arrives, keeping the full reference useful; preserve displaced account history in the progress log.
+- `AOE_Mobile_Master_Strategy_V7.md`: authoritative current saved account guide. Edit it directly when new evidence changes the account. The user explicitly requests current data only; remove superseded values rather than preserving prior-guide data.
+- `aoe-mobile/GUIDE.md`: generated page-facing copy of the V7 file; `npm run aoe:sync` refreshes it. Do not edit the two copies independently.
 - `aoe-mobile/PLAYBOOK.md`: next session, milestone roadmap, tips and cheat sheets derived from the consolidation and research. Keep recommendations aligned with the current bottleneck and free-to-play goals.
 - `aoe-mobile/CHEATSHEETS.md`: quick item/policy reference, speedups, hero investment, research, formations, shops and event decisions. Keep spend/save/release rules synchronized with recommendations.
 - `aoe-mobile/TIPS.md`: concrete techniques for queues, gathering, heroes, stamina, events and alliance play, with supporting sources and applicability limits.
 - `aoe-mobile/RESEARCH.md`: dated claim-level sources, conflicts, applicability and open mechanics. It qualifies disputed claims in the consolidation.
-- `aoe-mobile/PROGRESS.md`: dated evidence history, last observed fields, user preferences, outstanding screenshots and update notes.
+- `aoe-mobile/ACCOUNT.md`: current account overview, preferences, current unknowns and replacement policy. No progress log, timeline, historical snapshots or old/new comparisons.
 - `scripts/sync-aoe-mobile.cjs`: deterministic Markdown-to-static-page generator. `guide.css` and `guide.js` provide styling, search, disclosure and print. Edit the Markdown first; regenerate HTML with `npm run aoe:sync`.
 
 Read the relevant maintained sources before updating. The page hero/cards currently live in the generator template: update these when account observations change and keep account snapshot dates distinct from research dates.
 
 ## Ingest evidence
 
-Inspect supplied screenshots directly. Record source filename/message, capture date if known, server/season/build if visible, and exactly what is established. If persistent screenshot copies are useful and available, place only task-relevant images in `aoe-mobile/evidence/` and reference their paths in the log. Do not invent files for images supplied only in chat; identify the message instead.
+Inspect supplied screenshots directly. Associate each current value with source filename/message, capture date if known, and visible server/season/build where useful. Keep provenance for the current value, not a chronology of superseded values. Do not create an account history or archive unless explicitly asked. Do not invent files for images supplied only in chat.
 
-Separate **observed**, **V7-reported**, **historical**, **calculated**, **recommended** and **pending** values. Small or obscured numerals remain uncertain. Request a clearer image only where the ambiguity blocks a consequential recommendation; continue independent updates. Original screenshots for V7 are not present, so its values are reported observations rather than independently reviewed images.
+Separate **observed**, **reported**, **calculated**, **recommended** and **pending** values. Keep one latest recorded value per field, without pretending it is live-verified. Delete obsolete production, inventories, bonuses, power breakdowns, queue timers and derived calculations when the current state invalidates them; use unknown until replaced by suitable evidence. Small or obscured numerals remain uncertain. Request clarification only where ambiguity blocks a consequential recommendation; continue independent updates.
 
 Never mark a timer complete from elapsed time. A purchase preview establishes a quote, not a completed purchase. Distinguish current building level from its upgrade target, equipped skills from available pools, partial hero rank from complete stars, hero level from skill level, and total troops from garrison/deployment. Re-importing an image must not duplicate gains, spending or progress.
 
-When screenshots conflict, retain both observations with their dates and explain which is used. A new current value need not monotonically increase: resources, power, troops and inventory may decrease legitimately. Do not silently sum snapshots or overwrite newer captures with older ones.
+When screenshots conflict, use the latest applicable capture and remove the superseded value. If chronology/applicability cannot be established, mark the field unconfirmed rather than displaying competing account snapshots. Values may decrease legitimately; do not sum snapshots or overwrite a newer capture with an older one.
 
 ## Corroborate mechanics
 
@@ -58,7 +58,7 @@ Update the consolidation’s changed fields, retaining qualifiers where evidence
 
 Update the playbook’s next actions, roadmap and cheat sheets from those facts. Balance TC prerequisites and the gathering economy with the fourth-march path and one effective archer formation; use alliance objectives and sustainable healing for PvP decisions. Explain material tradeoffs rather than maximizing every goal at once. Do not spread XP/medals across the roster without a concrete unlock, promise an exact talent path without the connected tree, or assume later-season heroes and systems are available. Purchases and in-game execution are not part of this file-update workflow.
 
-Append a dated progress entry naming evidence, old/new fields, uncertainties and resulting recommendation changes. Preserve a readable history without storing unrelated account identifiers or credentials. Same evidence plus same interpretation should yield no duplicate entry or changed state.
+Replace the current account overview and dependent advice in place. Do not append progress entries, old/new comparisons, power-growth tables, purchase history or update timelines. Keep mechanics citations and research dates where useful, distinct from account history. Re-importing identical evidence must not change the saved state.
 
 ## Regenerate and verify
 

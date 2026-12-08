@@ -4,9 +4,9 @@ An interactive timeline (D3) tracking figures, factions, places, and events for 
 
 ## Age of Empires Mobile
 
-Open **More → Age of Empires Mobile** for [Dalkyel’s separate strategy desk](aoe-mobile/index.html). It contains the complete 18-section V7 consolidation, a free-to-play playbook for city/hero growth, PvP/alliance strength and Town Center progression, a dated mechanics review, and an account evidence log. The page works offline, including when opened directly. Search, expand/collapse and print controls enhance the static content.
+Open **More → Age of Empires Mobile** for [Dalkyel’s strategy desk](aoe-mobile/index.html): current saved account data, free-to-play recommendations, item-by-item cheat sheets, practical tips and sourced mechanics. The page keeps one latest value per field, with no account history, progress log or timeline. Unknowns and unconfirmed completions remain explicit. It works offline; JavaScript adds search, disclosure and print controls.
 
-The original `AOE_Mobile_Master_Strategy_V7.md` remains unchanged. Maintained sources are `aoe-mobile/GUIDE.md`, `CHEATSHEETS.md`, `PLAYBOOK.md`, `TIPS.md`, `RESEARCH.md` and `PROGRESS.md`. Cheat sheets provide item-by-item spend/save policies; Recommendations names the account’s priorities; Tips & tricks covers practical techniques with sources and applicability limits. After editing sources, run `npm run aoe:sync` to regenerate the page. Use the [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) for updates so historical values, uncertain mechanics and recommendations stay aligned. Reference images of guides are not treated as new account snapshots.
+Edit `AOE_Mobile_Master_Strategy_V7.md` as the authoritative master guide. `npm run aoe:sync` copies it to `aoe-mobile/GUIDE.md` and regenerates the page. Other sources are `CHEATSHEETS.md`, `PLAYBOOK.md`, `TIPS.md`, `RESEARCH.md` and `ACCOUNT.md` inside `aoe-mobile/`. The [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) replaces superseded account values and updates dependent advice. Mechanics citations and check dates are retained; reference images of guides are not treated as account observations.
 
 ## Running the journal
 

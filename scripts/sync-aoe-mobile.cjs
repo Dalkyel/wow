@@ -64,13 +64,15 @@ function markdown(source) {
 }
 
 function build() {
+  // The user-maintained V7 file is authoritative; GUIDE.md is its page-facing copy.
+  fs.copyFileSync(path.join(root, 'AOE_Mobile_Master_Strategy_V7.md'), path.join(root, 'aoe-mobile', 'GUIDE.md'));
   const docs = [
     {id:'cheatsheets', file:'CHEATSHEETS.md', label:'Cheat sheets', kicker:'Keep this open while playing', description:'What to spend, what to save, who to invest in and which unlock comes next.'},
     {id:'playbook', file:'PLAYBOOK.md', label:'Recommendations', kicker:'A plan for this account', description:'Concrete priorities for your city, archer formation and gathering economy.'},
     {id:'tips', file:'TIPS.md', label:'Tips & tricks', kicker:'Make each resource go further', description:'Practical techniques, worked examples, event timing and mistakes to avoid.'},
-    {id:'master', file:'GUIDE.md', label:'Master guide', kicker:'The complete consolidation', description:'All 18 V7 sections. Historical observations and unresolved mechanics retain their original qualifiers; read the research review for current confidence.'},
+    {id:'master', file:'GUIDE.md', label:'Master guide', kicker:'The current account reference', description:'Latest saved account data, mechanics and strategy. Superseded account values are replaced, not retained.'},
     {id:'research', file:'RESEARCH.md', label:'Research review', kicker:'Evidence before investment', description:'Dated sources, corroborated mechanics, conflicts and open questions.'},
-    {id:'progress', file:'PROGRESS.md', label:'Progress log', kicker:'A record that grows with you', description:'Account evidence, confirmed preferences and the screenshots needed next.'},
+    {id:'account', file:'ACCOUNT.md', label:'Current account', kicker:'Your saved state', description:'Latest recorded values, preferences and current unknowns.'},
   ];
   const counts = [];
   const content = docs.map(doc => {
@@ -98,8 +100,8 @@ function build() {
 <body><a class="skip" href="#main">Skip to guide</a>
 <div class="shell"><aside class="sidebar"><a class="project-link" href="../index.html">Project home</a><div class="brand-mark" aria-hidden="true">A<span>OE</span></div><p class="eyebrow">Age of Empires Mobile</p><p class="sidebar-title">Strategy<br>desk.</p><p class="sidebar-sub">Dalkyel · Empire #499<br>Kyuno</p><nav aria-label="Guide sections">${docs.map(doc => `<a href="#${doc.id}">${doc.label}</a>`).join('')}</nav><div class="sidebar-note"><strong>Free-to-play only</strong><p>City growth, alliance combat and the road to TC17.</p></div><a class="source-link" href="https://aoemobile.com/">Official game site</a></aside>
 <main id="main"><header class="hero"><div class="hero-meta"><span>Personal strategy guide</span><span>Updated December 7, 2026</span></div><p class="eyebrow">Free-to-play strategy</p><h1>Spend, save<br><em>and progress.</em></h1><p class="hero-copy">Item-by-item spending policies, hero investment priorities and practical tips for Dalkyel’s city, gathering economy and alliance combat. The full V7 reference sits alongside the advice.</p><a class="primary-link" href="#cheatsheets-inventory-and-spending-cheat-sheet">Open spending cheat sheet</a> <a class="secondary-link" href="#playbook-recommended-priorities-for-this-account">See recommended priorities</a></header>
-<section class="snapshot" aria-label="Last reported account snapshot"><div><span>Town Center</span><strong>12 → 13</strong><small>Upgrade queued · unconfirmed</small></div><div><span>Account power</span><strong>524,686</strong><small>Last V7 observation</small></div><div><span>VIP / earned coins</span><strong>5 / 8,485</strong><small>Historical balance</small></div><div><span>Next strategic unlocks</span><strong>T3 · 4th march</strong><small>Then TC17’s third hero slot</small></div></section>
-<div class="evidence-note"><strong>Know what is known.</strong> Account values are reported by V7, with original capture times unknown. No new screenshots have been reviewed. Research checked December 7, 2026; unresolved mechanics are flagged in the review.</div>
+<section class="snapshot" aria-label="Current saved account"><div><span>Town Center</span><strong>12 → 13</strong><small>Upgrade queued · unconfirmed</small></div><div><span>Account power</span><strong>524,686</strong><small>Latest recorded value</small></div><div><span>VIP / earned coins</span><strong>5 / 8,485</strong><small>Latest recorded balance</small></div><div><span>Next strategic unlocks</span><strong>T3 · 4th march</strong><small>Then TC17’s third hero slot</small></div></section>
+<div class="evidence-note"><strong>Current saved data only.</strong> Each field keeps its latest recorded value; superseded values are removed. This is not live account access. Missing measurements and unconfirmed completions remain marked. Mechanics research checked December 7, 2026.</div>
 <div class="toolbar" hidden><label for="guide-search">Find in this guide<input id="guide-search" type="search" placeholder="Try gathering, VIP, Attila…" autocomplete="off"></label><div class="toolbar-actions"><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button><button id="print-guide" type="button">Print guide</button></div><p id="search-status" role="status" aria-live="polite"></p></div>
 <noscript><p class="evidence-note">All content is available offline. Open any section below to read it. Search and print controls require JavaScript.</p></noscript>
 ${content}<p id="no-results" hidden>No matching sections. Try a hero name or a shorter search.</p>

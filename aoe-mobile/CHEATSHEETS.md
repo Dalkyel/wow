@@ -1,6 +1,6 @@
 # Spend, save and prioritize
 
-Fast decisions for Dalkyel’s free-to-play account. **These are recommended policies**, based on the V7 position: TC12 upgrading to 13, three marches, a Mulan archer core and two gathering pairs. Use the item tables during play; open Recommendations for the reasoning and Research review for conflicting mechanics. No new account inventory is implied.
+Fast decisions for Dalkyel’s free-to-play account. **These are recommended policies**, based on the latest recorded position: TC12 upgrading to 13, three marches, a Mulan archer core and two gathering pairs. Use the item tables during play; open Recommendations for the reasoning and Research review for conflicting mechanics. No new account inventory is implied.
 
 ## Inventory and spending cheat sheet
 
@@ -11,7 +11,7 @@ Fast decisions for Dalkyel’s free-to-play account. **These are recommended pol
 |Ordinary resources|Spend on required buildings, useful research and the main formation.|
 |Exposed resources|Spend first on planned progression.|
 |Dedicated resource packs|Open only for the specific shortage blocking a ready purchase.|
-|Flexible resource packs|Save for gaps after dedicated packs; gold first in the V7 budget.|
+|Flexible resource packs|Save for gaps after dedicated packs; gold first in the saved budget.|
 |Safe resource packs|Preserve for major unlocks or recovery; release only what is needed.|
 |Building speedups|Required construction that enables the next useful queue; alliance help first.|
 |Research speedups|T3 and fourth-march technologies; economic research when it is the bottleneck.|
@@ -35,7 +35,7 @@ Fast decisions for Dalkyel’s free-to-play account. **These are recommended pol
 
 **Before releasing saved items:** name the unlock, check the actual cost, fund the follow-up and preserve recovery resources. Do not buy an unwanted upgrade just to reduce exposed resources. Count shared choice chests once; check item expiry before saving. Detailed triggers appear in the topic tables below.
 
-Basis: V7 inventory and account goals; allocation is this guide’s strategy judgment. [Hero guide](https://aoemobileguides.com/age-of-empires-mobile-hero-guide/) distinguishes skill systems; [stamina guide](https://aoemobileguides.com/how-to-get-and-spend-stamina-in-age-of-empires-mobile/) supports using regeneration and saving consumables for events. Check whether an item actually expires before saving it.
+Basis: Current saved inventory and account goals; allocation is this guide’s strategy judgment. [Hero guide](https://aoemobileguides.com/age-of-empires-mobile-hero-guide/) distinguishes skill systems; [stamina guide](https://aoemobileguides.com/how-to-get-and-spend-stamina-in-age-of-empires-mobile/) supports using regeneration and saving consumables for events. Check whether an item actually expires before saving it.
 
 ## Speedup cheat sheet
 
@@ -49,7 +49,7 @@ Basis: V7 inventory and account goals; allocation is this guide’s strategy jud
 |Healing|Recover a needed force for a meaningful alliance objective|Rushing routine recovery when no fight or dispatch needs it|
 |Universal|Cover the remaining critical timer after the category stock is used|Using universal while the correct specialized stock is still available|
 
-**V7 stock, historical:** construction 138h28m; research 40h; training 20h55m visible; universal 168h25m. Combined 367h48m, with healing unknown. This is not one freely interchangeable 367-hour budget. A six-hour research shortage cannot use construction items.
+**Latest recorded speedup stock:** construction 138h28m; research 40h; training 20h55m visible; universal 168h25m. Combined 367h48m, with healing unknown. This is not one freely interchangeable 367-hour budget. A six-hour research shortage cannot use construction items.
 
 [Alliance help reference](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/) supports help reducing building/research timers. This policy does not assume every queue type accepts help. Category priorities and keeping universal for last are resource-allocation recommendations.
 
@@ -68,16 +68,16 @@ Basis: V7 inventory and account goals; allocation is this guide’s strategy jud
 |Léo1|Keep as a candidate for the future extra gathering march|Prepare a compatible partner before investing; one hero is not a complete new gathering pair|
 |Sejong1 / Cui Ruyi1 / Axel15|Hold discretionary XP unless a specific job requires them|Roster collection is not an upgrade priority|
 
-V7 quantities are historical: 23,400 skill points; 19 legendary scrolls; 30 epic scrolls; 6 universal legendary medals; 27 universal epic medals. These do not authorize a fixed spending quota. The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) also cautions against expensive early gatherer skills; the exact account allocation above is our recommendation.
+Latest recorded upgrade materials: 23,400 skill points; 19 legendary scrolls; 30 epic scrolls; 6 universal legendary medals; 27 universal epic medals. These do not authorize a fixed spending quota. The [gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) also cautions against expensive early gatherer skills; the exact account allocation above is our recommendation.
 
 ## Construction and research cheat sheet
 
 |Priority|Do this|Stop or reassess when|
 |---|---|---|
-|Confirm current city|Check TC13, Embassy/Warehouse completion, University and Tavern cap|V7’s queue target differs from the completed level|
+|Confirm current city|Check TC13, Embassy/Warehouse completion, University and Tavern cap|A queued upgrade has not yet been confirmed complete|
 |Keep economy working|Gold Gathering1 if still pending; selective Gold/Stone ranks for the shortage|An optional rank delays a required T3 or deployment step|
 |First T3 combat unlock|Archer Defense1 rank3, then Skilled Archers, subject to University gate|You cannot afford the useful promotion batch or the next research|
-|Fourth march|All four Defense1 rank3 → all four Skilled → all four Health1 rank3 → Deployable Troops1|Current ranks or building gates differ from V7; recalculate the path|
+|Fourth march|All four Defense1 rank3 → all four Skilled → all four Health1 rank3 → Deployable Troops1|A changed rank or building gate requires recalculating the path|
 |TC14|Walls13 and Embassy13, including their current prerequisites|A required building or next purchase is not funded|
 |TC15|Walls14 and University14|House/University prerequisites add an unbudgeted cost|
 |TC16|Walls15 and Hospital15|Healing/recovery needs make the push unaffordable|
@@ -90,12 +90,12 @@ References: [University research](https://aoemdb.com/en/research/university/), [
 |Job|Starting setup|Quick rule|
 |---|---|---|
 |Main combat|Mulan/Rani archers; test Attila or Josephine as partner|One strong, affordable formation before several expensive weak ones|
-|Gold|Darius/Narses cavalry|Match dispatch load to the node; gold was the largest V7 shortage|
+|Gold|Darius/Narses cavalry|Match dispatch load to the node; gold is the largest saved-budget shortage|
 |Stone|Cleopatra/Nino swords|Collect the next prerequisite shortage; inspect any extra-yield report|
 |Backup pikes|Joan/Wu Wei|Use for a specific task or matchup|
 |Backup swords|Josephine/Gao Meng|Avoid assigning Josephine to two simultaneous jobs|
 |Safe offline gathering|All available marches on suitable nodes|Load for the full trip and follow alliance safety guidance|
-|First T3 promotion|Enough archers to improve the active combat formation|Read the actual quote; do not automatically promote 97,575 historical T2 troops|
+|First T3 promotion|Enough archers to improve the active combat formation|Read the actual quote; do not automatically promote 97,575 recorded T2 troops|
 |Alliance rally|Troop type/count requested by leadership|Do not insert the wrong troop class just to fill space|
 
 **Counter loop:** archers → swords → pikes → cavalry → archers. A favorable counter does not overcome every troop, tier or skill gap. [Combat reference](https://aoemdb.com/en/guides/combat-mechanics/). Rally discipline: [alliance warfare reference](https://aoemdb.com/en/guides/alliance-and-wonders/).
@@ -114,7 +114,7 @@ References: [University research](https://aoemdb.com/en/research/university/), [
 |Other mode currencies|Compare rare permanent upgrades against replenishable consumables|Use the current shop’s exchange rates and reset/expiry rules|
 |Merchant speedup priced in ordinary resources|Consider, not automatic|Payment does not delay the next milestone and the time saved is worth the resources|
 
-**Last V7 budget:** 8,485 coins − 6,000 reserve= 2,485 available for a justified choice. VIP6 remains 25,000 XP away under V7’s 52,500 threshold. Both conversion rate and threshold conflict with current external tables; use the account’s purchase preview. A discount label does not establish good value.
+**Saved coin budget:** 8,485 coins − 6,000 reserve= 2,485 available for a justified choice. VIP6 remains 25,000 XP away under the account’s displayed 52,500 threshold. Both conversion rate and threshold conflict with current external tables; use the account’s purchase preview. A discount label does not establish good value.
 
 References: [F2P focus and saving](https://aoemdb.com/en/guides/f2p-blueprint/), [alliance shop options](https://aoemobileguides.com/age-of-empires-mobile-alliance-guide/), [speedup shop discussion](https://aoemobileguides.com/how-to-get-speedups-in-age-of-empires-mobile/). We do not adopt the external VIP figures or universal wheel thresholds.
 
