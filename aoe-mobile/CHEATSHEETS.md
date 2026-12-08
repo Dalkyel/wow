@@ -99,17 +99,17 @@ Complete lower-level building requirements as they appear. Keep construction and
 
 ## Your leveling and talent cheat sheet
 
-Only Military Tactics Mastery and Intrepid Warrior are named on the supplied talent views; confirm the selected hero and tooltips. Other descriptions below are effects to look for, not names to click. Never use an unnamed icon as an exact route.
+For Mulan, use the named early combat branch below; for gatherers, use Gathering Speed and Gather Resources. Check connections and gates in the current game. Other descriptions are desired effects, not guaranteed node names.
 
 
 |Hero|Next level decision|Talent priority when points are available|
 |---|---|---|
-|Mulan 38|Hold at 38; both customizable slots are equipped.|Military Tactics Mastery: inspect, keep learned for now. Intrepid Warrior: next candidate if Mulan’s tooltip confirms Might damage and requirements are reachable.|
+|Mulan 38|Hold at 38; both customizable slots are equipped.|Keep Military Tactics Mastery1/1 → connected Might Increase, Normal Attack Damage, Skill Damage, Hero Damage → Intrepid Warrior1/1 when available.|
 |Attila 30|Target 38 after Mulan if selected as partner.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
 |Josephine 30|Target 38 after Mulan if selected; otherwise hold for the third-slot test.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
 |Rani 25|Hold during partner test; target 38 only if she earns the active slot.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
-|Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Gathering speed/yield → useful travel → load only if needed.|
-|Cleopatra 25 / Nino 25|Hold at 25 unless a reachable economic node is worth its XP.|Gathering speed/yield → useful travel → load only if needed.|
+|Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
+|Cleopatra 25 / Nino 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
 |Joan 25 / Wu Wei 25|Hold while the archer formation needs the books.|For a combat job: pike matching → defense/counterattack → Might and sustain. For gathering, choose economy nodes instead.|
 |Gao Meng 25|Hold until assigned a sword-support job.|For that job: sword matching → Armor-scaled protection and troop survival.|
 |Axel 15|Hold; talents unlock at 20 if he gets a useful job.|No talents to assign now; later match the deployed troop and his actual skill scaling.|

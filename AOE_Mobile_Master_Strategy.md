@@ -172,24 +172,31 @@ Do this alongside the Town Center path, after securing your first useful T3 arch
 3. Compare all three partners against the same affordable target with the same starting troop count and tier. Heal between attempts and repeat close results; inspect damage, wounds and healing cost.
 4. Keep the partner that improves the task you actually do. Use Rani if the alternatives do not improve the result. At TC17, test Mulan + Attila + Josephine against a Rani variant before funding the third hero heavily.
 
-### Step 2 — choose talents by their game names
+### Step 2 — follow Mulan’s named combat branch
 
-**Your level-38 Mulan is a useful upgrade.** Keep her leading archers with Rani for now. Her skills show levels **15 / 8 / 8 / 1**, so the second customizable slot is equipped. Check its name before spending more books or skill points. Keep your current talents while checking the next choices; no reset is justified yet.
+Keep **Mulan 38** leading archers with Rani. Her skills are **15 / 8 / 8 / 1**; identify the two purple skill names before buying upgrades. Keep the current talent allocation: the visible early branch fits the combat route, and nothing yet justifies a reset.
 
-1. Open **Hua Mulan → Talents** and confirm you are editing Mulan. The blue star balance belongs to the open talent screen; do not treat it as a shared skill-point balance.
-2. Find **Military Tactics Mastery**. If it is already **1/1**, leave it learned while you read its effect. Open the node to see exactly who it affects and under which conditions.
-3. Find **Intrepid Warrior**, the large named node below Military Tactics Mastery in the tree shown. It is **0/1**. Open its tooltip first. If it increases your troop’s Might damage, it is the next named combat target for Mulan’s archer job, provided her tree offers it and the requirements are reachable.
-4. Before buying a connecting node, tap it and read its actual name, current rank, effect and unlock requirement. The upper-right node beside Military Tactics Mastery is **1/2** and the middle-right sword node is **0/2**; neither has a readable name yet. Do not automatically max the 1/2 node or choose the sword icon by appearance.
-5. Spend only the connecting ranks the Intrepid Warrior panel requires. If the panel is locked by level or spent points, keep the remaining points until the route is clear; avoid **Quick Allocate** while checking a specific route.
-6. Review the partner’s tree separately. For Darius, Narses, Cleopatra and Nino, open nodes that explicitly improve gathering and use the tooltip’s exact name before choosing them. Do not copy Mulan’s combat route onto a gathering hero.
+1. Open **Hua Mulan → Talents**. Keep **Military Tactics Mastery at 1/1**. It improves the matching unit-specialty attribute bonus; Mulan and Rani both support archers.
+2. Follow the connected combat branch using these names: **Might Increase → Normal Attack Damage → Skill Damage → Hero Damage**. Buy only ranks needed to reach the next useful landmark; a repeated name elsewhere in the tree can be a different node.
+3. Take **Intrepid Warrior to 1/1** when the game allows it. This is the next combat landmark for Mulan’s Might damage. Check its unlock requirements first; do not automatically spend another point in the nearby 1/2 node if Intrepid Warrior is already available.
+4. After Intrepid Warrior, favor reachable **Hero Damage**, **Normal Attack Damage** and **Skill Damage** on the connected combat branch. Add **Damage Reduction** when wounds make fights expensive. Avoid **Gathering Defense** and **Siege Increase** for this combat job unless a required connection forces a rank.
+5. Choose **Field Battle XP** only for a deliberate tribe-leveling build. It improves experience gains, so leave it optional when the immediate goal is stronger PvP damage.
+6. Treat **Strength in Numbers → Crushing Blow → War Hardened → Bulwark** as later landmarks. Check each level/path gate when reached; these are not all purchases to make at level 38. For rally-only choices, wait until the formation actually has that job.
 
-|Name or label in your game|What to do now|
+|Named talent|Purpose for this account|
 |---|---|
-|Military Tactics Mastery, 1/1|Leave learned; inspect its tooltip before deciding whether a reset would help.|
-|Intrepid Warrior, 0/1|Next combat candidate: confirm Might-damage effect and reachable requirements in Mulan’s own tree.|
-|Unnamed nodes showing 1/2 or 0/2|Open their tooltips; their icons and positions alone do not identify the right purchase.|
-|Might, normal attack, Secondary Strike|These describe stats or damage effects to look for in tooltips; they are not a promised sequence of named buttons.|
-|Flying Swallow / Starchaser|Mulan’s commander/signature skills; upgrade them through the skill system, not the talent tree.|
+|Military Tactics Mastery|Keep the learned matching-unit bonus.|
+|Might Increase|Raises the hero’s Might; useful on Mulan’s combat path.|
+|Normal Attack Damage / Skill Damage / Hero Damage|Combat improvements; read which attacks and recipient the specific node affects.|
+|Intrepid Warrior|Next named landmark for troop Might damage.|
+|Field Battle XP|Optional tribe XP; lower priority for immediate PvP strength.|
+|Strength in Numbers|Later matching-style milestone; inspect its gate before leveling solely to reach it.|
+|Crushing Blow / Bulwark|Later combat choices; check one-copy-per-troop restrictions before duplicating on partners.|
+|War Hardened|Later sustained personal-damage choice, after the reachable early goals.|
+
+**For Darius, Narses, Cleopatra and Nino:** keep level 25 for now. On each hero’s own connected gathering branch, prioritize **Gathering Speed**, then **Gather Resources** for extra returned resources. The first Gathering Speed node is listed with two ranks; check the current game requirement before buying either. Use **Gathering Defense**, **Gathering Protection** or **Gathering Retreat** only for a relevant safety benefit or necessary connection. **Intrepid Warrior** on Darius/Narses and **Strategic Preparation** on Cleopatra/Nino can be connecting landmarks; their damage effects are not the reason to fund a gathering build. Do not level gatherers to 36 automatically just to copy a finished build.
+
+**Move on when:** Mulan has the reachable combat landmarks, your gatherers use reachable Gathering Speed/Gather Resources nodes, and further spending would require a new level or a poor-value detour. If a name, effect or connection differs in the game, check that one node before spending; you do not need to map every unchanged node again.
 
 ### Step 3 — pause Mulan XP and confirm the new skill
 
@@ -237,7 +244,7 @@ The next city steps are established: **House 13 → University 13 → University
 |Missing detail|Screenshot to share|Decision it improves|
 |---|---|---|
 |Hero cap after Tavern 14|Completed Tavern level and a hero’s level/cap display.|Whether the current level-38 plan remains the next useful reachable unlock.|
-|Exact talent effects and connecting-node names|Show the selected hero’s name, then tap Military Tactics Mastery, Intrepid Warrior and the unnamed 1/2 and 0/2 nodes around them. Include each tooltip’s name, effect and requirements.|Confirm whether the current spending fits Mulan and give an exact next-node sequence without guessing icons.|
+|Any talent that differs from the named route|Show Mulan’s selected name and the tooltip only for a mismatched node or a locked Intrepid Warrior, including requirements and remaining points. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
 |Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 52.1K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
 |Partner performance|Comparable Mulan fights with Rani, Attila and Josephine: same target, tier and starting troops; include damage, wounds and healing cost.|Which partner deserves scarce XP, skill points and medals.|
 
