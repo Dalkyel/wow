@@ -204,27 +204,36 @@ Use the exact technology names below. Check a rank’s final price before starti
 3. Compare all three partners against the same affordable target with the same starting troop count and tier. Heal between attempts and repeat close results; inspect damage, wounds and healing cost.
 4. Keep the partner that improves the task you actually do. Use Rani if the alternatives do not improve the result. At TC17, test Mulan + Attila + Josephine against a Rani variant before funding the third hero heavily.
 
-### Step 2 — follow Mulan’s named combat branch
+### Step 2 — understand Mulan’s talents and choose the next node
 
-Keep **Mulan 38** leading archers with Rani. Her skills are **15 / 8 / 8 / 1**; identify the two purple skill names before buying upgrades. Keep the current talent allocation: the visible early branch fits the combat route, and nothing yet justifies a reset.
+Keep **Mulan 38** and her current combat allocation. **Military Tactics Mastery 1/1 and Intrepid Warrior 1/1 are already activated.** Hero Damage is activated in both regions. You do not need to reset or buy either central talent again.
 
-1. Open **Hua Mulan → Talents**. Keep **Military Tactics Mastery at 1/1**. It improves the matching unit-specialty attribute bonus; Mulan and Rani both support archers.
-2. Follow the connected combat branch using these names: **Might Increase → Normal Attack Damage → Skill Damage → Hero Damage**. Buy only ranks needed to reach the next useful landmark; a repeated name elsewhere in the tree can be a different node.
-3. Take **Intrepid Warrior to 1/1** when the game allows it. This is the next combat landmark for Mulan’s Might damage. Check its unlock requirements first; do not automatically spend another point in the nearby 1/2 node if Intrepid Warrior is already available.
-4. After Intrepid Warrior, favor reachable **Hero Damage**, **Normal Attack Damage** and **Skill Damage** on the connected combat branch. Add **Damage Reduction** when wounds make fights expensive. Avoid **Gathering Defense** and **Siege Increase** for this combat job unless a required connection forces a rank.
-5. Choose **Field Battle XP** only for a deliberate tribe-leveling build. It improves experience gains, so leave it optional when the immediate goal is stronger PvP damage.
-6. Treat **Strength in Numbers → Crushing Blow → War Hardened → Bulwark** as later landmarks. Check each level/path gate when reached; these are not all purchases to make at level 38. For rally-only choices, wait until the formation actually has that job.
+The large circles are milestones along the tree. The small circles around them are separate upgrades connected by paths. **The same name can occur at several locations:** Hero Damage near Military Tactics Mastery and Hero Damage beside Intrepid Warrior are separate purchases. Learning the later milestone does not replace the earlier learned nodes. These two regions are not an either/or specialization choice.
 
-|Named talent|Purpose for this account|
-|---|---|
-|Military Tactics Mastery|Keep the learned matching-unit bonus.|
-|Might Increase|Raises the hero’s Might; useful on Mulan’s combat path.|
-|Normal Attack Damage / Skill Damage / Hero Damage|Combat improvements; read which attacks and recipient the specific node affects.|
-|Intrepid Warrior|Next named landmark for troop Might damage.|
-|Field Battle XP|Optional tribe XP; lower priority for immediate PvP strength.|
-|Strength in Numbers|Later matching-style milestone; inspect its gate before leveling solely to reach it.|
-|Crushing Blow / Bulwark|Later combat choices; check one-copy-per-troop restrictions before duplicating on partners.|
-|War Hardened|Later sustained personal-damage choice, after the reachable early goals.|
+### What your current nodes do
+
+|Location and talent|Current confirmed state|Effect shown|
+|---|---|---|
+|Military Tactics Mastery — large center|Activated, 1/1|Improves the hero’s matching unit-specialty attribute bonus. Use compatible archer heroes and archers.|
+|Mastery region — left, Might Increase|Activated|Hero Might +3. This is a stat increase, not +3% damage.|
+|Mastery region — upper-left, Normal Attack Damage|Activated|Hero normal-attack damage +3%.|
+|Mastery region — top, Skill Damage|Activated|Hero skill damage +1.5%.|
+|Mastery region — upper-right, Hero Damage|Activated, 2/2|Hero damage +1.2%; this node is full.|
+|Intrepid Warrior — large center|Activated, 1/1|Troop Might damage +4.5%. Its displayed gates are hero level30 and5 talent points spent; you satisfy both.|
+|Intrepid region — immediately left, Hero Damage|Activated; rank fraction not visible|Hero damage +1.2%. Keep it; do not assume another rank is available.|
+
+**Should you activate every Hero Damage node?** No automatic rule requires that. Both of these learned copies fit Mulan’s damage role, so keep them. A repeated name does not make a purchase wasted, but it also does not make every future copy the best next point. Compare its gain, the points needed to reach it and the next useful milestone. Do not add the displayed percentages into a promised total-damage increase; normal attacks, skills, hero damage and troop Might damage have different scopes.
+
+### What to do next, in order
+
+1. **Leave the learned talents as they are.** Your early damage choices are appropriate for the combat job. The Mastery Hero Damage node is already 2/2, and Intrepid Warrior is already 1/1.
+2. Tap an unlearned node beside **Intrepid Warrior** and read its name, next-rank effect and requirements. Prefer a reachable **Normal Attack Damage**, **Skill Damage** or **Hero Damage** upgrade for combat; choose by the actual effect and path rather than the repeated label alone. Do not identify a node by its helmet or crossed-weapons icon.
+3. If a useful node needs a connection, buy only the required connecting ranks. **0/2 means no ranks learned; 1/2 means one learned with one remaining; 2/2 means full.** You do not have to finish every small node around a large circle before continuing: Intrepid is already active while nearby nodes remain0/2.
+4. Open **Strength in Numbers**, the next planned central milestone, and check its current level and spent-point requirements. Work toward it with useful combat purchases; do not level solely for an unpriced later milestone. Leave **Crushing Blow, War Hardened and Bulwark** for their later gates.
+5. Keep **Field Battle XP** optional for tribe leveling. Skip optional gathering, siege and rally-only purchases for Mulan’s current field-combat role. Choose protection when battle results show survival is the problem.
+6. The blue-star balance is **2**. Check its tooltip and the selected purchase’s cost before treating that balance as spendable talent points. It is separate from the shared52.1K skill-point stock. If no worthwhile reachable upgrade is clear, leave it unspent until the next-node panel is checked.
+
+**Next useful detail:** the tooltips for the unlearned combat candidates beside Intrepid Warrior, plus Strength in Numbers’ lock requirements. The names, effects and activation of your current early talents are already known; you do not need to show them again.
 
 **For Darius, Narses, Cleopatra and Nino:** keep level 25 for now. On each hero’s own connected gathering branch, prioritize **Gathering Speed**, then **Gather Resources** for extra returned resources. The first Gathering Speed node is listed with two ranks; check the current game requirement before buying either. Use **Gathering Defense**, **Gathering Protection** or **Gathering Retreat** only for a relevant safety benefit or necessary connection. **Intrepid Warrior** on Darius/Narses and **Strategic Preparation** on Cleopatra/Nino can be connecting landmarks; their damage effects are not the reason to fund a gathering build. Do not level gatherers to 36 automatically just to copy a finished build.
 
@@ -359,7 +368,7 @@ Only when you can open Mercenary Camp research, Castle Facilities, War Horse Ins
 |Missing detail|Screenshot to share|Decision it improves|
 |---|---|---|
 |Hero cap before a level-56 investment|Mulan’s cap is already55 and she is already38. Show an updated hero level/cap only after a cap-raising upgrade, when considering a level56 skill.|Decide whether later skills are reachable; no cap screenshot is needed to keep improving the current level38 build.|
-|Any talent that differs from the named route|Show Mulan’s selected name and the tooltip only for a mismatched node or a locked Intrepid Warrior, including requirements and remaining points. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
+|Any talent that differs from the named route|Mulan’s Mastery and Intrepid Warrior are already active, and both early Hero Damage copies are known. Show the tooltip for an unlearned combat candidate beside Intrepid Warrior or Strength in Numbers’ lock, including next-rank effect and requirements. Show the blue-star tooltip only to confirm which balance pays for talents. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
 |Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 52.1K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
 |Partner performance|Comparable Mulan fights with Rani, Attila and Josephine: same target, tier and starting troops; include damage, wounds and healing cost.|Which partner deserves scarce XP, skill points and medals.|
 

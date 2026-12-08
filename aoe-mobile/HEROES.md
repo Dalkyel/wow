@@ -64,7 +64,7 @@ Hero level can open a skill choice without paying its acquisition or upgrade cos
 
 ### Useful talent names to recognize
 
-These names are conditional references, not a connected click path. For the current account, Mulan’s named early branch is Military Tactics Mastery → connected Might Increase, Normal Attack Damage, Skill Damage and Hero Damage → Intrepid Warrior when available. Gathering Speed and Gather Resources are the economy targets for the four working gatherers. Gates and repeated-node identities still require the matching client panel. Do not treat library labels such as Normal might or Troop matching as names in the game.
+These names are conditional references, not a connected click path. For the current account, Mulan has already activated Military Tactics Mastery and Intrepid Warrior, plus Might Increase, Normal Attack Damage, Skill Damage and Hero Damage in the first region and Hero Damage immediately left of Intrepid. Repeated labels at different locations are separate nodes; progressing does not replace learned earlier talents. Keep both Hero Damage copies, but compare marginal effect and path cost before buying more. A useful next milestone takes priority over filling every optional node. Gathering Speed and Gather Resources are the economy targets for the four working gatherers. Gates and repeated-node identities still require the matching client panel. Do not treat library labels such as Normal might or Troop matching as names in the game.
 
 
 |If your tree offers it|Use it for|

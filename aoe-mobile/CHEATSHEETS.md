@@ -119,7 +119,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 
 |Hero|Next level decision|Talent priority when points are available|
 |---|---|---|
-|Mulan 38|Hold at 38; both customizable slots are equipped.|Keep Military Tactics Mastery1/1 → connected Might Increase, Normal Attack Damage, Skill Damage, Hero Damage → Intrepid Warrior1/1 when available.|
+|Mulan 38|Hold at 38; both customizable slots are equipped.|Keep activated Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
 |Attila 30|Target 38 after Mulan if selected as partner.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
 |Josephine 30|Target 38 after Mulan if selected; otherwise hold for the third-slot test.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
 |Rani 25|Hold during partner test; target 38 only if she earns the active slot.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|

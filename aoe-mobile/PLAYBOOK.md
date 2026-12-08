@@ -46,7 +46,7 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 ## Next hero session
 
-1. Keep Mulan at 38. Keep Military Tactics Mastery1/1; follow connected Might Increase, Normal Attack Damage, Skill Damage and Hero Damage toward Intrepid Warrior1/1 when available. No reset is justified by the visible early branch.
+1. Keep Mulan at 38. Military Tactics Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies are already active. Keep them. Compare the next unlearned combat node beside Intrepid with the route to Strength in Numbers; do not fill every repeated label automatically or reset this useful allocation.
 2. Test Attila first, then Josephine against the same affordable target as Rani, with equal starting troops and tier. Repeat close results and compare healing costs too.
 3. Keep the better working pair. Compare one Mulan skill upgrade, then a useful upgrade on the selected partner; treat 52.1K as one shared stock.
 4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop the selected partner toward 38 next when funded.
