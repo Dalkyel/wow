@@ -140,7 +140,7 @@ Do not promote the entire army at once. Idle training queues are acceptable whil
 
 1. Keep Mulan leading and Rani as the working partner.
 2. Fight affordable tribes and suitable alliance targets. Increase difficulty only while wounds and healing stay manageable.
-3. Test Attila as an alternative partner when he is ready. Compare him with Rani using the same troop count, tier and target.
+3. Test Attila 30 and Josephine 30 as alternative partners now. Compare each with Rani using the same troop count, tier and target.
 4. Choose the partner who improves useful results before investing scarce medals and scrolls.
 5. At Town Center 17, test a compatible third hero. Mulan, Attila, Rani and Josephine are your candidates; keep enough heroes free for your other formations.
 
@@ -161,32 +161,38 @@ Do this alongside the Town Center path, after securing your first useful T3 arch
 
 **What this unlocks:** another deployable march. Town Center 17’s third hero slot is a separate upgrade.
 
-## Heroes — concentrate your investment
+## Heroes — your next upgrades
 
-### Step 1 — develop Mulan for the main army
+### Step 1 — choose Mulan’s partner before spending
 
-1. Keep Mulan as your first combat XP priority.
-2. Check her maximum level at the Tavern and identify the next useful talent or skill unlock.
-3. Use XP books to reach that specific benefit, rather than spreading levels across the roster.
-4. Inspect Starchaser and her equipped skills. Spend skill points and the required materials on an upgrade that improves the active formation.
-5. Save universal legendary medals for a chosen core hero’s worthwhile rank.
+1. Keep **Mulan 30** leading your archers. Test **Attila 30** as the first alternative to Rani 25: his double attacks fit Mulan’s normal-attack follow-ups.
+2. Test **Josephine 30** as the recovery alternative. She already has three complete stars and Warcry 10; use her when fewer wounds make repeated fights cheaper.
+3. Compare all three partners against the same affordable target with the same starting troop count and tier. Heal between attempts and repeat close results; inspect damage, wounds and healing cost.
+4. Keep the partner that improves the task you actually do. Use Rani if the alternatives do not improve the result. At TC17, test Mulan + Attila + Josephine against a Rani variant before funding the third hero heavily.
 
-### Step 2 — choose one archer partner to develop
+### Step 2 — spend talent points already available
 
-1. Keep Rani working while you evaluate Attila.
-2. Compare their next affordable skill or talent upgrade and their combat results with Mulan.
-3. Invest in the selected partner before building several alternatives at once.
-4. Keep Josephine available for sword or archer flexibility as your formations expand.
+1. Open Mulan’s tree. Follow connected **archer matching → Might → normal-attack/secondary-strike damage** choices. Take needed damage reduction if wounds make fighting expensive.
+2. Assign the selected partner’s points too. Attila supports the archer follow-up plan; Josephine wants Might for both her damage and recovery; Rani wants Might-scaled support for the intended recipient.
+3. On Darius, Narses, Cleopatra and Nino, follow reachable **gathering speed/yield → travel → necessary load** choices. Leave their combat branches low priority while they gather.
+4. Use only nodes present in that hero’s tree and read their scope. Avoid duplicating a troop effect restricted to one active copy. Check the reset price before changing an existing build.
 
-### Step 3 — level gatherers for a specific payoff
+### Step 3 — use XP for one reachable unlock
 
-1. Open the talent tree and skill list of Cleopatra, Darius, Nino or Narses.
-2. Find a gathering-speed or extra-yield improvement that the hero can use.
-3. Follow its connected prerequisites and level requirements, then check the XP cost.
-4. Level that hero when the improvement is worth the XP compared with your main army.
-5. Measure the return over comparable gathering trips before funding another expensive economic upgrade.
+1. Make **Mulan 30 → 38** the next XP-book target. Check the total book cost and the unlock price for Infuriation before committing.
+2. After Mulan can use that skill, take the **selected level-30 partner → 38** for its own second choice. If Rani wins the partner test, price her 25 → 38 route instead.
+3. Keep Darius, Narses, Cleopatra and Nino at 25 unless a specific reachable economy benefit justifies the books.
+4. Hold Axel at 15 and the seven level-1 reserves until a complete useful formation needs them. Your current cap is **55**: do not buy a level-56 skill plan yet.
 
-Avoid a blanket rush of every gatherer to the same high level. Carrying-capacity upgrades are useful when load limits the node you want; gathering combat stats do not directly increase resource income.
+### Step 4 — allocate the shared skill-point stock
+
+1. Treat the **48.1K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
+2. Compare **Mulan’s Starchaser 8 → 9** with her equipped slot 8 → 9. Buy one useful affordable improvement, then compare again.
+3. If using Attila, compare **Annihilator 8 → 9** with his equipped slot 8 → 9. If using Josephine, compare **Warcry 10 → 11** with her equipped slot 2 → 3. The lower slot level alone does not prove better value.
+4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for the chosen level-38 skill and later upgrades; do not divide the balance among all 19 heroes.
+5. Give gatherers’ actual economy skills a budget only when the next gain improves worthwhile trips. Save points on their combat signatures. Skill points, talent points, scrolls and medals are separate resources.
+
+**Move on when:** you have selected a working partner, assigned useful reachable talents on the active pair and gatherers, and funded Mulan’s next usable skill slot. Exact node clicks depend on each connected tree; exact upgrade quantities depend on the live prices.
 
 ## Daily routine — keep progress moving
 

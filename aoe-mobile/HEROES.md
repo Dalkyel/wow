@@ -1,0 +1,174 @@
+# Hero development guide
+
+Choose a useful formation first. Then spend XP, talent points and skill points on the heroes who make that formation work. The hero library covers 93 seasonal entries and 38 previews; inclusion does not mean a hero is available on your server or belongs in your account.
+
+The current 19-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
+
+## Start here — choose who gets resources
+
+1. **Choose one combat march.** Pick a troop type and a damage plan: normal-attack follow-ups, active skills, timed skills or counterattacks.
+2. **Choose its commander.** Put the hero whose commander skill you want in position 1. The other heroes contribute their signatures, equipped skills and talents.
+3. **Choose compatible partners.** Match the troop type and useful specialty bonuses, then check that their triggers support the commander. A high-rarity hero with the wrong trigger can be a poor fit.
+4. **Give the other marches a job.** Gathering heroes need speed or yield; reserve combat heroes need a complete formation before major spending.
+5. **Pick the next useful upgrade, not a whole endgame build.** A reachable skill slot, mastery or strong skill improvement comes before spreading a few levels everywhere.
+6. **Keep separate budgets.** XP books raise levels; talent points buy tree nodes; skill points improve skills; medals raise rank; scrolls or unlock items serve their own skill requirements.
+
+For each hero, use the library’s role, talent direction and skill pool. Those directions are starting priorities, not an exact sequence of clicks for every version of the tree.
+
+## Level heroes in useful stages
+
+|Milestone|What to do|When to stop|
+|---|---|---|
+|Before level 20|Raise the heroes needed for the active march and satisfy their level cap requirements.|Do not bring every unused hero to the same level.|
+|Level 20|Open talents and take the useful troop-matching mastery when available.|Follow connected prerequisites; avoid points for a troop type you do not use.|
+|Level 25|Inspect the first customizable skill and equip it if it fits the job.|Gatherers with a useful early economy skill can work without a rush to advanced levels.|
+|Level 30|Review the next connected talent choices and the march’s survivability.|Buy a specific benefit rather than rounding every hero to 30.|
+|Level 38|Inspect the second customizable skill option and plan the two equipped slots.|Do not buy XP for the slot if you cannot use or afford the skill you want.|
+|Level 50|Review the specialty mastery and matching formation bonuses when the tree permits it.|Budget the required path and spent points, not the hero level alone.|
+|Level 56|Inspect the four additional pool options, their unlock items and upgrade costs.|Six available choices still mean only two equipped customizable skills.|
+|Later levels|Extend a proven main formation to useful nodes and capacity improvements.|Reassess before building a second expensive formation or an awakening plan.|
+
+1. Check the Tavern/hero cap before spending XP books.
+2. Read the next level requirement and calculate only the XP needed for that benefit.
+3. Use affordable tribe fights and available free progression rewards for routine XP.
+4. Develop partners enough to contribute their own useful talents and skills; do not leave the entire march’s support development permanently at level 1.
+5. Save advanced gatherer leveling for an economic improvement worth delaying combat development.
+
+Hero level can open a skill choice without paying its acquisition or upgrade cost. Do not treat availability as ownership.
+
+## Assign talents step by step
+
+1. **Set the hero’s job:** field combat, rally lead, defense, gathering or a specific PvE task.
+2. **Read the signature’s scaling.** Might damage, strategy damage and Armor-scaled recovery need different investments. Warrior, Marshal and Tactician labels alone do not decide the stat.
+3. **Choose the talent direction below.** Unlock the useful troop-matching mastery and follow connected nodes toward the relevant effect.
+4. **Spend the minimum required connecting points.** Respect the node’s hero-level and already-spent-point requirements.
+5. **Prefer effects that actually trigger.** A secondary-strike bonus needs secondary strikes; a rally-leader bonus needs that job. A gathering node belongs on a gathering build.
+6. **Coordinate the formation.** Read whether a talent affects the hero, the commander or the troop, and whether it is limited to one active copy.
+7. **Review survivability.** If losses erase the damage gain, take a relevant defensive option or change the matchup.
+8. **Inspect the reset confirmation before changing builds.** Talent reset and skill reset are separate actions; do not assume either refunds every material.
+
+### Talent directions used in the hero library
+
+|Direction|Prioritize in order|Avoid|
+|---|---|---|
+|Normal might|Troop matching → useful Might/normal-attack and secondary-strike effects → damage reduction needed to survive.|Active-skill-only bonuses that do not improve the hero’s real damage engine.|
+|Active might|Troop matching → Might and the actual active or timed skill type → compatible activation/rage effects → survival.|Treating turn-based skills as active skills without reading their labels.|
+|Counter might|Troop matching → relevant defense and counterattack effects → Might/retaliation damage → sustain.|A fragile damage-only build that cannot survive normal attacks.|
+|Strategy follow-up|Troop matching → Strategy and secondary-strike effects → compatible normal-attack support → survival.|Choosing Might solely because the trigger follows a normal attack.|
+|Active strategy|Troop matching → Strategy and the actual active/timed damage type → relevant activation or rage support → survival.|Buying a damage-type bonus that does not apply to the equipped skills.|
+|Armor support|Troop matching → Armor-scaled healing/protection → relevant recovery and troop defense.|Forcing a Strategy build onto a healer whose effect scales with Armor.|
+|Might support|Troop matching → the signature’s Might/support condition → commander/troop effects → survival.|Personal damage investment that leaves the support’s main effect weak.|
+|Strategy support|Troop matching → Strategy-scaled buffs/healing → compatible commander/rage support → survival.|Assuming a support’s low personal damage makes its signature unimportant.|
+|Adaptive support|Choose the supported commander and inspect the mixed or transferred attributes; then take compatible troop/support nodes.|Buying a full single-stat build before choosing the partner.|
+|Gathering|Reachable resource speed/yield → useful travel → enough load for the target node.|Combat damage nodes and excess load when neither improves the gathering trip.|
+
+### Useful talent names to recognize
+
+|If your tree offers it|Use it for|
+|---|---|
+|Intrepid Warrior|Might-damage formations.|
+|Strategic Preparation|Strategy-damage formations.|
+|Initiative Onslaught|The owning hero’s active-skill damage.|
+|Lightning Chase|The owning hero’s secondary-strike damage.|
+|Shared Ambition|Turn-based skill damage.|
+|Hero’s Form|Relevant recovery effects.|
+|Bulwark|Troop protection; check the one-copy restriction.|
+|Crushing Blow|Commander skill-damage interaction; check scope and uniqueness.|
+
+These are options to recognize, not a promise that every hero has them. Use only nodes present in that hero’s connected tree. Exact allocations depend on current level, remaining points, position and the other heroes in the march.
+
+## Spend skill points where they work
+
+### Step 1 — identify the skill system
+
+|System|How to treat it|
+|---|---|
+|Commander skill|Choose position 1 for the effect you need. Its progression follows hero development; it is not another free-floating skill-point target.|
+|Signature skill|A fixed hero ability that works from support positions too. Inspect its next improvement and point cost.|
+|Two customizable skills|Choose only from that hero’s pool. Check level gate, acquisition item, required scrolls and point cost.|
+|Talents|Spend talent points in the connected tree, not skill points.|
+|Stars and awakening|Separate medal systems. They are not substitutes for the current skill-upgrade budget.|
+
+### Step 2 — choose the next skill upgrade
+
+1. List the active combat heroes and the two skills each actually equips.
+2. Compare the next signature upgrade with the next useful equipped-skill upgrade. Include trigger chance, useful damage, recovery or support, and the material cost.
+3. Give first consideration to the main formation’s damage engine and a partner’s enabling signature. A strong double-attack or recovery effect can beat a small upgrade on the commander.
+4. Upgrade an affordable useful step, then compare again. Do not empty the bag into one expensive last level just because it is closest to maximum.
+5. Spend scrolls only after deciding which pool skills you will use. Learning every available option is unnecessary.
+6. Keep gatherer combat signatures low priority when that hero only gathers. A useful economy skill needs an economic return, not a combat damage upgrade.
+
+**No universal level-40 rule:** the next affordable gain and the active role decide. A displayed maximum skill effect is not the effect at your current skill level.
+
+### Step 3 — avoid waste when switching skills
+
+1. Open the replacement or reset preview before confirming.
+2. Check whether the change retains slot level, transfers materials or needs a separate refund item.
+3. Distinguish equipping a learned skill from purchasing a new one.
+4. Compare one controlled combat or gathering change at a time.
+
+Do not assume a talent reset refunds XP, medals, skill points and scrolls. Do not buy materials merely to test a menu behavior.
+
+## Skill choices for common early formations
+
+These are starting candidates when you own and use the hero. They are not a new personal spending order.
+
+|Hero|Early options|Later options to compare|Talent direction|
+|---|---|---|---|
+|Hua Mulan|Armor Piercer at 25; Infuriation at 38.|Weak Spot Attack and a compatible damage/double-attack option at 56; avoid redundant double-attack coverage.|Normal might.|
+|Attila|Armor Piercer; Infuriation.|Critical Insight and Warrior’s Hymn for support; compare personal follow-up options if that is his job.|Might support.|
+|Rani Durgavati|Sunder; Armor Piercer.|Warrior’s Hymn or other compatible damage/sustain choices; place the intended recipient after her.|Might support.|
+|Josephine|Sunder; Infuriation.|Weak Spot Attack, Double Attack or Protracted Battle according to damage and recovery needs.|Normal might.|
+|Joan of Arc|Vigilance; Mettle.|Tenacity or the available retaliation options for a durable counter plan.|Counter might.|
+|Wu Wei|Mighty Strike; Double Strike.|Counterattack, Vigilance or Mettle when they improve the chosen pike job.|Counter might.|
+|Gao Meng|Mighty Strike; Double Strike.|Shield Slam or Mettle for a useful sword-support job.|Armor support.|
+
+A hero cannot borrow a skill from another hero’s pool. Two heroes can use the same named skill only if each has that option and has learned it.
+
+## Build economical gathering pairs
+
+1. Choose heroes who are free from combat duties and share a usable troop type.
+2. Equip useful gathering skills already unlocked and learned.
+3. Assign reachable speed/yield talents on both heroes; check any unique-effect restriction.
+4. Fit enough troops to carry the node, then send the march.
+5. Compare the full trip’s return before buying a large XP or skill upgrade.
+
+|Hero|Early gathering option|Later option to evaluate|Spending caution|
+|---|---|---|---|
+|Diao Chan|Rapid Gathering at 25; Efficient Harvest at 38; gathering signature.|Supplies Transportation or Windfall at 56.|Read the signature’s daily yield limit before projecting returns.|
+|Cleopatra VII|Efficient Harvest at 25.|Windfall at 56.|Her combat signature is not a gathering-speed skill.|
+|Darius the Great|Efficient Harvest at 25.|Supplies Transportation at 56.|Check whether speed or load is the actual bottleneck.|
+|Narses|Rapid Gathering at 25.|Fast Retreat at 56.|Do not upgrade Relentless Pursuit for a gathering-only job.|
+|Nino|Rapid Gathering at 25.|Calm in Peril at 56.|Do not upgrade Combo Strike for a gathering-only job.|
+|Baldassi / Kaso / Léo / Leon|Rapid Gathering at 25.|Their own Prudent Handling option at 56.|Use an available compatible pair before leveling every reserve.|
+|King Derrick / Queen Dido / Yi Sun-shin|Their own Efficient Harvest at 25.|Check the individual pool and job.|Combat utility may make a different gatherer cheaper overall.|
+|Thanius / Yuan Xia|Rapid Gathering at 25.|Load Boost at 56.|Extra load has little value if the node already fits.|
+|Isabella I / Maria Theresia|Later or conditional economy utility.|Check star requirements and the 56 pool.|Do not acquire or rank an expensive combat support solely to copy a gatherer list.|
+
+Advanced skill choices at 56 do not mean all gathering talents begin at 56. Follow the level and path printed on the actual talent node. An early working gatherer can remain at a lower level until an upgrade earns back its cost.
+
+## What not to do with heroes
+
+|Do not|Do this instead|
+|---|---|
+|Level every legendary because of its rarity.|Build complete useful formations and develop the heroes who serve them.|
+|Follow a tier rating without considering your ranks, partners and troop type.|Compare the hero’s trigger and affordable next improvement.|
+|Use a level-45 full-pool target for every hero.|Check the 25, 38 and 56 choices in the individual entry and the game.|
+|Spend points on a rally-only effect for a field-only job.|Choose an effect active in the fights you actually play.|
+|Stack several copies of a troop-unique talent.|Coordinate the formation and move spare points to another useful node.|
+|Assume only the lead hero needs talents.|Develop relevant talents on the partners too.|
+|Build every Tactician for Strategy or every Marshal for Might.|Read the signature and equipped skills’ scaling.|
+|Use a name such as Prayer for Harvest as proof it is a gathering skill.|Read the effect; recovery skills can have misleading names.|
+|Treat preview heroes as available purchases.|Wait until they are present and obtainable in your game.|
+
+## Turn your roster into an allocation plan
+
+When you share your heroes, the next plan will specify:
+
+1. Which heroes form your main combat march, gatherers and reserves.
+2. The next level target for each active hero and the XP needed.
+3. A connected talent path for the actual available points on each hero.
+4. Which signature and equipped skills receive the next skill-point upgrades, in order.
+5. Which medals, scrolls and XP books stay saved, plus the next milestone that releases them.
+
+Include hero levels and ranks, equipped skill levels, available talent points, the current talent trees and your XP/skill-material totals. That is enough to replace broad directions with an affordable personal sequence.

@@ -4,9 +4,9 @@ An interactive timeline (D3) tracking figures, factions, places, and events for 
 
 ## Age of Empires Mobile
 
-Open **More → Age of Empires Mobile** for [Dalkyel’s progression guide](aoe-mobile/index.html). The reading page starts with ordered civilization, economy and army paths, followed by spending cheat sheets, priorities, practical tips and account tables. Main progression paths are expanded by default. It works offline, with search, disclosure and print controls.
+Open **More → Age of Empires Mobile** for [Dalkyel’s progression guide](aoe-mobile/index.html). The reading page starts with ordered civilization, economy and army paths, followed by personal hero next steps, spending cheat sheets, priorities and practical tips. The page contains actions and recommendations only. Main progression paths are expanded by default. It works offline, with search, disclosure and print controls.
 
-Edit `AOE_Mobile_Master_Strategy.md` as the authoritative guide. `npm run aoe:sync` copies it to `aoe-mobile/GUIDE.md` and regenerates the page. Other reader-facing files are `CHEATSHEETS.md`, `PLAYBOOK.md`, `TIPS.md` and `ACCOUNT.md`. Keep image references, source citations and verification notes in `aoe-mobile/RESEARCH.md`, which is not included in the reading page. The [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) preserves this format during future updates.
+Edit `AOE_Mobile_Master_Strategy.md` as the authoritative guide. `npm run aoe:sync` copies it to `aoe-mobile/GUIDE.md` and regenerates the page. Other page-facing files are `CHEATSHEETS.md`, `PLAYBOOK.md` and `TIPS.md`. Keep account data in `ACCOUNT.md` and general hero research in `HEROES.md`, `hero-catalog.json` and the generated `HERO_LIBRARY.md`. The full catalog remains available in Markdown without implying ownership. These reference files are excluded from the index page and its search. Keep image references, source citations and verification notes in `aoe-mobile/RESEARCH.md`, also excluded from the page. The [sync-aoe-mobile-guide skill](.claude/skills/sync-aoe-mobile-guide/SKILL.md) preserves this format during future updates.
 
 ## Running the journal
 

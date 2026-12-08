@@ -22,7 +22,7 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Universal epic medals|Use for an active specialist’s worthwhile next rank.|
 |Hero-specific medals|Use when that hero’s next rank helps the plan; time to events when convenient.|
 |Hero XP tomes|Mulan first, then the selected archer partner; gatherers for a specific economic unlock.|
-|Skill points|Upgrade useful active formation skills. Read the next price and effect before committing.|
+|Skill points|About 48.1K shared. Compare Mulan first, then the selected partner; retain budget for level 38.|
 |Empire Coins|Preserve 6,000. Spend the remaining 3,160 only for a clear useful milestone.|
 |Stamina items|Save non-expiring items for worthwhile rewards; spend natural regeneration regularly.|
 |Recruitment tokens|Take free pulls; time optional tokens to attainable rewards when waiting is cheap.|
@@ -30,6 +30,35 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Peace Shields|Use for real attack risk and the alliance safety plan; check duration and restrictions.|
 |Timed resource or capacity boosts|Activate with a ready activity that benefits during the window.|
 |Event currency and choice rewards|Prioritize useful rewards before expiry; preserve non-expiring flexible choices.|
+
+## What not to do
+
+These rules protect your current Town Center, T3 archer and fourth-march plan. Reassess them when those goals change.
+
+|Do not|Do this instead|
+|---|---|
+|Open all resource chests at once|Open enough for one purchase ready to start; leave the rest flexible.|
+|Count the same shared chest stack separately in each resource tab|Allocate the single pool across the resources you need.|
+|Buy routine resources or finish ordinary timers with Empire Coins|Use gathering, chests, alliance help and appropriate speedups.|
+|Spend below the 6,000-coin reserve for an optional reward|Choose a reward you can afford above the reserve, or save.|
+|Buy partial VIP XP without a plan to reach a useful level|Save until the complete upgrade is affordable with the reserve intact.|
+|Scatter wheel spins because you have already spent some coins|Set an affordable reward target before starting; stop at your limit.|
+|Use universal speedups while the right specialized stock is available|Use the matching category first; preserve universal flexibility.|
+|Rush a queue with no useful funded follow-up|Prepare the next purchase and collect available help first.|
+|Upgrade every city building to the cap before advancing|Follow the next Town Center or research prerequisite chain.|
+|Max every Defense 1 node to rank 5 just to unlock T3|Reach the required rank 3, then research the matching Skilled unit.|
+|Train masses of T2 troops merely to fill idle queues or increase power|Unlock T3 archers and promote a useful affordable batch.|
+|Promote the whole army at once|Build up the main archer formation while retaining construction, research and healing resources.|
+|Spread XP, universal medals and scrolls across every hero|Develop Mulan and one selected partner; give other heroes a specific job first.|
+|Push the four current gatherers above 25 without a specific payoff|Keep them working and buy only a reachable economy improvement worth the XP.|
+|Buy level-56 skills while the hero cap is 55|Fund Mulan’s reachable level-38 option first.|
+|Raise all seven level-1 reserves because they are unlocked|Use the existing combat and gathering heroes until a new formation needs a reserve.|
+|Add more gathering troops when carrying capacity already covers the node|Match load to the useful target; improve gathering speed or yield separately.|
+|Treat the Market worker bonus as a better exchange rate|Use it when you need more daily exchange capacity; check the actual trade price.|
+|Activate Task Mobilization without checking readiness and running builds|Use it when ready with useful building queues that have time left to reduce.|
+|Chase event rankings by buying unnecessary upgrades or troops|Take attainable rewards for progress you already want.|
+|Keep fighting when healing consumes the development budget|Choose easier targets or stop the poor trade.|
+|Assume hospital space makes every fight affordable|Budget healing resources and judge the result before increasing difficulty.|
 
 ## Next unlocks
 
@@ -45,15 +74,56 @@ Complete lower-level building requirements as they appear. Keep construction and
 
 ## Hero and formation priorities
 
-|Hero or formation|Use now|
+|Hero or formation|Next recommendation|
 |---|---|
-|Mulan + Rani, archers|Main combat army; first T3 promotion target. Mulan gets first combat XP priority.|
-|Attila|Test as Mulan’s partner before committing scarce medals and scrolls.|
-|Josephine|Keep sword/archer flexibility for a complete useful formation.|
-|Cleopatra + Nino, swords|Gather wood; develop a reachable economic benefit when worth the XP.|
-|Darius + Narses, cavalry|Gather stone or the next shortage.|
-|Joan + Wu Wei, pikes|Backup for a specific matchup or task.|
-|Léo and other reserves|Wait for a complete extra formation with a job before heavy investment.|
+|Mulan 30, archers|Keep as working commander. First XP-book target: 38, with the skill unlock funded.|
+|Attila 30|First partner to test now; double attacks support Mulan’s follow-ups. No leveling is needed to begin testing.|
+|Josephine 30, three stars|Test for repeated fights and lower healing costs; Warcry is already 10. Keep her available for the TC17 third slot.|
+|Rani 25|Keep as the established partner until a tested replacement improves results. Hold new scarce investment during the comparison.|
+|Darius 25 + Narses 25, cavalry|Gather stone or the current shortage. Assign reachable economy talents; hold XP without a specific payoff.|
+|Cleopatra 25 + Nino 25, swords|Gather wood or the current shortage. Upgrade economy effects only when they improve useful trips.|
+|Joan 25 + Wu Wei 25, pikes|Backup for a favorable matchup or a fourth-march job. Save core archer materials.|
+|Gao Meng 25|Hold further XP and skill spending until a sword formation needs his support.|
+|Axel 15|Hold now. Reach 20 for talents only if an assigned compatible formation needs him.|
+|Tokugawa, Queen Dido, Henry V, Yi Sun-shin, Sejong, Cui Ruyi and Léo, all 1|Hold XP, medals and skill points. Already developed heroes cover the current jobs more cheaply.|
+
+## Your leveling and talent cheat sheet
+
+|Hero|Next level decision|Talent priority when points are available|
+|---|---|---|
+|Mulan 30|First target 38 for Infuriation; fund acquisition too.|Archer matching → Might → normal-attack and secondary-strike damage → needed survival.|
+|Attila 30|Target 38 after Mulan if selected as partner.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
+|Josephine 30|Target 38 after Mulan if selected; otherwise hold for the third-slot test.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
+|Rani 25|Hold during partner test; target 38 only if she earns the active slot.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
+|Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Gathering speed/yield → useful travel → load only if needed.|
+|Cleopatra 25 / Nino 25|Hold at 25 unless a reachable economic node is worth its XP.|Gathering speed/yield → useful travel → load only if needed.|
+|Joan 25 / Wu Wei 25|Hold while the archer formation needs the books.|For a combat job: pike matching → defense/counterattack → Might and sustain. For gathering, choose economy nodes instead.|
+|Gao Meng 25|Hold until assigned a sword-support job.|For that job: sword matching → Armor-scaled protection and troop survival.|
+|Axel 15|Hold; talents unlock at 20 if he gets a useful job.|No talents to assign now; later match the deployed troop and his actual skill scaling.|
+|Seven level-1 reserves|Hold; no active role requires raising them now.|Talents are locked until 20; assign nothing now.|
+
+Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **The cap is 55; level-56 options must wait.**
+
+## Your 48.1K skill-point spending cheat sheet
+
+1. Choose the partner with comparable affordable fights before spending partner materials.
+2. Inspect one upgrade’s point cost, any scroll requirement and its next effect. Buy an affordable improvement that serves the active job, then reassess.
+3. Retain points for Mulan’s level-38 option and the selected partner; do not empty the balance merely because an upgrade is available.
+
+|Candidate|Compare next|Spend condition|
+|---|---|---|
+|Mulan|Starchaser 8 → 9 versus equipped slot 8 → 9.|First combat comparison; choose the better useful gain for its cost.|
+|Attila|Annihilator 8 → 9 versus equipped slot 8 → 9.|Only if using him with Mulan; check how the next effect improves the formation.|
+|Josephine|Warcry 10 → 11 versus equipped slot 2 → 3.|Only if active; prioritize worthwhile recovery/damage, not the smallest displayed skill level.|
+|Rani|Signature 4 → 5 versus equipped slot 4 → 5.|Only if she remains the selected partner.|
+|Darius / Cleopatra|Existing economy slot at 5 / 4.|Buy only for a worthwhile gathering gain; hold combat-signature upgrades.|
+|Narses / Nino|Existing economy slot at 1 / 1.|Inspect the next economy gain and price; do not raise combat signatures for gathering.|
+|Joan / Wu Wei / Gao Meng / Axel|Hold.|Release points only for a defined useful backup formation after the main army is funded.|
+|All seven level-1 reserves|Hold.|No blanket skill leveling.|
+|Commander skills|Choose position 1 for the effect needed.|Do not budget them as ordinary customizable-skill purchases.|
+|Skill replacement or reset|Check retained levels, refund items and costs.|Do not assume a talent reset refunds skill points, books, scrolls or medals.|
+
+The displayed 48.1K is a rounded shared balance. Upgrade prices and book/scroll/medal stock must be checked before choosing an exact quantity. Talents use their own points; hero stars use medals.
 
 ## Shops and optional spending
 

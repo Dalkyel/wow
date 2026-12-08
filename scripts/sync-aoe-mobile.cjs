@@ -64,6 +64,7 @@ function markdown(source) {
 }
 
 function build() {
+  require('./sync-aoe-heroes.cjs').buildHeroLibrary();
   // The master guide is authoritative; GUIDE.md is its page-facing copy.
   fs.copyFileSync(path.join(root, 'AOE_Mobile_Master_Strategy.md'), path.join(root, 'aoe-mobile', 'GUIDE.md'));
   const docs = [
@@ -71,7 +72,6 @@ function build() {
     {id:'cheatsheets', file:'CHEATSHEETS.md', label:'Cheat sheets', kicker:'Quick decisions while playing', description:'What to spend, what to save and which unlock comes next.'},
     {id:'playbook', file:'PLAYBOOK.md', label:'Priorities', kicker:'When upgrades compete', description:'Choose what comes first and what to do when a requirement blocks you.'},
     {id:'tips', file:'TIPS.md', label:'Tips & tricks', kicker:'Make each resource go further', description:'Useful habits for speedups, gathering, events and affordable combat.'},
-    {id:'account', file:'ACCOUNT.md', label:'Account reference', kicker:'Your numbers in one place', description:'Resources, research ranks, villagers, troops and heroes.'},
   ];
   const counts = [];
   const content = docs.map(doc => {
@@ -92,7 +92,7 @@ function build() {
       return `<details class="entry" id="${id}"${open ? ' open' : ''}><summary><h3>${escape(title)}</h3><span class="expand" aria-hidden="true">+</span></summary><div class="entry-body">${markdown(body)}</div></details>`;
     });
     counts.push(`${doc.label}: ${sections.length} sections`);
-    return `<section class="document" id="${doc.id}" aria-labelledby="${doc.id}-title"><div class="document-heading"><p class="eyebrow">${doc.kicker}</p><h2 id="${doc.id}-title">${doc.label}</h2><p>${doc.description}</p></div><nav class="section-jumps" aria-label="${doc.label} topics">${jumps.join('')}</nav><div class="document-intro">${markdown(intro)}</div>${sections.join('\n')}</section>`;
+    return `<section class="document" id="${doc.id}" aria-labelledby="${doc.id}-title"><div class="document-heading"><p class="eyebrow">${doc.kicker}</p><h2 id="${doc.id}-title">${doc.label}</h2><p>${doc.description}</p></div><nav class="section-jumps" aria-label="${doc.label} topics">${doc.id === 'hero-library' ? '' : jumps.join('')}</nav><div class="document-intro">${markdown(intro)}</div>${sections.join('\n')}</section>`;
   }).join('\n');
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Dalkyel’s Age of Empires Mobile strategy guide, step-by-step civilization, economy and army progression plan."><title>Age of Empires Mobile · Dalkyel’s Strategy Desk</title><link rel="stylesheet" href="guide.css"><script src="guide.js" defer></script></head>

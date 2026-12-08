@@ -1,6 +1,6 @@
 # Mechanics research and corrections
 
-Checked December 7, 2026. **This review covers the guide’s mechanics; it does not establish every mechanic as verified.** Account values are supported by 41 supplied screenshots; capture timestamps and client build are unknown. This is not live account access. Public mechanics remain community-corroborated or pending unless stronger evidence is supplied.
+Checked December 7, 2026. **This review covers the guide’s mechanics; it does not establish every mechanic as verified.** Account values are supported by the supplied account and hero screenshots; capture timestamps and client build are unknown. This is not live account access. Public mechanics remain community-corroborated or pending unless stronger evidence is supplied.
 
 ## Read this before using the consolidation
 
@@ -28,16 +28,16 @@ TC13 → TC14 running and Embassy 13 are account-confirmed. All three constructi
 |Mechanic or planning claim|Review result|How to use it|
 |---|---|---|
 |Talent point curve / all three trees / free resets|The [current talent guide](https://aoemdb.com/en/guides/talent-trees/) supports 51 points at 120, the reported early point curve, secondary trees and free resets|Community-corroborated; exact node paths and reset price still require the client|
-|Skill pool unlock Lv 45 and Gatherers 56+|The [hero stars guide](https://aoemdb.com/en/guides/hero-stars-and-skills-vs-talents/) confirms "each hero picks 2 skills strictly from their own 6-skill exclusive pool **(unlocking by Lv.45)**"; the [357 advanced guide](https://aoem357.com/guides/ultimate-gathering.html) confirms "Level 56 — Minimum requirement for gathering talent"|Full pool at Lv 45; gathering economy abilities locked until Lv 56. Current gathering heroes (Darius, Cleopatra, Narses, Nino) at Lv 25 cannot access either gate yet|
-|Custom skills 25/38/56 and legendary medals 600 total|The [beginner hero reference](https://aoemdb.com/en/guides/beginner/) reports Lv 25 first slot and earlier guides mention Lv 38/56; current sources support Lv 45 as full pool unlock|Lv 25 and Lv 38 slot progression requires in-game verification; do not assume slots match gathering or combat scheduling|
-|Talent formula TP = 1 + floor((L − 20) / 2)|The [talent guide](https://aoemdb.com/en/guides/talent-trees/) supports 51 points at 120 and early gates; tested against Lv 25 (3), 30 (6), 50 (16), 120 (51)|Formula verified ✓|
+|Skill-pool gates|Corrected December 8: individual hero pages and the dedicated pool guide consistently list 25, 38 and four choices at 56. The stars overview’s “by 45” statement conflicts with them.|Use per-hero gates; remove the universal level-45 claim. Acquisition items and the current client remain separate checks.|
+|Custom skills 25/38/56|Dedicated pool guide and 130 directly readable individual pages agree; Henry V recovered from indexed page text after direct access returned a verification interstitial.|Two equipped choices from the hero’s own six-skill pool; do not present every unlock as a required purchase.|
+|Talent-point curve|Arithmetic agreement with example levels does not independently verify the earning curve or current tree gates.|Use the client’s available points and connected nodes for exact allocations; do not derive a full route solely from a formula.|
 |Josephine school disputed|Her [structured hero page](https://aoemdb.com/en/heroes/josephine/) identifies Warrior, swords/archers|Use Warrior as the external working classification; a prose talent guide elsewhere inconsistently calls her Tactician. Confirm in client|
 |Efficient Harvest 35.2%|The [skill page](https://aoemdb.com/en/skills/efficient-harvest/) shows this effect in a level 40 context|Not the current level 1 effect; do not replace account bonuses with it|
 |Windfall 30% speed and 14% extra yield|The [skill page](https://aoemdb.com/en/skills/windfall/) displays these in a level 40 context|Later planning reference only; inspect acquisition and level-specific tooltip|
 
 The older [hero FAQ reproduced on Fandom](https://age-of-empires-mobile.fandom.com/wiki/Heroes) describes talent unlock at 20, Tavern-dependent caps, +200 capacity per level and a 100-coin reset. It supports the broad architecture but conflicts with the newer free-reset claim. It is a community-hosted reproduction, not a current publisher page.
 
-Exact pools and current scaling for every hero, primary talent gates, nonstacking node effects, Rani ordering, Attila procs, advanced gathering-stage swaps, promotion-specific capacity modifiers and equipment unlocks are **not independently settled in this pass**. Keep the listed entries as candidates pending tooltips or controlled reports. Do not buy coins, XP or skills to test a claim.
+Current level-specific scaling, exact connected talent allocations, nonstacking node effects, Rani ordering, Attila procs, advanced gathering-stage swaps, promotion-specific capacity modifiers and equipment unlocks are **not independently settled in this pass**. Keep the listed entries as candidates pending tooltips or controlled reports. Do not buy coins, XP or skills to test a claim.
 
 ## Combat, units and economy
 
@@ -108,3 +108,172 @@ Reference [TC costs/prerequisites](https://aoemdb.com/en/buildings/town-center/)
 Collecting TC14 help, budgeting the next quote from one shared chest pool, deferring VIP6, avoiding mass T2 recruitment and timing useful code activations are recommendations derived from the photographed account. No need to claim official corroboration for an effect already readable in its own client tooltip. Keep source disagreements distinct from account history.
 
 Research dependency check: the [University database](https://aoemdb.com/en/research/university/) was reopened December 7, 2026 and lists each Skilled unit behind its matching Defense 1 rank 3, then Health 1 behind all four Skilled unlocks. This is a community database, not proof of the account’s unshown University gate or costs. IMG_7680 supplies current ranks and locks directly.
+
+## Complete hero catalog and development research — December 8, 2026
+
+Scope: reviewed 131 linked entries from the [hero index](https://aoemdb.com/en/heroes/): 93 season-labelled entries plus 38 explicitly marked upcoming. These are community catalog entries, not a publisher-certified global availability list. The calculator also advertises a different total; do not silently turn NPC/preview records into available recruitable heroes. Cross-checked the [independent hero stats list](https://aoemobileguides.com/age-of-empires-mobile-heroes-stats/) and [current hero overview](https://www.allclash.com/best-heroes-in-age-of-empires-mobile/) for broad coverage and source disagreements. Automated rankings, optimal loadouts, simulator results and invented spending-tier labels were not used as investment evidence.
+
+Coverage: 130 individual pages exposed signature, commander, specialty and all six level-labelled pool options. Henry V’s direct page returned a verification interstitial; its complete indexed text supplied the same fields, and the [independent Henry guide](https://www.allclash.com/best-henry-v-build-in-age-of-empires-mobile-best-skills-talents-gear-pairings/) corroborates the strategy-support role. The paid talent section there was not accessed or inferred. Henry’s indexed-only extraction has lower access confidence than the directly readable entries. All 131 include a clear current/preview status. No claim of independently verifying every talent node or producing tested optimal builds.
+
+The role summaries and talent directions in hero-catalog.json are editorial inferences from signature triggers, scaling, and pool effects. They are not copied simulator recommendations. For example, Gatos’ signature deals might damage despite a Tactician label; Léo and Maria Theresia use Armor-scaled recovery; Hannibal’s signature mixes damage types; Elizabeth I disables ordinary recovery; Rani and Charlemagne have positional conditions. Exact point-by-point trees require the user’s current tree, level, formation and available points. No account hero ownership, material balance or completed upgrade was changed by this research.
+
+### Mechanics used in the new guide
+
+|Topic|Supporting pages|Decision / qualification|
+|---|---|---|
+|Pool gates and two-slot restriction|[Dedicated pool guide](https://aoemdb.com/en/guides/awakening-and-skill-pools/), [Mulan](https://aoemdb.com/en/heroes/hua-mulan/), and each hero page below|25/38/56 is supported; the universal “full pool at 45” is rejected. These are options, not proof a skill is learned or affordable.|
+|Commander/signature/equipped systems|[Hero guide](https://aoemobileguides.com/age-of-empires-mobile-hero-guide/), [skills explanation](https://gameplay.tips/guides/age-of-empires-mobile-ultimate-hero-skills-guide.html)|Commander effect is position-1 only; signatures and applicable equipped effects work on partners. Read individual restrictions.|
+|Talents on support heroes, node scope and uniqueness|[Talent guide](https://aoemdb.com/en/guides/talent-trees/), [beginner guide](https://aoemdb.com/en/guides/beginner/)|Support talents contribute. Some nodes are troop-unique or role-dependent. The general guide contains inconsistent hero-style examples, so actual hero scaling takes precedence. No universal exact node order is claimed.|
+|Skill points, commander progression and swaps|[Beginner mechanics](https://aoemobileguides.com/age-of-empires-mobile-ultimate-beginner-guide/), [starter guide index](https://age-of-empires-mobile.fandom.com/wiki/Starter_Guide), [skill point guide](https://gameplay.tips/guides/age-of-empire-mobile-where-to-get-skill-points.html)|Commander progression is distinguished from point-spendable signature/custom skills. An older guide reports retained slot levels during swapping; reset/refund behavior is not generalized. AllClash’s automatic-signature-level wording conflicts and is not adopted.|
+|Early gatherers versus later economy investments|[Gathering guide](https://aoemobileguides.com/age-of-empires-mobile-gathering-guide/) and individual economic pools|25–36 can be an economic stop, not a universal unlock or maximum. Advanced skill options at 56 do not establish a universal minimum level for every gathering talent.|
+|King David / King Derrick naming|[Older King David guide](https://gameplay.tips/guides/age-of-empires-mobile-hero-guide-king-david.html), [King Derrick](https://aoemdb.com/en/heroes/king-derrick/)|Matching signature/commander mechanics support an older-name alias, not an additional separately budgeted hero.|
+|Acquisition and exact point spending|Current account roster, tree and bag still needed|Library inclusion creates no acquisition recommendation, especially for paid or preview heroes. Do not assign exact XP, medals or scroll quantities without the current roster.|
+
+### Individual hero coverage
+
+One entry per reviewed hero page. Readable output uses factual names/pools and short original role summaries; detailed citations stay here. No maximum-level percentages were copied into the personal budget.
+
+|Hero|Status|Source|
+|---|---|---|
+|Ashoka|Seasonal catalog entry|[Ashoka](https://aoemdb.com/en/heroes/ashoka/)|
+|Attila the Hun|Seasonal catalog entry|[Attila the Hun](https://aoemdb.com/en/heroes/attila-the-hun/)|
+|Axel|Seasonal catalog entry|[Axel](https://aoemdb.com/en/heroes/axel/)|
+|Baldassi|Seasonal catalog entry|[Baldassi](https://aoemdb.com/en/heroes/baldassi/)|
+|Bellevue|Seasonal catalog entry|[Bellevue](https://aoemdb.com/en/heroes/bellevue/)|
+|Boudica|Seasonal catalog entry|[Boudica](https://aoemdb.com/en/heroes/boudica/)|
+|Bushra|Seasonal catalog entry|[Bushra](https://aoemdb.com/en/heroes/bushra/)|
+|Cleopatra VII|Seasonal catalog entry|[Cleopatra VII](https://aoemdb.com/en/heroes/cleopatra-vii/)|
+|Clyde|Seasonal catalog entry|[Clyde](https://aoemdb.com/en/heroes/clyde/)|
+|Constantine the Great|Seasonal catalog entry|[Constantine the Great](https://aoemdb.com/en/heroes/constantine-the-great/)|
+|Cui Ruyi|Seasonal catalog entry|[Cui Ruyi](https://aoemdb.com/en/heroes/cui-ruyi/)|
+|Darius the Great|Seasonal catalog entry|[Darius the Great](https://aoemdb.com/en/heroes/darius-the-great/)|
+|Diao Chan|Seasonal catalog entry|[Diao Chan](https://aoemdb.com/en/heroes/diao-chan/)|
+|El Cid|Seasonal catalog entry|[El Cid](https://aoemdb.com/en/heroes/el-cid/)|
+|Frederick Barbarossa|Seasonal catalog entry|[Frederick Barbarossa](https://aoemdb.com/en/heroes/frederick-barbarossa/)|
+|Gao Meng|Seasonal catalog entry|[Gao Meng](https://aoemdb.com/en/heroes/gao-meng/)|
+|Gatos|Seasonal catalog entry|[Gatos](https://aoemdb.com/en/heroes/gatos/)|
+|Guan Yu|Seasonal catalog entry|[Guan Yu](https://aoemdb.com/en/heroes/guan-yu/)|
+|Hammurabi|Seasonal catalog entry|[Hammurabi](https://aoemdb.com/en/heroes/hammurabi/)|
+|Hannibal|Seasonal catalog entry|[Hannibal](https://aoemdb.com/en/heroes/hannibal/)|
+|Harald III|Seasonal catalog entry|[Harald III](https://aoemdb.com/en/heroes/harald-iii/)|
+|Hua Mulan|Seasonal catalog entry|[Hua Mulan](https://aoemdb.com/en/heroes/hua-mulan/)|
+|Joan of Arc|Seasonal catalog entry|[Joan of Arc](https://aoemdb.com/en/heroes/joan-of-arc/)|
+|Josephine|Seasonal catalog entry|[Josephine](https://aoemdb.com/en/heroes/josephine/)|
+|Julius Caesar|Seasonal catalog entry|[Julius Caesar](https://aoemdb.com/en/heroes/julius-caesar/)|
+|Justinian the Great|Seasonal catalog entry|[Justinian the Great](https://aoemdb.com/en/heroes/justinian-the-great/)|
+|Kaso|Seasonal catalog entry|[Kaso](https://aoemdb.com/en/heroes/kaso/)|
+|King Arthur|Seasonal catalog entry|[King Arthur](https://aoemdb.com/en/heroes/king-arthur/)|
+|King Derrick|Seasonal catalog entry|[King Derrick](https://aoemdb.com/en/heroes/king-derrick/)|
+|Léo|Seasonal catalog entry|[Léo](https://aoemdb.com/en/heroes/leo/)|
+|Leon|Seasonal catalog entry|[Leon](https://aoemdb.com/en/heroes/leon/)|
+|Leonidas I|Seasonal catalog entry|[Leonidas I](https://aoemdb.com/en/heroes/leonidas-i/)|
+|Li Daoxuan|Seasonal catalog entry|[Li Daoxuan](https://aoemdb.com/en/heroes/li-daoxuan/)|
+|Lü Bu|Seasonal catalog entry|[Lü Bu](https://aoemdb.com/en/heroes/lu-bu/)|
+|Luki|Seasonal catalog entry|[Luki](https://aoemdb.com/en/heroes/luki/)|
+|Miyamoto Musashi|Seasonal catalog entry|[Miyamoto Musashi](https://aoemdb.com/en/heroes/miyamoto-musashi/)|
+|Narses|Seasonal catalog entry|[Narses](https://aoemdb.com/en/heroes/narses/)|
+|Nino|Seasonal catalog entry|[Nino](https://aoemdb.com/en/heroes/nino/)|
+|Octavian|Seasonal catalog entry|[Octavian](https://aoemdb.com/en/heroes/octavian/)|
+|Oda Nobunaga|Seasonal catalog entry|[Oda Nobunaga](https://aoemdb.com/en/heroes/oda-nobunaga/)|
+|Philip IV|Seasonal catalog entry|[Philip IV](https://aoemdb.com/en/heroes/philip-iv/)|
+|Queen Seondeok|Seasonal catalog entry|[Queen Seondeok](https://aoemdb.com/en/heroes/queen-seondeok/)|
+|Ram Khamhaeng|Seasonal catalog entry|[Ram Khamhaeng](https://aoemdb.com/en/heroes/ram-khamhaeng/)|
+|Rani Durgavati|Seasonal catalog entry|[Rani Durgavati](https://aoemdb.com/en/heroes/rani-durgavati/)|
+|Richard I|Seasonal catalog entry|[Richard I](https://aoemdb.com/en/heroes/richard-i/)|
+|Sejong the Great|Seasonal catalog entry|[Sejong the Great](https://aoemdb.com/en/heroes/sejong-the-great/)|
+|Suleiman I|Seasonal catalog entry|[Suleiman I](https://aoemdb.com/en/heroes/suleiman-i/)|
+|Sun Tzu|Seasonal catalog entry|[Sun Tzu](https://aoemdb.com/en/heroes/sun-tzu/)|
+|Tariq|Seasonal catalog entry|[Tariq](https://aoemdb.com/en/heroes/tariq/)|
+|Thanius|Seasonal catalog entry|[Thanius](https://aoemdb.com/en/heroes/thanius/)|
+|Theodora|Seasonal catalog entry|[Theodora](https://aoemdb.com/en/heroes/theodora/)|
+|Tokugawa Ieyasu|Seasonal catalog entry|[Tokugawa Ieyasu](https://aoemdb.com/en/heroes/tokugawa-ieyasu/)|
+|Toyotomi Hideyoshi|Seasonal catalog entry|[Toyotomi Hideyoshi](https://aoemdb.com/en/heroes/toyotomi-hideyoshi/)|
+|Tribhuwana|Seasonal catalog entry|[Tribhuwana](https://aoemdb.com/en/heroes/tribhuwana/)|
+|Wu Wei|Seasonal catalog entry|[Wu Wei](https://aoemdb.com/en/heroes/wu-wei/)|
+|Yi Seong-gye|Seasonal catalog entry|[Yi Seong-gye](https://aoemdb.com/en/heroes/yi-seong-gye/)|
+|Yi Sun-shin|Seasonal catalog entry|[Yi Sun-shin](https://aoemdb.com/en/heroes/yi-sun-shin/)|
+|Yodit|Seasonal catalog entry|[Yodit](https://aoemdb.com/en/heroes/yodit/)|
+|Yuan Xia|Seasonal catalog entry|[Yuan Xia](https://aoemdb.com/en/heroes/yuan-xia/)|
+|Charlemagne|Seasonal catalog entry|[Charlemagne](https://aoemdb.com/en/heroes/charlemagne/)|
+|Mansa Musa|Seasonal catalog entry|[Mansa Musa](https://aoemdb.com/en/heroes/mansa-musa/)|
+|Mehmed II|Seasonal catalog entry|[Mehmed II](https://aoemdb.com/en/heroes/mehmed-ii/)|
+|Ramesses II|Seasonal catalog entry|[Ramesses II](https://aoemdb.com/en/heroes/ramesses-ii/)|
+|Saladin|Seasonal catalog entry|[Saladin](https://aoemdb.com/en/heroes/saladin/)|
+|Belisarius|Seasonal catalog entry|[Belisarius](https://aoemdb.com/en/heroes/belisarius/)|
+|Cyrus the Great|Seasonal catalog entry|[Cyrus the Great](https://aoemdb.com/en/heroes/cyrus-the-great/)|
+|Elizabeth I|Seasonal catalog entry|[Elizabeth I](https://aoemdb.com/en/heroes/elizabeth-i/)|
+|Lagertha|Seasonal catalog entry|[Lagertha](https://aoemdb.com/en/heroes/lagertha/)|
+|Queen Dido|Seasonal catalog entry|[Queen Dido](https://aoemdb.com/en/heroes/queen-dido/)|
+|Timur|Seasonal catalog entry|[Timur](https://aoemdb.com/en/heroes/timur/)|
+|Tomyris|Seasonal catalog entry|[Tomyris](https://aoemdb.com/en/heroes/tomyris/)|
+|Otto I|Seasonal catalog entry|[Otto I](https://aoemdb.com/en/heroes/otto-i/)|
+|Qin Shi Huang|Seasonal catalog entry|[Qin Shi Huang](https://aoemdb.com/en/heroes/qin-shi-huang/)|
+|Robin Hood|Seasonal catalog entry|[Robin Hood](https://aoemdb.com/en/heroes/robin-hood/)|
+|Vlad III|Seasonal catalog entry|[Vlad III](https://aoemdb.com/en/heroes/vlad-iii/)|
+|Zhuge Liang|Seasonal catalog entry|[Zhuge Liang](https://aoemdb.com/en/heroes/zhuge-liang/)|
+|Alp Arslan|Seasonal catalog entry|[Alp Arslan](https://aoemdb.com/en/heroes/alp-arslan/)|
+|Dae Jang Geum|Seasonal catalog entry|[Dae Jang Geum](https://aoemdb.com/en/heroes/dae-jang-geum/)|
+|Henry V|Seasonal catalog entry; indexed page text|[Henry V](https://aoemdb.com/en/heroes/henry-v/)|
+|Napoleon|Seasonal catalog entry|[Napoleon](https://aoemdb.com/en/heroes/napoleon/)|
+|Scipio Africanus|Seasonal catalog entry|[Scipio Africanus](https://aoemdb.com/en/heroes/scipio-africanus/)|
+|William the Conqueror|Seasonal catalog entry|[William the Conqueror](https://aoemdb.com/en/heroes/william-the-conqueror/)|
+|Zhao Yun|Seasonal catalog entry|[Zhao Yun](https://aoemdb.com/en/heroes/zhao-yun/)|
+|Confucius|Seasonal catalog entry|[Confucius](https://aoemdb.com/en/heroes/confucius/)|
+|Eleanor of Aquitaine|Seasonal catalog entry|[Eleanor of Aquitaine](https://aoemdb.com/en/heroes/eleanor-of-aquitaine/)|
+|Pyrrhus|Seasonal catalog entry|[Pyrrhus](https://aoemdb.com/en/heroes/pyrrhus/)|
+|Roland|Seasonal catalog entry|[Roland](https://aoemdb.com/en/heroes/roland/)|
+|Saint Louis|Seasonal catalog entry|[Saint Louis](https://aoemdb.com/en/heroes/saint-louis/)|
+|Isabella I|Seasonal catalog entry|[Isabella I](https://aoemdb.com/en/heroes/isabella-i/)|
+|King Canute|Seasonal catalog entry|[King Canute](https://aoemdb.com/en/heroes/king-canute/)|
+|Lady Trieu|Seasonal catalog entry|[Lady Trieu](https://aoemdb.com/en/heroes/lady-trieu/)|
+|Ragnar|Seasonal catalog entry|[Ragnar](https://aoemdb.com/en/heroes/ragnar/)|
+|Maria Theresia|Seasonal catalog entry|[Maria Theresia](https://aoemdb.com/en/heroes/maria-theresia/)|
+|Alexander the Great|Preview; investment on hold|[Alexander the Great](https://aoemdb.com/en/heroes/alexander-the-great/)|
+|Andrew Murray|Preview; investment on hold|[Andrew Murray](https://aoemdb.com/en/heroes/andrew-murray/)|
+|Bai Qi|Preview; investment on hold|[Bai Qi](https://aoemdb.com/en/heroes/bai-qi/)|
+|Baldwin IV|Preview; investment on hold|[Baldwin IV](https://aoemdb.com/en/heroes/baldwin-iv/)|
+|Cao Cao|Preview; investment on hold|[Cao Cao](https://aoemdb.com/en/heroes/cao-cao/)|
+|Cimon|Preview; investment on hold|[Cimon](https://aoemdb.com/en/heroes/cimon/)|
+|Consort Yu|Preview; investment on hold|[Consort Yu](https://aoemdb.com/en/heroes/consort-yu/)|
+|Edward the Black Prince|Preview; investment on hold|[Edward the Black Prince](https://aoemdb.com/en/heroes/edward-the-black-prince/)|
+|Gilgamesh|Preview; investment on hold|[Gilgamesh](https://aoemdb.com/en/heroes/gilgamesh/)|
+|Guiguzi|Preview; investment on hold|[Guiguzi](https://aoemdb.com/en/heroes/guiguzi/)|
+|Han Wudi|Preview; investment on hold|[Han Wudi](https://aoemdb.com/en/heroes/han-wudi/)|
+|Han Xin|Preview; investment on hold|[Han Xin](https://aoemdb.com/en/heroes/han-xin/)|
+|Hatshepsut|Preview; investment on hold|[Hatshepsut](https://aoemdb.com/en/heroes/hatshepsut/)|
+|Heraclius|Preview; investment on hold|[Heraclius](https://aoemdb.com/en/heroes/heraclius/)|
+|Huang Yueying|Preview; investment on hold|[Huang Yueying](https://aoemdb.com/en/heroes/huang-yueying/)|
+|Ji Fa|Preview; investment on hold|[Ji Fa](https://aoemdb.com/en/heroes/ji-fa/)|
+|John Hawkwood|Preview; investment on hold|[John Hawkwood](https://aoemdb.com/en/heroes/john-hawkwood/)|
+|Lian Po|Preview; investment on hold|[Lian Po](https://aoemdb.com/en/heroes/lian-po/)|
+|Lord of Lanling|Preview; investment on hold|[Lord of Lanling](https://aoemdb.com/en/heroes/lord-of-lanling/)|
+|Matthias Corvinus|Preview; investment on hold|[Matthias Corvinus](https://aoemdb.com/en/heroes/matthias-corvinus/)|
+|Menes|Preview; investment on hold|[Menes](https://aoemdb.com/en/heroes/menes/)|
+|Mi Yue|Preview; investment on hold|[Mi Yue](https://aoemdb.com/en/heroes/mi-yue/)|
+|Moctezuma I|Preview; investment on hold|[Moctezuma I](https://aoemdb.com/en/heroes/moctezuma-i/)|
+|Mu Guiying|Preview; investment on hold|[Mu Guiying](https://aoemdb.com/en/heroes/mu-guiying/)|
+|Qin Liangyu|Preview; investment on hold|[Qin Liangyu](https://aoemdb.com/en/heroes/qin-liangyu/)|
+|Qin Qiong|Preview; investment on hold|[Qin Qiong](https://aoemdb.com/en/heroes/qin-qiong/)|
+|Romulus|Preview; investment on hold|[Romulus](https://aoemdb.com/en/heroes/romulus/)|
+|Shajar al-Durr|Preview; investment on hold|[Shajar al-Durr](https://aoemdb.com/en/heroes/shajar-al-durr/)|
+|Sima Yi|Preview; investment on hold|[Sima Yi](https://aoemdb.com/en/heroes/sima-yi/)|
+|Solon|Preview; investment on hold|[Solon](https://aoemdb.com/en/heroes/solon/)|
+|Sun Shangxiang|Preview; investment on hold|[Sun Shangxiang](https://aoemdb.com/en/heroes/sun-shangxiang/)|
+|William Marshal|Preview; investment on hold|[William Marshal](https://aoemdb.com/en/heroes/william-marshal/)|
+|William Wallace|Preview; investment on hold|[William Wallace](https://aoemdb.com/en/heroes/william-wallace/)|
+|Wu Zetian|Preview; investment on hold|[Wu Zetian](https://aoemdb.com/en/heroes/wu-zetian/)|
+|Xiang Yu|Preview; investment on hold|[Xiang Yu](https://aoemdb.com/en/heroes/xiang-yu/)|
+|Yuchi Gong|Preview; investment on hold|[Yuchi Gong](https://aoemdb.com/en/heroes/yuchi-gong/)|
+|Zhang Fei|Preview; investment on hold|[Zhang Fei](https://aoemdb.com/en/heroes/zhang-fei/)|
+|Zhang Liang|Preview; investment on hold|[Zhang Liang](https://aoemdb.com/en/heroes/zhang-liang/)|
+
+
+## Current owned-hero reconciliation — December 8, 2026
+
+IMG_7684–7702 were inspected directly. Current mapping: 7684 Hua Mulan; 7685 Rani Durgavati; 7686 Darius; 7687 Narses; 7688 Cleopatra; 7689 Nino; 7690 Josephine; 7691 Attila; 7692 Joan; 7693 Tokugawa; 7694 Queen Dido; 7695 Henry V; 7696 Yi Sun-shin; 7697 Sejong; 7698 Gao Meng; 7699 Wu Wei; 7700 Axel; 7701 Cui Ruyi; 7702 Léo. Account capture timestamps, season and build remain unknown. ACCOUNT.md replaces the corresponding current fields; deployment and city fields are not inferred from these hero panels.
+
+All 19 panels display level cap 55 and the shared rounded skill-point balance 48.1K. Talents unlock at 20 on the low-level heroes; current connected trees, allocations and available point counts are not shown. Full stars and four skill-slot levels are transcribed separately; partial gold on a star is not counted as a full star. Custom slot names are not established solely by icons: recommendations use slot levels and inspect-before-buy rules. XP tome stock, medal/scroll quantities, upgrade quotes and reset costs remain unshown.
+
+Reopened the individual [Mulan](https://aoemdb.com/en/heroes/hua-mulan/), [Attila](https://aoemdb.com/en/heroes/attila-the-hun/) and [Josephine](https://aoemdb.com/en/heroes/josephine/) skill tables on December 8. Their listed effects support a Might/normal-attack plan: Mulan follows normal attacks with Might hits, Attila supplies troop-wide double attacks, and Josephine follows attacks with Might-scaled damage and recovery. Each lists Infuriation at 38. These are community database claims, not publisher confirmation, and displayed maximum formulas are not current account-level tooltips. Automated rankings were excluded.
+
+Editorial recommendation: test Mulan/Attila first, compare Mulan/Josephine and the working Mulan/Rani at equal starting troops/tier, repeat close results and judge wounds/cost. This is a candidate comparison, not a claimed tested best formation. Mulan 30→38 is the first book target, then the chosen partner; gathering heroes stay at 25 without a specific reachable payoff. Level-56 skills are outside cap 55. No exact numeric 48.1K allocation or connected-node route is claimed without prices/tree panels. All-hero research stays in Markdown; only personal actions render on the index page.

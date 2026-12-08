@@ -1,0 +1,5392 @@
+{
+  "reviewed": "2026-12-08",
+  "heroes": [
+    {
+      "name": "Ashoka",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Mauryan Glory",
+      "commander": "Lord of Darkness",
+      "pool": [
+        {
+          "name": "Infuriation",
+          "level": 25
+        },
+        {
+          "name": "Sunder",
+          "level": 38
+        },
+        {
+          "name": "Tactical Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/ashoka/",
+      "route": "Might support",
+      "role": "Boosts a commander’s secondary-strike activation; match the commander’s damage engine.",
+      "note": "The specialty label alone does not determine the scaling stat; read both might and strategy conditions.",
+      "aliases": []
+    },
+    {
+      "name": "Attila the Hun",
+      "rarity": "Legendary",
+      "units": "Cavalry / Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Annihilator",
+      "commander": "Nomadic Strength",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Warrior's Hymn",
+          "level": 56
+        },
+        {
+          "name": "Critical Insight",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/attila-the-hun/",
+      "route": "Might support",
+      "role": "Supplies double attacks to the formation; useful with normal-attack follow-ups.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Axel",
+      "rarity": "Epic",
+      "units": "Cavalry / Swordsman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Ferocious Chase",
+      "commander": "Weaving Strike",
+      "pool": [
+        {
+          "name": "Double Strike",
+          "level": 25
+        },
+        {
+          "name": "Critical Blade",
+          "level": 38
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 56
+        },
+        {
+          "name": "Pacifying Strike",
+          "level": 56
+        },
+        {
+          "name": "Infuriation",
+          "level": 56
+        },
+        {
+          "name": "Sunder",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/axel/",
+      "route": "Normal might",
+      "role": "Normal-attack follow-up damage; an early cavalry or sword option.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Baldassi",
+      "rarity": "Epic",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Biding Time",
+      "commander": "Shrewd Stratagem",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Surprise Attack",
+          "level": 38
+        },
+        {
+          "name": "Prudent Handling",
+          "level": 56
+        },
+        {
+          "name": "Boulder Trap",
+          "level": 56
+        },
+        {
+          "name": "Focused Mind",
+          "level": 56
+        },
+        {
+          "name": "Maneuver",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/baldassi/",
+      "route": "Active strategy",
+      "role": "Charging strategy damage and commander support; also has an early gathering option.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Bellevue",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Black Tide",
+      "commander": "Imminent Tempest",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Pay in Blood",
+          "level": 56
+        },
+        {
+          "name": "Dark Flag",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/bellevue/",
+      "route": "Normal might",
+      "role": "Double attacks and stacking might at an armor cost; needs enough durability.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Boudica",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Swift Reprisal",
+      "commander": "Sawtooth Pike",
+      "pool": [
+        {
+          "name": "Counterattack",
+          "level": 25
+        },
+        {
+          "name": "Vigilance",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Forceful Retaliation",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/boudica/",
+      "route": "Counter might",
+      "role": "Counterattacks and might support; build for surviving incoming normal attacks.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Bushra",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Legacy of Wisdom",
+      "commander": "Exotic Beauty",
+      "pool": [
+        {
+          "name": "Mettle",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Darkness Strike",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/bushra/",
+      "route": "Armor support",
+      "role": "Armor-scaled healing and disarm support.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Cleopatra VII",
+      "rarity": "Legendary",
+      "units": "Cavalry / Swordsman",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Mesmerization",
+      "commander": "Fatal Allure",
+      "pool": [
+        {
+          "name": "Efficient Harvest",
+          "level": 25
+        },
+        {
+          "name": "Sowing Discord",
+          "level": 38
+        },
+        {
+          "name": "Windfall",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Double Attack",
+          "level": 56
+        },
+        {
+          "name": "Crushing Impact",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/cleopatra-vii/",
+      "route": "Strategy follow-up",
+      "role": "Strategy follow-up and commander buffs; a flexible gathering candidate.",
+      "note": "",
+      "aliases": [
+        "Cleopatra"
+      ]
+    },
+    {
+      "name": "Clyde",
+      "rarity": "Epic",
+      "units": "Cavalry",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Cunningness",
+      "commander": "Shrewdness",
+      "pool": [
+        {
+          "name": "Surprise Attack",
+          "level": 25
+        },
+        {
+          "name": "Rest and Recover",
+          "level": 38
+        },
+        {
+          "name": "Deception",
+          "level": 56
+        },
+        {
+          "name": "Sowing Discord",
+          "level": 56
+        },
+        {
+          "name": "Suppression",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/clyde/",
+      "route": "Strategy follow-up",
+      "role": "Strategy follow-up with an enemy damage-vulnerability effect.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Constantine the Great",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Ever Vigilant",
+      "commander": "Mighty Assault",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/constantine-the-great/",
+      "route": "Might support",
+      "role": "Might-scaled healing and protection tied to commander signature activity.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Cui Ruyi",
+      "rarity": "Epic",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Readiness",
+      "commander": "Will to Fight",
+      "pool": [
+        {
+          "name": "Mighty Strike",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 56
+        },
+        {
+          "name": "Infuriation",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        },
+        {
+          "name": "Sunder",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/cui-ruyi/",
+      "route": "Might support",
+      "role": "Secondary-strike activation support; slot position changes the effect.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Darius the Great",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Conquest",
+      "commander": "Ironclad Blitz",
+      "pool": [
+        {
+          "name": "Efficient Harvest",
+          "level": 25
+        },
+        {
+          "name": "Sunder",
+          "level": 38
+        },
+        {
+          "name": "Supplies Transportation",
+          "level": 56
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/darius-the-great/",
+      "route": "Normal might",
+      "role": "Attribute gains and defense penetration; also has a strong gathering pool.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Diao Chan",
+      "rarity": "Legendary",
+      "units": "Cavalry / Archer",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Unit Charge",
+      "commander": "Graceful Steps",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Efficient Harvest",
+          "level": 38
+        },
+        {
+          "name": "Supplies Transportation",
+          "level": 56
+        },
+        {
+          "name": "Windfall",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/diao-chan/",
+      "route": "Gathering",
+      "role": "Dedicated gathering yield and speed; prioritize actual economic use.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "El Cid",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Patriotism",
+      "commander": "Anthem of the Knight",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Double Attack",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/el-cid/",
+      "route": "Normal might",
+      "role": "Might follow-up; benefits from a partner who supplies slowdown.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Frederick Barbarossa",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Pledge of Victory",
+      "commander": "King's Shelter",
+      "pool": [
+        {
+          "name": "Mettle",
+          "level": 25
+        },
+        {
+          "name": "War Drums",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/frederick-barbarossa/",
+      "route": "Armor support",
+      "role": "Armor-scaled damage reduction and low-unit recovery.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Gao Meng",
+      "rarity": "Epic",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Bulwark",
+      "commander": "Shield Bash",
+      "pool": [
+        {
+          "name": "Mighty Strike",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Shield Slam",
+          "level": 56
+        },
+        {
+          "name": "Mettle",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/gao-meng/",
+      "route": "Armor support",
+      "role": "Armor-scaled damage reduction and commander might support.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Gatos",
+      "rarity": "Epic",
+      "units": "Pikeman",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Targeted Blow",
+      "commander": "Thrusting",
+      "pool": [
+        {
+          "name": "Mighty Strike",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Sowing Discord",
+          "level": 56
+        },
+        {
+          "name": "Suppression",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        },
+        {
+          "name": "Deception",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/gatos/",
+      "route": "Normal might",
+      "role": "Might follow-up and enemy might suppression despite the Tactician label.",
+      "note": "Its signature deals might damage. Do not automatically spend every talent on Strategy.",
+      "aliases": []
+    },
+    {
+      "name": "Guan Yu",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Gallantry",
+      "commander": "Dragon Blade",
+      "pool": [
+        {
+          "name": "Infuriation",
+          "level": 25
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 38
+        },
+        {
+          "name": "Fatal Blow",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Berserker",
+          "level": 56
+        },
+        {
+          "name": "Critical Insight",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/guan-yu/",
+      "route": "Normal might",
+      "role": "Critical-strike might damage; match skills and talents to critical attacks.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Hammurabi",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Authoritative Code",
+      "commander": "Sage King",
+      "pool": [
+        {
+          "name": "Sunder",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Siege and Plunder",
+          "level": 56
+        },
+        {
+          "name": "Earth Crush",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/hammurabi/",
+      "route": "Active might",
+      "role": "Rout damage and commander might support; useful with rout-dependent partners.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Hannibal",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Peerless",
+      "commander": "Surprise Victory",
+      "pool": [
+        {
+          "name": "Sowing Discord",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Tactical Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Double Attack",
+          "level": 56
+        },
+        {
+          "name": "Crushing Impact",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/hannibal/",
+      "route": "Strategy follow-up",
+      "role": "Mixed might/strategy follow-up, with strategy scaling to inspect carefully.",
+      "note": "Its damage is mixed; follow the actual scaling and partner plan rather than a single-stat shortcut.",
+      "aliases": []
+    },
+    {
+      "name": "Harald III",
+      "rarity": "Legendary",
+      "units": "Swordsman / Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Heroic Berserker",
+      "commander": "Viking Strategy",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 38
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Darkness Strike",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/harald-iii/",
+      "route": "Active might",
+      "role": "Commander skill-damage support plus might damage.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Hua Mulan",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Starchaser",
+      "commander": "Flying Swallow",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Double Attack",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/hua-mulan/",
+      "route": "Normal might",
+      "role": "Might damage triggered after normal attacks; benefits from double attacks.",
+      "note": "",
+      "aliases": [
+        "Mulan"
+      ]
+    },
+    {
+      "name": "Joan of Arc",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Victory Banner",
+      "commander": "Will of Steel",
+      "pool": [
+        {
+          "name": "Vigilance",
+          "level": 25
+        },
+        {
+          "name": "Mettle",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/joan-of-arc/",
+      "route": "Counter might",
+      "role": "Normal-attack counterattacker; durable pike formations.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Josephine",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Sunder",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Siege Breaker",
+          "level": 56
+        },
+        {
+          "name": "Double Attack",
+          "level": 56
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/josephine/",
+      "route": "Normal might",
+      "role": "Normal-attack might damage and recovery; early sword/archer flexibility.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Julius Caesar",
+      "rarity": "Legendary",
+      "units": "Pikeman / Swordsman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Crownless King",
+      "commander": "Triumphant Return",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Change of Formation",
+          "level": 38
+        },
+        {
+          "name": "Savage",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Coordination",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/julius-caesar/",
+      "route": "Active might",
+      "role": "Timed might damage; build around its activation rhythm.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Justinian the Great",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Defensive Assault",
+      "commander": "Envoy of Peace",
+      "pool": [
+        {
+          "name": "Sowing Discord",
+          "level": 25
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 38
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Crushing Impact",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/justinian-the-great/",
+      "route": "Strategy support",
+      "role": "Strategy-scaled recovery and protection triggered by allied secondary strikes.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Kaso",
+      "rarity": "Epic",
+      "units": "Cavalry / Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Tempered Blade",
+      "commander": "Warcry of Glory",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Prudent Handling",
+          "level": 56
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        },
+        {
+          "name": "Sunder",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/kaso/",
+      "route": "Normal might",
+      "role": "Extra damage triggered by commander normal attacks; has gathering alternatives.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "King Arthur",
+      "rarity": "Mythic",
+      "units": "Swordsman / Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Sword of Radiance",
+      "commander": "Glory of Knight",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/king-arthur/",
+      "route": "Active might",
+      "role": "Might skill damage with a recurring damage window; expensive ranks need a planned role.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "King Derrick",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Grace and Blessings",
+      "commander": "Defensive Slungshot",
+      "pool": [
+        {
+          "name": "Efficient Harvest",
+          "level": 25
+        },
+        {
+          "name": "Sunder",
+          "level": 38
+        },
+        {
+          "name": "Windfall",
+          "level": 56
+        },
+        {
+          "name": "Fearless Frontrunner",
+          "level": 56
+        },
+        {
+          "name": "Earth Crush",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/king-derrick/",
+      "route": "Active might",
+      "role": "Rout-dependent might damage amplification; pair with a rout provider.",
+      "note": "Older guides may use King David; compare the skill names before treating it as a different hero.",
+      "aliases": [
+        "King David"
+      ]
+    },
+    {
+      "name": "Léo",
+      "rarity": "Epic",
+      "units": "Pikeman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Perseverance",
+      "commander": "Seasoned Warrior",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Rest and Recover",
+          "level": 38
+        },
+        {
+          "name": "Prudent Handling",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        },
+        {
+          "name": "Fortification",
+          "level": 56
+        },
+        {
+          "name": "Mettle",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/leo/",
+      "route": "Armor support",
+      "role": "Armor-scaled recovery; affordable support or a gathering alternative.",
+      "note": "Its recovery scales with Armor. Do not build it as a pure Might damage dealer.",
+      "aliases": [
+        "Leo"
+      ]
+    },
+    {
+      "name": "Leon",
+      "rarity": "Epic",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Heart of Victory",
+      "commander": "Concentrated Fire",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Rest and Recover",
+          "level": 38
+        },
+        {
+          "name": "Prudent Handling",
+          "level": 56
+        },
+        {
+          "name": "Suppression",
+          "level": 56
+        },
+        {
+          "name": "Blaze Impact",
+          "level": 56
+        },
+        {
+          "name": "Fervor",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/leon/",
+      "route": "Strategy support",
+      "role": "Strategy-scaled commander damage buffs; its own damage is not the main job.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Leonidas I",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Unyielding Soul",
+      "commander": "Firm Strike",
+      "pool": [
+        {
+          "name": "Counterattack",
+          "level": 25
+        },
+        {
+          "name": "Vigilance",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/leonidas-i/",
+      "route": "Counter might",
+      "role": "Counterattack damage and low-unit combat effects.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Li Daoxuan",
+      "rarity": "Epic",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Two-handed Slash",
+      "commander": "Blade Strike",
+      "pool": [
+        {
+          "name": "Mighty Strike",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 56
+        },
+        {
+          "name": "War Drums",
+          "level": 56
+        },
+        {
+          "name": "Formation Attack",
+          "level": 56
+        },
+        {
+          "name": "Change of Formation",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/li-daoxuan/",
+      "route": "Active might",
+      "role": "Timed might attacks; an early sword damage option.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Lü Bu",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Unrivaled Prowess",
+      "commander": "One-of-a-kind General",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Ripper Tiger",
+          "level": 56
+        },
+        {
+          "name": "Critical Insight",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/lu-bu/",
+      "route": "Active might",
+      "role": "Critical hits and allied-crit interactions; needs a complete crit plan.",
+      "note": "",
+      "aliases": [
+        "Lu Bu"
+      ]
+    },
+    {
+      "name": "Luki",
+      "rarity": "Epic",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Long Volley",
+      "commander": "Wilderness Survival",
+      "pool": [
+        {
+          "name": "Mighty Strike",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 56
+        },
+        {
+          "name": "Mettle",
+          "level": 56
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 56
+        },
+        {
+          "name": "Sunder",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/luki/",
+      "route": "Active might",
+      "role": "Charging might damage with protection; compare its low-cost early value.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Miyamoto Musashi",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Moment of Yin",
+      "commander": "Flash of Yang",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Earth Crush",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/miyamoto-musashi/",
+      "route": "Active might",
+      "role": "Might damage with extra activations for another high-might hero.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Narses",
+      "rarity": "Epic",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Relentless Pursuit",
+      "commander": "Rampage",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Fast Retreat",
+          "level": 56
+        },
+        {
+          "name": "Pacifying Strike",
+          "level": 56
+        },
+        {
+          "name": "Infuriation",
+          "level": 56
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/narses/",
+      "route": "Normal might",
+      "role": "Straightforward normal-attack might follow-up; economic pool available.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Nino",
+      "rarity": "Epic",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Combo Strike",
+      "commander": "Intrepidity",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Surprise Attack",
+          "level": 38
+        },
+        {
+          "name": "Calm in Peril",
+          "level": 56
+        },
+        {
+          "name": "Deception",
+          "level": 56
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 56
+        },
+        {
+          "name": "Maneuver",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/nino/",
+      "route": "Active strategy",
+      "role": "Charging strategy damage; economic pool available.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Octavian",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Might of Ruler",
+      "commander": "Accumulated Power",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Change of Formation",
+          "level": 38
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Coordination",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/octavian/",
+      "route": "Active might",
+      "role": "Timed damage and marks triggered by signature turn-based or secondary-strike activity.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Oda Nobunaga",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Rapid Slash",
+      "commander": "Scarlet Slash",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Change of Formation",
+          "level": 38
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Savage",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/oda-nobunaga/",
+      "route": "Active might",
+      "role": "Timed might damage with multiple-hit potential.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Philip IV",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Sovereign Supremacy",
+      "commander": "Charisma of Monarch",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "Boulder Trap",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/philip-iv/",
+      "route": "Active strategy",
+      "role": "Charging strategy damage and strategy vulnerability.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Queen Seondeok",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Halo of Hwangnyong",
+      "commander": "Fight Fire with Fire",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Maneuver",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/queen-seondeok/",
+      "route": "Active strategy",
+      "role": "Strategy damage with silence control.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Ram Khamhaeng",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Splendor of Sukhothai",
+      "commander": "Valor of Rama",
+      "pool": [
+        {
+          "name": "Fortification",
+          "level": 25
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Savage",
+          "level": 56
+        },
+        {
+          "name": "War Elephant",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/ram-khamhaeng/",
+      "route": "Might support",
+      "role": "Might-scaled protection and nearby-march support; inspect world-map scope.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Rani Durgavati",
+      "rarity": "Legendary",
+      "units": "Archer / Cavalry",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Warrior Queen",
+      "commander": "Blade of Gondwana",
+      "pool": [
+        {
+          "name": "Sunder",
+          "level": 25
+        },
+        {
+          "name": "Armor Piercer",
+          "level": 38
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Warrior's Hymn",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/rani-durgavati/",
+      "route": "Might support",
+      "role": "Buffs the next hero’s double attacks and might; formation order matters.",
+      "note": "Put a compatible damage hero after her; check the last-to-first interaction in a three-hero march.",
+      "aliases": [
+        "Rani"
+      ]
+    },
+    {
+      "name": "Richard I",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Lionheart",
+      "commander": "Surmount",
+      "pool": [
+        {
+          "name": "Counterattack",
+          "level": 25
+        },
+        {
+          "name": "Vigilance",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        },
+        {
+          "name": "Forceful Retaliation",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/richard-i/",
+      "route": "Counter might",
+      "role": "Damage builds from incoming normal attacks; needs sustained contact.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Sejong the Great",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "King's Mercy",
+      "commander": "True Words",
+      "pool": [
+        {
+          "name": "Fortification",
+          "level": 25
+        },
+        {
+          "name": "Prayer for Harvest",
+          "level": 38
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Entrenchment",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/sejong-the-great/",
+      "route": "Armor support",
+      "role": "Armor-scaled recovery and damage reduction at a personal damage penalty.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Suleiman I",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Magnificent Conquest",
+      "commander": "Law of Kanun",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Flash of Inspiration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/suleiman-i/",
+      "route": "Active strategy",
+      "role": "Charging strategy damage that benefits from matching enemy debuffs.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Sun Tzu",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "The Way of War",
+      "commander": "Strategy Cuts Deeper",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Boulder Trap",
+          "level": 38
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Flash of Inspiration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/sun-tzu/",
+      "route": "Active strategy",
+      "role": "Charging strategy damage with a repeated-cast state.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Tariq",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Desert Iron Riders",
+      "commander": "Sword of Sage",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/tariq/",
+      "route": "Normal might",
+      "role": "Secondary-strike damage enhanced after commander skills.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Thanius",
+      "rarity": "Epic",
+      "units": "Pikeman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Intimidation",
+      "commander": "Undefeated Array",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Mighty Strike",
+          "level": 38
+        },
+        {
+          "name": "Load Boost",
+          "level": 56
+        },
+        {
+          "name": "Formation Attack",
+          "level": 56
+        },
+        {
+          "name": "War Drums",
+          "level": 56
+        },
+        {
+          "name": "Change of Formation",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/thanius/",
+      "route": "Active might",
+      "role": "Timed might damage and enemy might suppression; gathering alternative available.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Theodora",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Dynastic Co-rule",
+      "commander": "Taking the Purple",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "Maneuver",
+          "level": 38
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/theodora/",
+      "route": "Strategy support",
+      "role": "Strategy-scaled damage reduction and commander active-skill enhancement.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Tokugawa Ieyasu",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Sacred Light",
+      "commander": "Subtlety",
+      "pool": [
+        {
+          "name": "Fortification",
+          "level": 25
+        },
+        {
+          "name": "Mettle",
+          "level": 38
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Entrenchment",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/tokugawa-ieyasu/",
+      "route": "Might support",
+      "role": "Might-scaled recovery and protection from skill damage.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Toyotomi Hideyoshi",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Gnawing Strike",
+      "commander": "Ape Rage",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/toyotomi-hideyoshi/",
+      "route": "Active might",
+      "role": "Might damage and enhancement of another high-might hero’s signature.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Tribhuwana",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Ode to Java",
+      "commander": "Regal Radiance",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/tribhuwana/",
+      "route": "Might support",
+      "role": "Commander active-signature activation support and recovery.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Wu Wei",
+      "rarity": "Epic",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Tit for Tat",
+      "commander": "Wide Arc",
+      "pool": [
+        {
+          "name": "Mighty Strike",
+          "level": 25
+        },
+        {
+          "name": "Double Strike",
+          "level": 38
+        },
+        {
+          "name": "Counterattack",
+          "level": 56
+        },
+        {
+          "name": "Vigilance",
+          "level": 56
+        },
+        {
+          "name": "Mettle",
+          "level": 56
+        },
+        {
+          "name": "War Drums",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/wu-wei/",
+      "route": "Counter might",
+      "role": "Normal-attack counterattacker; low-cost pike support.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Yi Seong-gye",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Unequaled Valor",
+      "commander": "Wild Shot",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Earth Crush",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Battle Roar",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/yi-seong-gye/",
+      "route": "Active might",
+      "role": "Additional active-skill opportunities; align the equipped skills with that trigger.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Yi Sun-shin",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Tidal Flood",
+      "commander": "Crashing Waves",
+      "pool": [
+        {
+          "name": "Efficient Harvest",
+          "level": 25
+        },
+        {
+          "name": "Blaze Impact",
+          "level": 38
+        },
+        {
+          "name": "Organized Retreat",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/yi-sun-shin/",
+      "route": "Active strategy",
+      "role": "Charging strategy damage and next high-strategy signature enhancement.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Yodit",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Shadow of Terror",
+      "commander": "Wrath-forged Blade",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Battle Roar",
+          "level": 56
+        },
+        {
+          "name": "Executor",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/yodit/",
+      "route": "Active might",
+      "role": "Might damage with stacking might and combat states.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Yuan Xia",
+      "rarity": "Epic",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Season 1",
+      "preview": false,
+      "signature": "Inferno",
+      "commander": "Blaze",
+      "pool": [
+        {
+          "name": "Rapid Gathering",
+          "level": 25
+        },
+        {
+          "name": "Surprise Attack",
+          "level": 38
+        },
+        {
+          "name": "Load Boost",
+          "level": 56
+        },
+        {
+          "name": "Suppression",
+          "level": 56
+        },
+        {
+          "name": "Focused Mind",
+          "level": 56
+        },
+        {
+          "name": "Maneuver",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/yuan-xia/",
+      "route": "Active strategy",
+      "role": "Burn and commander strategy support; also has gathering alternatives.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Charlemagne",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Tactician",
+      "season": "Season 2",
+      "preview": false,
+      "signature": "Sacred Crown",
+      "commander": "Imperial Majesty",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Sowing Discord",
+          "level": 38
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Earth Crush",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/charlemagne/",
+      "route": "Adaptive support",
+      "role": "Extra commander signature activations from the second position; order matters.",
+      "note": "Signature behavior depends on position. Confirm the intended slot before investment.",
+      "aliases": []
+    },
+    {
+      "name": "Mansa Musa",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 2",
+      "preview": false,
+      "signature": "Devout Radiance",
+      "commander": "Spend a Fortune",
+      "pool": [
+        {
+          "name": "Vigilance",
+          "level": 25
+        },
+        {
+          "name": "Mettle",
+          "level": 38
+        },
+        {
+          "name": "Golden Odyssey",
+          "level": 56
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/mansa-musa/",
+      "route": "Counter might",
+      "role": "Retaliatory damage and protection after repeated incoming normal attacks.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Mehmed II",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Warrior",
+      "season": "Season 2",
+      "preview": false,
+      "signature": "Fatih",
+      "commander": "Sultan Caesar",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Sunder",
+          "level": 38
+        },
+        {
+          "name": "Owl's Lament",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/mehmed-ii/",
+      "route": "Active might",
+      "role": "Timed protection and skill-damage support for a might formation.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Ramesses II",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Tactician",
+      "season": "Season 2",
+      "preview": false,
+      "signature": "Storms of Set",
+      "commander": "Son of Ra",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Suppression",
+          "level": 38
+        },
+        {
+          "name": "Flame of Genesis",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/ramesses-ii/",
+      "route": "Active strategy",
+      "role": "Strategy damage and rage interaction; assess commander role and cast rhythm.",
+      "note": "",
+      "aliases": [
+        "Ramses II"
+      ]
+    },
+    {
+      "name": "Saladin",
+      "rarity": "Legendary",
+      "units": "Cavalry / Archer",
+      "style": "Marshal",
+      "season": "Season 2",
+      "preview": false,
+      "signature": "Fury of the Sands",
+      "commander": "Triple Clash",
+      "pool": [
+        {
+          "name": "Fervor",
+          "level": 25
+        },
+        {
+          "name": "Enraged Strike",
+          "level": 38
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Tactical Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/saladin/",
+      "route": "Strategy support",
+      "role": "Rage support for the commander; synergy matters more than personal damage.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Belisarius",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Tactician",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "Last of the Romans",
+      "commander": "Eternal Eagle Flag",
+      "pool": [
+        {
+          "name": "Sowing Discord",
+          "level": 25
+        },
+        {
+          "name": "Suppression",
+          "level": 38
+        },
+        {
+          "name": "Crushing Impact",
+          "level": 56
+        },
+        {
+          "name": "Tactical Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Conquering Iron Hoof",
+          "level": 56
+        },
+        {
+          "name": "Double Attack",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/belisarius/",
+      "route": "Strategy follow-up",
+      "role": "Strategy follow-ups with additional learned secondary-strike triggers.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Cyrus the Great",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "King of the World",
+      "commander": "Isolated Green Vine",
+      "pool": [
+        {
+          "name": "Counterattack",
+          "level": 25
+        },
+        {
+          "name": "Vigilance",
+          "level": 38
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        },
+        {
+          "name": "Forceful Retaliation",
+          "level": 56
+        },
+        {
+          "name": "Child of Prophecy",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/cyrus-the-great/",
+      "route": "Active might",
+      "role": "Might damage triggered by equipped-skill damage; continuous damage is excluded.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Elizabeth I",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Tactician",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "Golden Age",
+      "commander": "The Glorious Queen",
+      "pool": [
+        {
+          "name": "Sowing Discord",
+          "level": 25
+        },
+        {
+          "name": "Suppression",
+          "level": 38
+        },
+        {
+          "name": "Tudor Rose",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Crushing Impact",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/elizabeth-i/",
+      "route": "Active strategy",
+      "role": "Damage absorption replaces ordinary recovery; avoid an incompatible healer plan.",
+      "note": "Ordinary recovery is disabled by the signature. Do not buy a healer pairing before checking compatibility.",
+      "aliases": []
+    },
+    {
+      "name": "Lagertha",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "Valkyrie's Edge",
+      "commander": "Berserker's Shield Dance",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Raging Bloodline",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/lagertha/",
+      "route": "Active might",
+      "role": "Might damage with defense penetration and commander interaction.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Queen Dido",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "Current of Abundance",
+      "commander": "Exile's Blessing",
+      "pool": [
+        {
+          "name": "Efficient Harvest",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Supplies Transportation",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/queen-dido/",
+      "route": "Might support",
+      "role": "Might-scaled reactive recovery and formation endurance; economic options exist.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Timur",
+      "rarity": "Legendary",
+      "units": "Cavalry / Archer",
+      "style": "Warrior",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "Annihilation Blade",
+      "commander": "Exotic Cavalry",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Tempered Steel",
+          "level": 56
+        },
+        {
+          "name": "Critical Insight",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/timur/",
+      "route": "Normal might",
+      "role": "Damage growth and protection vary with commander position.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Tomyris",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Marshal",
+      "season": "Season 3",
+      "preview": false,
+      "signature": "Light of Mithra",
+      "commander": "Raging Fury",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Rending Covenant",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/tomyris/",
+      "route": "Might support",
+      "role": "Might-scaled protection and damage support for the other heroes.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Otto I",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Marshal",
+      "season": "Season 4",
+      "preview": false,
+      "signature": "Imperial Privilege",
+      "commander": "Sacred Coronation",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Change of Formation",
+          "level": 38
+        },
+        {
+          "name": "Holy Roman Empire",
+          "level": 56
+        },
+        {
+          "name": "Savage",
+          "level": 56
+        },
+        {
+          "name": "War Elephant",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/otto-i/",
+      "route": "Active might",
+      "role": "Timed might damage with cooldown and nearby-march interactions.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Qin Shi Huang",
+      "rarity": "Legendary",
+      "units": "Swordsman / Pikeman",
+      "style": "Marshal",
+      "season": "Season 4",
+      "preview": false,
+      "signature": "Emperor of Eons",
+      "commander": "Dragon's Share",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/qin-shi-huang/",
+      "route": "Adaptive support",
+      "role": "Mixed-scaling recovery, protection and damage immunity chances.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Robin Hood",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Season 4",
+      "preview": false,
+      "signature": "Merry Companion",
+      "commander": "Forest Phantom",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Pay in Blood",
+          "level": 56
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/robin-hood/",
+      "route": "Might support",
+      "role": "Commander secondary-strike activation support and recovery.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Vlad III",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Warrior",
+      "season": "Season 4",
+      "preview": false,
+      "signature": "Dragon's Vigor",
+      "commander": "King's Edict",
+      "pool": [
+        {
+          "name": "Counterattack",
+          "level": 25
+        },
+        {
+          "name": "Vigilance",
+          "level": 38
+        },
+        {
+          "name": "Deadly Dragonthorn",
+          "level": 56
+        },
+        {
+          "name": "Battle Roar",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        },
+        {
+          "name": "Forceful Retaliation",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/vlad-iii/",
+      "route": "Might support",
+      "role": "Extra might damage follows the highest-might hero; excludes continuous damage.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Zhuge Liang",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Tactician",
+      "season": "Season 4",
+      "preview": false,
+      "signature": "Miracle of Qimen",
+      "commander": "Stone Sentinel Maze",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "Sowing Discord",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Borrowing the East Wind",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/zhuge-liang/",
+      "route": "Adaptive support",
+      "role": "Transfers attributes and protects the troop; match the commander’s stat plan.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Alp Arslan",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "Earthsplitting Hoof",
+      "commander": "War Lion's Roar",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Valorous Reputation",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/alp-arslan/",
+      "route": "Active might",
+      "role": "Might damage over time and conditional additional damage.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Dae Jang Geum",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Tactician",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "Elixir Feast",
+      "commander": "Clever Hands",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "War Drums",
+          "level": 38
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        },
+        {
+          "name": "Strengthening Fortification",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/dae-jang-geum/",
+      "route": "Strategy support",
+      "role": "Strategy-scaled recovery and base-attribute support to other heroes.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Henry V",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "Peerless Genius",
+      "commander": "Longbow Volley",
+      "pool": [
+        {
+          "name": "Boulder Trap",
+          "level": 25
+        },
+        {
+          "name": "Fervor",
+          "level": 38
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/henry-v/",
+      "route": "Active strategy",
+      "role": "Strategy damage and rage support; own multi-target commander attack needs slot 1.",
+      "note": "Multi-target commander damage requires slot 1; a support slot uses the signature and equipped skills.",
+      "aliases": []
+    },
+    {
+      "name": "Napoleon",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "Divine Judgment",
+      "commander": "Corsican Flame",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Suppression",
+          "level": 38
+        },
+        {
+          "name": "Eagle Artillery",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/napoleon/",
+      "route": "Active strategy",
+      "role": "Strategy damage and marks; commander position affects mark generation.",
+      "note": "Do not copy a commander-only rotation into a secondary slot.",
+      "aliases": []
+    },
+    {
+      "name": "Scipio Africanus",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "African Conquest",
+      "commander": "Disciplined Code",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "One-man Army",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Righteous Judgement",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/scipio-africanus/",
+      "route": "Might support",
+      "role": "Protection triggered by commander active-signature use; later damage state.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "William the Conqueror",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Tactician",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "Doomsday Judgment",
+      "commander": "Hidden Fury",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Crown Claim",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/william-the-conqueror/",
+      "route": "Strategy support",
+      "role": "Rewards a deliberate mix of signature skill types; inspect the exact condition.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Zhao Yun",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Season 5",
+      "preview": false,
+      "signature": "Valiant Rescue",
+      "commander": "Wild Dragon",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Dragon Manifestation",
+          "level": 56
+        },
+        {
+          "name": "Dark Flag",
+          "level": 56
+        },
+        {
+          "name": "Pay in Blood",
+          "level": 56
+        },
+        {
+          "name": "Critical Insight",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/zhao-yun/",
+      "route": "Normal might",
+      "role": "Marks accumulate from allied secondary strikes; supports a follow-up formation.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Confucius",
+      "rarity": "Legendary",
+      "units": "Archer / Swordsman",
+      "style": "Tactician",
+      "season": "Season 6",
+      "preview": false,
+      "signature": "Disciplined",
+      "commander": "Benevolent Heart",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "Sowing Discord",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Spring Breeze",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/confucius/",
+      "route": "Strategy support",
+      "role": "Strategy-scaled recovery from incoming skill damage.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Eleanor of Aquitaine",
+      "rarity": "Legendary",
+      "units": "Archer / Cavalry",
+      "style": "Marshal",
+      "season": "Season 6",
+      "preview": false,
+      "signature": "Regent",
+      "commander": "Diplomatic Artistry",
+      "pool": [
+        {
+          "name": "Fervor",
+          "level": 25
+        },
+        {
+          "name": "Enraged Strike",
+          "level": 38
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Radiant Finch",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/eleanor-of-aquitaine/",
+      "route": "Strategy support",
+      "role": "Rage and low-unit protection; improves a commander’s sustained skill plan.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Pyrrhus",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Season 6",
+      "preview": false,
+      "signature": "Thundering Trample",
+      "commander": "All-round Hunt",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Boulder Trap",
+          "level": 38
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Expedition Phalanx",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/pyrrhus/",
+      "route": "Active strategy",
+      "role": "Strategy damage with repeat-cast potential.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Roland",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Season 6",
+      "preview": false,
+      "signature": "Olifant",
+      "commander": "Durendal",
+      "pool": [
+        {
+          "name": "Vigilance",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Golden Odyssey",
+          "level": 56
+        },
+        {
+          "name": "Knight's Anthem",
+          "level": 56
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/roland/",
+      "route": "Might support",
+      "role": "Reactive protection and commander might buffs.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Saint Louis",
+      "rarity": "Legendary",
+      "units": "Archer / Pikeman",
+      "style": "Tactician",
+      "season": "Season 6",
+      "preview": false,
+      "signature": "Sovereign's Decree",
+      "commander": "Sacred Crusade",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Boulder Trap",
+          "level": 38
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Sacred Flame Judgment",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/saint-louis/",
+      "route": "Active strategy",
+      "role": "Strategy damage with additional pressure on weakened targets.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Isabella I",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Marshal",
+      "season": "Season 7",
+      "preview": false,
+      "signature": "Twin Monarchs' Aegis",
+      "commander": "Reclamation Edict",
+      "pool": [
+        {
+          "name": "Fortification",
+          "level": 25
+        },
+        {
+          "name": "Efficient Harvest",
+          "level": 38
+        },
+        {
+          "name": "Windfall",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "Organized Retreat",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/isabella-i/",
+      "route": "Adaptive support",
+      "role": "Commander active/turn-based signature support and recovery; later economic utility.",
+      "note": "The gathering benefit on the signature requires its relevant star upgrade; ownership alone is not enough.",
+      "aliases": []
+    },
+    {
+      "name": "King Canute",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Season 7",
+      "preview": false,
+      "signature": "Raging Wave Slash",
+      "commander": "Imperial Sword Seal",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Battle Roar",
+          "level": 56
+        },
+        {
+          "name": "Tidal Decree",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/king-canute/",
+      "route": "Active might",
+      "role": "Might damage with mark-dependent extra hits.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Lady Trieu",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Season 7",
+      "preview": false,
+      "signature": "Serpent Volley",
+      "commander": "The Vine God's Hunt",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Thorn Hunt",
+          "level": 56
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Pay in Blood",
+          "level": 56
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/lady-trieu/",
+      "route": "Normal might",
+      "role": "Might follow-up with additional secondary-strike activations.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Ragnar",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Marshal",
+      "season": "Season 7",
+      "preview": false,
+      "signature": "Grand Viking",
+      "commander": "Frostwind Axe",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Change of Formation",
+          "level": 38
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Blood Eagle Fury",
+          "level": 56
+        },
+        {
+          "name": "Coordination",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/ragnar/",
+      "route": "Active might",
+      "role": "Timed might damage and additional turn-based-signature activations.",
+      "note": "",
+      "aliases": []
+    },
+    {
+      "name": "Maria Theresia",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Tactician",
+      "season": "Season 8",
+      "preview": false,
+      "signature": "Iron-Fisted Benevolence",
+      "commander": "Empress's Majesty",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "War Drums",
+          "level": 38
+        },
+        {
+          "name": "Windfall",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/maria-theresia/",
+      "route": "Armor support",
+      "role": "Armor-scaled healing/protection and hospital utility; do not assume Strategy scaling.",
+      "note": "Recovery scales with Armor despite the Tactician label.",
+      "aliases": [
+        "Maria Theresa"
+      ]
+    },
+    {
+      "name": "Alexander the Great",
+      "rarity": "Legendary",
+      "units": "Swordsman / Pikeman",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Heroic Resilience",
+      "commander": "Endless Conquest",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Protracted Battle",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/alexander-the-great/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Andrew Murray",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Resilient Contract",
+      "commander": "Joint Advance Order",
+      "pool": [
+        {
+          "name": "Change of Formation",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Iron Shield Alliance",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "War Elephant",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/andrew-murray/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Bai Qi",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Leave No Prisoners",
+      "commander": "Intimidating Presence",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/bai-qi/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Baldwin IV",
+      "rarity": "Legendary",
+      "units": "Archer / Pikeman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Baldwin IV - Signature Skill",
+      "commander": "Baldwin IV - Commander Skill",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Twin Moon Radiance",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/baldwin-iv/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Cao Cao",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Throne within Grasp",
+      "commander": "Carpe Diem",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/cao-cao/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Cimon",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Delian League",
+      "commander": "Storm of Conquest",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Battle Roar",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Coordinated Assault",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/cimon/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Consort Yu",
+      "rarity": "Legendary",
+      "units": "Archer / Cavalry",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Graceful Inspiration",
+      "commander": "War Dance",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/consort-yu/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Edward the Black Prince",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Edward the Black Prince - Signature Skill",
+      "commander": "Edward the Black Prince - Commander Skill",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Crown Claim",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/edward-the-black-prince/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Gilgamesh",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Breaking Destiny",
+      "commander": "Divine Tablet Law",
+      "pool": [
+        {
+          "name": "Counterattack",
+          "level": 25
+        },
+        {
+          "name": "Vigilance",
+          "level": 38
+        },
+        {
+          "name": "Eye for an Eye",
+          "level": 56
+        },
+        {
+          "name": "Forceful Retaliation",
+          "level": 56
+        },
+        {
+          "name": "Fearless Retribution",
+          "level": 56
+        },
+        {
+          "name": "Whirlwind Sweep",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/gilgamesh/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Guiguzi",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/guiguzi/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Han Wudi",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Han Dynasty's Might",
+      "commander": "Formation Breaker",
+      "pool": [
+        {
+          "name": "Armor Piercer",
+          "level": 25
+        },
+        {
+          "name": "Sunder",
+          "level": 38
+        },
+        {
+          "name": "Desert Storm",
+          "level": 56
+        },
+        {
+          "name": "Fatal Blow",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Critical Insight",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/han-wudi/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Han Xin",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Unrivalled Talent",
+      "commander": "Wisdom and Strength",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Flash of Inspiration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/han-xin/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Hatshepsut",
+      "rarity": "Mythic",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Penalty of Amon",
+      "commander": "Eye of Horus",
+      "pool": [
+        {
+          "name": "Fervor",
+          "level": 25
+        },
+        {
+          "name": "Enraged Strike",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/hatshepsut/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Heraclius",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Heraclius - Signature Skill",
+      "commander": "Heraclius - Commander Skill",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Royal Intimidation",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/heraclius/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Huang Yueying",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Soothsayer",
+      "commander": "Magnificent Ingenuity",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Flash of Inspiration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/huang-yueying/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Ji Fa",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Benevolent Pulse",
+      "commander": "Phoenix's Virtue",
+      "pool": [
+        {
+          "name": "Fervor",
+          "level": 25
+        },
+        {
+          "name": "Enraged Strike",
+          "level": 38
+        },
+        {
+          "name": "Destiny's Due",
+          "level": 56
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Roar of Victory",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/ji-fa/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "John Hawkwood",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Defeat's Ransom",
+      "commander": "White Robe Oath",
+      "pool": [
+        {
+          "name": "Crashing Boulder",
+          "level": 25
+        },
+        {
+          "name": "Shield Slam",
+          "level": 38
+        },
+        {
+          "name": "Will Resonance",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/john-hawkwood/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Lian Po",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/lian-po/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Lord of Lanling",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Spirit of Battle",
+      "commander": "Gale Force",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/lord-of-lanling/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Matthias Corvinus",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Raven's Shadow",
+      "commander": "Black Legion Assault",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Suppression",
+          "level": 38
+        },
+        {
+          "name": "Shroud of Crow",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        },
+        {
+          "name": "Sacred Flame Judgment",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/matthias-corvinus/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Menes",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Twin Crown Decree",
+      "commander": "Eclipse Repulsion",
+      "pool": [
+        {
+          "name": "Deception",
+          "level": 25
+        },
+        {
+          "name": "Boulder Trap",
+          "level": 38
+        },
+        {
+          "name": "Mighty Purge",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        },
+        {
+          "name": "Crushing Impact",
+          "level": 56
+        },
+        {
+          "name": "Tactical Pursuit",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/menes/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Mi Yue",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Flash of Inspiration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/mi-yue/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Moctezuma I",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/moctezuma-i/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Mu Guiying",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Serene Counter",
+      "commander": "Azure Edge",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/mu-guiying/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Qin Liangyu",
+      "rarity": "Legendary",
+      "units": "Cavalry / Archer",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/qin-liangyu/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Qin Qiong",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Rending Blow",
+      "commander": "Charge and Slash",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/qin-qiong/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Romulus",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Seven Hills Volley",
+      "commander": "Quirinus's Judgment",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Royal Intimidation",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "War Tactic",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/romulus/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Shajar al-Durr",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Mamluk Pact",
+      "commander": "Sultan's Gaze",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Twin Moon Radiance",
+          "level": 56
+        },
+        {
+          "name": "Peaceful Haven",
+          "level": 56
+        },
+        {
+          "name": "King's Blade",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/shajar-al-durr/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Sima Yi",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Blaze Impact",
+          "level": 25
+        },
+        {
+          "name": "Deception",
+          "level": 38
+        },
+        {
+          "name": "Conflagration",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "Flash of Inspiration",
+          "level": 56
+        },
+        {
+          "name": "Strategy Master's Gift",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/sima-yi/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Solon",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Celestial Balance",
+      "commander": "Laurel Wreath",
+      "pool": [
+        {
+          "name": "Sowing Discord",
+          "level": 25
+        },
+        {
+          "name": "Suppression",
+          "level": 38
+        },
+        {
+          "name": "Combined Attack",
+          "level": 56
+        },
+        {
+          "name": "Ultimate Strategy",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/solon/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Sun Shangxiang",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "959034896576",
+      "commander": "Curtain Falls",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/sun-shangxiang/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "William Marshal",
+      "rarity": "Legendary",
+      "units": "Cavalry",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Loyal Heart",
+      "commander": "Glorious Duel",
+      "pool": [
+        {
+          "name": "Pacifying Strike",
+          "level": 25
+        },
+        {
+          "name": "Infuriation",
+          "level": 38
+        },
+        {
+          "name": "Spirited Pursuit",
+          "level": 56
+        },
+        {
+          "name": "Weak Spot Attack",
+          "level": 56
+        },
+        {
+          "name": "Act of Mercy",
+          "level": 56
+        },
+        {
+          "name": "Starry Bladefall",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/william-marshal/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "William Wallace",
+      "rarity": "Legendary",
+      "units": "Pikeman / Cavalry",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Unyielding Will",
+      "commander": "Vow of Freedom",
+      "pool": [
+        {
+          "name": "Formation Attack",
+          "level": 25
+        },
+        {
+          "name": "Fortification",
+          "level": 38
+        },
+        {
+          "name": "Tide of Rebellion",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Coordination",
+          "level": 56
+        },
+        {
+          "name": "Savage",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/william-wallace/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Wu Zetian",
+      "rarity": "Legendary",
+      "units": "Archer",
+      "style": "Tactician",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Might of Empress",
+      "commander": "Dragon's Incarnation",
+      "pool": [
+        {
+          "name": "Suppression",
+          "level": 25
+        },
+        {
+          "name": "War Drums",
+          "level": 38
+        },
+        {
+          "name": "Windfall",
+          "level": 56
+        },
+        {
+          "name": "Tenacity",
+          "level": 56
+        },
+        {
+          "name": "Triple Offensive",
+          "level": 56
+        },
+        {
+          "name": "Immortal Army",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/wu-zetian/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Xiang Yu",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Final Stand",
+      "commander": "The Conqueror Befalls",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/xiang-yu/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Yuchi Gong",
+      "rarity": "Legendary",
+      "units": "Swordsman / Archer",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Shattering Blow",
+      "commander": "Brave Advance",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/yuchi-gong/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Zhang Fei",
+      "rarity": "Legendary",
+      "units": "Pikeman",
+      "style": "Warrior",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/zhang-fei/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    },
+    {
+      "name": "Zhang Liang",
+      "rarity": "Legendary",
+      "units": "Swordsman",
+      "style": "Marshal",
+      "season": "Not yet released",
+      "preview": true,
+      "signature": "Warcry",
+      "commander": "Steel Rose",
+      "pool": [
+        {
+          "name": "Shield Slam",
+          "level": 25
+        },
+        {
+          "name": "Crashing Boulder",
+          "level": 38
+        },
+        {
+          "name": "Peerless Strike",
+          "level": 56
+        },
+        {
+          "name": "Bloodthirst",
+          "level": 56
+        },
+        {
+          "name": "High Spirit",
+          "level": 56
+        },
+        {
+          "name": "Furious Charge",
+          "level": 56
+        }
+      ],
+      "source": "https://aoemdb.com/en/heroes/zhang-liang/",
+      "route": "Hold preview",
+      "role": "Preview entry; do not fund acquisition, XP, medals or skills until available in your game.",
+      "note": "Availability and final kit can change; no current investment recommendation.",
+      "aliases": []
+    }
+  ]
+}

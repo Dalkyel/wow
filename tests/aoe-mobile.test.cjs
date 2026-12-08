@@ -21,10 +21,10 @@ test('tables and lists retain all cells and reject uneven table input', () => {
   assert.throws(() => markdown('|Hero|Level|\n|---|---|\n|Mulan|'), /Unequal table widths/);
 });
 
-test('every maintained section is present in the offline page', () => {
+test('every action section is present in the offline page', () => {
   const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
   let sectionCount = 0;
-  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md', 'ACCOUNT.md']) {
+  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md']) {
     const source = fs.readFileSync(path.join(root, 'aoe-mobile', file), 'utf8');
     assert.match(page, new RegExp(markdown(source.split(/^## /m)[0].replace(/^# .*\n/, '')).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
     for (const part of source.split(/^## /m).slice(1)) {
@@ -50,4 +50,23 @@ test('progression paths are readable in order without provenance clutter', () =>
     assert.match(page.slice(start, end), /<ol><li>/);
   }
   assert.ok(page.indexOf('id="master"') < page.indexOf('id="cheatsheets"'));
+});
+
+
+test('reference research stays in files and outside page navigation and search', () => {
+  const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
+  for (const id of ['heroes', 'hero-library', 'account']) {
+    assert.ok(!page.includes(`id="${id}"`));
+    assert.ok(!page.includes(`href="#${id}`));
+  }
+  for (const file of ['ACCOUNT.md', 'HEROES.md', 'HERO_LIBRARY.md', 'RESEARCH.md']) {
+    const reference = fs.readFileSync(path.join(root, 'aoe-mobile', file), 'utf8');
+    const heading = reference.match(/^# (.+)/)[1];
+    assert.ok(!page.includes(`<h2>${heading}</h2>`));
+    assert.ok(reference.length > 100, `${file} should remain available`);
+  }
+  const ids = new Set([...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
+  for (const match of page.matchAll(/href="#([^"]+)"/g)) {
+    assert.ok(ids.has(match[1]), `Broken in-page link: ${match[1]}`);
+  }
 });

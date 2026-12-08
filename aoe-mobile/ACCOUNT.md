@@ -144,22 +144,46 @@ Current T2 load is 69 per unit. Hospital capacity is 115,000 and healing speed b
 
 ## Hero roster
 
-|Hero|Rarity|Level|Stars|Skills|Troops / school|
-|---|---|---:|---|---|---|
-|Mulan|Legendary|30|1|15/8/2|Archer Warrior|
-|Rani|Legendary|25|0|15/4/1|Archer/Cavalry Warrior|
-|Joan|Legendary|25|2|15/8/2|Pike Warrior|
-|Josephine|Legendary|25|2|15/10/2|Sword/Archer Warrior|
-|Attila|Legendary|25|0|15/1/1|Archer/Cavalry Warrior|
-|Darius|Legendary|25|1; partial progress unknown|15/1/1|Pike/Cavalry Warrior|
-|Cleopatra|Legendary|25|1; partial progress unknown|15/1/1|Cavalry/Sword Tactician|
-|Sejong|Legendary|1|0|1/1/—|Cavalry Marshal|
-|Wu Wei|Epic|25|0|15/4/1|Pike Warrior|
-|Gao Meng|Epic|25|0|15/1/2|Sword Warrior|
-|Narses|Epic|25|1; partial progress unknown|15/6/1|Cavalry Warrior|
-|Nino|Epic|25|1; partial progress unknown|15/6/1|Sword Tactician|
-|Axel|Epic|15|Unknown|10/8/—|Cavalry/Sword Marshal|
-|Cui Ruyi|Epic|1|Unknown|1/1/—|Archer Warrior|
-|Léo|Epic|1|0|1/1/—|Pike Marshal|
+19 owned heroes. Displayed hero cap: **55**. Skill points: **about 48.1K**, shared across heroes. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
 
-Check the equipped skills and next upgrade price before allocating materials. Develop the heroes with a current job before spreading XP across reserves.
+|Hero|Rarity|Level / cap|Full stars|Skills|Troops / school|
+|---|---|---|---:|---|---|
+|Hua Mulan|Legendary|30/55|1|15 / 8 / 8 / locked|Archer Warrior|
+|Rani Durgavati|Legendary|25/55|0|15 / 4 / 4 / locked|Archer/Cavalry Warrior|
+|Attila the Hun|Legendary|30/55|0|15 / 8 / 8 / locked|Archer/Cavalry Warrior|
+|Josephine|Legendary|30/55|3|15 / 10 / 2 / locked|Sword/Archer Warrior|
+|Joan of Arc|Legendary|25/55|2|15 / 8 / 8 / locked|Pike Warrior|
+|Darius the Great|Legendary|25/55|1|15 / 5 / 5 / locked|Pike/Cavalry Warrior|
+|Cleopatra VII|Legendary|25/55|1|15 / 4 / 4 / locked|Cavalry/Sword Tactician|
+|Narses|Epic|25/55|1|15 / 6 / 1 / locked|Cavalry Warrior|
+|Nino|Epic|25/55|1|15 / 6 / 1 / locked|Sword Tactician|
+|Wu Wei|Epic|25/55|0|15 / 4 / 4 / locked|Pike Warrior|
+|Gao Meng|Epic|25/55|0|15 / 1 / 2 / locked|Sword Warrior|
+|Axel|Epic|15/55|1|10 / 8 / locked / locked|Cavalry/Sword Marshal|
+|Tokugawa Ieyasu|Legendary|1/55|0|1 / 1 / locked / locked|Sword Marshal|
+|Queen Dido|Legendary|1/55|0|1 / 1 / locked / locked|Sword Marshal|
+|Henry V|Legendary|1/55|0|1 / 1 / locked / locked|Archer Marshal|
+|Yi Sun-shin|Legendary|1/55|0|1 / 1 / locked / locked|Archer Tactician|
+|Sejong the Great|Legendary|1/55|0|1 / 1 / locked / locked|Cavalry Marshal|
+|Cui Ruyi|Epic|1/55|0|1 / 1 / locked / locked|Archer Warrior|
+|Léo|Epic|1/55|0|1 / 1 / locked / locked|Pike Marshal|
+
+|Hero|XP toward next level|Individual unit capacity|
+|---|---|---:|
+|Hua Mulan|18,100/112,500|6,200|
+|Attila the Hun|75,000/112,500|6,200|
+|Josephine|17,800/112,500|6,200|
+|Rani Durgavati|57,900/86,500|5,200|
+|Joan of Arc|4,600/86,500|5,200|
+|Darius the Great|33,500/86,500|5,200|
+|Cleopatra VII|33,500/86,500|5,200|
+|Narses|4,000/86,500|5,200|
+|Nino|4,000/86,500|5,200|
+|Wu Wei|4,900/86,500|5,200|
+|Gao Meng|21,300/86,500|5,200|
+|Axel|4,000/40,500|3,200|
+|All seven level-1 heroes|0/500 each|400 each|
+
+Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. The recorded Mulan/Rani formation remains the last confirmed deployment; no partner swap is recorded as completed.
+
+Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Current tree routes, points already spent and remaining talent-point counts are unknown. A notification indicator does not establish the point count. Exact XP-book, medal and scroll inventory, next upgrade prices and reset costs remain unknown. The current cap blocks level-56 skill options; level 38 is reachable within it.
