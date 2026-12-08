@@ -354,18 +354,38 @@ Your defense is **Mulan 38, Josephine 30 and Joan of Arc 25**, with all three sl
 
 Stage 40 is your next reported wall; check the stage number on the battle panel before testing. First improve the formation and card use. Do not assume more world-map troops or T3 research alone will solve this mode.
 
+### Use combat teams for Island, preserve the gathering teams
+
+**Select fighting formations for Island Tactics. Do not permanently dismantle the economy pairs or reset their talents.** First open Island’s own deployment editor and select the combat heroes there. Do not recall world-map gatherers just to experiment: recall only if the game actually requires a hero or formation to be available. Check whether changing a preset or equipped skill also changes the world-map setup; separate deployment selection does not prove separate skill/talent loadouts.
+
+If your Island editor permits **three formations with two heroes each**, use this initial owned-roster lineup. These are recommended available teams, not a confirmed stage40 solution or a recorded deployment.
+
+|Formation|Heroes and troops|Purpose and placement|
+|---|---|---|
+|Main damage|**Mulan38 leading + Attila30; archers**|Primary damage formation. Place behind the actual contact line, protected from cavalry. Keep the established combat talents and damage skills.|
+|Recovery and defensive support|**Josephine30 leading + Gao Meng25; swordsmen**|Josephine’s Warcry adds unit recovery; Gao Meng’s Bulwark signature supplies defensive support. Use to meet suitable enemy pressure, especially pikemen, while protecting the archers. Gao Meng’s signature is currently only1, so do not treat this as an already strong tank team.|
+|Counter-cavalry/contact formation|**Joan25 leading + Wu Wei25; pikemen**|Compatible pike pair. Place on an incoming cavalry lane when present; Joan’s counterattacks benefit from receiving normal attacks. Avoid exposing it to enemy swordsmen. This is not proof it can absorb every stage’s damage.|
+
+1. Use these already-developed heroes before raising level1 replacements. No hero is duplicated across the three formations; both dedicated gathering pairs remain available for their economy jobs.
+2. Keep **Rani25** as an alternative archer support if Attila is unavailable. Do not replace a frontline formation simply to put another archer pair on the board without examining the enemy.
+3. If the editor allows fewer teams, prioritize the Mulan pair and the counter/screen appropriate to the enemy. If it uses individual heroes or a different slot count, use the actual editor limits instead of forcing this three-pair layout.
+4. Do not fill a combat formation’s usable slots with Efficient Harvest or Rapid Gathering for an Island fight; those effects improve gathering. The recommended six heroes avoid needing to reconfigure the four dedicated gatherers. Inspect the actually equipped combat skills before buying anything.
+5. Start with positioning and appropriate cards. Price Gao Meng’s Bulwark only if this sword formation needs defensive support and current Island rules import that skill. Do not buy his later advertised skills or promise a precise mitigation percentage from a generic full-build guide.
+
+**One useful missing view:** the Island stage40 deployment screen showing your allowed formations, slot counts and enemies. It determines the final arrangement; it is not a request to try every possible partner.
+
 ### Step 1 — prepare the battle
 
 1. Inspect the enemy formation, troop classes and elite skill descriptions. Check which of your heroes and attributes the mode uses before buying upgrades for it.
-2. If the mode offers your normal hero pairings, start with **Mulan 38 + Rani 25** as the baseline. Keep Mulan away from the enemy’s first contact and from cavalry pressure. If the mode instead offers individual heroes or a fixed roster, arrange those offered units; do not force a world-map march into it.
+2. If the mode offers your normal hero pairings, start with **Mulan38 + Attila30** as the main damage formation, supported by the suitable combat teams above. Keep Mulan away from the enemy’s first contact and from cavalry pressure. If the mode instead offers individual heroes or a fixed roster, arrange those offered units; do not force a world-map march into it.
 3. Match counters where the available roster permits: **archers → swordsmen → pikemen → cavalry → archers**. Put a suitable screening unit where it actually intercepts attackers; avoid leaving your damage dealer exposed.
 4. Select cards for the failure you saw: protection or recovery for an early collapse, damage for a timeout. Read the offered card names and effects; a generic goal such as “more damage” is not a node or card name to search for.
 
 ### Step 2 — change one thing and retry
 
 1. Hero attacks and normal hero skill activations are automatic. Use the mode’s skill cards during combat when their effect will help: protect a threatened unit or concentrate damage on the dangerous enemy. Check the current card’s targeting and cooldown.
-2. If Mulan’s group is wiped out early, test safer positioning first. If normal pairings are available, compare Josephine 30 with Rani as the recovery candidate.
-3. If your group survives but time expires, improve target focus and damage-card timing. If normal pairings are available, compare Attila 30 with Rani as the damage candidate.
+2. If Mulan’s group is wiped out early, test safer positioning first. If using only one normal pair, choose Josephine30 instead of Attila when recovery is needed. In the three-team setup, keep Josephine with Gao Meng rather than duplicating her.
+3. If your group survives but time expires, improve target focus and damage-card timing. Keep Attila with Mulan for the damage setup; check cards and target access before replacing a supporting team.
 4. Keep the enemy stage, available starting units and other choices unchanged during each comparison. Do not duplicate a hero across formations if the mode forbids it.
 5. Only after a useful free test, price the relevant hero improvement. Mulan is already 38 with skills 15 / 8 / 8 / 1; identify the two purple skills and their next prices before allocating the shared skill points. Do not buy more XP simply to repeat the same setup.
 

@@ -212,3 +212,14 @@ Keep the next main-path purchase and healing funded before optional construction
 |Lead a PvP rally|Use the designated alliance leader unless assigned. A target-specific rally plan needs target, capacity, tier and current rules; no universal strongest pair is assumed.|
 
 Choosing recovery is about the limiting factor, not a blanket rule that PvE needs healing and PvP needs damage. Joining a rally does not establish that a hero’s recovery affects every allied march.
+
+## Island teams while preserving gathering
+
+|Job|Initial two-hero formation|
+|---|---|
+|Main damage|Mulan38 + Attila30, archers.|
+|Recovery/defensive support|Josephine30 + Gao Meng25, swordsmen; Gao’s Bulwark is only1.|
+|Cavalry interception|Joan25 + Wu Wei25, pikemen.|
+|World-map economy|Keep Cleopatra/Nino swords and Darius/Narses cavalry configured for gathering.|
+
+Use this roster if Island offers three two-hero formations. Place for the enemy counters; do not reset gatherer talents or assume separate equipped-skill loadouts. No stage40 victory is recorded.

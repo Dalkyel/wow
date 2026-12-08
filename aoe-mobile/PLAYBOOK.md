@@ -87,3 +87,9 @@ Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enou
 2. For alliance PvP rallies, read the requested troop class and minimum tier. Submit Mulan + Attila if eligible archers are wanted and no specific lineup is requested; otherwise use a compatible eligible formation or a different rally.
 3. Contribute to the designated rally leader while developing this account. If assigned to lead, check the exact enemy, rally capacity, troop tiers and applicable rules before investing in a lead build.
 4. Use a battle report only for a specific unresolved performance problem. No every-partner comparison is needed to follow these defaults.
+
+## Island combat lineup
+
+If Island permits three two-hero formations, use Mulan38 + Attila30 archers for damage, Josephine30 + Gao Meng25 swordsmen for recovery/defensive support, and Joan25 + Wu Wei25 pikemen for cavalry interception. Adapt contact positions to the actual enemies; Gao Meng’s signature is only1, so this is a starting lineup rather than an established stage40 clear.
+
+Select these in Island’s own deployment editor first. Preserve Darius/Narses and Cleopatra/Nino as gathering teams, with economy talents and skills. Recall or alter a world-map preset only if the actual editor requires it. Skill/talent changes may be shared across activities; do not assume independent loadouts. Different Island slot limits require a different layout.
