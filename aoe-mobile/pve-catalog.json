@@ -31,6 +31,12 @@
       ],
       "capture_date": null,
       "client_version": null
+    },
+    "publisher-events": {
+      "url": "https://aoemobile.com/m/detail.html?biz=10002&docid=6bb9f6c2-1821-4610-9ee0-13d9bf62e820",
+      "type": "publisher",
+      "published": "2024-10-30",
+      "read": "Full dynamic browser article; current event rules control quotas and eligibility."
     }
   },
   "modes": [
@@ -194,6 +200,23 @@
         "Imported stats"
       ],
       "sources": []
+    },
+    {
+      "id": "warriors-trial",
+      "name": "Warrior’s Trial",
+      "account": {
+        "progress": null,
+        "unlocked": null
+      },
+      "sources": [
+        "publisher-events"
+      ],
+      "recommendation_status": "Check current difficulty commitment and ally-help availability; no fixed quota or current account progress asserted",
+      "unknown": [
+        "Current difficulty and rules",
+        "Remaining help requests",
+        "Active event eligibility"
+      ]
     }
   ]
 }

@@ -93,3 +93,11 @@ Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enou
 If Island permits three two-hero formations, use Mulan38 + Attila30 archers for damage, Josephine30 + Gao Meng25 swordsmen for recovery/defensive support, and Joan25 + Wu Wei25 pikemen for cavalry interception. Adapt contact positions to the actual enemies; Gao Meng’s signature is only1, so this is a starting lineup rather than an established stage40 clear.
 
 Select these in Island’s own deployment editor first. Preserve Darius/Narses and Cleopatra/Nino as gathering teams, with economy talents and skills. Recall or alter a world-map preset only if the actual editor requires it. Skill/talent changes may be shared across activities; do not assume independent loadouts. Different Island slot limits require a different layout.
+
+## Before an alliance event or reset
+
+1. Read the current scoring actions and deadlines; align planned hero materials, promotions and useful queues where convenient.
+2. Choose achievable Alliance Glory work before committing. Check Warrior’s Trial difficulty and help requests when that event is active.
+3. Collect earned activity rewards, available alliance gifts/land claims, mode income and reward mail. Use the in-game countdown for reset timing.
+4. Give/request eligible helps and make affordable science donations. Keep the next city purchase, healing resources and6,000 Empire Coins protected.
+5. If an alliance move or combat call is planned, check the destination/target, needed troop tier, free hospital space and current recovery quote first.

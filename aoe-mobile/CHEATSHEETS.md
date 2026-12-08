@@ -223,3 +223,26 @@ Choosing recovery is about the limiting factor, not a blanket rule that PvE need
 |World-map economy|Keep Cleopatra/Nino swords and Darius/Narses cavalry configured for gathering.|
 
 Use this roster if Island offers three two-hero formations. Place for the enemy counters; do not reset gatherer talents or assume separate equipped-skill loadouts. No stage40 victory is recorded.
+
+## Event preparation and claim decisions
+
+|Before doing this|Check first|Account policy|
+|---|---|---|
+|Spend hero materials for event points|Exactly which materials score now; skill points and scrolls are different.|Upgrade useful equipped skills; do not spend because another material category scores.|
+|Use speedups around a power stage|Whether item use and completion score at different times.|Coordinate a wanted upgrade when convenient; never stall the main path for a speculative rank.|
+|Train for points|Promotion scoring, useful troop target and recovery budget.|Prefer the planned T3 archer batch over unwanted troops.|
+|Accept Alliance Glory quest|Required work, deadline, available attempts and abandonment rule.|Choose achievable free work; skip coin attempts without a worthwhile milestone.|
+|Enter Warrior’s Trial|Difficulty lock, eligibility and help requests.|Choose a realistic challenge and use available ally help.|
+|Change alliance during an event|Participation and reward restrictions.|Check before leaving; do not assume points or access transfer.|
+|Claim rewards|Claim button, mailbox, expiry and reset countdown.|Collect earned rewards; do not buy an offer merely to clear an indicator.|
+
+## Healing and relocation quick checks
+
+|Situation|Action|
+|---|---|
+|Hospital filling|Stop costly fights; inspect free space and current recovery cost.|
+|Helpers active and no urgent deadline|Request eligible healing help and use manageable batches; measure actual reduction.|
+|Going offline|Start a useful affordable healing batch rather than leaving recovery idle for tiny-batch optimization.|
+|Alliance relocates|Check safe destination, eligibility and free/alliance option before using a targeted item; recall only as required.|
+|Fog or slowing terrain|Allow for hidden threats and changed travel time; do not assume an apparently empty route is safe.|
+|Alliance Treasury purchase|Keep a needed safety/relocation allowance; compare useful skill points or critical-path speedups with current prices.|

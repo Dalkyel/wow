@@ -408,6 +408,7 @@ Keep the city and research queues moving while playing these modes. Use the curr
 |Lost Borderland|Explore safe fog and loot before committing to the harder fight. Use available healing sanctuaries and temporary tower buffs, then attempt the next reachable enemy.|Check this mode’s wound rules; do not apply its recovery rules to world-map battles.|
 |World-map tribes|Use Mulan’s actual healthy formation, suitable counters and natural stamina. Compare rewards with wounds; move down a target level if repeated healing consumes your development budget.|Keep healing resources. Use stored stamina for a worthwhile reward rather than an expensive losing target.|
 |Alliance PvE rallies and scheduled bosses|Check the active alliance calendar and target rules. Join an eligible rally with the requested troop type and an affordable force.|Do not assume a universal boss schedule or daily reward quota; use the current event panel.|
+|Warrior’s Trial, when active|Check difficulty commitment, use available ally-help requests at a blocker and join eligible alliance boss calls.|Check current participation rules before changing alliance; no account difficulty or clear is assumed.|
 |Military Exercise and other newly opened modes|Open the rules, current stage and deployment panel first. Identify whether it uses your army, a preset force or a separate hero grid before choosing upgrades.|Do not transfer a formation or spending plan from a different mode with a similar label.|
 
 **Move on when:** free rewards are collected, one useful wall has been tested, and your queues and recovery budget remain healthy. Stop repeating unchanged losses.
@@ -480,7 +481,7 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 ### On login
 
 1. Check threats, wounded troops and finished construction or research.
-2. Collect available free rewards, alliance gifts and assists.
+2. Collect earned daily activity rewards, eligible free claims, alliance gifts, mode income and reward mail. Send assists and donate affordably to the selected alliance science. Use the in-game reset countdown.
 3. Replace finished queues with the next funded step in your city or army path.
 4. Use natural stamina on useful affordable fights before leaving it capped.
 5. Collect gathering returns and send the economic marches out again.
@@ -498,6 +499,6 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 1. Send available marches to suitable safe resource nodes.
 2. Start useful long building and research queues.
 3. Keep enough resources for recovery and your next planned purchase.
-4. Follow the alliance’s safety and relocation plan.
+4. Follow the alliance’s safety and relocation plan. Check destination eligibility and the offered alliance-land option before consuming a targeted relocation item.
 
 **Coin rule:** keep 6,000 of your 13,745 Empire Coins in reserve. The remaining 7,745 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.

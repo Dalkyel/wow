@@ -44,7 +44,7 @@ Keep natural progress moving between events. Save non-expiring stamina items for
 
 1. Start with targets the main formation can beat efficiently.
 2. Compare useful rewards with stamina, wounds and healing cost.
-3. Test hero changes with the same troop count, tier and target.
+3. Use the recommended purpose-based pair. If a specific result needs diagnosis, compare only the relevant change with the same troop count, tier and target.
 4. Send the troop type requested by an alliance rally leader.
 5. Retreat from bad trades and preserve recovery resources for a useful objective.
 
@@ -57,3 +57,44 @@ The troop counter loop is archers → swords → pikes → cavalry → archers. 
 3. In Island Tactics, use skill cards during the fight instead of treating automatic hero attacks as the only control. Time the actual effect to the dangerous moment.
 4. Keep Bloodnight’s eligible three-hero grid separate from world-map march advice. Check mode-specific effects before spending normal hero materials.
 5. Stop testing when attempts or recovery become costly. Return after one relevant improvement; save coins and keep construction/research running.
+
+## Check the scoring action before spending for an event
+
+1. Read the active stage’s scoring list before using materials. Do not assume skill points score because medals or skill scrolls do.
+2. Where separate stages reward speedup use and completed power, plan a wanted upgrade around both only if their current rules allow it.
+3. Check whether promotion scores before training extra low-tier troops. Keep the useful T3 batch ahead of ranking purchases.
+4. Count the reachable reward before spending; your city and recovery budget still come first.
+
+## Choose alliance event commitments carefully
+
+1. In **Alliance Glory**, choose a quest you can finish before accepting; abandoning can consume the attempt. Use free opportunities before considering coins.
+2. In **Warrior’s Trial**, check the difficulty commitment and remaining ally-help requests. Ask allies at a blocker instead of repeating expensive losses; join eligible boss calls.
+3. Check participation restrictions before changing alliance during an event.
+
+## Collect alliance value without overspending
+
+1. Claim available alliance gifts, completed shared chests and eligible land rewards. Check their expiry or collection limit in the current panel.
+2. Send alliance helps, including healing help when available. Donate to the selected science target within your budget; do not open scarce wood packs merely to maximize donations.
+3. Review Alliance Treasury stock using its own currency balance. Keep enough for a needed relocation or protection item, then compare useful skill points or a prerequisite speedup. Buy XP only for a planned useful level unlock.
+4. Do not interpret a recommendation to join an active alliance as a requirement to spend money or leave your current alliance for advertised gifts.
+
+## Use healing help before spending recovery speedups
+
+1. Check current wounded count, free hospital space and the next fight’s likely cost before engaging again. Your saved115,000 capacity is not a live free-space reading.
+2. If healing accepts alliance help, start an affordable batch that active allies can meaningfully shorten. Watch the actual help reduction before choosing the next batch size.
+3. Use short batches while online with active helpers; use a useful longer batch before leaving. Tiny batches that demand constant attention are not automatically better.
+4. Spend healing speedups for a force needed at a real deadline, after available help. Do not use a universal fixed batch size or assume help removes the resource price.
+
+## Relocate and read the map before sending troops
+
+1. For an alliance move, check the destination’s current eligibility, safety, item price and alliance instructions before recalling marches. Then bring back any troops required by the relocation panel; do not abandon useful cargo casually.
+2. Check the offered alliance-land relocation option before consuming a targeted item. Never assume an expired beginner relocation is still usable.
+3. Treat heavy fog as reduced information, not proof the route is empty. Check current terrain effects when planning arrival times; marsh movement can change a route’s value.
+4. Use the actual season’s resource bonus when comparing otherwise similar tasks, but keep the next purchase’s shortage as the main gathering priority.
+
+## Make one reward-collection pass
+
+1. Open Manage Queues and check its modes/world-map tabs if available, then collect completed tasks and eligible idle rewards.
+2. Collect daily activity milestones, genuinely free recruitment or VIP claims offered by your account, event reward chests and unclaimed reward mail. A red dot or Free label beside a paid offer does not establish a free claim.
+3. Check the reset countdown shown in the game; do not assume the day changes at local midnight.
+4. Stop collecting when the next action requires unwanted spending. Return to useful queues, natural stamina and gathering.
