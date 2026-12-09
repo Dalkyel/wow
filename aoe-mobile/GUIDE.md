@@ -8,10 +8,20 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 2. **Prepare TC16.** Continue Hospital toward15 within the city cap; after TC15 completes, work on Walls15 and its required building chain. Check each next panel before spending.
 3. **Finish the paid Cavalry’s Health1 rank1.** All four Skilled unlocks are already complete. Raise Archers’ Health1 from1 →3, then the other Health1 nodes to3, and research Deployable Troops1.
 4. **Promote a useful archer force.** Some T3 archers already exist, but25,119 T2 archers remain in the citadel. Read the promotion quote and current main-march capacity; promote an affordable batch rather than training more T2 archers.
-5. **Gather wood and stone for the next ready purchase.** TC15 itself is already funded. Keep recovery resources and use chests only for a named new purchase.
+5. **Allocate stored resources for the next ready purchase.** TC15 itself is already funded. Use matching packs, then one shared custom-chest allocation for any gap; keep gathering and recovery resources.
 6. **Keep one main pair and clear jobs.** Mulan/Attila for damage; dedicated gatherers for economy; Joan/Wu Wei as the first rally backup. Keep new level1 heroes unfunded until a useful role justifies the cost.
 
 **Move on when:** finished queues have useful affordable replacements, one usable T3 archer force is growing, and the Health research path is progressing.
+
+## Spend and collect around your current bottleneck
+
+1. Keep an emergency protection or relocation option usable under its actual restrictions. With substantial speedups already stored, hold further speedup purchases unless a quoted shortage appears. Compare useful main-team materials with current stock and prices.
+2. Preserve 6,000 Empire Coins. Check current VIP conversion, remaining XP and next benefit before choosing a complete affordable milestone; do not buy routine timer finishes or resource bundles.
+3. Collect idle mode rewards and use available free attempts. In Island40 and Bloodnight6, improve the mode-specific lineup, positioning or cards before funding normal hero upgrades for an unconfirmed benefit.
+4. Upgrade buildings for the next requirement, research gate, useful hero cap or worthwhile recurring saving. Your shown hero cap60 is not an instruction to upgrade the Tavern or raise the entire roster immediately.
+5. Keep medals, XP and skill materials focused on the main team. Check partner talents and the next actual effect; do not apply a generic three-star or level56 target to every hero.
+
+**Move on when:** routine claims are collected, each optional purchase has a useful named benefit, and construction, fourth-march research and recovery remain funded. Use the currency table in Cheat sheets and the mode/combat routines in Tips and tricks for individual decisions.
 
 ## Civilization — reach Town Center 17
 
@@ -23,7 +33,7 @@ Keep Egyptians. **TC15 is already upgrading**, and its prerequisite purchases ar
 2. Let Hospital12 →13 continue; saved04:20:57 with12/12 help. It is on the longer Hospital15 prerequisite path for TC16.
 3. Let Archery Range11 →12 continue; saved01:59:09 with12/12 help. After collection, use a free builder for a useful requirement rather than automatically taking the range to the city cap.
 4. When **Task Mobilization** is ready, use it with useful building queues that still have time to reduce. Its saved cooldown is04:21:12; readiness must be checked in the game. Do not assume it is available now or that research is affected.
-5. Check each new purchase’s actual quote. Current bank is wood-poor and stone-poor; do not open packs to pay an already-running upgrade a second time.
+5. Check each new purchase’s actual quote. Use banked resources and matching packs before custom chests; do not pay an already-running upgrade a second time.
 
 **Move on when:** TC15 is collected and the next Hospital/Walls requirement is funded.
 
@@ -58,7 +68,9 @@ Keep Egyptians. **TC15 is already upgrading**, and its prerequisite purchases ar
 
 ## Economy — fund your next unlock
 
-Your bank has about **68.9K wood, 2.16M food, 257K stone and368K gold**. Wood is the lowest balance. Gather to match the next prerequisite’s quote and check remaining chest stock before allocating it.
+Your resource totals are about **4.03M wood, 7.27M food, 4.77M stone and 3.8M gold**, including matching items and bank. You also have a **51.3M displayed custom-chest reserve shared across resource choices**. Check the use preview before selecting a resource; it is not51.3M of every resource.
+
+A small bank balance alone is not a funding blocker. Keep the reserve closed until a useful purchase is ready, use bank and dedicated packs first, then select only the remaining gap. Keep gathering for replenishment rather than delaying an affordable milestone solely to fill the bank.
 
 ### Step 1 — give each economic march a job
 
@@ -417,7 +429,7 @@ Bloodnight’s identity, stage and three deployed heroes are already known. The 
 
 1. **Confirm results when collected:** TC15, Hospital13, Archery Range12 and Cavalry Health1 rank1. Do not resend unchanged queues merely to update countdowns.
 2. **Price a new ready purchase:** show the next Hospital upgrade, Walls15 prerequisite chain, a Health rank or archer promotion panel when choosing between them. University14, Walls14 and TC15 no longer need funding.
-3. **Show packs and speedups only for an exact budget.** Bank is about68.9K wood,2.16M food,257K stone,368K gold; closed chest quantities and specialized speedups remain unknown.
+3. **For an exact budget, show the next purchase quote and custom-chest use preview.** Resource and speedup summary stocks are known; selected-resource yield, stack denominations and allocation across purchases still need checking. No need to resend unchanged summary totals.
 4. **Refresh the main formation and deployed archer tier split** before sizing a promotion batch. Total troops and citadel stock are now known; hero assignment, healthy/wounded split, current march capacity and exactT3 count are not.
 5. **Use the established Health route:** archers1, swords/pikes0, cavalry0 researching1 →all rank3 →Deployable Troops1. Share a lock only if it differs, or new ranks after purchases; no repeat of the complete early tree is needed.
 6. **For Excess Gathering pricing,** show its actual activation preview or current city production total only when ready to use it. Its12h payout does not use world gathering rates.
@@ -457,6 +469,16 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 3. Replace finished queues with the next funded step in your city or army path.
 4. Use natural stamina on useful affordable fights before leaving it capped.
 5. Collect gathering returns and send the economic marches out again.
+
+### Use the speedups already stored
+
+Building stock is **13d18h34m**, research **6d20h12m**, training **2d20h33m** and universal **13d15h03m**. Keep healing **1d18h34m** for recovery and forging **15m** for an actual forge job.
+
+1. Price and fund the next useful building or research purchase before accelerating the running task.
+2. Use building items along the TC16–17 prerequisite path and research items along Health3 →Deployable Troops1. Request available help first; check Task Mobilization readiness and current timers before combining reductions.
+3. Use training items for a useful affordable T3 archer promotion batch. Check the actual promotion panel and capacity before choosing its size.
+4. Preserve universal items while matching specialized stock covers the need. Do not buy more speedups with Alliance Coins or Empire Coins merely to increase this reserve.
+5. Requote each successive step. These stocks do not prove the entire TC17/fourth-march route can be completed immediately.
 
 ### Before using speedups
 

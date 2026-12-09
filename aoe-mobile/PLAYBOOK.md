@@ -12,6 +12,13 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |Economy|Gather wood/stone for the next quoted purchase; keep full productive assignments and use Market capacity only when needed.|Funded requirements and recovery|
 |Heroes|Mulan38 + Attila30 for damage, Josephine for recovery. Use62.5K shared skill points selectively; shown cap60 permits planning later skills.|One strong pair; no mass reserve leveling|
 
+## Reward and spending pass
+
+1. Claim idle mode income and offered free attempts; use the client reset and cap, not a fixed external schedule.
+2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing62.5K skill points before buying more. Substantial building/research speedups are already stored; defer further speedup purchases until a quoted gap appears.
+3. Keep the6,000 Empire Coin reserve. Save for a priced complete useful VIP or event milestone, rather than routine pulls and timer finishes.
+4. Use Island placement/cards, arena counters where allowed, Borderland buffs and Survivor movement before buying materials for an assumed mode benefit. Keep Bloodnight's defense grid separate.
+
 ## When you are blocked
 
 |Blocker|Do this next|
@@ -29,11 +36,18 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 1. Collect TC15, Hospital13 and Archery Range12 only when finished. All current construction has12/12 help and is already paid.
 2. Continue Hospital13 →14 →15 within the cap and actual prerequisite rules. After TC15, inspect Walls15 and its named prerequisite chain.
-3. Prepare1.8M of each resource for TC16 itself, plus prerequisites separately. Wood and stone are current bank shortages; do not repay TC15 or old University/Walls requirements.
+3. Prepare1.8M of each resource for TC16 itself, plus prerequisites separately. Use matching packs and one shared custom-chest allocation to fill the quote; a low bank is not the whole budget. Do not repay TC15 or old University/Walls requirements.
 4. Inspect Smithy access after collecting TC15; current gear remains locked. Use Collective Project for a first building-type construction when applicable.
 5. Check Task Mobilization when ready; saved cooldown04:21:12 is not present readiness. Use with useful long construction timers, preserving research and promotion funds.
 
 **Move on when:** a free builder advances a funded TC16 requirement and useful recovery/army work remains affordable.
+
+## Use the stored development reserve
+
+1. Price a ready Hospital/Walls requirement, Health rank or useful archer promotion. Use bank and matching resource items first; allocate the51.3M displayed custom-chest reserve once and check its selected-resource preview.
+2. Accelerate funded critical work with13d18h34m building stock or6d20h12m research stock after available help. Requote each next step rather than assuming the entire route is covered.
+3. Use2d20h33m training stock for a useful promotion batch when its force is needed. Preserve13d15h03m universal time while specialized items cover the task.
+4. Keep1d18h34m healing stock for useful recovery. Do not buy extra resource bundles or speedups just to stockpile them.
 
 ## Next research session
 

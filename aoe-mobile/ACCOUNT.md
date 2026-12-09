@@ -13,12 +13,12 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |VIP / XP|5 / about27.9K toward52.5K; not refreshed|
 |Empire Coins|20,755; reserve6,000; above reserve14,755|
 |Marches / heroes|3 deployable marches; two heroes per formation; third slot atTC17|
-|Stamina / merits|87/100 /11|
-|Banked wood / food / stone / gold|About68.9K /2.16M /257K /368K|
+|Stamina / merits|98 natural stamina inferred from overview; item stamina60; merits11 not refreshed|
+|Banked wood / food / stone / gold|Approximately0.10M /2.20M /0.49M /0.60M, inferred from rounded total minus in-items values|
 |Shared skill points|About62.5K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource abbreviations are rounded. Banked balances exclude packs and gathering cargo. XP books, speedups, medals, scrolls and next purchase prices remain unshown.
+Resource abbreviations are rounded. The resource overview separates in-items amounts from totals; inferred bank differences are approximate. Do not add a total to its in-items amount. Gathering cargo is not counted here. XP books, medals, scrolls and next purchase prices remain unshown.
 
 ## Construction and research queues
 
@@ -44,7 +44,27 @@ Current building/research-speed bonuses are8% and18%. Requote new purchases; do 
 
 ## Production and resource stock
 
-Packs/chest quantities remain unconfirmed. Current total hourly city production and world gathering rates need refreshing after city and army changes; old trip output, cargo and city building rates are not carried forward. Do not project Excess Gathering's exact payout from an obsolete production total.
+|Resource|In items|Total shown, including bank|
+|---|---:|---:|
+|Wood|3.93M|4.03M|
+|Food|5.07M|7.27M|
+|Stone|4.28M|4.77M|
+|Gold|3.2M|3.8M|
+|Custom Resource Chest|51.3M shared displayed value|51.3M shared displayed value|
+|Stamina|60|158 including natural stamina|
+
+Custom chests are one shared pool, not51.3M of each resource. Stack denominations and resource-specific conversion/selection previews remain unknown; do not guarantee equal selected-resource yield or add this pool into each total. Resource totals already contain their matching in-items amounts.
+
+|Speedup category|Saved stock|Minutes|
+|---|---|---:|
+|Universal|13d15h03m|19,623|
+|Building|13d18h34m|19,834|
+|Research|6d20h12m|9,852|
+|Training|2d20h33m|4,113|
+|Healing|1d18h34m|2,554|
+|Forging|15m|15|
+
+Overlapping views show the same building/research/training/healing stocks; counted once. Universal time is one flexible pool, not an additional allocation available in full to every category. Item denominations remain unknown, so exact timer coverage must allow for rounding/overuse. Current total hourly city production and world gathering rates need refreshing after city and army changes; old trip output, cargo and city building rates are not carried forward. Do not project Excess Gathering's exact payout from an obsolete production total.
 
 |Displayed production modifier|Food/Mills|Wood/Lumber Camps|Stone/Quarries|Gold Mines|
 |---|---:|---:|---:|---:|

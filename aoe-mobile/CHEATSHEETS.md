@@ -12,7 +12,7 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Shared resource chests|Choose the missing resource and open only the amount needed. Count each shared stack once.|
 |Safe resource chests|Keep flexibility for major unlocks and recovery; use them when they fund a worthwhile step.|
 |Construction speedups|Finish a required build when a useful funded follow-up can start. Collect help first.|
-|Research speedups|Prioritize the useful T3 archer unlock and fourth-march prerequisites.|
+|Research speedups|Prioritize Health research and Deployable Troops for the fourth march; all Skilled unlocks are complete.|
 |Training speedups|Use for a needed T3 promotion batch or required troop replacement.|
 |Healing speedups|Recover a force needed for an important alliance objective.|
 |Universal speedups|Use for the critical remainder after the correct specialized category.|
@@ -31,6 +31,22 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Timed resource or capacity boosts|Activate with a ready activity that benefits during the window.|
 |Event currency and choice rewards|Prioritize useful rewards before expiry; preserve non-expiring flexible choices.|
 
+## Use your stored resources and speedups
+
+|Reserve|Recommended use|
+|---|---|
+|Resource totals: wood4.03M, food7.27M, stone4.77M, gold3.8M|These totals include matching items and bank. Use bank and matching packs for one quoted purchase; do not add in-items amounts again.|
+|Custom Resource Chest:51.3M displayed shared value|Allocate once across choices. Check selected-resource yield and use only enough for the remaining purchase gap; keep the rest flexible.|
+|Building:13d18h34m|Advance funded Hospital/Walls/Market and Town Center requirements after available help.|
+|Research:6d20h12m|Advance Health prerequisites and Deployable Troops after funding the next rank.|
+|Training:2d20h33m|Promote a useful T3 archer batch under the actual promotion-panel rules.|
+|Universal:13d15h03m|Preserve flexibility; use only for a justified remainder after the matching category.|
+|Healing:1d18h34m|Reserve for a force needed at a real combat deadline.|
+|Forging:15m|Save for an available useful forge job.|
+|Stamina:60 in items,158 total shown|Use naturally regenerating stamina first for useful activities; save non-expiring items for worthwhile rewards.|
+
+Hold routine purchases of additional resources and speedups. These reserves change the budget: price the next useful upgrade and open the needed items rather than waiting solely because the bank looks low. Exact item denominations and future route costs are not yet priced.
+
 ## What not to do
 
 These rules protect your current Town Center, T3 archer and fourth-march plan. Reassess them when those goals change.
@@ -47,7 +63,7 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 |Rush a queue with no useful funded follow-up|Prepare the next purchase and collect available help first.|
 |Upgrade every city building to the cap before advancing|Follow the next Town Center or research prerequisite chain.|
 |Max every Defense 1 node to rank 5 just to unlock T3|Reach the required rank 3, then research the matching Skilled unit.|
-|Train masses of T2 troops merely to fill idle queues or increase power|Unlock T3 archers and promote a useful affordable batch.|
+|Train masses of T2 troops merely to fill idle queues or increase power|Skilled Archers is complete; promote a useful affordable batch.|
 |Promote the whole army at once|Build up the main archer formation while retaining construction, research and healing resources.|
 |Spread XP, universal medals and scrolls across every hero|Develop Mulan and one selected partner; give other heroes a specific job first.|
 |Push the four current gatherers above 25 without a specific payoff|Keep them working and buy only a reachable economy improvement worth the XP.|
@@ -161,11 +177,30 @@ The displayed 62.5K is a rounded shared balance. Upgrade prices and book/scroll/
 |---|---|
 |Real-money packs, subscriptions and paid hero offers|Skip; free-to-play only.|
 |Coins for routine resources or timer finishing|Skip while resources and useful queues can be managed normally.|
-|VIP XP|Save toward a complete useful level while preserving the reserve. VIP6 is not affordable now.|
+|VIP XP|Save toward a complete useful level while preserving the reserve. Check current XP, next benefit and the purchase preview before choosing a budget.|
 |Coin XP books or skill materials|Consider only for a selected hero’s useful reachable upgrade after checking existing stock.|
 |Wheel spins|Only for a fitting hero and an affordable reward milestone above the coin reserve.|
-|Alliance shop|Compare useful development items with emergency shield and teleport needs.|
+|Alliance shop|Retain usable safety items; defer more speedups while existing stock covers the plan. Compare selected-hero materials with actual inventory.|
 |Merchant speedups for ordinary resources|Buy only if the price does not delay the next important unlock.|
+
+## Currency and shop priorities
+
+Spend toward a useful milestone. Compare prices within the same currency; a discount alone does not make an item worth buying. Check current stock, reset countdown and item restrictions.
+
+|Currency or token|Recommended policy|
+|---|---|
+|Alliance Coins|Keep a usable emergency shield or relocation option. You already hold substantial building/research speedups, so defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 62.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
+|Empire Coins|Keep 6,000 in reserve. The saved 20,755 leaves 14,755 for a defined worthwhile milestone. Check the actual VIP conversion and benefit; avoid ordinary timer finishes, resource purchases and scattered wheel spins.|
+|Tactic Coins|Compare useful skill points with materials for equipment you can actually forge and use. Buy XP for a chosen unlock; collect mode income regularly.|
+|Arena Silver|Compare useful selected-hero medals and skill points. Save gear or ring purchases for an available system and a named upgrade. Use free attempts before considering extra entries.|
+|Military Exercise currency|Compare useful discounted research or construction speedups where offered. Buy combat consumables only for a planned use.|
+|Merit|Save until a useful offer fills a named gap; stored speedups and resource reserves already cover substantial work. Do not incur expensive troop losses merely to earn currency.|
+|Gleaming Coins, if available|Compare medals and skill materials for a hero you intend to keep using. King Derrick ownership alone is not a reason to fund his medals.|
+|Marshal Marks, if available|Save for a selected hero's reachable star milestone. Avoid spreading purchases across the roster.|
+|Limited-event currency|Check expiry, carryover and leftover conversion. Buy an attainable useful reward, then use expiring leftovers before the deadline.|
+|Recruitment tokens|Claim genuinely free attempts. Time optional stock to attainable recruitment rewards only when the token is valid and eligible; avoid coin top-ups for a random batch.|
+
+A territory-limited relocation or urgent shield may have special restrictions. Confirm that it will work for the emergency you are preparing for. Do not interpret an earning cap as a wallet cap or spend only to empty a balance.
 
 ## Quick decisions
 

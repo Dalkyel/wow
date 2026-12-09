@@ -4,6 +4,8 @@ Small habits that make the progression plan easier to sustain.
 
 ## Save speedups for useful transitions
 
+You already have13d18h34m building and6d20h12m research items. Use them for useful funded transitions before buying more; keep13d15h03m universal time flexible.
+
 1. Request alliance help when a building or research begins.
 2. Collect available help before accelerating it.
 3. Fund the next useful purchase before finishing the timer.
@@ -76,7 +78,7 @@ The troop counter loop is archers → swords → pikes → cavalry → archers. 
 
 1. Claim available alliance gifts, completed shared chests and eligible land rewards. Check their expiry or collection limit in the current panel.
 2. Send alliance helps, including healing help when available. Donate to the selected science target within your budget; do not open scarce wood packs merely to maximize donations.
-3. Review Alliance Treasury stock using its own currency balance. Keep enough for a needed relocation or protection item, then compare useful skill points or a prerequisite speedup. Buy XP only for a planned useful level unlock.
+3. Review Alliance Treasury stock using its own currency balance. Keep enough for a needed relocation or protection item, then compare useful main-team materials with existing stock. Building and research speedups are already substantial; buy more only for a quoted gap. Buy XP only for a planned useful level unlock.
 4. Do not interpret a recommendation to join an active alliance as a requirement to spend money or leave your current alliance for advertised gifts.
 
 ## Use healing help before spending recovery speedups
@@ -99,3 +101,40 @@ The troop counter loop is archers → swords → pikes → cavalry → archers. 
 2. Collect daily activity milestones, genuinely free recruitment or VIP claims offered by your account, event reward chests and unclaimed reward mail. A red dot or Free label beside a paid offer does not establish a free claim.
 3. Check the reset countdown shown in the game; do not assume the day changes at local midnight.
 4. Stop collecting when the next action requires unwanted spending. Return to useful queues, natural stamina and gathering.
+
+## Make game modes a useful daily routine
+
+1. Claim available Island Tactics and Battlefield Survivor idle rewards on login and before leaving. Read the actual accumulation cap; do not assume every mode has the same timer.
+2. Use the free Military Exercise or Apex Arena attempts shown by your account. Choose manageable opponents and arrange counters where the editor allows it; do not buy extra attempts routinely.
+3. At Island40, try placement, target focus and card timing before buying upgrades. Check which normal stats carry into the mode; do not promote world-map troops solely to solve an Island stage.
+4. In Lost Borderland, explore useful watchtowers and collect buffs before challenging stronger armies. In Survivor, improve movement and ability choices.
+5. Follow the current event calendar and alliance instructions for bosses. Use eligible developed formations, and check Rare Tribe full-reward attempts before spending stamina.
+6. Stop repetitive failures after a few purposeful changes. Return to gathering and useful city/research queues while waiting for a meaningful improvement.
+
+World-map march slots, heroes per troop and separate mode lineup slots are different limits. Check each editor; the saved three world-map marches do not establish a four-team arena or five-march boss setup. Keep Bloodnight6's eligible defense grid separate.
+
+## Apply combat mechanics to a purchase decision
+
+1. Read the enemy's troop class. Favor swordsmen as targets for your main archers and avoid comparable cavalry; use Joan/Wu Wei pikes as the developed cavalry-counter option when appropriate.
+2. Match heroes to the actual troop type and useful style bonuses. Keep Mulan/Attila as the main damage pair; at TC17, inspect Mulan/Attila/Josephine's three-hero bonuses and skill effects.
+3. Review the selected partner's talents as well as the leader's. Match each equipped skill's Might, Strategy or Armor scaling and its combat or economy job.
+4. Before replacing a skill, compare named effects, targets, uptime and stacking restrictions. Two similar debuffs may overlap without making every other effect of the weaker skill useless.
+5. Judge a useful T3 archer batch by affordable field strength and recovery cost. A troop counter, matching bonus or larger power number alone does not guarantee a good trade.
+
+Use exact client tooltips for mastery requirements and reset prices. Do not budget a guaranteed damage increase from adding displayed bonus percentages, assume every duplicate effect stacks, or replace a developed hero with level1 Leonidas solely for a counterattack label.
+
+## Level and rank heroes for a specific benefit
+
+1. Keep Mulan at38 while pricing a worthwhile next target. Give Attila or the selected recovery partner a useful reachable unlock before funding the level1 reserves.
+2. Inspect the next star's actual effect and medal cost for the chosen main team. Josephine already has3 full stars; do not apply an all-heroes-to-three-stars rule blindly.
+3. Count only remaining ranks for an owned hero. Recruitment cost is not another payment for ownership, and a partial star is not a completed star.
+4. Inspect each hero's own skill pool and current locks. A level56 option is a potential investment only when its specific effect and full material route justify it.
+5. Check talent reset cost in the client. A talent reset does not establish a refund of medals, scrolls or skill points.
+
+## Check shared-tribe XP before making it a routine
+
+1. If you want to investigate shared XP, use two safe, developed marches against one manageable ordinary tribe. Record stamina and participating heroes' XP before the attack.
+2. Check stamina after issuing each attack and compare XP after the battle; include wounds and healing cost. Stop if a second march costs more than expected.
+3. Adopt the method only if your game confirms a worthwhile reward per stamina. Do not promise free secondary attacks or send fragile reserves into losses.
+
+Keep productive gathering and scheduled alliance work ahead of this optional check. You currently have three world-map marches; a five-march example is not an available setup.
