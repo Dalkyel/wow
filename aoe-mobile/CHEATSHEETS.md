@@ -120,7 +120,7 @@ Prerequisite buildings, research, promotion and recovery cost extra. Do not re-b
 |Hero or formation|Next recommendation|
 |---|---|
 |Mulan 38, archers|Keep as working commander at 38. Confirm the new equipped level-1 skill before further XP spending.|
-|Attila 30|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Prioritize a useful level38 unlock when funded.|
+|Attila 30|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Target level38 for Infuriation when its acquisition and upgrade are funded.|
 |Josephine 30, three stars|Choose for recovery and repeated fights; Warcry is already10. Planned sustain third hero at TC17.|
 |Rani 25|Compatible fallback; Warrior Queen targets the next hero. Hold at25 without a specific assigned unlock.|
 |Darius 25 + Narses 25, cavalry|Dedicated gathering pair: Efficient Harvest on Darius, Rapid Gathering on Narses. Check the current total. Choose the next shortage; keep25.|
@@ -138,7 +138,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 |Hero|Next level decision|Talent priority when points are available|
 |---|---|---|
 |Mulan 38|Hold at 38; both customizable slots are equipped.|Keep activated Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
-|Attila 30|Target 38 after Mulan if selected as partner.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
+|Attila 30|Target38 for Infuriation; Mulan is already38.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
 |Josephine 30|Target 38 after Mulan if selected; otherwise hold for the planned TC17 sustain slot.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
 |Rani 25|Hold at25 as fallback; target38 only for an active role needing its unlock.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
 |Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
@@ -217,6 +217,19 @@ A territory-limited relocation or urgent shield may have special restrictions. C
 |Reset|Read the current confirmation price and scope. No automatic refund of other hero materials.|
 
 Mulan's learned Mastery and Intrepid Warrior stay. Review Attila's own reachable tree; keep the four gatherers' economy routes. A later mastery target does not justify immediate roster-wide leveling.
+
+## Compare hero improvements by their actual contribution
+
+|Comparison|Use this rule|
+|---|---|
+|Mulan versus a higher directory rating|Keep the developed archer plan; compare actual eligible kits and costs rather than max-stat or simulated ranking.|
+|Attila's personal damage versus support value|Count Annihilator's formation double-attack role; his value is not only his own damage.|
+|Josephine's damage versus recovery|Warcry's damage and recovery both scale with Might and follow normal attacks. Compare useful damage plus units recovered.|
+|Gao Meng's damage versus support|His signature protection and commander support scale with Armor; evaluate the supported commander and surviving troop.|
+|Joan/Wu Wei versus Leonidas1|Keep the developed backup until a priced improvement justifies replacing a member.|
+|Combat signature versus gathering job|Equip the actual economy skills and inspect economy talents; do not fund a combat signature merely to improve a gatherer's power.|
+|Another hero with a compatible unit type|Check signature trigger, scaling, pool gates, available slot and full material cost before adding a new investment.|
+|Preview or unavailable hero|Keep unfunded; availability and acquisition must be confirmed first.|
 
 ## Quick decisions
 

@@ -99,7 +99,7 @@ Keep these two dedicated pairs. **No partner-testing rotation is needed:** each 
 3. Assign resources by your next shortage. These economy skills affect **all resources**; Cleopatra is not inherently a wood specialist and Darius is not inherently a stone specialist. Redirect them when the budget changes.
 4. Send enough troops to carry the useful amount left in the node. More load does not itself increase gathering speed; avoid excess troops when their capacity is unused.
 5. Use the formation’s displayed total once. Do not add its component skills or talents to that total again. Compare full-trip useful returns only if a displayed effect is unclear; no routine reshuffling is required.
-6. For the fourth march, inspect available unused heroes’ gathering pools and the cost of reaching their useful unlock. Léo, Queen Dido and Yi Sun-shin are owned but only level1; do not raise all three now. Fund one compatible pair only when the fourth formation is close to deployment. TC17’s third hero slot is a different unlock; plan each team’s extra economy member after it opens.
+6. For the fourth march, inspect available unused heroes’ gathering pools and the cost of reaching their useful unlock. King Derrick has Efficient Harvest available at level25 and is a candidate to price. Léo, Queen Dido and Yi Sun-shin are also owned at level1; compare compatible pairs and their actual useful pools rather than raising all candidates. Fund one compatible pair only when the fourth formation is close to deployment. TC17’s third hero slot is a different unlock; plan each team’s extra economy member after it opens.
 
 **Read the three economy effects separately:** gathering speed reduces time at a node; extra gathered resources improve yield under that effect’s rules; carrying capacity limits the load you can bring home. Travel time also affects resources per hour. Compare current totals only once; a percentage-point difference is not the same as that percentage more whole-trip income.
 
@@ -244,6 +244,33 @@ These are **two-hero formations available from the saved roster**, not completed
 |Compatible fallback when Attila is unavailable|**Mulan38 + Rani25**|**Warrior Queen** grants double attack and Might to the next hero. Check who receives that effect in the actual slot order; it is targeted support, unlike Attila’s all-hero effect. Keep her available without automatically funding another partner to38.|
 |Balanced third-hero formation after TC17|**Mulan + Attila + Josephine**|Combines Mulan’s damage, Attila’s double-attack support and Josephine’s recovery. This is a future recommendation; the third slot is not unlocked yet.|
 
+### Compare your owned heroes by the job you need
+
+|Job|First choices from your developed roster|Reserve or next decision|
+|---|---|---|
+|Main archer damage|Mulan38 leading, Attila30 supporting.|Josephine30 joins atTC17; Rani25 is a compatible targeted-support fallback.|
+|Recovery for the main archers|Josephine30; Warcry damage and recovery scale with Might.|Keep her normal-attack synergy; do not switch her to Strategy merely because she heals.|
+|Pike backup|Joan25 + Wu Wei25, with normal-attack counterattack signatures.|Leonidas1 remains a future candidate; compare funded development and actual effects before replacing this pair.|
+|Sword backup|Josephine30 + Gao Meng25, when Josephine can leave the main force.|Gao Meng's signature protection and commander support scale with Armor. A low personal damage score does not measure that support contribution.|
+|Cavalry backup|Rani25 + Narses25 when requested and eligible.|Darius25 + Narses25 is a fallback that borrows both from economy. Do not dismantle productive gathering for routine combat.|
+|Current gathering|Cleopatra25 + Nino25; Darius25 + Narses25.|Keep the actual economy skills and talents; their combat signatures do not set gathering returns.|
+|Fourth gathering march|Price King Derrick1 →25 for Efficient Harvest and a compatible unused partner.|Queen Dido's sword compatibility makes her a candidate to inspect; check her useful economy pool and full cost. Preserve established pairs.|
+|Other reserves|Hold Axel15, Tokugawa1, Queen Dido1, Henry V1, Yi Sun-shin1, Sejong1, Cui Ruyi1 and Léo1 unless a defined formation needs them.|A different damage type, support kit or directory rank is not an instruction to level another team.|
+
+The full comparison covers every library hero separately. Your personal spending order depends on ownership, current investment, useful unlocks and activity; later-season or preview heroes do not enter the budget merely because their maximum stats are larger.
+
+### Attila — develop the partner's support engine
+
+Keep **Mulan leading with Attila as the damage partner**, using archers. Annihilator can give all heroes in this formation double attack, supporting Mulan's normal-attack follow-ups. It does not establish a buff to every allied formation in a rally. Nomadic Strength is Attila's commander skill and does not activate while Mulan leads.
+
+1. Keep Attila's saved Annihilator8 and equipped customizable slot8. Compare their next-rank effects and prices before spending the shared62.5K skill points; neither upgrade is an automatic purchase without the quote.
+2. Use **level38 → Infuriation** as his next defined XP target when the desired skill is affordable. Armor Piercer is the level25 pool option. Confirm the actual equipped slot's name rather than identifying it from the level alone.
+3. Inspect his first completed-star benefit and remaining medal cost alongside Mulan's next useful rank. Attila currently has0 full stars. Commander-support effects can make a partner's medals valuable, but partial ranks are not a completed-star unlock.
+4. Keep **Act of Mercy, Weak Spot Attack, Warrior's Hymn and Critical Insight** as level56 pool choices for later comparison. The current38 target does not require buying them now. Read who receives Warrior's Hymn before choosing a future slot order.
+5. Review reachable troop-matching and useful Might/support talents on Attila's own tree. No reset, full51-point build, ring or mount purchase is required for this early formation.
+
+Do not apply a final-star Annihilator preview to your current zero-star hero. A later build's gear, critical-rate effects and fixed three-hero slots are not active just because the library lists them. Keep Josephine as the recovery alternative and the planned third member atTC17.
+
 ### Which pair should you send to each activity?
 
 |Activity|Default decision for your account|When to change it|
@@ -307,7 +334,7 @@ The large circles are milestones along the tree. The small circles around them a
 |---|---|---|
 |Mulan38, leader|Keep Military Tactics Mastery and Intrepid Warrior. Compare an unlearned combat node beside Intrepid with the connected route and actual gate for Strength in Numbers.|Do not repurchase learned nodes, fill every optional rank, or reset a working build.|
 |Attila30, damage partner|Check his own troop-matching mastery and reachable Might, normal-attack or secondary-strike effects against Annihilator and his equipped skills. Read Intrepid Warrior if it is available in his connected tree.|Do not assume Mulan's allocation covers Attila or that the same named talent is available at the same location.|
-|Josephine30, recovery alternative and planned third hero|Match talents to Warcry's actual recovery scaling and useful troop or commander effects. Read personal damage and recovery bonuses separately.|Do not copy a Strategy build solely from a generic hero-style example.|
+|Josephine30, recovery alternative and planned third hero|Warcry's normal-attack follow-up damage and troop recovery both use Might scaling; prioritize relevant Might/recovery and useful troop or commander effects. Read personal damage and recovery bonuses separately.|Do not copy a Strategy build solely from a generic hero-style example.|
 |Joan25 and Wu Wei25, pike backup|Use reachable troop-matching, relevant damage and survival effects for their actual formation. Check whether rally-specific nodes require leading rather than merely joining.|Avoid a reset or new level target for an occasional rally contribution.|
 |Dedicated gatherers|Keep Gathering Speed and Gather Resources on their own connected routes, with enough load and useful travel effects.|Do not remove economy nodes because a combat-only build says to skip gathering.|
 

@@ -64,9 +64,9 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 1. Keep Mulan at 38. Military Tactics Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies are already active. Keep them. Compare the next unlearned combat node beside Intrepid with the route to Strength in Numbers; do not fill every repeated label automatically or reset this useful allocation.
 2. Use Attila30 as Mulan’s default archer damage partner; choose Josephine30 when recovery limits repeated fights. Rani25 remains a compatible fallback. No full partner-testing rotation is required.
 3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat62.5K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
-4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop the selected partner toward 38 next when funded.
+4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop Attila toward38 for Infuriation when its acquisition and upgrade are funded; do not substitute the level56 endgame loadout.
 5. Keep gatherers at 25 and reserves unfunded until a specific reachable benefit or new formation requires them.
-6. Review Attila's own reachable combat talents and Josephine's recovery scaling. Check owner/commander/troop scope, activity conditions and one-copy restrictions before duplicating a major talent; no reset or exact new route is prescribed.
+6. Review Attila's own reachable combat talents and Josephine's Might-scaled recovery. Check owner/commander/troop scope, activity conditions and one-copy restrictions before duplicating a major talent; no reset or exact new route is prescribed.
 
 ## What can wait
 
@@ -94,7 +94,7 @@ Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enou
 2. Keep Darius25 + Narses25 with cavalry as the second dedicated gathering team; use Efficient Harvest and Rapid Gathering on their respective owners. Send them to the next needed resource. Check their current bonus and assignment before choosing the next node.
 3. Use Mulan’s combat formation for extra safe gathering only while it has no combat job. Keep its combat talents.
 4. Keep the four gatherers at25; choose reachable Gathering Speed/Gather Resources talents and useful economy-skill ranks before more XP. No partner-testing rotation or reset is required.
-5. Prepare a further economy pair only as the fourth march unlock approaches; do not raise every level1 gathering candidate now.
+5. Prepare a further economy pair only as the fourth march unlock approaches. Price King Derrick1 →25 for Efficient Harvest alongside compatible unused candidates; keep the two existing economy pairs intact and do not raise every level1 hero.
 
 ## Choose the combat pair by activity
 

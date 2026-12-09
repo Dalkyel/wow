@@ -522,3 +522,167 @@ Guide says all support trees work; retain as community-supported architecture bu
 Do not import style table's Josephine-as-Tactician or Leonidas-as-Marshal examples: current roster confirms both Warrior. Marshal examples also conflict with its own linked-style listings. Do not treat generic style alone as stat scaling. Free resets still conflict with older100-coin guidance; client price remains needed. Exact51-point curve, six gate schedule and percentage-always-beats-flat claim are not adopted as measured account rules. Site automatic builds/calculators remain under calibration/demo notice; written database claims need per-effect checks when investment changes.
 
 Account actions: Mulan38 retains learned Mastery/Intrepid and useful damage nodes; next-node/Strength in Numbers panels remain specific missing evidence. Attila30 review his own reachable mastery/Might/normal/secondary effects and possible Intrepid only if present; Josephine30 inspect Warcry recovery scaling; Joan/WuWei backup stays affordable; four25 gatherers retain economy talents. No urgent level50/56 push or reset. Source serves as conceptual checklist rather than a guaranteed optimal click route.
+
+## Hero directory coverage check — December9,2026
+
+https://aoemdb.com/en/heroes/ opened, build1.15.103.10017/data2026-12-04. Lists131 heroes including38 early-server previews; compared with existing hero-catalog131 entries:93 seasonal/38 preview. Names/coverage match; no missing hero added. directoryReview metadata records limited scope without falsely updating every profile's review. Existing catalog already contains troop/style, signature/commander, six named pool choices with25/38/56 gates, individual source, editorial role and talent direction. Directory max160/25-rank stats and automated tier scores do not describe Dalkyel's heroes.
+
+Fresh individual checks:
+- https://aoemdb.com/en/heroes/hua-mulan/ readable: Archer Warrior, Starchaser/Flying Swallow, Armor Piercer25, Infuriation38, Act of Mercy/Weak Spot Attack/Double Attack/Furious Charge56 match saved catalog. Automated slot3/late-season optimal loadout is demo/calibration and does not replace current Mulan-led owned formation.
+- https://aoemdb.com/en/heroes/king-derrick/ readable: Sword/Archer Warrior, Grace and Blessings/Defensive Slungshot and six pool entries match catalog; Efficient Harvest25, Sunder38, Windfall/Fearless Frontrunner/Earth Crush/Righteous Judgement56. Displayed35.2% gathering effect not assumed to be level1 or account-owned. Added candidate-to-price for fourth economy march at25, not immediate investment; no combat-signature leveling for economy. Seasonal labels are not acquisition proof.
+- https://aoemdb.com/en/heroes/leonidas-i/ readable: Pike Warrior, Unyielding Soul/Firm Strike and pool match catalog. Signature has bounded normal-attack-triggered counterattack; leader skill area attack scales with own lost units. Distinguish base signature and5-star upgrade, no24% max-star assumption for level1 zero-star hero. Specific note added to reference only. No new personal combat superiority forecast.
+- https://aoemdb.com/en/heroes/josephine/ returned challenge; directory confirms Sword/Archer Warrior, but individual skill text not freshly reverified. Previously saved values retained with existing source scope.
+
+No claim of reading all131 profiles in this turn. No bulk copy of max-stat tables or rating imports. Generic library stays Markdown-only; webpage receives only actionable King Derrick fourth-march candidate consideration and ownership/role constraints. No ownership, levels, equipment or purchases changed.
+
+## Attila individual review — December9,2026
+
+https://aoemdb.com/en/heroes/attila-the-hun/ opened in full, footer build1.15.103.10017/data2026-12-04, hero lastupdated2026-11-26. Cavalry/Archer Warrior; Annihilator signature and Nomadic Strength leader-only skill match catalog. Base displayed signature grants all formation heroes double attack; final5-star preview adds commander Might and Might-damage benefits. Do not apply its30%/35% display to Dalkyel's actual signature8 without skill-level tooltip. Star table RankI grants commander Might on Annihilator activation, RankIII increases activation chance, RankV commander Might damage; current0 full stars means not assumed active. Price actual remaining ranks; no blind universal medal allocation.
+
+Pool verified: Armor Piercer25,Infuriation38,Act of Mercy/Weak Spot Attack/Warrior's Hymn/Critical Insight56. Infuriation follows normal attack and gives owning hero Might; fits a specific38 target rather than immediate56. Current equipped slot8 name remains unconfirmed despite25 being the only early catalog choice; not inferred as observed. Warrior's Hymn targets next hero, Critical Insight described all-hero crit/armor effect; later options only, not current purchases. Existing user level30,0stars,15/8/8/locked retained, no game changes recorded.
+
+Mulan-led Attila partner is preserved by skill-trigger compatibility and investment, not by automatic S rating,82.9% win rate, optimal ring/Red Hare/51-point recommendation or unknown late-season trios. Own-tree talent availability/path still requires client. No free resets, exact double-attack stacking or rally-wide support inferred. Website receives concrete Attila development steps; generic catalog note and hero reference refreshed, stale deployed-Mulan/Rani assertion removed in favor of unknown current assignment.
+
+## Complete131-hero comparison — December9,2026
+
+User explicitly requested all-hero comparison and data update. Every131 catalog profile attempted, direct page skill sections parsed for125; six verification-blocked URLs recovered through indexed primary-source page text, flagged separately. Full semantic/core comparison: rarity, troop types, style, signature name, commander name and six pool entries/gates. All131 match saved core fields; zero invented corrections. Added4 numeric attribute rows per hero (base, growth, source max preview), structured signature/commander text features and per-profile retrieval/review metadata. Max preview is sourceLv160/25ranks (5fullstars), not current owned stats or a verified extrapolation formula. Role/talent directions remain editorial; simulation ratings, automatic gear/build rankings and minimum-viability labels excluded.
+
+All131 profiles now have explicit review records. Six indexed recoveries: Josephine,RaniDurgavati,ToyotomiHideyoshi,HenryV,AlexanderTheGreat,JiFa. Retrieval status distinguishes indexed primary-source text from direct page success. Preview pages can show older1.15.103.10009 data while directory is1.15.103.10017; no universal fresh source build asserted. No account progress/purchase/ownership update inferred. Attribute tables and textual scaling descriptions remain community-source data, not official confirmation.
+
+HERO_COMPARISON.md is generated alongside HERO_LIBRARY.md, both excluded from the action-only webpage. Comparison groups93 seasonal/38preview entries; includes compatibility, editorial role, scaling and text features, not universal numerical ranking. Signature/commander features extracted only from base descriptions; sparse features do not prove no other effect. Damage-type mentions may describe a buff/debuff rather than damage dealt and are not presented as attack types. No verbatim long skill descriptions or formula-based optimal builds copied into maintained outputs.
+
+Personal conclusions: keep Mulan/Attila archer core and Josephine recovery/third-slot plan; Warcry recovery/damage use Might, GaoMeng protection/commander support use Armor. Keep Joan/WuWei pikes rather than unpricedLeonidas1 replacement, and retain productive gatherers. KingDerrick's25EfficientHarvest is a future fourth-march candidate; inspect QueenDido's economy options and sword compatibility before funding a pair. Other reserves remain on hold. No trial of every combination, free reset or broad roster leveling prescribed.
+
+|Hero|Primary profile|Retrieval|Core comparison|
+|---|---|---|---|
+|Ashoka|[Profile](https://aoemdb.com/en/heroes/ashoka/)|direct-page|Matches prior fields; attributes/features added|
+|Attila the Hun|[Profile](https://aoemdb.com/en/heroes/attila-the-hun/)|direct-page|Matches prior fields; attributes/features added|
+|Axel|[Profile](https://aoemdb.com/en/heroes/axel/)|direct-page|Matches prior fields; attributes/features added|
+|Baldassi|[Profile](https://aoemdb.com/en/heroes/baldassi/)|direct-page|Matches prior fields; attributes/features added|
+|Bellevue|[Profile](https://aoemdb.com/en/heroes/bellevue/)|direct-page|Matches prior fields; attributes/features added|
+|Boudica|[Profile](https://aoemdb.com/en/heroes/boudica/)|direct-page|Matches prior fields; attributes/features added|
+|Bushra|[Profile](https://aoemdb.com/en/heroes/bushra/)|direct-page|Matches prior fields; attributes/features added|
+|Cleopatra VII|[Profile](https://aoemdb.com/en/heroes/cleopatra-vii/)|direct-page|Matches prior fields; attributes/features added|
+|Clyde|[Profile](https://aoemdb.com/en/heroes/clyde/)|direct-page|Matches prior fields; attributes/features added|
+|Constantine the Great|[Profile](https://aoemdb.com/en/heroes/constantine-the-great/)|direct-page|Matches prior fields; attributes/features added|
+|Cui Ruyi|[Profile](https://aoemdb.com/en/heroes/cui-ruyi/)|direct-page|Matches prior fields; attributes/features added|
+|Darius the Great|[Profile](https://aoemdb.com/en/heroes/darius-the-great/)|direct-page|Matches prior fields; attributes/features added|
+|Diao Chan|[Profile](https://aoemdb.com/en/heroes/diao-chan/)|direct-page|Matches prior fields; attributes/features added|
+|El Cid|[Profile](https://aoemdb.com/en/heroes/el-cid/)|direct-page|Matches prior fields; attributes/features added|
+|Frederick Barbarossa|[Profile](https://aoemdb.com/en/heroes/frederick-barbarossa/)|direct-page|Matches prior fields; attributes/features added|
+|Gao Meng|[Profile](https://aoemdb.com/en/heroes/gao-meng/)|direct-page|Matches prior fields; attributes/features added|
+|Gatos|[Profile](https://aoemdb.com/en/heroes/gatos/)|direct-page|Matches prior fields; attributes/features added|
+|Guan Yu|[Profile](https://aoemdb.com/en/heroes/guan-yu/)|direct-page|Matches prior fields; attributes/features added|
+|Hammurabi|[Profile](https://aoemdb.com/en/heroes/hammurabi/)|direct-page|Matches prior fields; attributes/features added|
+|Hannibal|[Profile](https://aoemdb.com/en/heroes/hannibal/)|direct-page|Matches prior fields; attributes/features added|
+|Harald III|[Profile](https://aoemdb.com/en/heroes/harald-iii/)|direct-page|Matches prior fields; attributes/features added|
+|Hua Mulan|[Profile](https://aoemdb.com/en/heroes/hua-mulan/)|direct-page|Matches prior fields; attributes/features added|
+|Joan of Arc|[Profile](https://aoemdb.com/en/heroes/joan-of-arc/)|direct-page|Matches prior fields; attributes/features added|
+|Josephine|[Profile](https://aoemdb.com/en/heroes/josephine/)|indexed-search|Matches prior fields; attributes/features added|
+|Julius Caesar|[Profile](https://aoemdb.com/en/heroes/julius-caesar/)|direct-page|Matches prior fields; attributes/features added|
+|Justinian the Great|[Profile](https://aoemdb.com/en/heroes/justinian-the-great/)|direct-page|Matches prior fields; attributes/features added|
+|Kaso|[Profile](https://aoemdb.com/en/heroes/kaso/)|direct-page|Matches prior fields; attributes/features added|
+|King Arthur|[Profile](https://aoemdb.com/en/heroes/king-arthur/)|direct-page|Matches prior fields; attributes/features added|
+|King Derrick|[Profile](https://aoemdb.com/en/heroes/king-derrick/)|direct-page|Matches prior fields; attributes/features added|
+|Léo|[Profile](https://aoemdb.com/en/heroes/leo/)|direct-page|Matches prior fields; attributes/features added|
+|Leon|[Profile](https://aoemdb.com/en/heroes/leon/)|direct-page|Matches prior fields; attributes/features added|
+|Leonidas I|[Profile](https://aoemdb.com/en/heroes/leonidas-i/)|direct-page|Matches prior fields; attributes/features added|
+|Li Daoxuan|[Profile](https://aoemdb.com/en/heroes/li-daoxuan/)|direct-page|Matches prior fields; attributes/features added|
+|Lü Bu|[Profile](https://aoemdb.com/en/heroes/lu-bu/)|direct-page|Matches prior fields; attributes/features added|
+|Luki|[Profile](https://aoemdb.com/en/heroes/luki/)|direct-page|Matches prior fields; attributes/features added|
+|Miyamoto Musashi|[Profile](https://aoemdb.com/en/heroes/miyamoto-musashi/)|direct-page|Matches prior fields; attributes/features added|
+|Narses|[Profile](https://aoemdb.com/en/heroes/narses/)|direct-page|Matches prior fields; attributes/features added|
+|Nino|[Profile](https://aoemdb.com/en/heroes/nino/)|direct-page|Matches prior fields; attributes/features added|
+|Octavian|[Profile](https://aoemdb.com/en/heroes/octavian/)|direct-page|Matches prior fields; attributes/features added|
+|Oda Nobunaga|[Profile](https://aoemdb.com/en/heroes/oda-nobunaga/)|direct-page|Matches prior fields; attributes/features added|
+|Philip IV|[Profile](https://aoemdb.com/en/heroes/philip-iv/)|direct-page|Matches prior fields; attributes/features added|
+|Queen Seondeok|[Profile](https://aoemdb.com/en/heroes/queen-seondeok/)|direct-page|Matches prior fields; attributes/features added|
+|Ram Khamhaeng|[Profile](https://aoemdb.com/en/heroes/ram-khamhaeng/)|direct-page|Matches prior fields; attributes/features added|
+|Rani Durgavati|[Profile](https://aoemdb.com/en/heroes/rani-durgavati/)|indexed-search|Matches prior fields; attributes/features added|
+|Richard I|[Profile](https://aoemdb.com/en/heroes/richard-i/)|direct-page|Matches prior fields; attributes/features added|
+|Sejong the Great|[Profile](https://aoemdb.com/en/heroes/sejong-the-great/)|direct-page|Matches prior fields; attributes/features added|
+|Suleiman I|[Profile](https://aoemdb.com/en/heroes/suleiman-i/)|direct-page|Matches prior fields; attributes/features added|
+|Sun Tzu|[Profile](https://aoemdb.com/en/heroes/sun-tzu/)|direct-page|Matches prior fields; attributes/features added|
+|Tariq|[Profile](https://aoemdb.com/en/heroes/tariq/)|direct-page|Matches prior fields; attributes/features added|
+|Thanius|[Profile](https://aoemdb.com/en/heroes/thanius/)|direct-page|Matches prior fields; attributes/features added|
+|Theodora|[Profile](https://aoemdb.com/en/heroes/theodora/)|direct-page|Matches prior fields; attributes/features added|
+|Tokugawa Ieyasu|[Profile](https://aoemdb.com/en/heroes/tokugawa-ieyasu/)|direct-page|Matches prior fields; attributes/features added|
+|Toyotomi Hideyoshi|[Profile](https://aoemdb.com/en/heroes/toyotomi-hideyoshi/)|indexed-search|Matches prior fields; attributes/features added|
+|Tribhuwana|[Profile](https://aoemdb.com/en/heroes/tribhuwana/)|direct-page|Matches prior fields; attributes/features added|
+|Wu Wei|[Profile](https://aoemdb.com/en/heroes/wu-wei/)|direct-page|Matches prior fields; attributes/features added|
+|Yi Seong-gye|[Profile](https://aoemdb.com/en/heroes/yi-seong-gye/)|direct-page|Matches prior fields; attributes/features added|
+|Yi Sun-shin|[Profile](https://aoemdb.com/en/heroes/yi-sun-shin/)|direct-page|Matches prior fields; attributes/features added|
+|Yodit|[Profile](https://aoemdb.com/en/heroes/yodit/)|direct-page|Matches prior fields; attributes/features added|
+|Yuan Xia|[Profile](https://aoemdb.com/en/heroes/yuan-xia/)|direct-page|Matches prior fields; attributes/features added|
+|Charlemagne|[Profile](https://aoemdb.com/en/heroes/charlemagne/)|direct-page|Matches prior fields; attributes/features added|
+|Mansa Musa|[Profile](https://aoemdb.com/en/heroes/mansa-musa/)|direct-page|Matches prior fields; attributes/features added|
+|Mehmed II|[Profile](https://aoemdb.com/en/heroes/mehmed-ii/)|direct-page|Matches prior fields; attributes/features added|
+|Ramesses II|[Profile](https://aoemdb.com/en/heroes/ramesses-ii/)|direct-page|Matches prior fields; attributes/features added|
+|Saladin|[Profile](https://aoemdb.com/en/heroes/saladin/)|direct-page|Matches prior fields; attributes/features added|
+|Belisarius|[Profile](https://aoemdb.com/en/heroes/belisarius/)|direct-page|Matches prior fields; attributes/features added|
+|Cyrus the Great|[Profile](https://aoemdb.com/en/heroes/cyrus-the-great/)|direct-page|Matches prior fields; attributes/features added|
+|Elizabeth I|[Profile](https://aoemdb.com/en/heroes/elizabeth-i/)|direct-page|Matches prior fields; attributes/features added|
+|Lagertha|[Profile](https://aoemdb.com/en/heroes/lagertha/)|direct-page|Matches prior fields; attributes/features added|
+|Queen Dido|[Profile](https://aoemdb.com/en/heroes/queen-dido/)|direct-page|Matches prior fields; attributes/features added|
+|Timur|[Profile](https://aoemdb.com/en/heroes/timur/)|direct-page|Matches prior fields; attributes/features added|
+|Tomyris|[Profile](https://aoemdb.com/en/heroes/tomyris/)|direct-page|Matches prior fields; attributes/features added|
+|Otto I|[Profile](https://aoemdb.com/en/heroes/otto-i/)|direct-page|Matches prior fields; attributes/features added|
+|Qin Shi Huang|[Profile](https://aoemdb.com/en/heroes/qin-shi-huang/)|direct-page|Matches prior fields; attributes/features added|
+|Robin Hood|[Profile](https://aoemdb.com/en/heroes/robin-hood/)|direct-page|Matches prior fields; attributes/features added|
+|Vlad III|[Profile](https://aoemdb.com/en/heroes/vlad-iii/)|direct-page|Matches prior fields; attributes/features added|
+|Zhuge Liang|[Profile](https://aoemdb.com/en/heroes/zhuge-liang/)|direct-page|Matches prior fields; attributes/features added|
+|Alp Arslan|[Profile](https://aoemdb.com/en/heroes/alp-arslan/)|direct-page|Matches prior fields; attributes/features added|
+|Dae Jang Geum|[Profile](https://aoemdb.com/en/heroes/dae-jang-geum/)|direct-page|Matches prior fields; attributes/features added|
+|Henry V|[Profile](https://aoemdb.com/en/heroes/henry-v/)|indexed-search|Matches prior fields; attributes/features added|
+|Napoleon|[Profile](https://aoemdb.com/en/heroes/napoleon/)|direct-page|Matches prior fields; attributes/features added|
+|Scipio Africanus|[Profile](https://aoemdb.com/en/heroes/scipio-africanus/)|direct-page|Matches prior fields; attributes/features added|
+|William the Conqueror|[Profile](https://aoemdb.com/en/heroes/william-the-conqueror/)|direct-page|Matches prior fields; attributes/features added|
+|Zhao Yun|[Profile](https://aoemdb.com/en/heroes/zhao-yun/)|direct-page|Matches prior fields; attributes/features added|
+|Confucius|[Profile](https://aoemdb.com/en/heroes/confucius/)|direct-page|Matches prior fields; attributes/features added|
+|Eleanor of Aquitaine|[Profile](https://aoemdb.com/en/heroes/eleanor-of-aquitaine/)|direct-page|Matches prior fields; attributes/features added|
+|Pyrrhus|[Profile](https://aoemdb.com/en/heroes/pyrrhus/)|direct-page|Matches prior fields; attributes/features added|
+|Roland|[Profile](https://aoemdb.com/en/heroes/roland/)|direct-page|Matches prior fields; attributes/features added|
+|Saint Louis|[Profile](https://aoemdb.com/en/heroes/saint-louis/)|direct-page|Matches prior fields; attributes/features added|
+|Isabella I|[Profile](https://aoemdb.com/en/heroes/isabella-i/)|direct-page|Matches prior fields; attributes/features added|
+|King Canute|[Profile](https://aoemdb.com/en/heroes/king-canute/)|direct-page|Matches prior fields; attributes/features added|
+|Lady Trieu|[Profile](https://aoemdb.com/en/heroes/lady-trieu/)|direct-page|Matches prior fields; attributes/features added|
+|Ragnar|[Profile](https://aoemdb.com/en/heroes/ragnar/)|direct-page|Matches prior fields; attributes/features added|
+|Maria Theresia|[Profile](https://aoemdb.com/en/heroes/maria-theresia/)|direct-page|Matches prior fields; attributes/features added|
+|Alexander the Great|[Profile](https://aoemdb.com/en/heroes/alexander-the-great/)|indexed-search|Matches prior fields; attributes/features added|
+|Andrew Murray|[Profile](https://aoemdb.com/en/heroes/andrew-murray/)|direct-page|Matches prior fields; attributes/features added|
+|Bai Qi|[Profile](https://aoemdb.com/en/heroes/bai-qi/)|direct-page|Matches prior fields; attributes/features added|
+|Baldwin IV|[Profile](https://aoemdb.com/en/heroes/baldwin-iv/)|direct-page|Matches prior fields; attributes/features added|
+|Cao Cao|[Profile](https://aoemdb.com/en/heroes/cao-cao/)|direct-page|Matches prior fields; attributes/features added|
+|Cimon|[Profile](https://aoemdb.com/en/heroes/cimon/)|direct-page|Matches prior fields; attributes/features added|
+|Consort Yu|[Profile](https://aoemdb.com/en/heroes/consort-yu/)|direct-page|Matches prior fields; attributes/features added|
+|Edward the Black Prince|[Profile](https://aoemdb.com/en/heroes/edward-the-black-prince/)|direct-page|Matches prior fields; attributes/features added|
+|Gilgamesh|[Profile](https://aoemdb.com/en/heroes/gilgamesh/)|direct-page|Matches prior fields; attributes/features added|
+|Guiguzi|[Profile](https://aoemdb.com/en/heroes/guiguzi/)|direct-page|Matches prior fields; attributes/features added|
+|Han Wudi|[Profile](https://aoemdb.com/en/heroes/han-wudi/)|direct-page|Matches prior fields; attributes/features added|
+|Han Xin|[Profile](https://aoemdb.com/en/heroes/han-xin/)|direct-page|Matches prior fields; attributes/features added|
+|Hatshepsut|[Profile](https://aoemdb.com/en/heroes/hatshepsut/)|direct-page|Matches prior fields; attributes/features added|
+|Heraclius|[Profile](https://aoemdb.com/en/heroes/heraclius/)|direct-page|Matches prior fields; attributes/features added|
+|Huang Yueying|[Profile](https://aoemdb.com/en/heroes/huang-yueying/)|direct-page|Matches prior fields; attributes/features added|
+|Ji Fa|[Profile](https://aoemdb.com/en/heroes/ji-fa/)|indexed-search|Matches prior fields; attributes/features added|
+|John Hawkwood|[Profile](https://aoemdb.com/en/heroes/john-hawkwood/)|direct-page|Matches prior fields; attributes/features added|
+|Lian Po|[Profile](https://aoemdb.com/en/heroes/lian-po/)|direct-page|Matches prior fields; attributes/features added|
+|Lord of Lanling|[Profile](https://aoemdb.com/en/heroes/lord-of-lanling/)|direct-page|Matches prior fields; attributes/features added|
+|Matthias Corvinus|[Profile](https://aoemdb.com/en/heroes/matthias-corvinus/)|direct-page|Matches prior fields; attributes/features added|
+|Menes|[Profile](https://aoemdb.com/en/heroes/menes/)|direct-page|Matches prior fields; attributes/features added|
+|Mi Yue|[Profile](https://aoemdb.com/en/heroes/mi-yue/)|direct-page|Matches prior fields; attributes/features added|
+|Moctezuma I|[Profile](https://aoemdb.com/en/heroes/moctezuma-i/)|direct-page|Matches prior fields; attributes/features added|
+|Mu Guiying|[Profile](https://aoemdb.com/en/heroes/mu-guiying/)|direct-page|Matches prior fields; attributes/features added|
+|Qin Liangyu|[Profile](https://aoemdb.com/en/heroes/qin-liangyu/)|direct-page|Matches prior fields; attributes/features added|
+|Qin Qiong|[Profile](https://aoemdb.com/en/heroes/qin-qiong/)|direct-page|Matches prior fields; attributes/features added|
+|Romulus|[Profile](https://aoemdb.com/en/heroes/romulus/)|direct-page|Matches prior fields; attributes/features added|
+|Shajar al-Durr|[Profile](https://aoemdb.com/en/heroes/shajar-al-durr/)|direct-page|Matches prior fields; attributes/features added|
+|Sima Yi|[Profile](https://aoemdb.com/en/heroes/sima-yi/)|direct-page|Matches prior fields; attributes/features added|
+|Solon|[Profile](https://aoemdb.com/en/heroes/solon/)|direct-page|Matches prior fields; attributes/features added|
+|Sun Shangxiang|[Profile](https://aoemdb.com/en/heroes/sun-shangxiang/)|direct-page|Matches prior fields; attributes/features added|
+|William Marshal|[Profile](https://aoemdb.com/en/heroes/william-marshal/)|direct-page|Matches prior fields; attributes/features added|
+|William Wallace|[Profile](https://aoemdb.com/en/heroes/william-wallace/)|direct-page|Matches prior fields; attributes/features added|
+|Wu Zetian|[Profile](https://aoemdb.com/en/heroes/wu-zetian/)|direct-page|Matches prior fields; attributes/features added|
+|Xiang Yu|[Profile](https://aoemdb.com/en/heroes/xiang-yu/)|direct-page|Matches prior fields; attributes/features added|
+|Yuchi Gong|[Profile](https://aoemdb.com/en/heroes/yuchi-gong/)|direct-page|Matches prior fields; attributes/features added|
+|Zhang Fei|[Profile](https://aoemdb.com/en/heroes/zhang-fei/)|direct-page|Matches prior fields; attributes/features added|
+|Zhang Liang|[Profile](https://aoemdb.com/en/heroes/zhang-liang/)|direct-page|Matches prior fields; attributes/features added|

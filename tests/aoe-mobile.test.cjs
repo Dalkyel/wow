@@ -60,7 +60,7 @@ test('reference research stays in files and outside page navigation and search',
     assert.ok(!page.includes(`id="${id}"`));
     assert.ok(!page.includes(`href="#${id}`));
   }
-  for (const file of ['ACCOUNT.md', 'HEROES.md', 'HERO_LIBRARY.md', 'TREE_LIBRARY.md', 'RESEARCH.md']) {
+  for (const file of ['ACCOUNT.md', 'HEROES.md', 'HERO_LIBRARY.md', 'HERO_COMPARISON.md', 'TREE_LIBRARY.md', 'RESEARCH.md']) {
     const reference = fs.readFileSync(path.join(root, 'aoe-mobile', file), 'utf8');
     const heading = reference.match(/^# (.+)/)[1];
     assert.ok(!page.includes(`<h2>${heading}</h2>`));

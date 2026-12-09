@@ -90,6 +90,18 @@ These names are conditional references, not a connected click path. For the curr
 
 These are options to recognize, not a promise that every hero has them. Use only nodes present in that hero’s connected tree. Exact allocations depend on current level, remaining points, position and the other heroes in the march.
 
+## Use the full hero library for a real decision
+
+The separate HERO_COMPARISON.md compares all131 catalog entries by compatibility, editorial job and signature text features. HERO_LIBRARY.md contains each six-skill pool and source attribute table. These references do not establish ownership or an overall strongest-hero ranking.
+
+1. Start with the hero's actual troop types, signature trigger, scaling and own skill pool. Choose a job before investing.
+2. Compare available level25/38 options before pricing a level56 route. Read acquisition requirements and current effect levels as well as the level gate.
+3. Check whether an effect belongs to the signature, the commander-only skill or a star upgrade. A max-level or final-star preview is not the owned hero's current effect.
+4. Treat seasonal availability separately from ownership. The account roster establishes ownership; a directory listing does not.
+5. Keep preview heroes unfunded and use automatic rankings only as questions to investigate, not a purchase order.
+
+For the fourth economy march, King Derrick's Efficient Harvest at25 makes him a candidate to price alongside compatible unused partners. This does not replace the established gathering teams or authorize a level56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level1 ownership does not displace developed Joan/Wu Wei.
+
 ## Spend skill points where they work
 
 ### Step 1 — identify the skill system
@@ -129,7 +141,7 @@ These are starting candidates when you own and use the hero. They are not a new 
 |Hero|Early options|Later options to compare|Talent direction|
 |---|---|---|---|
 |Hua Mulan|Armor Piercer at 25; Infuriation at 38.|Weak Spot Attack and a compatible damage/double-attack option at 56; avoid redundant double-attack coverage.|Normal might.|
-|Attila|Armor Piercer; Infuriation.|Critical Insight and Warrior’s Hymn for support; compare personal follow-up options if that is his job.|Might support.|
+|Attila|Armor Piercer at25; Infuriation at38.|Critical Insight and Warrior’s Hymn for support; compare personal follow-up options if that is his job.|Might support.|
 |Rani Durgavati|Sunder; Armor Piercer.|Warrior’s Hymn or other compatible damage/sustain choices; place the intended recipient after her.|Might support.|
 |Josephine|Sunder; Infuriation.|Weak Spot Attack, Double Attack or Protracted Battle according to damage and recovery needs.|Normal might.|
 |Joan of Arc|Vigilance; Mettle.|Tenacity or the available retaliation options for a durable counter plan.|Counter might.|
@@ -188,7 +200,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan38 + Attila30 is the recommended normal-march archer damage pair; Mulan + Josephine30 is the recovery alternative; Rani25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC17. This recommendation is separate from the latest actually deployed Mulan/Rani formation.
+Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan38 + Attila30 is the recommended normal-march archer damage pair; Mulan + Josephine30 is the recovery alternative; Rani25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC17. Current deployed hero assignment remains unconfirmed; this is a recommended formation.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
