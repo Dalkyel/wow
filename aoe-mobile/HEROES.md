@@ -47,6 +47,16 @@ Hero level can open a skill choice without paying its acquisition or upgrade cos
 7. **Review survivability.** If losses erase the damage gain, take a relevant defensive option or change the matchup.
 8. **Inspect the reset confirmation before changing builds.** Talent reset and skill reset are separate actions; do not assume either refunds every material.
 
+### Check talent scope across the formation
+
+1. Separate the node's owner from its beneficiary. A personal effect serves its owning hero; a commander-targeted effect may serve slot1 even when selected on a partner, subject to its wording; a troop effect requires its own damage/stat and uniqueness checks.
+2. Read unique-effect restrictions across all selected heroes. Do not assume every duplicate keystone stacks or every repeated small-node name is redundant.
+3. Check solo, rally-leader, rally-member, siege and tribe conditions against the actual activity. Being in a rally does not prove a leading-only bonus triggers.
+4. Compare path cost and marginal useful gain. Relevant flat attributes can improve scaling skills; percentages are not universally better regardless of scope and connecting cost.
+5. Inspect the actual current level/spent-point gate. Generic milestone tables are planning aids, not a confirmed connected route for this account.
+
+For Dalkyel, retain Mulan's known allocation, review Attila's reachable combat tree, match Josephine to her actual recovery scaling, and preserve dedicated gathering routes. No unobserved talent allocation or reset is recorded.
+
 ### Talent directions used in the hero library
 
 |Direction|Prioritize in order|Avoid|

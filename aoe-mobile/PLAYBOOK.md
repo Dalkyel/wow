@@ -66,6 +66,7 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat62.5K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
 4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop the selected partner toward 38 next when funded.
 5. Keep gatherers at 25 and reserves unfunded until a specific reachable benefit or new formation requires them.
+6. Review Attila's own reachable combat talents and Josephine's recovery scaling. Check owner/commander/troop scope, activity conditions and one-copy restrictions before duplicating a major talent; no reset or exact new route is prescribed.
 
 ## What can wait
 

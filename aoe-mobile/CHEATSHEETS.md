@@ -202,6 +202,22 @@ Spend toward a useful milestone. Compare prices within the same currency; a disc
 
 A territory-limited relocation or urgent shield may have special restrictions. Confirm that it will work for the emergency you are preparing for. Do not interpret an earning cap as a wallet cap or spend only to empty a balance.
 
+## Read a talent before spending a point
+
+|Tooltip or condition|Decision|
+|---|---|
+|This hero / hero damage|Evaluate the owning hero's contribution; do not apply it to every hero in the troop.|
+|Your commander|Check whether a partner's node improves the leader; distinguish it from the leader-only commander skill.|
+|Your troop|Check affected damage/stat type and any unique-effect restriction.|
+|Only one active copy|Coordinate across formation members; do not count duplicate benefits.|
+|Same named major talent on two heroes|Confirm each hero has it and read stacking restrictions before budgeting both.|
+|Solo / rally / siege / tribe requirement|Buy for the actual activity; joining a rally does not establish eligibility for a rally-leader effect.|
+|Connected-point and level gate|Count required ranks and intermediate benefits; do not invent a path from an icon.|
+|Might / Strategy / Armor|Match actual equipped-skill scaling, including recovery, rather than choosing from a style label alone.|
+|Reset|Read the current confirmation price and scope. No automatic refund of other hero materials.|
+
+Mulan's learned Mastery and Intrepid Warrior stay. Review Attila's own reachable tree; keep the four gatherers' economy routes. A later mastery target does not justify immediate roster-wide leveling.
+
 ## Quick decisions
 
 |Situation|Action|

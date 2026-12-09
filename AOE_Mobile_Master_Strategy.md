@@ -301,6 +301,22 @@ The large circles are milestones along the tree. The small circles around them a
 
 **Next useful detail:** the tooltips for the unlearned combat candidates beside Intrepid Warrior, plus Strength in Numbers’ lock requirements. The names, effects and activation of your current early talents are already known; you do not need to show them again.
 
+### Coordinate talents across your main formation
+
+|Hero or role|Next useful review|Hold or avoid|
+|---|---|---|
+|Mulan38, leader|Keep Military Tactics Mastery and Intrepid Warrior. Compare an unlearned combat node beside Intrepid with the connected route and actual gate for Strength in Numbers.|Do not repurchase learned nodes, fill every optional rank, or reset a working build.|
+|Attila30, damage partner|Check his own troop-matching mastery and reachable Might, normal-attack or secondary-strike effects against Annihilator and his equipped skills. Read Intrepid Warrior if it is available in his connected tree.|Do not assume Mulan's allocation covers Attila or that the same named talent is available at the same location.|
+|Josephine30, recovery alternative and planned third hero|Match talents to Warcry's actual recovery scaling and useful troop or commander effects. Read personal damage and recovery bonuses separately.|Do not copy a Strategy build solely from a generic hero-style example.|
+|Joan25 and Wu Wei25, pike backup|Use reachable troop-matching, relevant damage and survival effects for their actual formation. Check whether rally-specific nodes require leading rather than merely joining.|Avoid a reset or new level target for an occasional rally contribution.|
+|Dedicated gatherers|Keep Gathering Speed and Gather Resources on their own connected routes, with enough load and useful travel effects.|Do not remove economy nodes because a combat-only build says to skip gathering.|
+
+1. Read whether a candidate affects **this hero**, **your commander** or **your troop**. A commander-targeted effect on a partner can help Mulan when its wording allows; a personal Hero Damage effect applies to its owner. This is separate from the leader-only commander skill.
+2. Check battle conditions: solo, leading a rally, joining a rally, siege or fighting tribes can have different eligibility. Buy only effects that trigger in the hero's real job.
+3. Check uniqueness before selecting the same major talent on two heroes. A one-copy troop effect cannot be budgeted twice. For Intrepid Warrior on another hero, verify availability and stacking wording before projecting a combined gain.
+4. Include the connecting-point cost and useful intermediate effects. A percentage bonus is not automatically better than every flat attribute node, especially when the attribute scales an important skill.
+5. Treat later mastery milestones as targets to price, not reasons to level immediately. Your current connected nodes, role and actual gates decide the next point.
+
 **For Darius, Narses, Cleopatra and Nino:** keep level 25 for now. On each hero’s own connected gathering branch, prioritize **Gathering Speed**, then **Gather Resources** for extra returned resources. The first Gathering Speed node is listed with two ranks; check the current game requirement before buying either. Use **Gathering Defense**, **Gathering Protection** or **Gathering Retreat** only for a relevant safety benefit or necessary connection. **Intrepid Warrior** on Darius/Narses and **Strategic Preparation** on Cleopatra/Nino can be connecting landmarks; their damage effects are not the reason to fund a gathering build. Do not level gatherers to 36 automatically just to copy a finished build.
 
 **Move on when:** Mulan has the reachable combat landmarks, your gatherers use reachable Gathering Speed/Gather Resources nodes, and further spending would require a new level or a poor-value detour. If a name, effect or connection differs in the game, check that one node before spending; you do not need to map every unchanged node again.
