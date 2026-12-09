@@ -6,50 +6,50 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 |Priority|Action|Next milestone|
 |---|---|---|
-|Construction|House 13 → University 13 → 14; Tavern 14 → Walls 14|Town Center 15|
-|Military research|Finish current cavalry research, then archer Defense 2 → 3 and Skilled Archers|A useful T3 archer march|
-|Economy|Keep wood gathering active; redirect returning marches to the next shortage; check chest stock|Continuous useful queues|
-|Heroes|Use Mulan38 + Attila30 for damage; Mulan + Josephine30 for recovery. Check the new equipped level-1 skill|One purpose-based archer pair and a usable second pool skill|
-|Expansion|Finish the other Skilled unlocks, Health 1 rank 3 for all classes, then Deployable Troops 1|Fourth march|
+|Construction|Collect paid TC15, Hospital13 and Archery Range12 when finished; prepare Hospital15 and Walls15 requirements.|Town Center16|
+|Army|All Skilled unlocks complete; promote an affordable existing T2 archer batch.|Useful T3 main formation|
+|Research|Finish Cavalry Health1 rank1; archers1 →3, swords/pikes0 →3 and cavalry1 →3, then Deployable Troops1.|Fourth march|
+|Economy|Gather wood/stone for the next quoted purchase; keep full productive assignments and use Market capacity only when needed.|Funded requirements and recovery|
+|Heroes|Mulan38 + Attila30 for damage, Josephine for recovery. Use62.5K shared skill points selectively; shown cap60 permits planning later skills.|One strong pair; no mass reserve leveling|
 
 ## When you are blocked
 
 |Blocker|Do this next|
 |---|---|
 |Town Center needs another building|Follow that building’s prerequisite chain using a free construction queue|
-|Skilled Archers is locked|Finish Archer Defense 1 rank 3, then satisfy the lock’s building requirement|
+|T3 force is too small|Skilled Archers is complete; price a useful promotion batch from the25,119 T2 archers in the citadel.|
 |One resource is short|Gather that resource and open enough matching or shared chests to cover the ready purchase|
 |An upgrade would consume recovery resources|Wait, gather or choose a cheaper useful step|
-|A hero plan needs level 56|The current cap is 55. Check the cap-raising requirement; use reachable level-38 choices meanwhile|
+|A hero plan needs level56|Shown cap60 permits planning it; inspect the actual selected hero’s lock, XP stock and useful skill before spending.|
 |No useful funded follow-up is ready|Let the current timer run; save speedups|
 |Construction queue is free, but immediate TC requirements cannot advance|Check future Hospital/Market prerequisites, then an actual archer/research lock, then useful wood/stone production. Preserve the TC15 and recovery budget; leave it idle if those purchases would be delayed.|
 |Training queues are idle|Train or promote only troops needed for a useful formation|
 
 ## Next city session
 
-1. Collect completed work when available. House 12 → 13, Tavern 13 → 14 and Archery Range 10 → 11 are running; request remaining House and Tavern help.
-2. After House 13, fund University 13 at 340K each resource. Its current wood gap is about 288.4K; retain recovery resources and recheck the bank before spending.
-3. After Tavern 14, fund Walls 14 at 450K wood/food/gold and 890K stone. After University 13, inspect the level-14 quote and any House requirement. Advance these branches in parallel when possible.
-4. Finish cavalry Defense toward 3, then archer Defense 2 → 3 and Skilled Archers. Swords and pikes Defense are already 3; leave those ranks alone.
-5. Recheck hero cap after Tavern 14; retain the level-38 hero plan unless a useful later unlock is actually available.
+1. Collect TC15, Hospital13 and Archery Range12 only when finished. All current construction has12/12 help and is already paid.
+2. Continue Hospital13 →14 →15 within the cap and actual prerequisite rules. After TC15, inspect Walls15 and its named prerequisite chain.
+3. Prepare1.8M of each resource for TC16 itself, plus prerequisites separately. Wood and stone are current bank shortages; do not repay TC15 or old University/Walls requirements.
+4. Inspect Smithy access after collecting TC15; current gear remains locked. Use Collective Project for a first building-type construction when applicable.
+5. Check Task Mobilization when ready; saved cooldown04:21:12 is not present readiness. Use with useful long construction timers, preserving research and promotion funds.
 
-**Move on when:** construction is advancing the TC15 chain, research is advancing T3 archers, and the next purchase is funded.
+**Move on when:** a free builder advances a funded TC16 requirement and useful recovery/army work remains affordable.
 
 ## Next research session
 
-1. Finish the paid cavalry Defense rank; choose Archers’ Defense 1 rank 3, then Skilled Archers. Plan 161K wood, 161K food and 246K stone for these two new purchases; check the final quotes.
-2. Build a useful T3 archer batch. Then unlock the other three Skilled types without promoting every troop.
-3. After all Skilled unlocks, bring all four Health 1 nodes to rank 3, archers first; then research Deployable Troops 1.
-4. Keep University construction on the TC15 path. The fourth-march planning gate is University12; rank5 Research/Building Speed1 instead lists University13. Verify a differing lock in the client.
-5. Fit Wood Gathering1 rank5 or a useful Stone/Gold Gathering rank only when it solves a repeated shortage. Keep the longer Production2/Speed2 chain behind the current unlocks.
+1. Finish Cavalry’s Health1 from0 →1; the running rank is paid.
+2. Raise Archers’ Health1 from1 →3. Bring swords/pikes Health1 from0 →3 each, then cavalry from1 →3.
+3. Fund Deployable Troops1 after all four Health nodes reach3. Ten new Health rank purchases and the deployment purchase remain after current research.
+4. All Skilled unlocks are1/1. Do not budget or research them again; promote units using the relevant troop building.
+5. Compare an economic detour only for a persistent shortage or worthwhile future time saving. The TC15 prerequisites clear the listed University gates; inspect a lock only if it differs.
 
-**Move on when:** the next named research is funded, the current lock is understood and its queue is advancing a useful unlock.
+**Move on when:** research advances toward the fourth march without draining the next useful promotion or construction budget.
 
 ## Next hero session
 
 1. Keep Mulan at 38. Military Tactics Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies are already active. Keep them. Compare the next unlearned combat node beside Intrepid with the route to Strength in Numbers; do not fill every repeated label automatically or reset this useful allocation.
 2. Use Attila30 as Mulan’s default archer damage partner; choose Josephine30 when recovery limits repeated fights. Rani25 remains a compatible fallback. No full partner-testing rotation is required.
-3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat52.1K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
+3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat62.5K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
 4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop the selected partner toward 38 next when funded.
 5. Keep gatherers at 25 and reserves unfunded until a specific reachable benefit or new formation requires them.
 
@@ -69,14 +69,14 @@ Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enou
 2. In Island Tactics, confirm stage 40 and inspect the enemy and cards. Protect your damage dealer, match counters and use the offered cards during combat. Compare one change per attempt.
 3. For an early wipe, improve protection or recovery. For a timeout, improve useful damage and targeting. Test Josephine or Attila with Mulan only where the mode actually allows normal pairings.
 4. Collect available mode income and useful free rewards. Use Battlefield Survivor movement/ability choices and Lost Borderland exploration/healing before spending for harder fights.
-5. Return to the TC15/T3 plan while waiting on a meaningful improvement. Keep 6,000 Empire Coins and recovery resources; do not reset a working talent build to guess at a separate mode.
+5. Return to the TC16/T3 promotion plan while waiting on a meaningful improvement. Keep 6,000 Empire Coins and recovery resources; do not reset a working talent build to guess at a separate mode.
 
 **Move on when:** a target stage is cleared or the next useful adjustment is identified. Repeating the same loss without a change is not progression.
 
 ## Gathering team defaults
 
-1. Use Cleopatra25 + Nino25 with swordsmen for wood while wood is the main shortage; equip Efficient Harvest and Rapid Gathering on their respective owners. The recorded56% setup was shown in the editor, so confirm it is sent.
-2. Keep Darius25 + Narses25 with cavalry as the second dedicated gathering team; use Efficient Harvest and Rapid Gathering on their respective owners. Send them to the next needed resource. Their recorded total is51%.
+1. Use Cleopatra25 + Nino25 with swordsmen for wood while wood is the main shortage; equip Efficient Harvest and Rapid Gathering on their respective owners. Confirm its current bonus, load and deployment in the troop editor.
+2. Keep Darius25 + Narses25 with cavalry as the second dedicated gathering team; use Efficient Harvest and Rapid Gathering on their respective owners. Send them to the next needed resource. Check their current bonus and assignment before choosing the next node.
 3. Use Mulan’s combat formation for extra safe gathering only while it has no combat job. Keep its combat talents.
 4. Keep the four gatherers at25; choose reachable Gathering Speed/Gather Resources talents and useful economy-skill ranks before more XP. No partner-testing rotation or reset is required.
 5. Prepare a further economy pair only as the fourth march unlock approaches; do not raise every level1 gathering candidate now.
@@ -107,5 +107,9 @@ Select these in Island’s own deployment editor first. Preserve Darius/Narses a
 1. Ask which class and minimum tier the rally needs; check additional-contribution rules if your archers are already in the same rally.
 2. Default backup: Joan25 + Wu Wei25 with pikemen. If swords are requested, use Josephine30 + Gao Meng25. Both options preserve the dedicated gathering heroes.
 3. For cavalry, use Rani25 + Narses25; use Darius25 + Narses25 if Rani is unavailable. Account for the interruption to Darius/Narses gathering and keep economy talents intact for occasional calls.
-4. Check actual healthy troop stock, free formation slot and healing budget. Unlock/promote a matching T3 batch only when the actual rally requirement warrants it.
+4. Check actual healthy troop stock, free formation slot and healing budget. All Skilled unlocks are complete; promote a matching T3 batch only when the actual rally requirement warrants it.
 5. Resume the displaced economy job afterward. Build cavalry permanently only when repeated alliance demand earns the investment; keep Mulan/Attila as the main damage priority.
+
+## New reserves and raised hero cap
+
+King Derrick1 and Leonidas I1 are now owned. Tokugawa1 has one full star; he is still level1. Keep all nine level1 reserves on hold until a specific economy, pike or other role earns its leveling cost. Joan25/WuWei25 remains the ready pike backup; a newly owned Leonidas is a development candidate, not an immediate replacement. The shown cap60 makes level56 pools possible in principle; inspect the selected skill and XP/material budget before choosing that longer route.

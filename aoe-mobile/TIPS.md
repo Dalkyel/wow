@@ -9,7 +9,7 @@ Small habits that make the progression plan easier to sustain.
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. House 13 gates University 13, and Tavern 14 gates Walls 14. Save Archery Range speedups while both branches remain blocked; fund the next required build first.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC15 is already paid and running. Use a useful completion to advance the next Hospital/Walls requirement or needed promotion; keep the next purchase funded.
 
 ## Get more from gathering
 
@@ -26,6 +26,7 @@ Keep speed, extra yield and load separate. More troops add load; they do not aut
 |Code|How to use it|
 |---|---|
 |Task Mobilization|When ready, activate with useful building queues already running. It removes up to 2h from each current building queue, requires 6 villagers and has a 3-day cooldown.|
+|Excess Gathering|When ready, inspect its12h citadel-production reward preview. Uses3 villagers, with a2-day cooldown; world gathering income is separate.|
 |Collective Project|Use its instant first construction for a new building type; do not assume every upgrade or extra copy is instant.|
 |Trading Team|Assign Market workers when you need a higher daily exchange limit. It increases capacity, not the exchange rate.|
 
@@ -80,7 +81,7 @@ The troop counter loop is archers → swords → pikes → cavalry → archers. 
 
 ## Use healing help before spending recovery speedups
 
-1. Check current wounded count, free hospital space and the next fight’s likely cost before engaging again. Your saved115,000 capacity is not a live free-space reading.
+1. Check current wounded count, free hospital space and the next fight’s likely cost before engaging again. Your saved120,000 capacity is not a live free-space reading.
 2. If healing accepts alliance help, start an affordable batch that active allies can meaningfully shorten. Watch the actual help reduction before choosing the next batch size.
 3. Use short batches while online with active helpers; use a useful longer batch before leaving. Tiny batches that demand constant attention are not automatically better.
 4. Spend healing speedups for a force needed at a real deadline, after available help. Do not use a universal fixed batch size or assume help removes the resource price.

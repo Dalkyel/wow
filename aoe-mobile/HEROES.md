@@ -2,7 +2,7 @@
 
 Choose a useful formation first. Then spend XP, talent points and skill points on the heroes who make that formation work. The hero library covers 93 seasonal entries and 38 previews; inclusion does not mean a hero is available on your server or belongs in your account.
 
-The current 19-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
+The current 21-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
 
 ## Start here — choose who gets resources
 
@@ -183,3 +183,7 @@ Use established compatible combinations as the default, then tailor the active p
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
 Battle comparisons are optional targeted verification for a poor outcome, a special matchup or a close expensive investment. Do not require trying every partner before adopting a sound published combination or funding its useful reachable unlock.
+
+## Current cap and reserve planning
+
+The refreshed hero panels show level cap60. Level56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from38. King Derrick and Leonidas I are owned at1, and Tokugawa1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
