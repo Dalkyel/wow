@@ -4,18 +4,18 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 ## Start here — your next session
 
-1. **Keep TC15 moving.** Town Center14 →15, Hospital12 →13 and Archery Range11 →12 occupy all three builders. All have12/12 help and are already paid. Collect each result when it actually finishes.
-2. **Prepare TC16.** Continue Hospital toward15 within the city cap; after TC15 completes, work on Walls15 and its required building chain. Check each next panel before spending.
-3. **Finish the paid Cavalry’s Health1 rank1.** All four Skilled unlocks are already complete. Raise Archers’ Health1 from1 →3, then the other Health1 nodes to3, and research Deployable Troops1.
-4. **Promote a useful archer force.** Some T3 archers already exist, but25,119 T2 archers remain in the citadel. Read the promotion quote and current main-march capacity; promote an affordable batch rather than training more T2 archers.
-5. **Allocate stored resources for the next ready purchase.** TC15 itself is already funded. Use matching packs, then one shared custom-chest allocation for any gap; keep gathering and recovery resources.
-6. **Keep one main pair and clear jobs.** Mulan/Attila for damage; dedicated gatherers for economy; Joan/Wu Wei as the first rally backup. Keep new level1 heroes unfunded until a useful role justifies the cost.
+1. **Finish TC16 prerequisites.** TC15 and Imperial Age are complete. House12 →13, Hospital13 →14 and Walls14 →15 are paid and running. Collect the remaining Walls help before accelerating; it shows8/12.
+2. **Continue Hospital14 →15 after collection.** Hospital15 and Walls15 gate TC16. Reserve1.8M of each resource for TC16 itself; the next Hospital purchase costs extra.
+3. **Finish paid Cavalry Health1 rank2.** It shows2/12 help. Then buy the remaining Health ranks to3 and Deployable Troops1; six new Health purchases remain after the paid result.
+4. **Collect the current archer production.** You own5,315 T3 archers, including1,486 in citadel and3,829 deployed. Price useful promotions from18,276 T2 archers in citadel; keep recovery and progression funded.
+5. **Collect and inspect the forged hood.** Forge is active. Read its unit compatibility, stats and equip requirements before assigning it; no item name or equipped gear is confirmed.
+6. **Keep the main hero plan focused.** Mulan/Attila for damage, Josephine for recovery, dedicated gatherers and Joan/Wu Wei backup. Hammurabi1 is newly owned but remains a reserve until a priced sword role justifies development.
 
-**Move on when:** finished queues have useful affordable replacements, one usable T3 archer force is growing, and the Health research path is progressing.
+**Move on when:** Hospital/Walls progress is collected and funded onward, Health research advances, and useful archer/forge results are collected without assuming expired timers are complete.
 
 ## Spend and collect around your current bottleneck
 
-1. Keep an emergency protection or relocation option usable under its actual restrictions. With substantial speedups already stored, hold further speedup purchases unless a quoted shortage appears. Compare useful main-team materials with current stock and prices.
+1. Keep an emergency protection or relocation option usable under its actual restrictions. Check remaining stored speedups before buying more; current stock was not refreshed after this progress. Compare useful main-team materials with current stock and prices.
 2. Preserve 6,000 Empire Coins. Check current VIP conversion, remaining XP and next benefit before choosing a complete affordable milestone; do not buy routine timer finishes or resource bundles.
 3. Collect idle mode rewards and use available free attempts. In Island40 and Bloodnight6, improve the mode-specific lineup, positioning or cards before funding normal hero upgrades for an unconfirmed benefit.
 4. Upgrade buildings for the next requirement, research gate, useful hero cap or worthwhile recurring saving. Your shown hero cap60 is not an instruction to upgrade the Tavern or raise the entire roster immediately.
@@ -25,25 +25,25 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 ## Civilization — reach Town Center 17
 
-Keep Egyptians. **TC15 is already upgrading**, and its prerequisite purchases are complete. Do not budget University14, Walls14 or the TC15 start again.
+Keep Egyptians. **TC15 and Imperial Age are complete.** Work toward TC16; do not pay TC15 or its completed prerequisite chain again.
 
 ### Step 1 — finish the current queues
 
-1. Let Town Center14 →15 continue; saved remaining time15:46:18, with12/12 help. Treat this as running until collected.
-2. Let Hospital12 →13 continue; saved04:20:57 with12/12 help. It is on the longer Hospital15 prerequisite path for TC16.
-3. Let Archery Range11 →12 continue; saved01:59:09 with12/12 help. After collection, use a free builder for a useful requirement rather than automatically taking the range to the city cap.
-4. When **Task Mobilization** is ready, use it with useful building queues that still have time to reduce. Its saved cooldown is04:21:12; readiness must be checked in the game. Do not assume it is available now or that research is affected.
-5. Check each new purchase’s actual quote. Use banked resources and matching packs before custom chests; do not pay an already-running upgrade a second time.
+1. Let the paid House12 →13 finish; saved00:10:52,12/12 help. Do not automatically upgrade every House afterward.
+2. Collect Hospital13 →14 when finished; saved03:46:12,12/12 help. Next price Hospital15.
+3. Finish Walls14 →15; saved09:11:43,8/12 help. Obtain remaining help before using building speedups.
+4. Check Task Mobilization's actual readiness and which useful building timers remain before activation. It does not reduce research timers.
+5. Collect Skilled Archers production and the unnamed hood forge job when finished. Their saved timers are03:08:20 and00:35:56; quantity, production type and gear stats are not established.
 
-**Move on when:** TC15 is collected and the next Hospital/Walls requirement is funded.
+**Move on when:** Hospital14 and Walls15 are collected, and Hospital15 is ready to fund.
 
 ### Step 2 — prepare and start Town Center16
 
-1. Collect Hospital13, then work toward Hospital14 and15 as the city cap and displayed prerequisites allow.
-2. After TC15, inspect Walls14 →15 and complete its displayed prerequisite building chain. Keep Hospital progress alongside it when queues and resources permit.
+1. Collect the paid Hospital14, then price Hospital14 →15 and any displayed prerequisite.
+2. Collect the paid Walls15 after remaining help and a useful completion. Keep Hospital15 progress alongside it.
 3. Set aside **1.8M of each resource** for TC16 itself; its prerequisite buildings cost extra. Check the final TC16 panel before opening packs.
 4. Start TC16, request help and keep the remaining builders on useful affordable requirements. A timer is worth accelerating only when its completion unlocks a ready next step.
-5. After collecting TC15, inspect **Smithy** access. Collective Project applies to a first construction of a building type; it does not make every gear upgrade or extra building copy instant. Gear remains locked until the actual unlock is collected.
+5. Forge access is confirmed. Collect the current hood and inspect its stats, compatible troops and equip gate; craft a useful archer item only when its price fits the city/research budget.
 
 **Move on when:** TC16 is complete. TC15 does not unlock a third hero or a fourth march by itself.
 
@@ -61,16 +61,16 @@ Keep Egyptians. **TC15 is already upgrading**, and its prerequisite purchases ar
 1. Work on the other ready TC16 branch: Hospital or Walls and its named prerequisite. Prepare Market’s later requirement when affordable and allowed by the current cap.
 2. Remove a real research/promotion building lock. Upgrade Archery Range again only for an actual useful benefit or requirement, not merely because it is below the city cap.
 3. Compare Lumber Camp or Quarry when wood or stone repeatedly blocks the plan. Read the actual gain; staff new worker capacity if needed.
-4. Use Hospital, Warehouse or Embassy for an identified recovery, protection or alliance benefit. Consider the newly available Smithy after TC15 when a useful archer item is affordable.
+4. Use Hospital, Warehouse or Embassy for an identified recovery, protection or alliance benefit. Use the available forge for a useful archer item only when affordable.
 5. Leave the builder idle when an optional purchase would delay the next useful requirement or consume recovery resources. Keep coins and speedups rather than filling a queue for its own sake.
 
-**Budget:** TC16 and17 alone need **4.1M of each resource**. Prerequisites, promotions, research and healing are additional; the running TC15 is excluded.
+**Budget:** TC16 and17 alone need **4.1M of each resource**. Prerequisites, promotions, research and healing are additional; the completed TC15 is excluded.
 
 ## Economy — fund your next unlock
 
-Your resource totals are about **4.03M wood, 7.27M food, 4.77M stone and 3.8M gold**, including matching items and bank. You also have a **51.3M displayed custom-chest reserve shared across resource choices**. Check the use preview before selecting a resource; it is not51.3M of every resource.
+Current bank is about **115K wood, 28.1K food, 69.9K stone and454K gold**. Food and stone are low in bank; price the next new purchase and check remaining matching packs and custom chests before deciding what to gather.
 
-A small bank balance alone is not a funding blocker. Keep the reserve closed until a useful purchase is ready, use bank and dedicated packs first, then select only the remaining gap. Keep gathering for replenishment rather than delaying an affordable milestone solely to fill the bank.
+Remaining item and speedup stocks were not refreshed after the new purchases. Use bank and dedicated packs first, then allocate one shared custom-chest pool only for the gap. Do not add old aggregate totals to the new bank or assume every previously measured item remains available.
 
 ### Step 1 — give each economic march a job
 
@@ -112,7 +112,7 @@ Keep these two dedicated pairs. **No partner-testing rotation is needed:** each 
 5. Check the selected resource before confirming. The same chest stack appears in different resource tabs; it is one pool.
 6. Start the purchase and leave the remaining chests closed.
 
-**Fund the next new requirement:** current construction and Cavalry Health1 rank1 are already paid. Price Hospital’s next level, Walls15’s chain, one useful archer promotion batch and the next Health rank. Allocate wood/stone to the purchase you will start first; do not use the old TC15 prerequisite budget. Food is plentiful relative to the other banked resources, but future research and healing still consume it.
+**Fund the next new requirement:** current House/Hospital14/Walls15, Cavalry Health1 rank2 and archer/forge jobs are already paid. Price Hospital15, TC16, one useful archer promotion batch and the next Health rank. Allocate wood/stone to the purchase you will start first; do not use the old TC15 prerequisite budget. The food bank is low; include research and healing in the item allocation.
 
 Use available safe chests for worthwhile upgrades and recovery. Save flexibility, but do not leave a useful unlock blocked just to preserve every chest. Use gathering and available chests for these purchases; keep Empire Coins for a useful milestone.
 
@@ -143,38 +143,38 @@ Food Gathering 1, Troop Load, Resource Protection 1 and the first Mill, Lumber C
 
 ### Step 1 — choose a useful promotion batch
 
-1. Check the Archery Range promotion panel and the selected Mulan/Attila formation’s current capacity. Archery Range11 →12 is already paid and running; the T3 unlock itself is complete.
-2. There are **25,119 T2 archers in the citadel**, plus3,006 deployed archers split betweenT2/T3. Recall only the force needed for an affordable promotion or combat job, and avoid disrupting useful cargo casually.
+1. Check the Archery Range promotion panel and the selected Mulan/Attila formation’s current capacity. Archery Range is at least12 and archer production is running; the T3 unlock is complete.
+2. There are **18,276 T2 and1,486 T3 archers in the citadel**, plus3,040 T2 and3,829 T3 archers deployed. Recall only the force needed for an affordable promotion or combat job, and avoid disrupting useful cargo casually.
 3. Read the actual T2 →T3 cost and time. Promote enough for your next useful main formation while keeping resources for Health research, TC16 prerequisites and healing.
-4. Use training speedups for that batch if a real objective needs it. Training speed is31.5% and the displayed new-training batch capacity is780 archers; do not assume the promotion panel has the same batch limit.
-5. Do not recruit more T2 archers merely to keep training active. All four training queues are idle; useful affordable promotion takes priority over filling them.
+4. Use training speedups for that batch if a real objective needs it. Training speed and batch capacity need a current panel after city progression; do not assume a new-training limit is also the promotion limit.
+5. Do not recruit more T2 archers merely to keep training active. One archer production queue is active and the other three are idle; useful affordable work takes priority over filling queues.
 
 ### Step 2 — field the right force for the task
 
 1. Use **Mulan38 + Attila30 with archers** as the default damage pair; use Josephine30 for attrition-limited repeated fights. Neither recommended pair is recorded as newly deployed.
 2. Fight affordable tribes and join rallies that accept the actual class/tier you can provide. A T3 unlock does not make the existing T2 stock a T3 force.
-3. Hospital capacity is120,000 with12% healing speed, but wounded count and free space are not shown. Check those before repeated combat; capacity is not a free-healing budget.
-4. Promote backup classes only for a useful active task. Pikes23,250, swords19,869 and cavalry13,282 are currently in the citadel atT2; other troops are deployed separately.
+3. Hospital level has progressed; check current capacity, wounded count, free space and healing price before repeated combat. Older capacity and healing-speed readings are not a refreshed recovery budget.
+4. Promote backup classes only for a useful active task. Pikes23,250, swords15,173 and cavalry18,673 are currently in the citadel atT2; other troops are deployed separately.
 
 **Move on when:** the main archer formation has a useful affordable T3 force and sustainable combat costs. Keep the fourth-march Health path running alongside promotions.
 
 ## Army — unlock the fourth march
 
-All four Skilled unlocks are1/1. **Archers’ Health1 is1/5; swordsmen and pikemen Health1 are0/5; Cavalry Health1 is0/5 with rank1 already researching. Deployable Troops1 is0/1 and locked.** Max Troops remains3.
+All four Skilled unlocks are1/1. **Archers’ Health1 is2/5; swordsmen, pikemen and cavalry Health1 are1/5. Cavalry rank2 is paid and running. Deployable Troops1 is0/1 and locked.** The fourth march remains pending.
 
-1. Finish and collect the paid **Cavalry’s Health1 rank1**. Do not cancel it or budget its current purchase again.
-2. Raise **Archers’ Health1 from1 →3**, then **Swordsmen’s Health1 from0 →3** and **Pikemen’s Health1 from0 →3**. If a current rally need changes the order of the last two, choose that class first without buying unrelated rank4/5.
-3. After the running cavalry rank completes, raise **Cavalry’s Health1 from1 →3**.
-4. When all four Health1 nodes reach3, fund **Deployable Troops1 to1/1**. Check its actual quote and any differing lock before starting.
-5. Collect the unlock, confirm four formations can deploy, then assign a useful economy pair or needed backup force. A different pair alone does not add a march.
+1. Finish and collect paid Cavalry Health1 rank2, requesting remaining help; saved2/12 help and04:10:38.
+2. Raise Archers’ Health1 from2 →3, then swordsmen and pikemen from1 →3 each, prioritizing an actual class need if it changes their order.
+3. Raise Cavalry Health1 from2 →3 after the current result.
+4. Once all four reach3, fund Deployable Troops1. Read the actual quote and any differing lock before purchase.
+5. After the deployment unlock completes, confirm the fourth formation actually deploys and assign a useful economy or backup pair. Keep city prerequisites, recovery and useful promotions funded alongside research.
 
-After the paid cavalry rank, **10 new Health rank purchases plus Deployable Troops1** remain. Current University progress for TC15 exceeds the University12 planning gate; do not upgrade it solely for this unlock unless the game shows a different requirement.
+After paid cavalry rank2, **six new Health ranks plus Deployable Troops1** remain. Do not buy unrelated rank4/5 or assume the fourth march is available before completion.
 
 **Move on when:** the fourth formation actually deploys. Keep T4 and Deployable Troops2 behind this useful T3/economy milestone.
 
 ## Army — backup troops for alliance rallies
 
-Keep **Mulan38 + Attila30 with archers** as the main combat formation. When those heroes are already committed, choose a different available formation matching the rally request. The requested troop class and minimum tier come before the hero recommendation. Check whether the rally permits an additional contribution from your account; a spare formation does not establish that you may join the same rally twice.
+Keep **Mulan38 + Attila30 with archers** as the main combat formation. When they are committed, choose a distinct available pair matching the rally's class and tier request. Check whether another contribution from your account is permitted; a spare formation does not prove same-rally multi-contribution eligibility.
 
 ### Pick the requested backup class
 
@@ -197,7 +197,7 @@ These are **two-hero formations available from the saved roster**, not completed
 6. Use a free existing march slot. If all slots are working, recall the least disruptive gathering march when the alliance objective warrants it. A different hero pair does not unlock another march; **Deployable Troops1** remains the separate fourth-march goal.
 7. After the call, return borrowed gathering heroes to their economy job and verify the correct troops, skill loadout and node. Do not assume the game automatically restores a prior preset.
 
-**Before sending:** confirm target, class/tier, leader’s lineup instructions, troop count, free march slot, allowed contribution count and hospital/recovery budget. At TC14, retain two heroes per formation; TC17’s third slot is still pending. Do not assume Josephine heals all rally participants or a normal-march signature applies alliance-wide.
+**Before sending:** confirm target, class/tier, leader’s lineup instructions, troop count, free march slot, allowed contribution count and hospital/recovery budget. At TC15, retain two heroes per formation; TC17’s third slot is still pending. Do not assume Josephine heals all rally participants or a normal-march signature applies alliance-wide.
 
 **Move on when:** you can supply the requested eligible class using a distinct available pair without duplicating committed heroes, and the recovery cost is affordable. No exhaustive partner testing is required.
 
@@ -205,8 +205,8 @@ These are **two-hero formations available from the saved roster**, not completed
 
 ### Step 1 — finish the fourth-march path
 
-1. Collect Cavalry’s Health1 rank1 when it finishes. The saved timer is01:37:10 with12/12 help; no completion is assumed.
-2. Fund Archers’ Health1 rank2, then3. Next bring swords/pikes Health1 from0 to3 each, then cavalry from1 to3.
+1. Collect Cavalry’s Health1 rank2 when it finishes; saved04:10:38 with2/12 help. Obtain remaining help first.
+2. Fund Archers’ Health1 rank3, swords/pikes from1 to3 each, then cavalry from2 to3 after its current result.
 3. Fund Deployable Troops1 after all four Health nodes reach3. Read each rank’s actual price before opening chests; no complete remaining-resource quote is shown.
 4. Leave completed Skilled research alone. Promotions consume training resources, not another Skilled research purchase.
 
@@ -263,7 +263,7 @@ The full comparison covers every library hero separately. Your personal spending
 
 Keep **Mulan leading with Attila as the damage partner**, using archers. Annihilator can give all heroes in this formation double attack, supporting Mulan's normal-attack follow-ups. It does not establish a buff to every allied formation in a rally. Nomadic Strength is Attila's commander skill and does not activate while Mulan leads.
 
-1. Keep Attila's saved Annihilator8 and equipped customizable slot8. Compare their next-rank effects and prices before spending the shared62.5K skill points; neither upgrade is an automatic purchase without the quote.
+1. Keep Attila's saved Annihilator8 and equipped customizable slot8. Compare their next-rank effects and prices before spending the shared64.5K skill points; neither upgrade is an automatic purchase without the quote.
 2. Use **level38 → Infuriation** as his next defined XP target when the desired skill is affordable. Armor Piercer is the level25 pool option. Confirm the actual equipped slot's name rather than identifying it from the level alone.
 3. Inspect his first completed-star benefit and remaining medal cost alongside Mulan's next useful rank. Attila currently has0 full stars. Commander-support effects can make a partner's medals valuable, but partial ranks are not a completed-star unlock.
 4. Keep **Act of Mercy, Weak Spot Attack, Warrior's Hymn and Critical Insight** as level56 pool choices for later comparison. The current38 target does not require buying them now. Read who receives Warrior's Hymn before choosing a future slot order.
@@ -279,7 +279,7 @@ Do not apply a final-star Annihilator preview to your current zero-star hero. A 
 |Harder tribe fights or several fights without returning|**Mulan + Josephine**, when maintaining unit strength is the limiting factor.|Use Attila instead when you already survive comfortably and faster damage is the useful improvement. Do not push a costly target solely because recovery is available.|
 |Timed PvE damage objective|**Mulan + Attila**, if the mode uses normal formations and supports archers.|Use Josephine only if the formation dies too early to deliver useful damage. Separate minigame rules still apply.|
 |Joining an alliance PvP rally|**Follow the rally leader’s requested troop type and minimum tier first.** If your archers qualify and no special lineup is requested, Mulan + Attila is your default archer submission.|If the rally requests another class, send a compatible formation of that class or another eligible rally. Do not put cavalry under Mulan merely to keep the pair, substitute Josephine automatically because it is PvP, or assume your support skill affects every allied march.|
-|Leading an alliance PvP rally|Let the alliance’s designated developed rally leader lead. Your current plan is to contribute eligible troops while developing the TC14 archer army.|If the alliance assigns you the lead, choose for that exact target and rally rules. Mulan + Attila is the starting archer damage pair, not proof that this account is ready to lead against a particular defense. Check target, troop tier, rally capacity and applicable bonuses first.|
+|Leading an alliance PvP rally|Let the alliance’s designated developed rally leader lead. Your current plan is to contribute eligible troops while developing the TC15 archer army.|If the alliance assigns you the lead, choose for that exact target and rally rules. Mulan + Attila is the starting archer damage pair, not proof that this account is ready to lead against a particular defense. Check target, troop tier, rally capacity and applicable bonuses first.|
 
 **Your quick rule:** ordinary tribes → **Mulan + Attila**; costly repeated tribe fights → **Mulan + Josephine**; PvP rally participation → **the requested eligible troops first**, then your default compatible pair. No rotation through every partner is required. The PvE/PvP label alone does not select a partner: killing speed, survival, counters and your role do.
 
@@ -290,7 +290,7 @@ For rally-specific advice, only the rally’s requested class/tier, target and w
 1. **Matching bonuses:** use heroes whose unit specialties support your deployed archers. These candidates also share Warrior style. A bonus shared by all three candidate pairs explains why they are compatible; it does not by itself make Attila better than Rani or Josephine. Read the actual troop Bonuses panel and learned masteries before assigning a percentage.
 2. **Skill interactions:** extra normal attacks can create more opportunities for after-normal-attack effects. Recovery can keep more units fighting. A next-hero buff must reach the intended recipient. These interactions distinguish partners even when their matching bonuses are the same.
 3. **Commander scope:** only the leading hero contributes the commander skill. With Mulan leading, count Attila’s Annihilator, not his commander-only Nomadic Strength. An Attila-led formation is a different setup because it changes the active commander skill; do not add both commander skills to one pair’s forecast.
-4. **Current investment:** compare your actual rank, signature level, talents and equipped skills. A guide’s fully developed three-hero formation is not a numerical prediction for a TC14 pair with level25–38 heroes.
+4. **Current investment:** compare your actual rank, signature level, talents and equipped skills. A guide’s fully developed three-hero formation is not a numerical prediction for a TC15 pair with level25–38 heroes.
 5. **Overlap and conditions:** a second double-attack source is not automatically twice the benefit. Duration overlap, trigger rules, target, immunity/control and the opponent affect useful output. Do not add every displayed percentage as if it were a direct damage multiplier.
 
 **Development order:** use Attila30 as the default damage partner now and price his useful level38 unlock next, after identifying Mulan’s equipped skills and preserving the city/recovery budget. Keep Josephine30 available for sustain; raise her further only for that active job. Hold Rani25 unless she has an assigned role that needs another unlock. Do not spend scarce medals across all three merely to compare them.
@@ -324,7 +324,7 @@ The large circles are milestones along the tree. The small circles around them a
 3. If a useful node needs a connection, buy only the required connecting ranks. **0/2 means no ranks learned; 1/2 means one learned with one remaining; 2/2 means full.** You do not have to finish every small node around a large circle before continuing: Intrepid is already active while nearby nodes remain0/2.
 4. Open **Strength in Numbers**, the next planned central milestone, and check its current level and spent-point requirements. Work toward it with useful combat purchases; do not level solely for an unpriced later milestone. Leave **Crushing Blow, War Hardened and Bulwark** for their later gates.
 5. Keep **Field Battle XP** optional for tribe leveling. Skip optional gathering, siege and rally-only purchases for Mulan’s current field-combat role. Choose protection when battle results show survival is the problem.
-6. The blue-star balance is **2**. Check its tooltip and the selected purchase’s cost before treating that balance as spendable talent points. It is separate from the shared62.5K skill-point stock. If no worthwhile reachable upgrade is clear, leave it unspent until the next-node panel is checked.
+6. The blue-star balance is **2**. Check its tooltip and the selected purchase’s cost before treating that balance as spendable talent points. It is separate from the shared64.5K skill-point stock. If no worthwhile reachable upgrade is clear, leave it unspent until the next-node panel is checked.
 
 **Next useful detail:** the tooltips for the unlearned combat candidates beside Intrepid Warrior, plus Strength in Numbers’ lock requirements. The names, effects and activation of your current early talents are already known; you do not need to show them again.
 
@@ -353,12 +353,12 @@ The large circles are milestones along the tree. The small circles around them a
 1. Keep **Mulan at 38** while you inspect the names and effects of her two purple equipped skills. The new rightmost slot is level 1; do not buy an unlock again just because the guide previously named Infuriation as a level-38 candidate.
 2. Compare one useful skill upgrade with improving the chosen partner. Prioritize **Attila30 → 38** for the default damage formation when his next useful unlock is funded. Choose **Josephine30 → 38** instead only when recovery is the active need; keep Rani25 as fallback.
 3. Keep Darius, Narses, Cleopatra and Nino at 25. Refresh their current formation bonus and assignment before further economy investment; keep their gathering roles rather than rebuilding them for combat.
-4. Hold Axel at 15 and the nine level-1 reserves. Refreshed hero screens show **cap60**, so level56 options can be planned once the selected hero’s level, pool gate and budget permit. Do not raise every reserve or rush Mulan38 →56 without a priced useful skill target.
+4. Hold Axel at15 and the ten level-1 reserves, including new Hammurabi1. Refreshed hero screens show **cap60**, so level56 options can be planned once the selected hero’s level, pool gate and budget permit. Do not raise every reserve or rush Mulan38 →56 without a priced useful skill target.
 5. Keep Mulan at **Rank I** until you have enough medals for a useful advance. The last next-step quote was **8 Hua Mulan Medals**; check current stock before budgeting it. Rank II’s listed troop-damage benefit is still locked; do not count it as active or assume eight medals completes the whole rank.
 
 ### Step 4 — allocate the shared skill-point stock
 
-1. Treat the **62.5K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
+1. Treat the **64.5K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
 2. Compare **Mulan’s Starchaser 8 → 9**, her first equipped slot **8 → 9** and the new second slot **1 → 2**. Confirm both equipped names and compare actual effects and prices; level 1 alone does not prove best value.
 3. If using Attila, compare **Annihilator 8 → 9** with his equipped slot 8 → 9. If using Josephine, compare **Warcry 10 → 11** with her equipped slot 2 → 3. The lower slot level alone does not prove better value.
 4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for useful equipped-skill improvements and the selected partner; do not divide the balance among all21 heroes.
@@ -430,7 +430,7 @@ If your Island editor permits **three formations with two heroes each**, use thi
 
 1. Collect available Island income and affordable useful shop rewards; check the current storage cap and shop prices.
 2. Spend its earned currency on an improvement you can use. Keep Empire Coins out of recovery attempts and retain the 6,000-coin reserve.
-3. At Town Center 15, inspect the Smithy unlock and gear requirements. Mulan’s gear is currently locked; treat archer gear as a later option, not something to equip at TC14 today.
+3. At Town Center15, use the available forge and inspect item requirements. Forge is active; inspect the current hood after collection before assigning it. Do not assume Mulan has equipped gear.
 4. Turn automatic continuation off at the losing stage while testing. Resume it after the formation reliably clears the next fight.
 
 **Move on when:** the target stage is cleared with a repeatable setup. A timeout calls for more useful damage; an early wipe calls for protection, positioning or counters. Neither result alone proves the entire hero build is wrong.
@@ -452,7 +452,7 @@ Keep the city and research queues moving while playing these modes. Use the curr
 
 ## Missing information — make the next upgrade clearer
 
-**TC15 is paid and running; all four Skilled unlocks are complete.** The next account decisions are TC16 prerequisites, a useful T3 archer promotion batch and the remaining Health →Deployable Troops path. Shared skill points are62.5K, shown hero cap60 and three marches remain available. The following gaps are only those that change a next purchase or deployment.
+**TC15 and Imperial Age are complete; all four Skilled unlocks are complete.** The next account decisions are TC16 prerequisites, a useful T3 archer promotion batch and the remaining Health →Deployable Troops path. Shared skill points are64.5K, shown hero cap60 and three marches remain available. The following gaps are only those that change a next purchase or deployment.
 
 ### First for PvE — diagnose the two defeats
 
@@ -470,11 +470,11 @@ Bloodnight’s identity, stage and three deployed heroes are already known. The 
 
 ### First — confirm progress and fund the next step
 
-1. **Confirm results when collected:** TC15, Hospital13, Archery Range12 and Cavalry Health1 rank1. Do not resend unchanged queues merely to update countdowns.
-2. **Price a new ready purchase:** show the next Hospital upgrade, Walls15 prerequisite chain, a Health rank or archer promotion panel when choosing between them. University14, Walls14 and TC15 no longer need funding.
-3. **For an exact budget, show the next purchase quote and custom-chest use preview.** Resource and speedup summary stocks are known; selected-resource yield, stack denominations and allocation across purchases still need checking. No need to resend unchanged summary totals.
-4. **Refresh the main formation and deployed archer tier split** before sizing a promotion batch. Total troops and citadel stock are now known; hero assignment, healthy/wounded split, current march capacity and exactT3 count are not.
-5. **Use the established Health route:** archers1, swords/pikes0, cavalry0 researching1 →all rank3 →Deployable Troops1. Share a lock only if it differs, or new ranks after purchases; no repeat of the complete early tree is needed.
+1. **Confirm results when collected:** House13, Hospital14, Walls15, Cavalry Health1 rank2, current archer production and hood forge job. Do not resend unchanged queues merely to update countdowns.
+2. **Price a new ready purchase:** show Hospital15, TC16, a remaining Health rank or archer promotion panel when choosing between them. University14, Walls14 and TC15 no longer need funding.
+3. **For an exact budget, show the next purchase quote and custom-chest use preview.** Remaining resource and speedup items need checking after the current purchases; refresh their summary when choosing an exact acceleration budget, plus selected-resource yield if using custom chests.
+4. **Refresh the main formation and deployed archer tier split** before sizing a promotion batch. Total troops and citadel stock are now known; hero assignment, healthy/wounded split and current march capacity are not. The archer T2/T3 split is now known.
+5. **Use the established Health route:** archers2, swords/pikes1, cavalry1 researching2 →all rank3 →Deployable Troops1. Share a lock only if it differs, or new ranks after purchases; no repeat of the complete early tree is needed.
 6. **For Excess Gathering pricing,** show its actual activation preview or current city production total only when ready to use it. Its12h payout does not use world gathering rates.
 
 **Enough to continue:** collect paid work, keep Health research moving, gather wood/stone and fund one useful promotion or new construction step. New code, power and troop totals do not require more screenshots before those actions.
@@ -489,7 +489,7 @@ Only when you can open Mercenary Camp research, Castle Facilities, War Horse Ins
 |---|---|---|
 |Only before funding a level56 route|Shown hero cap is60. Open the selected hero’s advanced skill lock, actual current cap if it differs, desired effect, XP stock and unlock/upgrade price.|Choose a worthwhile reachable skill; a raised cap alone does not justify leveling the whole roster.|
 |Any talent that differs from the named route|Mulan’s Mastery and Intrepid Warrior are already active, and both early Hero Damage copies are known. Show the tooltip for an unlearned combat candidate beside Intrepid Warrior or Strength in Numbers’ lock, including next-rank effect and requirements. Show the blue-star tooltip only to confirm which balance pays for talents. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
-|Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 62.5K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
+|Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 64.5K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
 |Only if a recommended partner performs poorly|One representative battle report showing the enemy, starting troops, damage and wounds; show the relevant signature tooltip only if its recipient or effect differs.|Diagnose a specific matchup or close upgrade decision. No report or partner-testing rotation is required to choose the default Mulan + Attila damage pair.|
 
 ### Only when the decision becomes relevant
@@ -513,15 +513,13 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 4. Use natural stamina on useful affordable fights before leaving it capped.
 5. Collect gathering returns and send the economic marches out again.
 
-### Use the speedups already stored
+### Use remaining stored speedups for the critical path
 
-Building stock is **13d18h34m**, research **6d20h12m**, training **2d20h33m** and universal **13d15h03m**. Keep healing **1d18h34m** for recovery and forging **15m** for an actual forge job.
-
-1. Price and fund the next useful building or research purchase before accelerating the running task.
-2. Use building items along the TC16–17 prerequisite path and research items along Health3 →Deployable Troops1. Request available help first; check Task Mobilization readiness and current timers before combining reductions.
-3. Use training items for a useful affordable T3 archer promotion batch. Check the actual promotion panel and capacity before choosing its size.
-4. Preserve universal items while matching specialized stock covers the need. Do not buy more speedups with Alliance Coins or Empire Coins merely to increase this reserve.
-5. Requote each successive step. These stocks do not prove the entire TC17/fourth-march route can be completed immediately.
+1. Check remaining building, research, training, healing, forging and universal stock before selecting a quantity; the previous summary predates this progression.
+2. Use building items on paid Walls15 after remaining help and Hospital14 when Hospital15 can start; price the next purchase first.
+3. Use research items on paid cavalry Health rank2 after help, then fund the six remaining Health ranks and deployment unlock in sequence.
+4. Collect current archer production and the hood forge job before assuming a finished force or equipment. Use only the matching category for a useful deadline.
+5. Preserve universal flexibility and recovery stock. Requote each next task; no whole-route instant completion is established.
 
 ### Before using speedups
 
@@ -538,4 +536,4 @@ Building stock is **13d18h34m**, research **6d20h12m**, training **2d20h33m** an
 3. Keep enough resources for recovery and your next planned purchase.
 4. Follow the alliance’s safety and relocation plan. Check destination eligibility and the offered alliance-land option before consuming a targeted relocation item.
 
-**Coin rule:** keep 6,000 of your 20,755 Empire Coins in reserve. The remaining 14,755 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.
+**Coin rule:** keep 6,000 of your 24,270 Empire Coins in reserve. The remaining 18,270 needs a specific useful purpose. Save toward a complete VIP upgrade; do not spend routinely on resources, timer finishing or scattered wheel spins.

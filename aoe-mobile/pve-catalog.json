@@ -98,7 +98,12 @@
         "target_stage": 40,
         "exact_failed_stage": null,
         "previous_stage_cleared": null,
-        "defeat_reported": true
+        "defeat_reported": true,
+        "city_size_objective": {
+          "current": 40,
+          "target": 50,
+          "meaning": "City Size objective counter; not a newly observed battle clear or defeat"
+        }
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",

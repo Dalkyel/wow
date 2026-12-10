@@ -2,7 +2,7 @@
 
 Choose a useful formation first. Then spend XP, talent points and skill points on the heroes who make that formation work. The hero library covers 93 seasonal entries and 38 previews; inclusion does not mean a hero is available on your server or belongs in your account.
 
-The current 21-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
+The current 22-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
 
 ## Start here — choose who gets resources
 

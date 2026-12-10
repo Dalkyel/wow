@@ -4,14 +4,14 @@ Small habits that make the progression plan easier to sustain.
 
 ## Save speedups for useful transitions
 
-You already have13d18h34m building and6d20h12m research items. Use them for useful funded transitions before buying more; keep13d15h03m universal time flexible.
+Check remaining specialized and universal stock after current progression. Use matching items for useful funded transitions before buying more.
 
 1. Request alliance help when a building or research begins.
 2. Collect available help before accelerating it.
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC15 is already paid and running. Use a useful completion to advance the next Hospital/Walls requirement or needed promotion; keep the next purchase funded.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC15 is complete; Hospital14 and Walls15 are paid and running. Use a useful completion to advance the next Hospital/Walls requirement or needed promotion; keep the next purchase funded.
 
 ## Get more from gathering
 
@@ -77,13 +77,13 @@ The troop counter loop is archers → swords → pikes → cavalry → archers. 
 ## Collect alliance value without overspending
 
 1. Claim available alliance gifts, completed shared chests and eligible land rewards. Check their expiry or collection limit in the current panel.
-2. Send alliance helps, including healing help when available. Donate to the selected science target within your budget; do not open scarce wood packs merely to maximize donations.
-3. Review Alliance Treasury stock using its own currency balance. Keep enough for a needed relocation or protection item, then compare useful main-team materials with existing stock. Building and research speedups are already substantial; buy more only for a quoted gap. Buy XP only for a planned useful level unlock.
+2. Send alliance helps, including healing help when available. Donate to the selected science target within your budget; do not open development packs merely to maximize donations.
+3. Review Alliance Treasury stock using its own currency balance. Keep enough for a needed relocation or protection item, then compare useful main-team materials with existing stock. Check remaining building/research stock; buy more only for a quoted gap. Buy XP only for a planned useful level unlock.
 4. Do not interpret a recommendation to join an active alliance as a requirement to spend money or leave your current alliance for advertised gifts.
 
 ## Use healing help before spending recovery speedups
 
-1. Check current wounded count, free hospital space and the next fight’s likely cost before engaging again. Your saved120,000 capacity is not a live free-space reading.
+1. Check current wounded count, free hospital space and the next fight’s likely cost before engaging again. Hospital progression means old capacity is not a current reading; inspect the actual recovery panel.
 2. If healing accepts alliance help, start an affordable batch that active allies can meaningfully shorten. Watch the actual help reduction before choosing the next batch size.
 3. Use short batches while online with active helpers; use a useful longer batch before leaving. Tiny batches that demand constant attention are not automatically better.
 4. Spend healing speedups for a force needed at a real deadline, after available help. Do not use a universal fixed batch size or assume help removes the resource price.

@@ -6,71 +6,48 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 
 |Field|Value|
 |---|---|
-|Governor / civilization / age|Dalkyel / Egyptians / Castle Age|
+|Governor / civilization / age|Dalkyel / Egyptians / Imperial Age|
 |Alliance / region|[FLG] MajorLeague / Kyuno|
-|Town Center|14; upgrading to15, paid|
-|Power|772,767|
+|Town Center|15 complete;16 not started|
+|Power|831,628|
 |VIP / XP|5 / about27.9K toward52.5K; not refreshed|
-|Empire Coins|20,755; reserve6,000; above reserve14,755|
+|Empire Coins|24,270; reserve6,000; above reserve18,270|
 |Marches / heroes|3 deployable marches; two heroes per formation; third slot atTC17|
-|Stamina / merits|98 natural stamina inferred from overview; item stamina60; merits11 not refreshed|
-|Banked wood / food / stone / gold|Approximately0.10M /2.20M /0.49M /0.60M, inferred from rounded total minus in-items values|
-|Shared skill points|About62.5K|
+|Stamina / merits|10/100 natural /11; item stamina not refreshed|
+|Banked wood / food / stone / gold|About115K /28.1K /69.9K /454K|
+|Shared skill points|About64.5K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource abbreviations are rounded. The resource overview separates in-items amounts from totals; inferred bank differences are approximate. Do not add a total to its in-items amount. Gathering cargo is not counted here. XP books, medals, scrolls and next purchase prices remain unshown.
+Resource abbreviations are rounded. Current bank is directly shown; remaining item quantities, speedups, XP books, medals, scrolls and new purchase prices remain unshown. Previously paid construction/research/production is excluded from new spending budgets.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Town Center14 →15|Running; paid|15:46:18|12/12|
-|Hospital12 →13|Running; paid|04:20:57|12/12|
-|Archery Range11 →12|Running; paid|01:59:09|12/12|
-|Cavalry’s Health1|0/5 complete; researching first rank, paid|01:37:10|12/12|
-|Training|0/4 active|Idle|—|
+|One House12 →13|Running; paid|00:10:52|12/12|
+|Hospital13 →14|Running; paid|03:46:12|12/12|
+|Walls14 →15|Running; paid|09:11:43|8/12|
+|Cavalry’s Health1|1/5 complete; researching rank2, paid|04:10:38|2/12|
+|Skilled Archers production|Running; quantity and training-versus-promotion detail unshown|03:08:20|Not shown|
+|Forge, unnamed hood item|Running; item level/stats not shown|00:35:56|Not shown|
 
-Construction3/3 and research1/1 occupied. TC15 prerequisite chain is satisfied; Walls14 and University14 are planning minimums established by the running TC15 upgrade, not individually refreshed building panels. Tavern14 is likewise a prerequisite minimum; exact House level is not refreshed. Embassy last confirmed13. Hospital remains12 and Archery Range11 until their upgrades are collected. Gold Mine and War Hall levels remain unconfirmed. No timer completion is inferred.
+Construction3/3, research1/1, training1/4 and forge1/1 occupied. TC15 and Hospital13 complete. Archery Range at least12 is a planning inference from the replaced upgrade queue; exact current panel not reopened. Walls remain14 and Hospital13 until their paid results are collected. The House row is one House, not proof every House has the same level. University/Tavern at least14 from TC15 prerequisite chain; Embassy last confirmed13. Forge access is confirmed; gear slots are visible on Hammurabi and empty, not equipped. No timer completion inferred.
 
 ## Next construction requirements
 
 |Target|Required path|Planning cost for Town Center alone|State|
 |---|---|---|---|
-|TC15|Prerequisites satisfied|Already paid|Running|
+|TC15|Complete|Already paid|Collected|
 |TC16|Walls15 and Hospital15, plus their current-panel prerequisites|1.8M each resource; prerequisites extra|Not started|
 |TC17|Walls16 and Market16, plus their current-panel prerequisites|2.3M each resource; prerequisites extra|Not started|
 
-Current building/research-speed bonuses are8% and18%. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. TC14's capacity component is7,000, not the whole march capacity. Reinforcement limit490,000 is not personal rally capacity. Smithy/gear remains pending TC15 collection; refreshed hero screens still show gear locked.
+Last recorded building/research-speed bonuses are8% and18%; not refreshed. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. TC15's capacity component is8,000; TC16 preview9,500, not the whole march capacity. Reinforcement limit490,000 is not personal rally capacity. Forge is active; inspect the item and recipient requirements after collection. Equipment ownership/equipping is not established by empty slots.
 
 ## Production and resource stock
 
-|Resource|In items|Total shown, including bank|
-|---|---:|---:|
-|Wood|3.93M|4.03M|
-|Food|5.07M|7.27M|
-|Stone|4.28M|4.77M|
-|Gold|3.2M|3.8M|
-|Custom Resource Chest|51.3M shared displayed value|51.3M shared displayed value|
-|Stamina|60|158 including natural stamina|
+Current bank is wood115K, food28.1K, stone69.9K, gold454K, rounded. Remaining dedicated resource items, shared custom chests, stamina items and speedups were not refreshed after the new purchases and progression. Do not reuse the previous aggregate resource totals or assume the entire previously measured reserve is still available. Check the current use preview when pricing the next purchase. Custom chests remain one shared allocation across choices, not a full pool for every resource.
 
-Custom chests are one shared pool, not51.3M of each resource. Stack denominations and resource-specific conversion/selection previews remain unknown; do not guarantee equal selected-resource yield or add this pool into each total. Resource totals already contain their matching in-items amounts.
-
-|Speedup category|Saved stock|Minutes|
-|---|---|---:|
-|Universal|13d15h03m|19,623|
-|Building|13d18h34m|19,834|
-|Research|6d20h12m|9,852|
-|Training|2d20h33m|4,113|
-|Healing|1d18h34m|2,554|
-|Forging|15m|15|
-
-Overlapping views show the same building/research/training/healing stocks; counted once. Universal time is one flexible pool, not an additional allocation available in full to every category. Item denominations remain unknown, so exact timer coverage must allow for rounding/overuse. Current total hourly city production and world gathering rates need refreshing after city and army changes; old trip output, cargo and city building rates are not carried forward. Do not project Excess Gathering's exact payout from an obsolete production total.
-
-|Displayed production modifier|Food/Mills|Wood/Lumber Camps|Stone/Quarries|Gold Mines|
-|---|---:|---:|---:|---:|
-|Production increase|17%|17%|14%|9%|
-
-These modifiers are already included in applicable production displays; do not add them again. Current totals by University/VIP/monument source are not refreshed.
+Current total hourly production and gathering rates are unconfirmed. Prior production modifiers were Mills17%, Lumber17%, Quarries14%, Gold9%, but city changes require refreshed totals before calculating Excess Gathering's payout. Do not add component bonuses again.
 
 ## Villagers and codes
 
@@ -97,11 +74,11 @@ These modifiers are already included in applicable production displays; do not a
 |Excess Gathering|Three villagers;2-day cooldown; resources equivalent to12h citadel resource production;30M gathering condition met. Payout already claimed is not shown.|
 |Task Mobilization|Six villagers;3-day cooldown; up to2h off each current construction queue;720m building-speedup condition met.|
 
-Medical Assistance and Sword Sparring remain locked. Nine limited-time workers are accounted for by the two cooling assignments; do not assume they are free to reassign during cooldown. Market workers can move only if the intended assignment has space and its actual benefit is useful; four free Farm slots would add1,520 food/hour at380 per worker, but food is currently plentiful and this is not the recommended shortage fix.
+Medical Assistance and Sword Sparring remain locked. Nine limited-time workers are accounted for by the two cooling assignments; do not assume they are free to reassign during cooldown. Market workers can move only if the intended assignment has space and its actual benefit is useful; four free Farm slots would add1,520 food/hour at380 per worker, but the current food bank is low; compare the next food requirement and available items before reallocating productive workers. Village assignments are not freshly reopened.
 
 ## Military research
 
-Military19/71. All four Skilled unlocks are complete. Health ranks, rather than unlock research, are the remaining fourth-march task.
+Military22/71. All four Skilled unlocks are complete. Health ranks, rather than unlock research, are the remaining fourth-march task.
 
 |Technology|Current rank|
 |---|---|
@@ -111,13 +88,13 @@ Military19/71. All four Skilled unlocks are complete. Health ranks, rather than 
 |Hospital Capacity1|5/5, last recorded|
 |All four Defense1 nodes|At least3/5, established by completed Skilled unlocks; current exact ranks not reopened|
 |Skilled Swordsmen / Pikemen / Cavalry / Archers|1/1 each|
-|Archers’ Health1|1/5|
-|Swordsmen’s Health1|0/5|
-|Pikemen’s Health1|0/5|
-|Cavalry’s Health1|0/5; researching rank1|
+|Archers’ Health1|2/5|
+|Swordsmen’s Health1|1/5|
+|Pikemen’s Health1|1/5|
+|Cavalry’s Health1|1/5; researching rank2|
 |Deployable Troops1|0/1, locked|
 
-After the paid cavalry rank completes,10 further Health rank purchases reach all-four rank3, then one Deployable Troops purchase. A fourth march is not yet available.
+After the paid cavalry rank2 completes,6 further Health rank purchases reach all-four rank3, then one Deployable Troops purchase. A fourth march is not yet available.
 
 ## Economy research
 
@@ -125,50 +102,28 @@ Exact node ranks not refreshed: economy13/41 last recorded; Resource Protection1
 
 ## Troops and formations
 
-100,875 units total:81,520 in citadel and19,355 deployed. This overview does not report hospital wounded or current hero assignments. TierIII andII archer icons appear together in the deployed row; their split is unknown.
+99,381 units:76,858 in citadel,22,523 deployed. These counts do not show hospital wounded, battle losses, current heroes or march capacity. Do not infer casualties from the difference with an earlier total.
 
 |Class|In citadel|Deployed|Total|Tier detail|
 |---|---:|---:|---:|---|
-|Archers|25,119|3,006|28,125|CitadelII; deployedIII/II split unshown|
-|Swordsmen|19,869|3,131|23,000|II|
+|Archers|19,762|6,869|26,631|Citadel:1,486 III +18,276 II; deployed:3,829 III +3,040 II|
+|Swordsmen|15,173|7,827|23,000|II|
 |Pikemen|23,250|No row shown|23,250|II in citadel|
-|Cavalry|13,282|13,218|26,500|II|
+|Cavalry|18,673|7,827|26,500|II|
 
-Prior hero-assigned gathering locations, force counts, loads and bonuses need a new formation panel; do not treat them as current. T2 load69/unit is the last measured value, not a refreshed mixed-tier load. Available combat capacity depends on selected heroes and current city state; do not retain an old20,000 formation capacity after a partner change.
+Archers total5,315 III and21,316 II. Only1,486 III and18,276 II archers are in citadel; deployed forces must return before they are available for a local purchase. Current production is running, but its quantity and completion are not assumed. Formation hero assignments, cargo, healthy/wounded split and current capacity remain unconfirmed. Last measured T2 load69/unit needs checking for mixed-tier formations.
 
-|Logistics|Current displayed value|
-|---|---|
-|Training speed, all four classes|31.5%|
-|Training batch capacity, swords / pikes / cavalry / archers|730 /830 /730 /780|
-|Hospital capacity / healing speed|120,000 /12%|
-|Hero XP bonus / global marching-speed increase|0% /0%|
+Last recorded training speed31.5%, batch capacities swords730/pikes830/cavalry730/archers780, hospital capacity120,000 and healing speed12% are not refreshed after city progression. Do not size the current production or free hospital space from them. Previous combat bonuses are superseded by new Health research; final bonuses need a current detail panel.
 
-|Class|Attack increase|Defense increase|Health increase|Siege increase|
-|---|---:|---:|---:|---:|
-|Swordsmen|15%|6.6%|0%|0%|
-|Pikemen|10%|11.6%|0%|0%|
-|Cavalry|15%|6.6%|0%|0%|
-|Archers|10%|6.6%|1%|0%|
+## Power and city-size goals
 
-These are displayed account bonuses, not final formation damage predictions or additional multipliers to stack over reported totals. No unit class is universally best from these numbers alone.
+Current power831,628; component breakdown not reopened. TC15 contributes8,000 capacity; TC16 preview9,500, not whole-march capacity. Reinforcement and wall stats not refreshed.
 
-## Power and citadel defense
-
-|Component|Power|
-|---|---:|
-|Troops|131,337|
-|Buildings|133,357|
-|Technology|11,564|
-|Heroes|446,109|
-|Castle facilities|0|
-|Theme|50,400|
-|Total|772,767|
-
-Wall durability375,000; recovery1,000/minute. Displayed attack/defense increases for attacking player citadels and for defending the citadel are all0%; guard-tower attack increase0%. Durability does not independently prove a building level or garrison success.
+City Size shows EmpireII preview goals: Population28/28, Food Production5,400/5,400, Town Center10/10, Military0/4,000, Technology1/1, Island Tactics40/50. These are objective counters, not current population28, TC10, army0 or total production5,400. Island counter40/50 supports progress toward50, but is not a stage41 clear or a new defeat diagnosis. Governor Imperial Age and City Size EmpireII are separate labels.
 
 ## Hero roster
 
-21 owned heroes. Refreshed hero screens show cap **60**; check the selected main hero before committing to a level56 route. Skill points: **about62.5K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
+22 owned heroes. Refreshed hero screens show cap **60**; check the selected main hero before committing to a level56 route. Skill points: **about64.5K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
@@ -193,6 +148,7 @@ Wall durability375,000; recovery1,000/minute. Displayed attack/defense increases
 |Léo|Epic|1|0|1 / 1 / locked / locked|Pike Marshal|
 |King Derrick|Legendary|1|1|1 / 1 / locked / locked|Sword/Archer Warrior|
 |Leonidas I|Legendary|1|0|1 / 1 / locked / locked|Pike Warrior|
+|Hammurabi|Legendary|1|0|1 / 1 / locked / locked|Sword Warrior|
 
 |Hero|XP toward next level|Individual unit capacity|
 |---|---|---:|
@@ -208,7 +164,7 @@ Wall durability375,000; recovery1,000/minute. Displayed attack/defense increases
 |Wu Wei|4,900/86,500|5,200|
 |Gao Meng|21,300/86,500|5,200|
 |Axel|4,000/40,500|3,200|
-|Nine level-1 reserves|0/500 on five refreshed heroes; others not reopened|400 each|
+|Ten level-1 reserves|Hammurabi0/500 freshly shown; prior five refreshed heroes0/500, others not reopened|400 each|
 
 Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. No partner swap is recorded as completed. Check current march assignment, capacity and troop count before fighting or promoting.
 
@@ -221,6 +177,6 @@ Mulan’s last confirmed rank is one completed star (Rank I); her rank panel was
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
 |Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Three defense heroes selected: Mulan38, Josephine30, Joan of Arc25. Darius25 and Axel15 also selectable. Additional portraits are locked; identities and unlock rules unconfirmed. This is a separate defense grid, not the normal march’s third hero slot.|
-|Island Tactics|Stage40 target; defeat around this point reported|Exact failed stage, enemy lineup, cards, deployment, imported stats and defeat condition remain unknown. Do not infer stage39 cleared.|
+|Island Tactics|City Size Island progress40/50; defeat around40 previously reported|Exact failed stage, enemy lineup, cards, deployment, imported stats and defeat condition remain unknown. Do not infer stage39 cleared.|
 
 Bloodnight displays wood1K/h and food1K/h within its own interface. Its stage6 reward preview shows +200/h each wood and food and four displayed100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island formation and cards remain unrecorded.

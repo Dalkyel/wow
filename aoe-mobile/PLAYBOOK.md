@@ -6,16 +6,16 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 |Priority|Action|Next milestone|
 |---|---|---|
-|Construction|Collect paid TC15, Hospital13 and Archery Range12 when finished; prepare Hospital15 and Walls15 requirements.|Town Center16|
+|Construction|TC15 complete; collect House13, Hospital14 and Walls15 when finished, then fund Hospital15.|Town Center16|
 |Army|All Skilled unlocks complete; promote an affordable existing T2 archer batch.|Useful T3 main formation|
-|Research|Finish Cavalry Health1 rank1; archers1 →3, swords/pikes0 →3 and cavalry1 →3, then Deployable Troops1.|Fourth march|
+|Research|Finish paid Cavalry Health rank2; archers2 →3, swords/pikes1 →3 and cavalry2 →3, then Deployable Troops1.|Fourth march|
 |Economy|Gather wood/stone for the next quoted purchase; keep full productive assignments and use Market capacity only when needed.|Funded requirements and recovery|
-|Heroes|Mulan38 + Attila30 for damage, Josephine for recovery. Use62.5K shared skill points selectively; shown cap60 permits planning later skills.|One strong pair; no mass reserve leveling|
+|Heroes|Mulan38 + Attila30 for damage, Josephine for recovery. Use64.5K shared skill points selectively; shown cap60 permits planning later skills.|One strong pair; no mass reserve leveling|
 
 ## Reward and spending pass
 
 1. Claim idle mode income and offered free attempts; use the client reset and cap, not a fixed external schedule.
-2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing62.5K skill points before buying more. Substantial building/research speedups are already stored; defer further speedup purchases until a quoted gap appears.
+2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing64.5K skill points before buying more. Check remaining stored items before further purchases; inventory was not refreshed after current progression.
 3. Keep the6,000 Empire Coin reserve. Save for a priced complete useful VIP or event milestone, rather than routine pulls and timer finishes.
 4. Use Island placement/cards, arena counters where allowed, Borderland buffs and Survivor movement before buying materials for an assumed mode benefit. Keep Bloodnight's defense grid separate.
 
@@ -24,46 +24,46 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |Blocker|Do this next|
 |---|---|
 |Town Center needs another building|Follow that building’s prerequisite chain using a free construction queue|
-|T3 force is too small|Skilled Archers is complete; price a useful promotion batch from the25,119 T2 archers in the citadel.|
+|T3 force is too small|Skilled Archers is complete; price a useful promotion batch from the18,276 T2 archers in the citadel.|
 |One resource is short|Gather that resource and open enough matching or shared chests to cover the ready purchase|
 |An upgrade would consume recovery resources|Wait, gather or choose a cheaper useful step|
 |A hero plan needs level56|Shown cap60 permits planning it; inspect the actual selected hero’s lock, XP stock and useful skill before spending.|
 |No useful funded follow-up is ready|Let the current timer run; save speedups|
-|Construction queue is free, but immediate TC requirements cannot advance|Check future Hospital/Market prerequisites, then an actual archer/research lock, then useful wood/stone production. Preserve the TC15 and recovery budget; leave it idle if those purchases would be delayed.|
+|Construction queue is free, but immediate TC requirements cannot advance|Check future Hospital/Market prerequisites, then an actual archer/research lock, then useful wood/stone production. Preserve the TC16 and recovery budget; leave it idle if those purchases would be delayed.|
 |Training queues are idle|Train or promote only troops needed for a useful formation|
 
 ## Next city session
 
-1. Collect TC15, Hospital13 and Archery Range12 only when finished. All current construction has12/12 help and is already paid.
-2. Continue Hospital13 →14 →15 within the cap and actual prerequisite rules. After TC15, inspect Walls15 and its named prerequisite chain.
-3. Prepare1.8M of each resource for TC16 itself, plus prerequisites separately. Use matching packs and one shared custom-chest allocation to fill the quote; a low bank is not the whole budget. Do not repay TC15 or old University/Walls requirements.
-4. Inspect Smithy access after collecting TC15; current gear remains locked. Use Collective Project for a first building-type construction when applicable.
-5. Check Task Mobilization when ready; saved cooldown04:21:12 is not present readiness. Use with useful long construction timers, preserving research and promotion funds.
+1. TC15 and Imperial Age are complete. Collect House12 →13 and Hospital13 →14 when finished; both have12/12 help and are paid.
+2. Obtain remaining Walls14 →15 help, currently8/12, before accelerating its paid timer. Collect it when actually finished.
+3. Price Hospital14 →15 after collection, then reserve1.8M of each resource for TC16 itself; additional prerequisites are extra. Do not pay any running upgrade again.
+4. Collect the current hood forge job when finished and inspect its name, stats, unit compatibility and equip requirements before assigning it.
+5. Check current Task Mobilization readiness and remaining useful timers. Do not apply it to research or assume an earlier cooldown has expired.
 
-**Move on when:** a free builder advances a funded TC16 requirement and useful recovery/army work remains affordable.
+**Move on when:** Walls15 and Hospital15 are complete and TC16's new purchase is funded.
 
 ## Use the stored development reserve
 
-1. Price a ready Hospital/Walls requirement, Health rank or useful archer promotion. Use bank and matching resource items first; allocate the51.3M displayed custom-chest reserve once and check its selected-resource preview.
-2. Accelerate funded critical work with13d18h34m building stock or6d20h12m research stock after available help. Requote each next step rather than assuming the entire route is covered.
-3. Use2d20h33m training stock for a useful promotion batch when its force is needed. Preserve13d15h03m universal time while specialized items cover the task.
-4. Keep1d18h34m healing stock for useful recovery. Do not buy extra resource bundles or speedups just to stockpile them.
+1. Price Hospital15, TC16, a remaining Health rank or useful archer promotion. Current bank is wood115K,food28.1K,stone69.9K,gold454K; check remaining matching packs and shared chests for the gap.
+2. Remaining speedup and resource-item quantities are not refreshed after this progression. Use the current inventory preview rather than treating the previous summary as an unchanged budget.
+3. Use matching specialized items after available help, with a useful funded next task. Preserve universal and recovery flexibility.
+4. Collect the running Skilled Archers and forge results before counting their unshown quantity or equipment effects. No further resource/speedup purchase is justified without a named shortage.
 
 ## Next research session
 
-1. Finish Cavalry’s Health1 from0 →1; the running rank is paid.
-2. Raise Archers’ Health1 from1 →3. Bring swords/pikes Health1 from0 →3 each, then cavalry from1 →3.
-3. Fund Deployable Troops1 after all four Health nodes reach3. Ten new Health rank purchases and the deployment purchase remain after current research.
-4. All Skilled unlocks are1/1. Do not budget or research them again; promote units using the relevant troop building.
-5. Compare an economic detour only for a persistent shortage or worthwhile future time saving. The TC15 prerequisites clear the listed University gates; inspect a lock only if it differs.
+1. Finish paid Cavalry Health1 rank2; saved04:10:38 and2/12 help. Obtain remaining help before research speedups.
+2. Raise Archers' Health1 from2 →3, then swords/pikes from1 →3 each, then cavalry from2 →3 after its current result.
+3. Six new Health rank purchases and Deployable Troops1 remain after the paid rank. Fund each actual quote in sequence.
+4. All Skilled unlocks remain1/1. Current archers total5,315 III and21,316 II, with18,276 II in citadel; price useful promotions after collecting current production.
+5. Keep Hospital15/TC16 and recovery funded; take an economic detour only for a worthwhile recurring benefit.
 
-**Move on when:** research advances toward the fourth march without draining the next useful promotion or construction budget.
+**Move on when:** research reaches all-four Health3, then the deployment unlock is purchased and completed.
 
 ## Next hero session
 
 1. Keep Mulan at 38. Military Tactics Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies are already active. Keep them. Compare the next unlearned combat node beside Intrepid with the route to Strength in Numbers; do not fill every repeated label automatically or reset this useful allocation.
 2. Use Attila30 as Mulan’s default archer damage partner; choose Josephine30 when recovery limits repeated fights. Rani25 remains a compatible fallback. No full partner-testing rotation is required.
-3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat62.5K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
+3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat64.5K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
 4. Identify Mulan’s equipped level-1 purple skill and price its next rank alongside Starchaser 8 → 9. Develop Attila toward38 for Infuriation when its acquisition and upgrade are funded; do not substitute the level56 endgame loadout.
 5. Keep gatherers at 25 and reserves unfunded until a specific reachable benefit or new formation requires them.
 6. Review Attila's own reachable combat talents and Josephine's Might-scaled recovery. Check owner/commander/troop scope, activity conditions and one-copy restrictions before duplicating a major talent; no reset or exact new route is prescribed.
@@ -79,6 +79,8 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 Spend when it advances a useful unlock. Preserve the 6,000-coin reserve and enough resources to keep the main army healthy.
 
 ## Next PvE session
+
+City Size shows Island progress40/50 toward its next objective. Work toward50 without assuming a new battle clear or changing the Bloodnight6 diagnosis. Its Military0/4,000 is an objective counter, not your troop stock.
 
 1. In Bloodnight Assault 6, retain Mulan 38, Josephine 30 and Joan 25. Check attempt cost, watch first contact and identify why you lose. Move Mulan behind the contact tile if she is attacked first; test Joan screening before buying upgrades.
 2. In Island Tactics, confirm stage 40 and inspect the enemy and cards. Protect your damage dealer, match counters and use the offered cards during combat. Compare one change per attempt.
@@ -127,4 +129,4 @@ Select these in Island’s own deployment editor first. Preserve Darius/Narses a
 
 ## New reserves and raised hero cap
 
-King Derrick1 and Leonidas I1 are now owned. Tokugawa1 has one full star; he is still level1. Keep all nine level1 reserves on hold until a specific economy, pike or other role earns its leveling cost. Joan25/WuWei25 remains the ready pike backup; a newly owned Leonidas is a development candidate, not an immediate replacement. The shown cap60 makes level56 pools possible in principle; inspect the selected skill and XP/material budget before choosing that longer route.
+Hammurabi1 is now confirmed owned alongside King Derrick1 and Leonidas I1. Tokugawa1 has one full star; he is still level1. Keep all ten level1 reserves on hold until a specific economy, pike or other role earns its leveling cost. Joan25/WuWei25 remains the ready pike backup; a level1 Leonidas is a development candidate, not an immediate replacement. The shown cap60 makes level56 pools possible in principle; inspect the selected skill and XP/material budget before choosing that longer route.

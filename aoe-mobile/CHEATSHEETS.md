@@ -22,8 +22,8 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Universal epic medals|Use for an active specialist’s worthwhile next rank.|
 |Hero-specific medals|Use when that hero’s next rank helps the plan; time to events when convenient.|
 |Hero XP tomes|Hold Mulan at 38; fund the selected partner’s useful level-38 unlock next. Keep gatherers at 25 unless a specific benefit pays off.|
-|Skill points|About 62.5K shared. Compare Mulan first, then the selected partner; retain budget for useful equipped skills and the selected partner.|
-|Empire Coins|Preserve 6,000. Spend the remaining 14,755 only for a clear useful milestone.|
+|Skill points|About 64.5K shared. Compare Mulan first, then the selected partner; retain budget for useful equipped skills and the selected partner.|
+|Empire Coins|Preserve 6,000. Spend the remaining 18,270 only for a clear useful milestone.|
 |Stamina items|Save non-expiring items for worthwhile rewards; spend natural regeneration regularly.|
 |Recruitment tokens|Take free pulls; time optional tokens to attainable rewards when waiting is cheap.|
 |Teleports|Keep an emergency or coordinated alliance relocation option.|
@@ -33,19 +33,19 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 
 ## Use your stored resources and speedups
 
-|Reserve|Recommended use|
+|Reserve or paid work|Recommended use|
 |---|---|
-|Resource totals: wood4.03M, food7.27M, stone4.77M, gold3.8M|These totals include matching items and bank. Use bank and matching packs for one quoted purchase; do not add in-items amounts again.|
-|Custom Resource Chest:51.3M displayed shared value|Allocate once across choices. Check selected-resource yield and use only enough for the remaining purchase gap; keep the rest flexible.|
-|Building:13d18h34m|Advance funded Hospital/Walls/Market and Town Center requirements after available help.|
-|Research:6d20h12m|Advance Health prerequisites and Deployable Troops after funding the next rank.|
-|Training:2d20h33m|Promote a useful T3 archer batch under the actual promotion-panel rules.|
-|Universal:13d15h03m|Preserve flexibility; use only for a justified remainder after the matching category.|
-|Healing:1d18h34m|Reserve for a force needed at a real combat deadline.|
-|Forging:15m|Save for an available useful forge job.|
-|Stamina:60 in items,158 total shown|Use naturally regenerating stamina first for useful activities; save non-expiring items for worthwhile rewards.|
+|Bank:wood115K,food28.1K,stone69.9K,gold454K|Price the next new purchase; food and stone are low in bank. Check remaining items before inferring a total shortage.|
+|Dedicated resource packs|Use matching items only for the quoted new gap; remaining stock is not refreshed.|
+|Custom Resource Chest|Allocate the remaining shared pool once across choices. Read selected-resource yield and open only what the next purchase needs.|
+|Building speedups|Use after help on paid Walls15 or Hospital14 with a useful funded follow-up; current stock needs checking.|
+|Research speedups|Use after help on paid Cavalry Health rank2, then fund six remaining Health ranks and Deployable Troops.|
+|Training speedups|Use for current archer production or a useful new promotion deadline under actual panel rules.|
+|Universal / healing|Keep flexibility and recovery; check remaining quantities before exact budgets.|
+|Forging|Current hood is running; inspect its stats and recipient requirements after collection.|
+|Stamina|Natural10/100; item stamina unrefreshed. Spend for useful affordable activities, retain non-expiring supplies for worthwhile rewards.|
 
-Hold routine purchases of additional resources and speedups. These reserves change the budget: price the next useful upgrade and open the needed items rather than waiting solely because the bank looks low. Exact item denominations and future route costs are not yet priced.
+Previous summary quantities may have changed during progression. Do not reuse old total-plus-bank sums or pay current running work again.
 
 ## What not to do
 
@@ -68,7 +68,7 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 |Spread XP, universal medals and scrolls across every hero|Develop Mulan and one selected partner; give other heroes a specific job first.|
 |Push the four current gatherers above 25 without a specific payoff|Keep them working and buy only a reachable economy improvement worth the XP.|
 |Rush the roster to56 merely because cap60 is shown|Choose one useful advanced skill, price its full route and retain the current core priorities.|
-|Raise all nine level-1 reserves because they are unlocked|Use the existing combat and gathering heroes until a new formation needs a reserve.|
+|Raise all ten level-1 reserves because they are unlocked|Use the existing combat and gathering heroes until a new formation needs a reserve.|
 |Add more gathering troops when carrying capacity already covers the node|Match load to the useful target; improve gathering speed or yield separately.|
 |Treat the Market worker bonus as a better exchange rate|Use it when you need more daily exchange capacity; check the actual trade price.|
 |Activate Task Mobilization without checking readiness and running builds|Use it when ready with useful building queues that have time left to reduce.|
@@ -80,22 +80,24 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 
 |Queue|Next action|
 |---|---|
-|TC14 →15|Already paid,12/12 help; collect when finished, then prepare Walls15/Hospital15 path for TC16.|
-|Hospital12 →13|Already paid,12/12 help; continue toward15 within cap/prerequisite limits.|
-|Archery Range11 →12|Already paid,12/12 help; collect and choose a useful next builder task.|
-|Cavalry’s Health1 rank1|Already paid,12/12 help; collect then advance remaining Health ranks.|
-|Regular villagers|Lumber12/12, Quarry8/8; Gather Wood1/3; no idle workers. Use current assignment previews before moving Market workers.|
-|Task Mobilization / Excess Gathering|Both cooling down; check actual readiness. They use6 and3 limited-time workers respectively.|
+|TC15|Complete; work toward TC16.|
+|One House12 →13|Paid,12/12 help; collect when finished, then use the builder for a useful funded requirement.|
+|Hospital13 →14|Paid,12/12 help; collect, then price Hospital15.|
+|Walls14 →15|Paid,8/12 help; request remaining help before a useful acceleration.|
+|Cavalry Health1 rank2|Paid,2/12 help; request remaining help before research items.|
+|Skilled Archers production|Paid and running; saved03:08:20. Quantity and training/promotion detail unshown.|
+|Forge hood|Running; saved00:35:56. Inspect item name/stats and equip eligibility after collection.|
+|Villagers and codes|Assignments/readiness not refreshed; check current panel before reallocating or activating.|
 
 ## Next unlocks
 
 |Goal|Remaining order|
 |---|---|
-|Town Center15|Already upgrading; collect actual result.|
-|Town Center16|Hospital13 collection →Hospital14/15; afterTC15, Walls15 and displayed prerequisites →1.8M each for TC16 itself.|
+|Town Center15|Complete; Imperial Age confirmed.|
+|Town Center16|Collect paid Hospital14/Walls15 →Hospital15 →1.8M each for TC16 itself.|
 |Town Center17|Walls16 and Market16 →2.3M each for TC17 itself →third hero slot.|
 |Useful T3 archers|Skilled Archers complete; quote affordable T2 →T3 promotion batch and selected-pair capacity.|
-|Fourth march|Current cavalry Health1 completes →all four Health1 rank3 →Deployable Troops1.|
+|Fourth march|Paid cavalry Health rank2 completes →six remaining Health ranks →all-four rank3 →Deployable Troops1.|
 
 Prerequisite buildings, research, promotion and recovery cost extra. Do not re-budget paid construction or completed Skilled unlocks.
 
@@ -104,10 +106,10 @@ Prerequisite buildings, research, promotion and recovery cost extra. Do not re-b
 |Technology / target|Next decision|
 |---|---|
 |All four Skilled unlocks|Complete1/1; no research purchase remains.|
-|Cavalry Health1:0 →1|Running and paid; collect before planning1 →3.|
-|Archer Health1:1 →3|Next Health priority.|
-|Sword / Pike Health1:0 →3 each|Then complete both, choosing actual alliance need first if relevant.|
-|Cavalry Health1:1 →3|Finish remaining cavalry ranks after the paid result.|
+|Cavalry Health1:1 →2|Running and paid,2/12 help; collect before2 →3.|
+|Archer Health1:2 →3|Next Health priority.|
+|Sword / Pike Health1:1 →3 each|Then complete both, choosing actual alliance need first if relevant.|
+|Cavalry Health1:2 →3|Finish remaining cavalry ranks after the paid result.|
 |Deployable Troops1:0 →1|After all four Health1 reach3.|
 |Research Speed1 / Building Speed1: last4 →5|University gate met by TC15 prerequisites; confirm actual current rank/price and future payoff.|
 |Wood Gathering1: last4 →5|Only for repeated wood shortages.|
@@ -150,7 +152,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 
 Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **Shown cap60 permits planning level56 skills; actual hero level, lock and cost still matter.**
 
-## Your 62.5K skill-point spending cheat sheet
+## Your 64.5K skill-point spending cheat sheet
 
 1. Choose Attila for Mulan’s default damage pair or Josephine for recovery. Comparable fights are only a check for a specific unresolved problem, not a requirement to choose.
 2. Inspect one upgrade’s point cost, any scroll requirement and its next effect. Buy an affordable improvement that serves the active job, then reassess.
@@ -165,11 +167,11 @@ Follow the connected tree and spend only the points actually available. Support 
 |Darius / Cleopatra|Existing economy slot at 5 / 4.|Buy only for a worthwhile gathering gain; hold combat-signature upgrades.|
 |Narses / Nino|Existing economy slot at 1 / 1.|Inspect the next economy gain and price; do not raise combat signatures for gathering.|
 |Joan / Wu Wei / Gao Meng / Axel|Hold.|Release points only for a defined useful backup formation after the main army is funded.|
-|All nine level-1 reserves|Hold.|No blanket skill leveling.|
+|All ten level-1 reserves|Hold.|No blanket skill leveling.|
 |Commander skills|Choose position 1 for the effect needed.|Do not budget them as ordinary customizable-skill purchases.|
 |Skill replacement or reset|Check retained levels, refund items and costs.|Do not assume a talent reset refunds skill points, books, scrolls or medals.|
 
-The displayed 62.5K is a rounded shared balance. Upgrade prices and book/scroll/medal stock must be checked before choosing an exact quantity. Talents use their own points; hero stars use medals.
+The displayed 64.5K is a rounded shared balance. Upgrade prices and book/scroll/medal stock must be checked before choosing an exact quantity. Talents use their own points; hero stars use medals.
 
 ## Shops and optional spending
 
@@ -180,7 +182,7 @@ The displayed 62.5K is a rounded shared balance. Upgrade prices and book/scroll/
 |VIP XP|Save toward a complete useful level while preserving the reserve. Check current XP, next benefit and the purchase preview before choosing a budget.|
 |Coin XP books or skill materials|Consider only for a selected hero’s useful reachable upgrade after checking existing stock.|
 |Wheel spins|Only for a fitting hero and an affordable reward milestone above the coin reserve.|
-|Alliance shop|Retain usable safety items; defer more speedups while existing stock covers the plan. Compare selected-hero materials with actual inventory.|
+|Alliance shop|Retain usable safety items; check remaining speedups before purchasing more. Compare selected-hero materials with actual inventory.|
 |Merchant speedups for ordinary resources|Buy only if the price does not delay the next important unlock.|
 
 ## Currency and shop priorities
@@ -189,12 +191,12 @@ Spend toward a useful milestone. Compare prices within the same currency; a disc
 
 |Currency or token|Recommended policy|
 |---|---|
-|Alliance Coins|Keep a usable emergency shield or relocation option. You already hold substantial building/research speedups, so defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 62.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
-|Empire Coins|Keep 6,000 in reserve. The saved 20,755 leaves 14,755 for a defined worthwhile milestone. Check the actual VIP conversion and benefit; avoid ordinary timer finishes, resource purchases and scattered wheel spins.|
+|Alliance Coins|Keep a usable emergency shield or relocation option. Check remaining stored speedups after current progression; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 64.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
+|Empire Coins|Keep 6,000 in reserve. The saved 24,270 leaves 18,270 for a defined worthwhile milestone. Check the actual VIP conversion and benefit; avoid ordinary timer finishes, resource purchases and scattered wheel spins.|
 |Tactic Coins|Compare useful skill points with materials for equipment you can actually forge and use. Buy XP for a chosen unlock; collect mode income regularly.|
 |Arena Silver|Compare useful selected-hero medals and skill points. Save gear or ring purchases for an available system and a named upgrade. Use free attempts before considering extra entries.|
 |Military Exercise currency|Compare useful discounted research or construction speedups where offered. Buy combat consumables only for a planned use.|
-|Merit|Save until a useful offer fills a named gap; stored speedups and resource reserves already cover substantial work. Do not incur expensive troop losses merely to earn currency.|
+|Merit|Save until a useful offer fills a named gap; check remaining stored reserves before spending. Do not incur expensive troop losses merely to earn currency.|
 |Gleaming Coins, if available|Compare medals and skill materials for a hero you intend to keep using. King Derrick ownership alone is not a reason to fund his medals.|
 |Marshal Marks, if available|Save for a selected hero's reachable star milestone. Avoid spreading purchases across the roster.|
 |Limited-event currency|Check expiry, carryover and leftover conversion. Buy an attainable useful reward, then use expiring leftovers before the deadline.|
@@ -251,7 +253,7 @@ Mulan's learned Mastery and Intrepid Warrior stay. Review Attila's own reachable
 |Island40: early wipe|Safer formation, counters and a protection/recovery card timed to the threat.|More damage fixes a unit that dies before attacking.|
 |Island40: timeout|Target focus, damage-card timing and a damage partner if normal pairings are allowed.|A total talent reset is needed.|
 |Any PvE: upgrade proposed|Read the mode’s stat rules, relevant effect and exact quote.|Normal levels, gear, skills and University research apply equally to every minigame.|
-|Gear suggested at TC14|Continue TC15 and inspect Smithy access then.|Locked gear is available to equip now.|
+|Gear suggested at TC15|Forge is active; collect and inspect the current hood before assigning it.|An empty slot or running forge means the item is already equipped.|
 
 ## Spare construction queue priorities
 
@@ -328,11 +330,11 @@ Check the rally’s minimum tier and whether multiple contributions are permitte
 
 |Available or running|Use it for|
 |---|---|
-|25,119 T2 archers in citadel|Useful affordable T3 promotion; deployed3,006 archers include an unknown T2/T3 split.|
+|18,276 T2 and1,486 T3 archers in citadel|Price useful T2 promotions; deployed archers are3,040 II +3,829 III. Total archers26,631.|
 |23,250 T2 pikemen in citadel|Joan/WuWei backup when class/tier rules permit; promote only a useful requested batch.|
-|19,869 T2 swordsmen in citadel|Josephine/Gao backup when useful; do not assume all are promoted.|
-|13,282 T2 cavalry in citadel|Eligible cavalry contribution; another13,218 are deployed and may need recalling.|
-|120,000 hospital capacity|Check current wounded/free space and healing price; capacity is not available troops.|
-|20,755 Empire Coins|Preserve6,000;14,755 above reserve needs a specific useful milestone.|
+|15,173 T2 swordsmen in citadel|Josephine/Gao backup when useful; do not assume all are promoted.|
+|18,673 T2 cavalry in citadel|Eligible cavalry contribution; another7,827 are deployed and may need recalling.|
+|Hospital13, upgrading14|Check current capacity, wounded/free space and healing price; old capacity is not a fresh budget.|
+|24,270 Empire Coins|Preserve6,000;18,270 above reserve needs a specific useful milestone.|
 |Excess Gathering|When ready, check actual12h citadel-production payout;3 villagers and2-day cooldown. Never count it as12h world gathering.|
-|King Derrick1 / Leonidas I1|Owned reserve candidates; price a useful role before XP, medals or skill spending.|
+|King Derrick1 / Leonidas I1 / Hammurabi1|Owned reserves; fund only a defined useful role. Hammurabi has0 full stars and1/1 innate skills; no automatic leveling.|

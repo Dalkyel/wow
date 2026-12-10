@@ -686,3 +686,17 @@ Personal conclusions: keep Mulan/Attila archer core and Josephine recovery/third
 |Yuchi Gong|[Profile](https://aoemdb.com/en/heroes/yuchi-gong/)|direct-page|Matches prior fields; attributes/features added|
 |Zhang Fei|[Profile](https://aoemdb.com/en/heroes/zhang-fei/)|direct-page|Matches prior fields; attributes/features added|
 |Zhang Liang|[Profile](https://aoemdb.com/en/heroes/zhang-liang/)|direct-page|Matches prior fields; attributes/features added|
+
+## Account update IMG7783–7791 — December9,2026
+
+Direct user screenshots.7784 confirms Dalkyel/Egyptians/[FLG]MajorLeague,ImperialAge,TC15,power831628,stamina10/100,merits11. No new power breakdown; previous components and derived bonuses removed from current account.7783 Hammurabiowned1/60,0fullstars,XP0/500,capacity400,commander/signature1/1,poolslocked,talents20; empty accessiblegear slots. Roster22 and10level1reserves;sharedskillpoints64.5K. No other hero upgrade or equipped gear inferred.
+
+7785 military22/71,allSkilled1/1,Healthsword1,pike1,cavalry1 researching2,archer2;Deployable0/1locked.7787 latestresearchtimer04:10:38,help2/12 supersedes7785timer04:10:52. Remainingafterpaidcav2:archer1+sword2+pike2+cav1=6Healthpurchases+Deployable. Rank2notcomplete.
+
+7786TC15→16panel:currentTC15,capacitycomponent8K→9.5K,quarrylimit2→3,buildingpowerdisplay41465→56091;1.8Meachresource,Hospital13/15 andWalls14→15.7787 paidqueuesHouse12→13(00:10:52,12/12),Hospital13→14(03:46:12,12/12),Walls14→15(09:11:43,8/12).Houseisonecopy;earlierminimuminferenceaboutallHouseswithdrawn.7786Hospital13→15cardistargetprerequisitenotactual13→15singleupgrade;7787controlsactual13→14queue. TC15,Hosp13completed;Range≥12 frompriorqueue/currentproduction,exactlevelnotreopened.
+
+7788training1/4,SkilledArchers03:08:20,othersidle;quantityandnewtrainingversuspromotionunshown. Forge1/1unnamedhood00:35:56;noitemname/stats/recipient/equippedstatus. Coins24270,reserve6000,above18270. Bank7785/7786wood115K,food28.1K,stone69.9K,gold454Krounded. Currentpaidworkexcludedfromnewbudget. Previous resourceaggregate/speedup quantities not guaranteedremaining afterprogress; removed exact stale totals from actionbudget, narrower inventoryrefreshneededforprecisebudget. Nospeedupconsumptionamountinvented.
+
+7789/7790troops99381=76858citadel+22523deployed. Citadelarchers19762=1486III+18276II;swords15173II;pikes23250II;cav18673II. Deployedarchers6869=3829III+3040II;swords7827II;cav7827II. Totalsarchers26631=5315III+21316II,swords23000,pikes23250,cav26500;sum99381. No casualty/wounded explanation inferred from difference against older total. Noheroassignment/currentmarchcapacity/cargorefreshed.
+
+7791CitySizeEmpireIIpreviewobjectivesPopulation28/28,FoodProduction5400/5400,TC10/10,Military0/4000,Technology1/1,Island40/50. These arenotcurrentvillagers28,TC10,army0orcurrenttotalfoodrate5400. Island40/50isobjectiveprogress,notanewstage41win. ImperialAgegovernor andCitySizeEmpireIIseparatesystems. KeepBloodnight6unsolved.
