@@ -35,17 +35,20 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 
 |Reserve or paid work|Recommended use|
 |---|---|
-|Bank:wood115K,food28.1K,stone69.9K,gold454K|Price the next new purchase; food and stone are low in bank. Check remaining items before inferring a total shortage.|
-|Dedicated resource packs|Use matching items only for the quoted new gap; remaining stock is not refreshed.|
-|Custom Resource Chest|Allocate the remaining shared pool once across choices. Read selected-resource yield and open only what the next purchase needs.|
-|Building speedups|Use after help on paid Walls15 or Hospital14 with a useful funded follow-up; current stock needs checking.|
-|Research speedups|Use after help on paid Cavalry Health rank2, then fund six remaining Health ranks and Deployable Troops.|
-|Training speedups|Use for current archer production or a useful new promotion deadline under actual panel rules.|
-|Universal / healing|Keep flexibility and recovery; check remaining quantities before exact budgets.|
-|Forging|Current hood is running; inspect its stats and recipient requirements after collection.|
-|Stamina|Natural10/100; item stamina unrefreshed. Spend for useful affordable activities, retain non-expiring supplies for worthwhile rewards.|
+|Wood:3.05M items,3.17M total|Use bank then matching items for a quoted new purchase; total already includes items.|
+|Food:4.79M items,5.37M total|Allocate across city, research, promotions and recovery.|
+|Stone:2.85M items,2.92M total|Keep enough for Hospital15 and TC16; replenish against the next quote.|
+|Gold:3.09M items,3.55M total|Budget the next requirements alongside useful research and recovery.|
+|Custom chests:55.9M displayed shared value|Allocate once across choices; inspect selected-resource yield and open only the gap.|
+|Building:16d03h28m|Use after help on paid Walls15/Hospital14 with a useful funded follow-up.|
+|Research:9d06h27m|Use after help on paid Cavalry Health rank2, then fund remaining Health ranks and deployment.|
+|Training:2d19h22m|Use for current production or a useful promotion deadline under actual panel rules.|
+|Universal:14d05h49m|Preserve flexibility while specialized stock covers the task.|
+|Healing:1d19h09m|Keep for a force needed at a real combat deadline.|
+|Forging:20m|Use only for a useful forge deadline; the current hood is not confirmed finished.|
+|Stamina:60 items,72 total|About12 natural stamina; spend natural regeneration on useful affordable activities and retain non-expiring supplies for worthwhile rewards.|
 
-Previous summary quantities may have changed during progression. Do not reuse old total-plus-bank sums or pay current running work again.
+TC16 alone is covered by matching resource totals, but Hospital15, research and recovery cost extra. Do not repay running work or buy more speedups merely to stockpile them. Item denominations and custom-chest conversion remain to check for an exact budget.
 
 ## What not to do
 
@@ -191,7 +194,7 @@ Spend toward a useful milestone. Compare prices within the same currency; a disc
 
 |Currency or token|Recommended policy|
 |---|---|
-|Alliance Coins|Keep a usable emergency shield or relocation option. Check remaining stored speedups after current progression; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 64.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
+|Alliance Coins|Keep a usable emergency shield or relocation option. Building16d03h28m and research9d06h27m are already stocked; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 64.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
 |Empire Coins|Keep 6,000 in reserve. The saved 24,270 leaves 18,270 for a defined worthwhile milestone. Check the actual VIP conversion and benefit; avoid ordinary timer finishes, resource purchases and scattered wheel spins.|
 |Tactic Coins|Compare useful skill points with materials for equipment you can actually forge and use. Buy XP for a chosen unlock; collect mode income regularly.|
 |Arena Silver|Compare useful selected-hero medals and skill points. Save gear or ring purchases for an available system and a named upgrade. Use free attempts before considering extra entries.|

@@ -13,12 +13,12 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |VIP / XP|5 / about27.9K toward52.5K; not refreshed|
 |Empire Coins|24,270; reserve6,000; above reserve18,270|
 |Marches / heroes|3 deployable marches; two heroes per formation; third slot atTC17|
-|Stamina / merits|10/100 natural /11; item stamina not refreshed|
-|Banked wood / food / stone / gold|About115K /28.1K /69.9K /454K|
+|Stamina / merits|12 natural inferred;60 in items,72 total; merits11 not refreshed|
+|Banked wood / food / stone / gold|About120K /580K /70K /460K, inferred from rounded totals minus items|
 |Shared skill points|About64.5K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource abbreviations are rounded. Current bank is directly shown; remaining item quantities, speedups, XP books, medals, scrolls and new purchase prices remain unshown. Previously paid construction/research/production is excluded from new spending budgets.
+Resource abbreviations are rounded. Current bank is inferred from rounded total-minus-items values. Resource/speedup summary stocks are refreshed; denominations, XP books, medals, scrolls and new purchase prices remain unshown. Previously paid construction/research/production is excluded from new spending budgets.
 
 ## Construction and research queues
 
@@ -45,9 +45,29 @@ Last recorded building/research-speed bonuses are8% and18%; not refreshed. Requo
 
 ## Production and resource stock
 
-Current bank is wood115K, food28.1K, stone69.9K, gold454K, rounded. Remaining dedicated resource items, shared custom chests, stamina items and speedups were not refreshed after the new purchases and progression. Do not reuse the previous aggregate resource totals or assume the entire previously measured reserve is still available. Check the current use preview when pricing the next purchase. Custom chests remain one shared allocation across choices, not a full pool for every resource.
+|Resource|In items|Total including bank|
+|---|---:|---:|
+|Wood|3.05M|3.17M|
+|Food|4.79M|5.37M|
+|Stone|2.85M|2.92M|
+|Gold|3.09M|3.55M|
+|Custom Resource Chest|55.9M shared displayed value|55.9M shared displayed value|
+|Stamina|60|72 including natural stamina|
 
-Current total hourly production and gathering rates are unconfirmed. Prior production modifiers were Mills17%, Lumber17%, Quarries14%, Gold9%, but city changes require refreshed totals before calculating Excess Gathering's payout. Do not add component bonuses again.
+Bank differences are approximately120K wood,580K food,70K stone,460K gold and12 natural stamina. Rounded subtraction is not an exact bank reading. Resource totals already contain matching in-items amounts; do not add them again. Custom chests form one shared pool, not55.9M per resource. Selected-resource conversion and item denominations need the use preview; gathering cargo is excluded.
+
+|Speedup category|Saved stock|Minutes|
+|---|---|---:|
+|Universal|14d05h49m|20,509|
+|Building|16d03h28m|23,248|
+|Research|9d06h27m|13,347|
+|Training|2d19h22m|4,042|
+|Healing|1d19h09m|2,589|
+|Forging|20m|20|
+
+Overlapping speedup rows counted once. Universal is one shared flexible pool, not a full extra allocation to every category. Current quantities are inventory, not a spending ledger; gains and spending cannot be separated from balance changes alone. No queue completion inferred.
+
+TC16 alone needs1.8M of each resource: matching resource totals cover this without custom chests in isolation, but Hospital15, research, promotions and recovery also consume the same reserves. Price and allocate these before choosing acceleration. Current total hourly production and gathering rates remain unconfirmed; do not derive Excess Gathering's payout from these stocks.
 
 ## Villagers and codes
 

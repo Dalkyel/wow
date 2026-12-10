@@ -4,7 +4,7 @@ Small habits that make the progression plan easier to sustain.
 
 ## Save speedups for useful transitions
 
-Check remaining specialized and universal stock after current progression. Use matching items for useful funded transitions before buying more.
+Use16d03h28m building and9d06h27m research stock for useful funded transitions before buying more. Preserve14d05h49m universal flexibility and collect help first.
 
 1. Request alliance help when a building or research begins.
 2. Collect available help before accelerating it.

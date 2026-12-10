@@ -700,3 +700,11 @@ Direct user screenshots.7784 confirms Dalkyel/Egyptians/[FLG]MajorLeague,Imperia
 7789/7790troops99381=76858citadel+22523deployed. Citadelarchers19762=1486III+18276II;swords15173II;pikes23250II;cav18673II. Deployedarchers6869=3829III+3040II;swords7827II;cav7827II. Totalsarchers26631=5315III+21316II,swords23000,pikes23250,cav26500;sum99381. No casualty/wounded explanation inferred from difference against older total. Noheroassignment/currentmarchcapacity/cargorefreshed.
 
 7791CitySizeEmpireIIpreviewobjectivesPopulation28/28,FoodProduction5400/5400,TC10/10,Military0/4000,Technology1/1,Island40/50. These arenotcurrentvillagers28,TC10,army0orcurrenttotalfoodrate5400. Island40/50isobjectiveprogress,notanewstage41win. ImperialAgegovernor andCitySizeEmpireIIseparatesystems. KeepBloodnight6unsolved.
+
+## Refreshed reserves after bank spending — December9,2026
+
+User reports spending bank resources and supplies7792–7794. Save current balances only, not a spend ledger or new game actions.7792 items/total wood3.05M/3.17M,food4.79M/5.37M,stone2.85M/2.92M,gold3.09M/3.55M. Custom Resource Chest55.9M/55.9M is one shared displayed pool; no per-resource conversion assumed. Stamina60items/72total →12natural. Inferred bank differences120K/580K/70K/460K approximate due rounded values; replace earlier bank readings includingfood28.1K. Dedicated items plus bank already included in totals. Cargo and current spend purposes unshown. No resource usage can be measured exactly from net changes because rewards, production and gathering also change balances.
+
+7793universal14d05h49m,building16d03h28m,research9d06h27m,training2d19h22m,healing1d19h09m.7794repeats building/research/training/healing and addsforging20m. Count repeated rows once; minute equivalents20509,23248,13347,4042,2589,20. Universal not allocated twice. No queue, rank, troop, equipment or code completion inferred.
+
+Matching total resources each exceedTC16's1.8M standalone quote; this excludes unpricedHospital15,Health/deployment,promotions,recovery. Do not assert allTC17workcovered or convert55.9M equally to every resource. Revised missing information removes outdated request for summary balances; next quote and chest conversion/denominations still required for exact item allocations. No new public mechanics claim requires browsing.

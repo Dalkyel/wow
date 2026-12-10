@@ -15,7 +15,7 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 ## Reward and spending pass
 
 1. Claim idle mode income and offered free attempts; use the client reset and cap, not a fixed external schedule.
-2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing64.5K skill points before buying more. Check remaining stored items before further purchases; inventory was not refreshed after current progression.
+2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing64.5K skill points before buying more. Current building/research stocks are substantial; use them for funded milestones before purchasing more.
 3. Keep the6,000 Empire Coin reserve. Save for a priced complete useful VIP or event milestone, rather than routine pulls and timer finishes.
 4. Use Island placement/cards, arena counters where allowed, Borderland buffs and Survivor movement before buying materials for an assumed mode benefit. Keep Bloodnight's defense grid separate.
 
@@ -44,9 +44,9 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 ## Use the stored development reserve
 
-1. Price Hospital15, TC16, a remaining Health rank or useful archer promotion. Current bank is wood115K,food28.1K,stone69.9K,gold454K; check remaining matching packs and shared chests for the gap.
-2. Remaining speedup and resource-item quantities are not refreshed after this progression. Use the current inventory preview rather than treating the previous summary as an unchanged budget.
-3. Use matching specialized items after available help, with a useful funded next task. Preserve universal and recovery flexibility.
+1. Price Hospital15, TC16, a remaining Health rank or useful archer promotion. Resource totals are wood3.17M,food5.37M,stone2.92M,gold3.55M including matching items and bank; custom chests show55.9M shared value. Use bank/dedicated items first, then only the remaining gap.
+2. Use building16d03h28m and research9d06h27m after help for useful funded steps. TC16 alone is covered by matching resource totals; price Hospital15 and other work separately.
+3. Training stock is2d19h22m; preserve universal14d05h49m and healing1d19h09m flexibility. Forging stock20m is only for a useful forge deadline. Exact item denominations still need the use preview.
 4. Collect the running Skilled Archers and forge results before counting their unshown quantity or equipment effects. No further resource/speedup purchase is justified without a named shortage.
 
 ## Next research session
