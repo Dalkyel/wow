@@ -151,28 +151,31 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 |Joan 25 / Wu Wei 25|Hold while the archer formation needs the books.|For a combat job: pike matching → defense/counterattack → Might and sustain. For gathering, choose economy nodes instead.|
 |Gao Meng 25|Hold until assigned a sword-support job.|For that job: sword matching → Armor-scaled protection and troop survival.|
 |Axel 15|Hold; talents unlock at 20 if he gets a useful job.|No talents to assign now; later match the deployed troop and his actual skill scaling.|
-|Seven level-1 reserves|Hold; no active role requires raising them now.|Talents are locked until 20; assign nothing now.|
+|Ten level-1 reserves|Hold; no active role requires raising them now.|Talents are locked until 20; assign nothing now.|
 
 Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **Shown cap 60 permits planning level 56 skills; actual hero level, lock and cost still matter.**
 
 ## Your 64.5K skill-point spending cheat sheet
 
+**XP priority:** Attila 30 → 38, while Mulan stays at 38. **Skill priority:** useful equipped/signature upgrades for the active Mulan/Attila pair. Josephine is the recovery alternative; gatherers stay at 25. These are parallel choices using different resources.
+
 1. Choose Attila for Mulan’s default damage pair or Josephine for recovery. Comparable fights are only a check for a specific unresolved problem, not a requirement to choose.
 2. Inspect one upgrade’s point cost, any scroll requirement and its next effect. Buy an affordable improvement that serves the active job, then reassess.
 3. Retain points for Mulan’s useful equipped skills and the selected partner; do not empty the balance merely because an upgrade is available.
 
-|Candidate|Compare next|Spend condition|
+|Candidate|Next rank to inspect|Spending limit|
 |---|---|---|
-|Mulan|Starchaser 8 → 9 versus equipped slots 8 → 9 and 1 → 2; confirm both slot names.|First combat comparison; choose the better useful gain for its cost.|
-|Attila|Annihilator 8 → 9 versus equipped slot 8 → 9.|Only if using him with Mulan; check how the next effect improves the formation.|
-|Josephine|Warcry 10 → 11 versus equipped slot 2 → 3.|Only if active; prioritize worthwhile recovery/damage, not the smallest displayed skill level.|
-|Rani|Signature 4 → 5 versus equipped slot 4 → 5.|Only if she remains the selected partner.|
-|Darius / Cleopatra|Existing economy slot at 5 / 4.|Buy only for a worthwhile gathering gain; hold combat-signature upgrades.|
-|Narses / Nino|Existing economy slot at 1 / 1.|Inspect the next economy gain and price; do not raise combat signatures for gathering.|
-|Joan / Wu Wei / Gao Meng / Axel|Hold.|Release points only for a defined useful backup formation after the main army is funded.|
-|All ten level-1 reserves|Hold.|No blanket skill leveling.|
-|Commander skills|Choose position 1 for the effect needed.|Do not budget them as ordinary customizable-skill purchases.|
-|Skill replacement or reset|Check retained levels, refund items and costs.|Do not assume a talent reset refunds skill points, books, scrolls or medals.|
+|Mulan — Starchaser 8|8 → 9; compare with her useful equipped slots.|Fund useful follow-up damage/activation; reassess the next rank before a batch.|
+|Mulan — equipped slots 8 and 1|8 → 9 and 1 → 2 after confirming names.|No automatic preference for the lowest slot.|
+|Attila — Annihilator 8 and equipped slot 8|Compare both 8 → 9 previews.|Buy an actual useful effect; star evolution uses a separate medal budget.|
+|Attila — Infuriation after hero level 38|Acquisition and first useful equipped upgrade.|Retain budget; no automatic skill 5/10 target.|
+|Josephine — Warcry 10 / equipped slot 2|10 → 11 / 2 → 3 only when she is active.|Hold while unused; recovery need decides her priority.|
+|Cleopatra / Darius — economy slots last 4 / 5|4 → 5 / 5 → 6 if Efficient Harvest is equipped.|Fund only a useful gathering-time saving; no automatic level 10 target.|
+|Nino / Narses — economy slots last 1|1 → 2 if Rapid Gathering is equipped.|Improve working marches, especially the bottleneck resource; no universal level 5 baseline.|
+|Unused reserves / gatherers' combat signatures|None until a combat job exists.|Keep current levels.|
+|Commander skills|Hero development and position 1.|No ordinary shared-point target.|
+
+**Default priority:** useful Mulan/Attila combat improvement, room for Attila's level-38 slot, then worthwhile economy gains on working marches. Use Josephine when recovery is the active need. **Do not batch-buy to 5, 10 or 15 just to match a target.**
 
 The displayed 64.5K is a rounded shared balance. Upgrade prices and book/scroll/medal stock must be checked before choosing an exact quantity. Talents use their own points; hero stars use medals.
 

@@ -61,6 +61,10 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 ## Next hero session
 
+**Skill spending:** compare Mulan’s Starchaser 8 → 9, Attila’s Annihilator 8 → 9 and the useful equipped slots. Buy an actual affordable improvement and retain room for Attila’s level-38 skill. Fund working gathering skills when the next speed gain improves a useful trip; there is no automatic skill 5/10/15 target.
+
+**Levels and skills both matter. Keep Mulan at 38, direct combat XP toward Attila 38, and compare useful Mulan/Attila skill upgrades using the shared 64.5K points. Keep gatherers at 25 and reserves on hold.**
+
 1. Keep Mulan at 38. Military Tactics Mastery 1/1, Intrepid Warrior 1/1 and both early Hero Damage copies are already active. Keep them. Compare the next unlearned combat node beside Intrepid with the route to Strength in Numbers; do not fill every repeated label automatically or reset this useful allocation.
 2. Use Attila 30 as Mulan’s default archer damage partner; choose Josephine 30 when recovery limits repeated fights. Rani 25 remains a compatible fallback. No full partner-testing rotation is required.
 3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat 64.5K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.

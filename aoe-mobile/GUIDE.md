@@ -13,6 +13,58 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 **Move on when:** Hospital/Walls progress is collected and funded onward, Health research advances, and useful archer/forge results are collected without assuming expired timers are complete.
 
+## Heroes — should I improve levels or skills?
+
+**Yes: improve both on your active heroes, with a different priority for each resource. Keep Mulan at level 38, make Attila 38 your next combat XP target, and improve worthwhile active skills on this pair. Do not level every hero equally.**
+
+|Hero|Spend XP on levels?|Spend skill points?|
+|---|---|---|
+|Mulan 38|Hold at 38 for now. Choose a specific later unlock before more XP.|Yes. Compare Starchaser 8 → 9, equipped slot 8 → 9 and equipped slot 1 → 2. Identify the equipped names; the lowest level is not automatically the best purchase.|
+|Attila 30|First combat leveling target: 30 → 38 for Infuriation, when its acquisition and upgrade can also be funded.|Yes. Compare Annihilator 8 → 9 with equipped slot 8 → 9; his support helps Mulan.|
+|Josephine 30|Keep at 30 while developing Attila. Choose her 38 target instead if recovery is the active limitation.|Improve Warcry or a useful equipped skill when she is active and the recovery/damage gain is worth the cost.|
+|Cleopatra, Nino, Darius and Narses 25|Keep all four at 25.|Improve their actual gathering skills only when the next gain pays off in useful trips. Hold their combat-signature spending while they gather.|
+|Joan, Wu Wei, Gao Meng, Rani and other reserves|Hold further levels unless their defined backup role needs a reachable improvement.|Fund a useful active backup only after the main pair; avoid blanket upgrades.|
+
+### Skill levels — what to improve next and where to stop
+
+**Develop the active pair's useful skills, but do not batch-upgrade every skill to 5, 10 or 15. Those numbers are not special unlocks or established best stopping levels. Keep existing levels and choose the next useful rank.** Hero level, skill level and star rank are different numbers.
+
+|Hero and skill|Next action|Where to stop|
+|---|---|---|
+|Mulan — Starchaser 8|First combat candidate: inspect 8 → 9 for stronger follow-up damage or activation. Attila's double attacks give follow-up skills more attack opportunities.|Buy a useful affordable rank; reassess before committing to a multi-level batch.|
+|Mulan — equipped slots 8 and 1|Identify both names. Compare their next rank with Starchaser; the level-1 slot comes first only if its actual gain is better.|Hold a slot whose effect does not serve the formation; low level alone does not justify spending.|
+|Attila — Annihilator 8|Inspect 8 → 9 alongside Mulan's candidates. Look for a change in double-attack chance, duration or another active effect.|Hold if the current rank preview provides no useful change. A star-rank evolution is a separate medal decision.|
+|Attila — equipped slot 8 and future Infuriation|Check the existing skill first. At hero level 38, acquire/equip Infuriation only after checking its effect and material bill.|No automatic skill 5 → 10 sequence; retain points for the useful new slot.|
+|Josephine — Warcry 10 and equipped slot 2|Hold while she is unused. If recovery makes her the active partner, compare Warcry 10 → 11 and the useful equipped slot 2 → 3.|Fund useful damage/recovery for actual fights; no automatic Warcry 15 target.|
+|Cleopatra / Darius — economy slots last 4 / 5|Confirm Efficient Harvest is equipped on a working gathering march; inspect 4 → 5 or 5 → 6 respectively.|Hold if the saving cannot help a useful collection or earlier redeployment. No automatic level 10 target.|
+|Nino / Narses — economy slots last 1 / 1|Confirm Rapid Gathering is equipped and used; inspect 1 → 2 on each working march.|Stop when the next gain is less useful than the active pair's improvement. Do not fund idle gathering heroes.|
+|Backups, reserves and gatherers' combat signatures|Keep current levels unless the hero has an active combat job.|No blanket minimum skill level.|
+|Commander skills|Manage through hero development and position 1 selection.|No ordinary shared-point purchase target.|
+
+### Spend the shared points in this order
+
+1. Keep **Mulan + Attila** as the default damage pair. Compare Starchaser's next rank with Annihilator and the useful equipped skills; prefer the improvement that actually strengthens this formation. This is a role-based priority, not a promise that one named skill always wins on cost.
+2. Make the useful affordable purchase, then read the following rank before extending it. Keep points for Attila's useful second slot after **hero level 38**. Do not buy Empire Coin materials automatically to reach a round skill level.
+3. For each working gathering march, check the next economy rank's speed increase and cost. Prioritize a march gathering your current bottleneck resource, rather than dividing points equally among four heroes.
+4. Check whether the shorter gathering time lets you collect or resend sooner. If a node already finishes well before you return, extra speed alone may add no resources to that absence. Travel time and load can also limit the return.
+5. Use Josephine's useful upgrades instead when she is the active recovery partner. Leave unused heroes' skills at their current levels.
+
+Use the saved **64.5K shared points** as one budget. The exact spending limit still needs the current rank-to-rank effects, prices and any item gates. Keep uncommitted points until a useful next purchase is clear; do not interpret a published maximum effect as the gain from your next level.
+
+### Your next hero purchases, in order
+
+1. Keep the Mulan/Attila archer pair as the default damage formation. Use Josephine when recovery limits repeated fights.
+2. Direct combat XP toward Attila's level 38 target; confirm the desired skill's actual unlock items and costs before spending the books.
+3. Start with the active pair's next useful rank using the table above. Include working economy skills when the time saving helps a real collection. The saved **64.5K skill points are one shared balance**; retain room for the selected partner and avoid automatic 5/10/15 batches.
+4. Spend available talent points on useful reachable nodes for both active heroes. Keep Mulan's working allocation and the gatherers' economy builds; talent points are separate from skill points.
+5. Reassess after the useful unlock or upgrade. No automatic level 50/56 push, reserve leveling or reset is required.
+
+**Levels** improve capacity and unlock talent/skill options. **Skill upgrades** strengthen the effects you actually use. **Talent points** buy connected tree nodes, while **medals** buy hero ranks; these are separate spending decisions.
+
+**What is needed to choose the exact next skill purchase:** current effect, next-rank effect, point cost and any scroll/item requirement for Mulan's and Attila's candidates. You can follow the leveling priority now; do not invent an exact skill purchase quantity without those prices.
+
+**Move on when:** the selected partner reaches a useful funded unlock, or an affordable main-pair skill improvement is bought. Keep the city, research and recovery budgets intact.
+
 ## Spend and collect around your current bottleneck
 
 1. Keep an emergency protection or relocation option usable under its actual restrictions. You hold 16d 03h 28m building and 9d 06h 27m research speedups; use the matching category for useful funded work before buying more. Compare useful main-team materials with current stock and prices.
@@ -361,7 +413,7 @@ The large circles are milestones along the tree. The small circles around them a
 1. Treat the **64.5K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
 2. Compare **Mulan’s Starchaser 8 → 9**, her first equipped slot **8 → 9** and the new second slot **1 → 2**. Confirm both equipped names and compare actual effects and prices; level 1 alone does not prove best value.
 3. If using Attila, compare **Annihilator 8 → 9** with his equipped slot 8 → 9. If using Josephine, compare **Warcry 10 → 11** with her equipped slot 2 → 3. The lower slot level alone does not prove better value.
-4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for useful equipped-skill improvements and the selected partner; do not divide the balance among all 21 heroes.
+4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for useful equipped-skill improvements and the selected partner; do not divide the balance among all 22 heroes.
 5. Give gatherers’ actual economy skills a budget only when the next gain improves worthwhile trips. Save points on their combat signatures. Skill points, talent points, scrolls and medals are separate resources.
 
 **Move on when:** you have selected a working partner, assigned useful reachable talents on the active pair and gatherers, and confirmed the new equipped skill’s name and worthwhile next upgrade. Exact node clicks depend on each connected tree; exact upgrade quantities depend on the live prices.
@@ -489,7 +541,7 @@ Only when you can open Mercenary Camp research, Castle Facilities, War Horse Ins
 |---|---|---|
 |Only before funding a level 56 route|Shown hero cap is 60. Open the selected hero’s advanced skill lock, actual current cap if it differs, desired effect, XP stock and unlock/upgrade price.|Choose a worthwhile reachable skill; a raised cap alone does not justify leveling the whole roster.|
 |Any talent that differs from the named route|Mulan’s Mastery and Intrepid Warrior are already active, and both early Hero Damage copies are known. Show the tooltip for an unlearned combat candidate beside Intrepid Warrior or Strength in Numbers’ lock, including next-rank effect and requirements. Show the blue-star tooltip only to confirm which balance pays for talents. For gatherers, show the Gathering Speed/Gather Resources gate if blocked.|Resolve the exact remaining purchase or level gate without remapping the whole tree.|
-|Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 64.5K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
+|Equipped skill names and next prices|Tap Mulan’s two purple skills, currently level 8 and level 1, and show their tooltips and next upgrade quotes. Also show Attila’s Annihilator 8 → 9 preview and a working gatherer’s current/next economy effect and cost. Show remaining XP books, scrolls and universal medals when choosing a purchase; shared skill points are already 64.5K.|Choose a worthwhile next skill improvement; avoid buying an already equipped unlock or assuming its name from the icon.|
 |Only if a recommended partner performs poorly|One representative battle report showing the enemy, starting troops, damage and wounds; show the relevant signature tooltip only if its recipient or effect differs.|Diagnose a specific matchup or close upgrade decision. No report or partner-testing rotation is required to choose the default Mulan + Attila damage pair.|
 
 ### Only when the decision becomes relevant

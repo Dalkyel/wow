@@ -104,6 +104,8 @@ For the fourth economy march, King Derrick's Efficient Harvest at 25 makes him a
 
 ## Spend skill points where they work
 
+Dalkyel's priority is the active Mulan/Attila formation and useful economy skills on working marches. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
+
 ### Step 1 — identify the skill system
 
 |System|How to treat it|

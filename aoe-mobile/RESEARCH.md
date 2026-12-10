@@ -708,3 +708,62 @@ User reports spending bank resources and supplies7792–7794. Save current balan
 7793universal14d05h49m,building16d03h28m,research9d06h27m,training2d19h22m,healing1d19h09m.7794repeats building/research/training/healing and addsforging20m. Count repeated rows once; minute equivalents20509,23248,13347,4042,2589,20. Universal not allocated twice. No queue, rank, troop, equipment or code completion inferred.
 
 Matching total resources each exceedTC16's1.8M standalone quote; this excludes unpricedHospital15,Health/deployment,promotions,recovery. Do not assert allTC17workcovered or convert55.9M equally to every resource. Revised missing information removes outdated request for summary balances; next quote and chest conversion/denominations still required for exact item allocations. No new public mechanics claim requires browsing.
+
+## Hero-priority clarity — December 10, 2026
+
+User found the levels-versus-skills recommendation unclear in the reading page. Existing steps were dispersed; added a standalone top-level Heroes decision section near the beginning, with per-hero XP/skill policies and a short purchase sequence. Mulan38 hold; Attila30→38/Infuriation default combat XP target conditional on skill acquisition budget; compare useful main-pair skill upgrades without invented prices; Josephine30→38 alternative when recovery is limiting; gatherers25; reserves hold. Reinforced summary in PLAYBOOK and CHEATSHEETS. No new account levels, skills, inventory or purchases observed; prior saved64.5K remains the planning balance. Fixed remaining stale21-hero/seven-reserve references. Page editorial date December10 is not a new account snapshot.
+
+## Skill investment research — December 10, 2026
+
+**Conclusion:** the prior 5/10/15 recommendations were editorial spending caps, not researched optima. Removed those targets from the master, cheat sheets, playbook and hero reference. Public sources support skill roles and rising point costs, but the sources inspected do not establish a complete rank-by-rank effect curve or a universally optimal stopping level. No new account state or purchases observed. The last shared balance remains approximately 64.5K points.
+
+### Cost data — published calculator estimates, not client-confirmed quotes
+
+Interacted directly with the public calculator inputs on December 10, 2026. Theria's [Hero Main Skill calculator](https://theriagames.com/aoe/calculators/hero-main-skill), last updated July 21, 2026, reports:
+
+|From → to|Points|Cumulative at start / end|
+|---|---:|---|
+|1 → 10|3,210|0 / 3,210|
+|8 → 10|1,260|1,950 / 3,210|
+|10 → 15|5,220|3,210 / 8,430|
+
+Theria's [Hero and Skill calculator](https://theriagames.com/aoe/calculators/hero-and-skill), last updated July 24, 2026, has separate skill tier, star and level controls. With skill stars kept Base → Base, the following visible outputs were obtained:
+
+|Tier selected|From → to|Skill points|Additional scroll total displayed|
+|---|---|---:|---:|
+|Legendary|8 → 10|1,260|0|
+|Epic|8 → 10|1,260|0|
+|Epic|1 → 5|710|0|
+|Rare|1 → 5|710|0|
+|Rare|5 → 10|2,490|0|
+|Rare|1 → 10|3,200|0|
+|Rare|10 → 15|5,220|0|
+
+Important limit: the combined calculator differs by 10 points at 1 → 10 from the main-skill calculator (3,200 versus 3,210). They are one publisher, not independent corroboration. Do not silently resolve the discrepancy or certify a complete point curve, every rarity, required hero-level cap, acquisition cost, or scroll gate from these samples. Zero scrolls with unchanged skill stars does not establish that all future upgrades or acquisition are scroll-free. The separate [Hero Skill Upgrade calculator](https://theriagames.com/aoe/calculators/hero-skill-upgrade) uses a 0–5 ladder/default 590; this is not an ordinary 1–40 level-cost table and was excluded from such calculations.
+
+Derived planning examples, conditional on the main calculator matching the client: upgrading two signatures from 8 → 10 costs 2 × 1,260 = 2,520 points, approximately 3.9% of 64,500. Taking both from 8 → 15 costs 2 × (1,260 + 5,220) = 12,960, approximately 20.1%. These exclude equipped skills, acquisition, star progression and gates. They demonstrate opportunity cost, not a recommendation to purchase those batches. Average point cost per added level is 630 over 8 → 10 and 1,044 over 10 → 15; without the effect curve this does not prove falling benefit per point.
+
+### Effects and scope — community database, no per-level curve found
+
+AOEMDB data version 1.15.103.10017, data date December 4, 2026; pages opened December 10. The site explicitly separates its game-data entries from demo/calibration rankings and automated builds. Use effect descriptions as community reference, not official confirmation of optimal investment.
+
+- [Starchaser](https://aoemdb.com/en/skills/starchaser/): a follow-up after normal attacks, with Might damage and a multi-hit chance. Lists star/awakening versions and a level-40 trigger context. It does not supply the saved level-8 effect, level-9 increment or a verified 1–40 curve. Do not attribute its star-version proc changes to skill level 10 or 15.
+- [Annihilator](https://aoemdb.com/en/skills/annihilator/): grants the troop's heroes a chance of double attack. Additional Might and chance changes are listed by star version. Those are separate from spending points on the current ordinary skill level. [Attila's hero page](https://aoemdb.com/en/heroes/attila-the-hun/) supports Armor Piercer at hero 25 and Infuriation at hero 38. No exact next-rank Annihilator effect for this 0-star account was found.
+- [Warcry](https://aoemdb.com/en/skills/warcry/): follow-up Might damage plus unit recovery, with separate versions. Supports Josephine's recovery job, not the earlier automatic level-15 target.
+- [Efficient Harvest](https://aoemdb.com/en/skills/efficient-harvest/): all-resource gathering speed, Purple; displays 35.2% in a level-40 page context. Cleopatra and Darius have it in their pools. No level 4/5/10 effect table is shown. A pool entry does not establish the currently equipped skill.
+- [Rapid Gathering](https://aoemdb.com/en/skills/rapid-gathering/): all-resource gathering speed, Blue; displays 20.5% in a level-40 page context. Nino and Narses are listed among eligible heroes. No rank 1 → 2 or 1 → 5 effect curve is shown.
+- Independent [AoE Mobile Guides skill list](https://aoemobileguides.com/all-age-of-empires-mobile-skills-list/) gives Efficient Harvest 14.35%, but does not establish the level/stars for that number. Do not label it level 1, derive a linear growth curve, or combine it with 35.2% to claim a next-rank gain.
+- [Hero Guide](https://aoemobileguides.com/age-of-empires-mobile-hero-guide/) describes point/scroll progression, fixed skills, exclusive equipped pools and secondary strikes responding to normal attacks including double attacks. Its maximum-hero-level text is older; not used to overwrite the current cap. [Ultimate Beginner Guide](https://aoemobileguides.com/age-of-empires-mobile-ultimate-beginner-guide/) advises restrained gathering-skill spending but gives no numeric stopping level. Its slot-level-retention claim is not treated as a verified refund rule for this client.
+- [AOEMDB Beginner Guide](https://aoemdb.com/en/guides/beginner/) describes levels, stars and talents, but supplies no ordinary skill level 5/10/15 investment proof. Its medal and skill-star tables are separate from skill levels.
+
+### Gathering return — arithmetic model, not a measured account bonus
+
+If the applicable speed bonuses add to the same bucket, base gathering time T0 at total current bonus B becomes T0/(1+B). An incremental speed bonus d produces gathering-time saving d/(1+B+d), where percentages use decimals. Example only: B = 50% and d = 5 percentage points gives 0.05/1.55 = 3.23% less gathering time, not 5% extra income automatically. If gathering is 75% of a trip with fixed travel time, whole-trip time falls about 2.42%. This model assumes additive speed, the same resource amount, unchanged load and no idle time; validate the actual march timer rather than asserting the game's whole formula from it. No conversion from skill points into resource value is established.
+
+If both pre-upgrade and post-upgrade trips finish before the user next collects/resends, faster gathering alone may not create another trip or higher fixed-node yield. A load constraint, node exhaustion, extra-yield skill or different schedule changes the calculation. This supports targeting useful working marches and bottleneck resources; it does not prove a universal Efficient Harvest 5 or Rapid Gathering 10 stop.
+
+### Account decisions and remaining evidence
+
+Role-based editorial priority remains Mulan + Attila for damage, Josephine when recovery limits activity, working economy skills before gatherers' unused combat signatures. Mulan hero 38 holds; Attila hero 30 → 38 is a reachable skill-unlock plan conditional on acquisition/material funding, not a proven XP optimum. No further generic gatherer leveling or reserve investment added.
+
+Exact next purchases need current → next effect and cost for Starchaser 8 → 9, Annihilator 8 → 9, Mulan's unnamed equipped skills at 8 and 1, Josephine's useful equipped skill at 2 if active, and equipped Efficient Harvest/Rapid Gathering on working marches. Include any hero-level/item/skill-star gates. Gathering speed, travel time, load and collection schedule determine economy payoff. The page's Missing information entry was updated with these narrow requests. No exact clicks, percentages, scroll counts or full-roster affordability were invented.
