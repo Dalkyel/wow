@@ -49,7 +49,7 @@ Hero level can open a skill choice without paying its acquisition or upgrade cos
 
 ### Check talent scope across the formation
 
-1. Separate the node's owner from its beneficiary. A personal effect serves its owning hero; a commander-targeted effect may serve slot1 even when selected on a partner, subject to its wording; a troop effect requires its own damage/stat and uniqueness checks.
+1. Separate the node's owner from its beneficiary. A personal effect serves its owning hero; a commander-targeted effect may serve slot 1 even when selected on a partner, subject to its wording; a troop effect requires its own damage/stat and uniqueness checks.
 2. Read unique-effect restrictions across all selected heroes. Do not assume every duplicate keystone stacks or every repeated small-node name is redundant.
 3. Check solo, rally-leader, rally-member, siege and tribe conditions against the actual activity. Being in a rally does not prove a leading-only bonus triggers.
 4. Compare path cost and marginal useful gain. Relevant flat attributes can improve scaling skills; percentages are not universally better regardless of scope and connecting cost.
@@ -92,15 +92,15 @@ These are options to recognize, not a promise that every hero has them. Use only
 
 ## Use the full hero library for a real decision
 
-The separate HERO_COMPARISON.md compares all131 catalog entries by compatibility, editorial job and signature text features. HERO_LIBRARY.md contains each six-skill pool and source attribute table. These references do not establish ownership or an overall strongest-hero ranking.
+The separate HERO_COMPARISON.md compares all 131 catalog entries by compatibility, editorial job and signature text features. HERO_LIBRARY.md contains each six-skill pool and source attribute table. These references do not establish ownership or an overall strongest-hero ranking.
 
 1. Start with the hero's actual troop types, signature trigger, scaling and own skill pool. Choose a job before investing.
-2. Compare available level25/38 options before pricing a level56 route. Read acquisition requirements and current effect levels as well as the level gate.
+2. Compare available level 25/38 options before pricing a level 56 route. Read acquisition requirements and current effect levels as well as the level gate.
 3. Check whether an effect belongs to the signature, the commander-only skill or a star upgrade. A max-level or final-star preview is not the owned hero's current effect.
 4. Treat seasonal availability separately from ownership. The account roster establishes ownership; a directory listing does not.
 5. Keep preview heroes unfunded and use automatic rankings only as questions to investigate, not a purchase order.
 
-For the fourth economy march, King Derrick's Efficient Harvest at25 makes him a candidate to price alongside compatible unused partners. This does not replace the established gathering teams or authorize a level56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level1 ownership does not displace developed Joan/Wu Wei.
+For the fourth economy march, King Derrick's Efficient Harvest at 25 makes him a candidate to price alongside compatible unused partners. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
 
 ## Spend skill points where they work
 
@@ -141,7 +141,7 @@ These are starting candidates when you own and use the hero. They are not a new 
 |Hero|Early options|Later options to compare|Talent direction|
 |---|---|---|---|
 |Hua Mulan|Armor Piercer at 25; Infuriation at 38.|Weak Spot Attack and a compatible damage/double-attack option at 56; avoid redundant double-attack coverage.|Normal might.|
-|Attila|Armor Piercer at25; Infuriation at38.|Critical Insight and Warrior’s Hymn for support; compare personal follow-up options if that is his job.|Might support.|
+|Attila|Armor Piercer at 25; Infuriation at 38.|Critical Insight and Warrior’s Hymn for support; compare personal follow-up options if that is his job.|Might support.|
 |Rani Durgavati|Sunder; Armor Piercer.|Warrior’s Hymn or other compatible damage/sustain choices; place the intended recipient after her.|Might support.|
 |Josephine|Sunder; Infuriation.|Weak Spot Attack, Double Attack or Protracted Battle according to damage and recovery needs.|Normal might.|
 |Joan of Arc|Vigilance; Mettle.|Tenacity or the available retaliation options for a durable counter plan.|Counter might.|
@@ -200,12 +200,12 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan38 + Attila30 is the recommended normal-march archer damage pair; Mulan + Josephine30 is the recovery alternative; Rani25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC17. Current deployed hero assignment remains unconfirmed; this is a recommended formation.
+Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan 38 + Attila 30 is the recommended normal-march archer damage pair; Mulan + Josephine 30 is the recovery alternative; Rani 25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC 17. Current deployed hero assignment remains unconfirmed; this is a recommended formation.
 
-Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
+Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
 Battle comparisons are optional targeted verification for a poor outcome, a special matchup or a close expensive investment. Do not require trying every partner before adopting a sound published combination or funding its useful reachable unlock.
 
 ## Current cap and reserve planning
 
-The refreshed hero panels show level cap60. Level56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from38. King Derrick and Leonidas I are owned at1, and Tokugawa1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+The refreshed hero panels show level cap 60. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. King Derrick and Leonidas I are owned at 1, and Tokugawa 1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.

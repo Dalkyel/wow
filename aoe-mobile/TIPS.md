@@ -4,14 +4,14 @@ Small habits that make the progression plan easier to sustain.
 
 ## Save speedups for useful transitions
 
-Use16d03h28m building and9d06h27m research stock for useful funded transitions before buying more. Preserve14d05h49m universal flexibility and collect help first.
+Use 16d 03h 28m building and 9d 06h 27m research stock for useful funded transitions before buying more. Preserve 14d 05h 49m universal flexibility and collect help first.
 
 1. Request alliance help when a building or research begins.
 2. Collect available help before accelerating it.
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC15 is complete; Hospital14 and Walls15 are paid and running. Use a useful completion to advance the next Hospital/Walls requirement or needed promotion; keep the next purchase funded.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC 15 is complete; Hospital 14 and Walls 15 are paid and running. Use a useful completion to advance the next Hospital/Walls requirement or needed promotion; keep the next purchase funded.
 
 ## Get more from gathering
 
@@ -28,7 +28,7 @@ Keep speed, extra yield and load separate. More troops add load; they do not aut
 |Code|How to use it|
 |---|---|
 |Task Mobilization|When ready, activate with useful building queues already running. It removes up to 2h from each current building queue, requires 6 villagers and has a 3-day cooldown.|
-|Excess Gathering|When ready, inspect its12h citadel-production reward preview. Uses3 villagers, with a2-day cooldown; world gathering income is separate.|
+|Excess Gathering|When ready, inspect its 12h citadel-production reward preview. Uses 3 villagers, with a 2-day cooldown; world gathering income is separate.|
 |Collective Project|Use its instant first construction for a new building type; do not assume every upgrade or extra copy is instant.|
 |Trading Team|Assign Market workers when you need a higher daily exchange limit. It increases capacity, not the exchange rate.|
 
@@ -106,29 +106,29 @@ The troop counter loop is archers → swords → pikes → cavalry → archers. 
 
 1. Claim available Island Tactics and Battlefield Survivor idle rewards on login and before leaving. Read the actual accumulation cap; do not assume every mode has the same timer.
 2. Use the free Military Exercise or Apex Arena attempts shown by your account. Choose manageable opponents and arrange counters where the editor allows it; do not buy extra attempts routinely.
-3. At Island40, try placement, target focus and card timing before buying upgrades. Check which normal stats carry into the mode; do not promote world-map troops solely to solve an Island stage.
+3. At Island 40, try placement, target focus and card timing before buying upgrades. Check which normal stats carry into the mode; do not promote world-map troops solely to solve an Island stage.
 4. In Lost Borderland, explore useful watchtowers and collect buffs before challenging stronger armies. In Survivor, improve movement and ability choices.
 5. Follow the current event calendar and alliance instructions for bosses. Use eligible developed formations, and check Rare Tribe full-reward attempts before spending stamina.
 6. Stop repetitive failures after a few purposeful changes. Return to gathering and useful city/research queues while waiting for a meaningful improvement.
 
-World-map march slots, heroes per troop and separate mode lineup slots are different limits. Check each editor; the saved three world-map marches do not establish a four-team arena or five-march boss setup. Keep Bloodnight6's eligible defense grid separate.
+World-map march slots, heroes per troop and separate mode lineup slots are different limits. Check each editor; the saved three world-map marches do not establish a four-team arena or five-march boss setup. Keep Bloodnight 6's eligible defense grid separate.
 
 ## Apply combat mechanics to a purchase decision
 
 1. Read the enemy's troop class. Favor swordsmen as targets for your main archers and avoid comparable cavalry; use Joan/Wu Wei pikes as the developed cavalry-counter option when appropriate.
-2. Match heroes to the actual troop type and useful style bonuses. Keep Mulan/Attila as the main damage pair; at TC17, inspect Mulan/Attila/Josephine's three-hero bonuses and skill effects.
+2. Match heroes to the actual troop type and useful style bonuses. Keep Mulan/Attila as the main damage pair; at TC 17, inspect Mulan/Attila/Josephine's three-hero bonuses and skill effects.
 3. Review the selected partner's talents as well as the leader's. Match each equipped skill's Might, Strategy or Armor scaling and its combat or economy job.
 4. Before replacing a skill, compare named effects, targets, uptime and stacking restrictions. Two similar debuffs may overlap without making every other effect of the weaker skill useless.
 5. Judge a useful T3 archer batch by affordable field strength and recovery cost. A troop counter, matching bonus or larger power number alone does not guarantee a good trade.
 
-Use exact client tooltips for mastery requirements and reset prices. Do not budget a guaranteed damage increase from adding displayed bonus percentages, assume every duplicate effect stacks, or replace a developed hero with level1 Leonidas solely for a counterattack label.
+Use exact client tooltips for mastery requirements and reset prices. Do not budget a guaranteed damage increase from adding displayed bonus percentages, assume every duplicate effect stacks, or replace a developed hero with level 1 Leonidas solely for a counterattack label.
 
 ## Level and rank heroes for a specific benefit
 
-1. Keep Mulan at38 while pricing a worthwhile next target. Give Attila or the selected recovery partner a useful reachable unlock before funding the level1 reserves.
-2. Inspect the next star's actual effect and medal cost for the chosen main team. Josephine already has3 full stars; do not apply an all-heroes-to-three-stars rule blindly.
+1. Keep Mulan at 38 while pricing a worthwhile next target. Give Attila or the selected recovery partner a useful reachable unlock before funding the level 1 reserves.
+2. Inspect the next star's actual effect and medal cost for the chosen main team. Josephine already has 3 full stars; do not apply an all-heroes-to-three-stars rule blindly.
 3. Count only remaining ranks for an owned hero. Recruitment cost is not another payment for ownership, and a partial star is not a completed star.
-4. Inspect each hero's own skill pool and current locks. A level56 option is a potential investment only when its specific effect and full material route justify it.
+4. Inspect each hero's own skill pool and current locks. A level 56 option is a potential investment only when its specific effect and full material route justify it.
 5. Check talent reset cost in the client. A talent reset does not establish a refund of medals, scrolls or skill points.
 
 ## Check shared-tribe XP before making it a routine

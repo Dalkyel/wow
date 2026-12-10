@@ -37,18 +37,18 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |---|---|
 |Wood:3.05M items,3.17M total|Use bank then matching items for a quoted new purchase; total already includes items.|
 |Food:4.79M items,5.37M total|Allocate across city, research, promotions and recovery.|
-|Stone:2.85M items,2.92M total|Keep enough for Hospital15 and TC16; replenish against the next quote.|
+|Stone:2.85M items,2.92M total|Keep enough for Hospital 15 and TC 16; replenish against the next quote.|
 |Gold:3.09M items,3.55M total|Budget the next requirements alongside useful research and recovery.|
 |Custom chests:55.9M displayed shared value|Allocate once across choices; inspect selected-resource yield and open only the gap.|
-|Building:16d03h28m|Use after help on paid Walls15/Hospital14 with a useful funded follow-up.|
-|Research:9d06h27m|Use after help on paid Cavalry Health rank2, then fund remaining Health ranks and deployment.|
-|Training:2d19h22m|Use for current production or a useful promotion deadline under actual panel rules.|
-|Universal:14d05h49m|Preserve flexibility while specialized stock covers the task.|
-|Healing:1d19h09m|Keep for a force needed at a real combat deadline.|
+|Building:16d 03h 28m|Use after help on paid Walls 15/Hospital 14 with a useful funded follow-up.|
+|Research:9d 06h 27m|Use after help on paid Cavalry Health rank 2, then fund remaining Health ranks and deployment.|
+|Training:2d 19h 22m|Use for current production or a useful promotion deadline under actual panel rules.|
+|Universal:14d 05h 49m|Preserve flexibility while specialized stock covers the task.|
+|Healing:1d 19h 09m|Keep for a force needed at a real combat deadline.|
 |Forging:20m|Use only for a useful forge deadline; the current hood is not confirmed finished.|
-|Stamina:60 items,72 total|About12 natural stamina; spend natural regeneration on useful affordable activities and retain non-expiring supplies for worthwhile rewards.|
+|Stamina:60 items,72 total|About 12 natural stamina; spend natural regeneration on useful affordable activities and retain non-expiring supplies for worthwhile rewards.|
 
-TC16 alone is covered by matching resource totals, but Hospital15, research and recovery cost extra. Do not repay running work or buy more speedups merely to stockpile them. Item denominations and custom-chest conversion remain to check for an exact budget.
+TC 16 alone is covered by matching resource totals, but Hospital 15, research and recovery cost extra. Do not repay running work or buy more speedups merely to stockpile them. Item denominations and custom-chest conversion remain to check for an exact budget.
 
 ## What not to do
 
@@ -70,7 +70,7 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 |Promote the whole army at once|Build up the main archer formation while retaining construction, research and healing resources.|
 |Spread XP, universal medals and scrolls across every hero|Develop Mulan and one selected partner; give other heroes a specific job first.|
 |Push the four current gatherers above 25 without a specific payoff|Keep them working and buy only a reachable economy improvement worth the XP.|
-|Rush the roster to56 merely because cap60 is shown|Choose one useful advanced skill, price its full route and retain the current core priorities.|
+|Rush the roster to 56 merely because cap 60 is shown|Choose one useful advanced skill, price its full route and retain the current core priorities.|
 |Raise all ten level-1 reserves because they are unlocked|Use the existing combat and gathering heroes until a new formation needs a reserve.|
 |Add more gathering troops when carrying capacity already covers the node|Match load to the useful target; improve gathering speed or yield separately.|
 |Treat the Market worker bonus as a better exchange rate|Use it when you need more daily exchange capacity; check the actual trade price.|
@@ -83,24 +83,24 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 
 |Queue|Next action|
 |---|---|
-|TC15|Complete; work toward TC16.|
-|One House12 →13|Paid,12/12 help; collect when finished, then use the builder for a useful funded requirement.|
-|Hospital13 →14|Paid,12/12 help; collect, then price Hospital15.|
-|Walls14 →15|Paid,8/12 help; request remaining help before a useful acceleration.|
-|Cavalry Health1 rank2|Paid,2/12 help; request remaining help before research items.|
-|Skilled Archers production|Paid and running; saved03:08:20. Quantity and training/promotion detail unshown.|
-|Forge hood|Running; saved00:35:56. Inspect item name/stats and equip eligibility after collection.|
+|TC 15|Complete; work toward TC 16.|
+|One House 12 → 13|Paid,12/12 help; collect when finished, then use the builder for a useful funded requirement.|
+|Hospital 13 → 14|Paid,12/12 help; collect, then price Hospital 15.|
+|Walls 14 → 15|Paid,8/12 help; request remaining help before a useful acceleration.|
+|Cavalry Health 1 rank 2|Paid,2/12 help; request remaining help before research items.|
+|Skilled Archers production|Paid and running; saved 03:08:20. Quantity and training/promotion detail unshown.|
+|Forge hood|Running; saved 00:35:56. Inspect item name/stats and equip eligibility after collection.|
 |Villagers and codes|Assignments/readiness not refreshed; check current panel before reallocating or activating.|
 
 ## Next unlocks
 
 |Goal|Remaining order|
 |---|---|
-|Town Center15|Complete; Imperial Age confirmed.|
-|Town Center16|Collect paid Hospital14/Walls15 →Hospital15 →1.8M each for TC16 itself.|
-|Town Center17|Walls16 and Market16 →2.3M each for TC17 itself →third hero slot.|
-|Useful T3 archers|Skilled Archers complete; quote affordable T2 →T3 promotion batch and selected-pair capacity.|
-|Fourth march|Paid cavalry Health rank2 completes →six remaining Health ranks →all-four rank3 →Deployable Troops1.|
+|Town Center 15|Complete; Imperial Age confirmed.|
+|Town Center 16|Collect paid Hospital 14/Walls 15 → Hospital 15 → 1.8M each for TC 16 itself.|
+|Town Center 17|Walls 16 and Market 16 → 2.3M each for TC 17 itself → third hero slot.|
+|Useful T3 archers|Skilled Archers complete; quote affordable T2 → T3 promotion batch and selected-pair capacity.|
+|Fourth march|Paid cavalry Health rank 2 completes → six remaining Health ranks → all-four rank 3 → Deployable Troops 1.|
 
 Prerequisite buildings, research, promotion and recovery cost extra. Do not re-budget paid construction or completed Skilled unlocks.
 
@@ -108,16 +108,16 @@ Prerequisite buildings, research, promotion and recovery cost extra. Do not re-b
 
 |Technology / target|Next decision|
 |---|---|
-|All four Skilled unlocks|Complete1/1; no research purchase remains.|
-|Cavalry Health1:1 →2|Running and paid,2/12 help; collect before2 →3.|
-|Archer Health1:2 →3|Next Health priority.|
-|Sword / Pike Health1:1 →3 each|Then complete both, choosing actual alliance need first if relevant.|
-|Cavalry Health1:2 →3|Finish remaining cavalry ranks after the paid result.|
-|Deployable Troops1:0 →1|After all four Health1 reach3.|
-|Research Speed1 / Building Speed1: last4 →5|University gate met by TC15 prerequisites; confirm actual current rank/price and future payoff.|
-|Wood Gathering1: last4 →5|Only for repeated wood shortages.|
-|Stone / Gold Gathering1: last1 →2|Choose the repeated actual shortage.|
-|Gathering-combat / Production2 / Speed2 chains|Hold behind fourth march and TC16 while they compete.|
+|All four Skilled unlocks|Complete 1/1; no research purchase remains.|
+|Cavalry Health 1:1 → 2|Running and paid,2/12 help; collect before 2 → 3.|
+|Archer Health 1:2 → 3|Next Health priority.|
+|Sword / Pike Health 1:1 → 3 each|Then complete both, choosing actual alliance need first if relevant.|
+|Cavalry Health 1:2 → 3|Finish remaining cavalry ranks after the paid result.|
+|Deployable Troops 1:0 → 1|After all four Health 1 reach 3.|
+|Research Speed 1 / Building Speed 1: last 4 → 5|University gate met by TC 15 prerequisites; confirm actual current rank/price and future payoff.|
+|Wood Gathering 1: last 4 → 5|Only for repeated wood shortages.|
+|Stone / Gold Gathering 1: last 1 → 2|Choose the repeated actual shortage.|
+|Gathering-combat / Production 2 / Speed 2 chains|Hold behind fourth march and TC 16 while they compete.|
 |Later systems|Inspect actual unlock, currency and quote before planning.|
 
 ## Hero and formation priorities
@@ -125,11 +125,11 @@ Prerequisite buildings, research, promotion and recovery cost extra. Do not re-b
 |Hero or formation|Next recommendation|
 |---|---|
 |Mulan 38, archers|Keep as working commander at 38. Confirm the new equipped level-1 skill before further XP spending.|
-|Attila 30|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Target level38 for Infuriation when its acquisition and upgrade are funded.|
-|Josephine 30, three stars|Choose for recovery and repeated fights; Warcry is already10. Planned sustain third hero at TC17.|
-|Rani 25|Compatible fallback; Warrior Queen targets the next hero. Hold at25 without a specific assigned unlock.|
-|Darius 25 + Narses 25, cavalry|Dedicated gathering pair: Efficient Harvest on Darius, Rapid Gathering on Narses. Check the current total. Choose the next shortage; keep25.|
-|Cleopatra 25 + Nino 25, swords|Dedicated gathering pair: Efficient Harvest on Cleopatra, Rapid Gathering on Nino. Confirm current total and dispatch. Wood first while scarce; keep25.|
+|Attila 30|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Target level 38 for Infuriation when its acquisition and upgrade are funded.|
+|Josephine 30, three stars|Choose for recovery and repeated fights; Warcry is already 10. Planned sustain third hero at TC 17.|
+|Rani 25|Compatible fallback; Warrior Queen targets the next hero. Hold at 25 without a specific assigned unlock.|
+|Darius 25 + Narses 25, cavalry|Dedicated gathering pair: Efficient Harvest on Darius, Rapid Gathering on Narses. Check the current total. Choose the next shortage; keep 25.|
+|Cleopatra 25 + Nino 25, swords|Dedicated gathering pair: Efficient Harvest on Cleopatra, Rapid Gathering on Nino. Confirm current total and dispatch. Wood first while scarce; keep 25.|
 |Joan 25 + Wu Wei 25, pikes|Backup for a favorable matchup or a fourth-march job. Save core archer materials.|
 |Gao Meng 25|Hold further XP and skill spending until a sword formation needs his support.|
 |Axel 15|Hold now. Reach 20 for talents only if an assigned compatible formation needs him.|
@@ -142,10 +142,10 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 
 |Hero|Next level decision|Talent priority when points are available|
 |---|---|---|
-|Mulan 38|Hold at 38; both customizable slots are equipped.|Keep activated Mastery1/1, Intrepid Warrior1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
-|Attila 30|Target38 for Infuriation; Mulan is already38.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
-|Josephine 30|Target 38 after Mulan if selected; otherwise hold for the planned TC17 sustain slot.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
-|Rani 25|Hold at25 as fallback; target38 only for an active role needing its unlock.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
+|Mulan 38|Hold at 38; both customizable slots are equipped.|Keep activated Mastery 1/1, Intrepid Warrior 1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full 2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
+|Attila 30|Target 38 for Infuriation; Mulan is already 38.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
+|Josephine 30|Target 38 after Mulan if selected; otherwise hold for the planned TC 17 sustain slot.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
+|Rani 25|Hold at 25 as fallback; target 38 only for an active role needing its unlock.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
 |Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
 |Cleopatra 25 / Nino 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
 |Joan 25 / Wu Wei 25|Hold while the archer formation needs the books.|For a combat job: pike matching → defense/counterattack → Might and sustain. For gathering, choose economy nodes instead.|
@@ -153,7 +153,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 |Axel 15|Hold; talents unlock at 20 if he gets a useful job.|No talents to assign now; later match the deployed troop and his actual skill scaling.|
 |Seven level-1 reserves|Hold; no active role requires raising them now.|Talents are locked until 20; assign nothing now.|
 
-Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **Shown cap60 permits planning level56 skills; actual hero level, lock and cost still matter.**
+Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **Shown cap 60 permits planning level 56 skills; actual hero level, lock and cost still matter.**
 
 ## Your 64.5K skill-point spending cheat sheet
 
@@ -194,7 +194,7 @@ Spend toward a useful milestone. Compare prices within the same currency; a disc
 
 |Currency or token|Recommended policy|
 |---|---|
-|Alliance Coins|Keep a usable emergency shield or relocation option. Building16d03h28m and research9d06h27m are already stocked; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 64.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
+|Alliance Coins|Keep a usable emergency shield or relocation option. Building 16d 03h 28m and research 9d 06h 27m are already stocked; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 64.5K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
 |Empire Coins|Keep 6,000 in reserve. The saved 24,270 leaves 18,270 for a defined worthwhile milestone. Check the actual VIP conversion and benefit; avoid ordinary timer finishes, resource purchases and scattered wheel spins.|
 |Tactic Coins|Compare useful skill points with materials for equipment you can actually forge and use. Buy XP for a chosen unlock; collect mode income regularly.|
 |Arena Silver|Compare useful selected-hero medals and skill points. Save gear or ring purchases for an available system and a named upgrade. Use free attempts before considering extra entries.|
@@ -231,7 +231,7 @@ Mulan's learned Mastery and Intrepid Warrior stay. Review Attila's own reachable
 |Attila's personal damage versus support value|Count Annihilator's formation double-attack role; his value is not only his own damage.|
 |Josephine's damage versus recovery|Warcry's damage and recovery both scale with Might and follow normal attacks. Compare useful damage plus units recovered.|
 |Gao Meng's damage versus support|His signature protection and commander support scale with Armor; evaluate the supported commander and surviving troop.|
-|Joan/Wu Wei versus Leonidas1|Keep the developed backup until a priced improvement justifies replacing a member.|
+|Joan/Wu Wei versus Leonidas 1|Keep the developed backup until a priced improvement justifies replacing a member.|
 |Combat signature versus gathering job|Equip the actual economy skills and inspect economy talents; do not fund a combat signature merely to improve a gatherer's power.|
 |Another hero with a compatible unit type|Check signature trigger, scaling, pool gates, available slot and full material cost before adding a new investment.|
 |Preview or unavailable hero|Keep unfunded; availability and acquisition must be confirmed first.|
@@ -251,19 +251,19 @@ Mulan's learned Mastery and Intrepid Warrior stay. Review Attila's own reachable
 
 |What happens|Try first|Do not assume|
 |---|---|---|
-|Bloodnight6: Mulan dies first|Move her behind the actual enemy contact tile; test Joan screening and protect Josephine.|Normal march heroes, T3 troops or TC17 automatically improve this defense grid.|
-|Bloodnight6: enemies bypass defenders|Cover the approach lanes with the three eligible heroes.|The row nearest the gate is always the front.|
-|Island40: early wipe|Safer formation, counters and a protection/recovery card timed to the threat.|More damage fixes a unit that dies before attacking.|
-|Island40: timeout|Target focus, damage-card timing and a damage partner if normal pairings are allowed.|A total talent reset is needed.|
+|Bloodnight 6: Mulan dies first|Move her behind the actual enemy contact tile; test Joan screening and protect Josephine.|Normal march heroes, T3 troops or TC 17 automatically improve this defense grid.|
+|Bloodnight 6: enemies bypass defenders|Cover the approach lanes with the three eligible heroes.|The row nearest the gate is always the front.|
+|Island 40: early wipe|Safer formation, counters and a protection/recovery card timed to the threat.|More damage fixes a unit that dies before attacking.|
+|Island 40: timeout|Target focus, damage-card timing and a damage partner if normal pairings are allowed.|A total talent reset is needed.|
 |Any PvE: upgrade proposed|Read the mode’s stat rules, relevant effect and exact quote.|Normal levels, gear, skills and University research apply equally to every minigame.|
-|Gear suggested at TC15|Forge is active; collect and inspect the current hood before assigning it.|An empty slot or running forge means the item is already equipped.|
+|Gear suggested at TC 15|Forge is active; collect and inspect the current hood before assigning it.|An empty slot or running forge means the item is already equipped.|
 
 ## Spare construction queue priorities
 
 |Priority|Use the free builder for|Skip when|
 |---|---|---|
-|1|Hospital15 or Walls15 prerequisite for TC16.|Current prerequisite is running, capped or unfunded.|
-|2|Affordable Hospital prerequisites for TC16, then Market prerequisites for TC17.|Current city cap blocks it or spending would postpone a useful TC16 requirement.|
+|1|Hospital 15 or Walls 15 prerequisite for TC 16.|Current prerequisite is running, capped or unfunded.|
+|2|Affordable Hospital prerequisites for TC 16, then Market prerequisites for TC 17.|Current city cap blocks it or spending would postpone a useful TC 16 requirement.|
 |3|Actual research/promotion building lock; useful Archery Range benefit for your main force.|No current activity uses the next level’s benefit.|
 |4|Lumber Camp for repeated wood shortages; Quarry for repeated stone shortages.|The gain is small for the cost or new worker capacity cannot be staffed.|
 |5|Hospital, Warehouse or Embassy for a current recovery, protection or alliance need.|The next level has no useful benefit for your current activity.|
@@ -275,8 +275,8 @@ Keep the next main-path purchase and healing funded before optional construction
 
 |Activity|Send or do|
 |---|---|
-|Routine affordable tribes|Mulan38 + Attila30 with archers.|
-|Repeated tribes with costly wounds|Mulan + Josephine30, or reduce target level.|
+|Routine affordable tribes|Mulan 38 + Attila 30 with archers.|
+|Repeated tribes with costly wounds|Mulan + Josephine 30, or reduce target level.|
 |Timed normal-formation PvE damage|Mulan + Attila; protect survival enough to keep dealing damage.|
 |Join a PvP rally requesting eligible archers|Mulan + Attila unless the leader specifies another lineup; satisfy minimum tier.|
 |Join a PvP rally requesting another troop class|Use a compatible eligible formation of that class; do not force Mulan into the wrong troop type.|
@@ -288,12 +288,12 @@ Choosing recovery is about the limiting factor, not a blanket rule that PvE need
 
 |Job|Initial two-hero formation|
 |---|---|
-|Main damage|Mulan38 + Attila30, archers.|
-|Recovery/defensive support|Josephine30 + Gao Meng25, swordsmen; Gao’s Bulwark is only1.|
-|Cavalry interception|Joan25 + Wu Wei25, pikemen.|
+|Main damage|Mulan 38 + Attila 30, archers.|
+|Recovery/defensive support|Josephine 30 + Gao Meng 25, swordsmen; Gao’s Bulwark is only 1.|
+|Cavalry interception|Joan 25 + Wu Wei 25, pikemen.|
 |World-map economy|Keep Cleopatra/Nino swords and Darius/Narses cavalry configured for gathering.|
 
-Use this roster if Island offers three two-hero formations. Place for the enemy counters; do not reset gatherer talents or assume separate equipped-skill loadouts. No stage40 victory is recorded.
+Use this roster if Island offers three two-hero formations. Place for the enemy counters; do not reset gatherer talents or assume separate equipped-skill loadouts. No stage 40 victory is recorded.
 
 ## Event preparation and claim decisions
 
@@ -322,22 +322,22 @@ Use this roster if Island offers three two-hero formations. Place for the enemy 
 
 |Class requested|Commander + partner|Economy or lineup conflict|
 |---|---|---|
-|Pikemen — first backup|Joan25 + Wu Wei25|No main-archer or dedicated-gatherer overlap.|
-|Swordsmen|Josephine30 + Gao Meng25|Josephine cannot also serve in another formation; Gao’s signature is only1.|
-|Cavalry|Rani25 + Narses25|Borrows Narses from Darius/Narses gathering; Rapid Gathering is not a combat effect.|
-|Cavalry fallback|Darius25 + Narses25|Interrupts that gathering team; retain economy talents rather than resetting for a one-off contribution.|
+|Pikemen — first backup|Joan 25 + Wu Wei 25|No main-archer or dedicated-gatherer overlap.|
+|Swordsmen|Josephine 30 + Gao Meng 25|Josephine cannot also serve in another formation; Gao’s signature is only 1.|
+|Cavalry|Rani 25 + Narses 25|Borrows Narses from Darius/Narses gathering; Rapid Gathering is not a combat effect.|
+|Cavalry fallback|Darius 25 + Narses 25|Interrupts that gathering team; retain economy talents rather than resetting for a one-off contribution.|
 
-Check the rally’s minimum tier and whether multiple contributions are permitted. Use available healthy matching troops and a free march slot. No duplicate heroes, third hero before TC17, new march from merely assembling a pair, or automatic restoration of gathering presets. Fund extra cavalry development only for a recurring alliance job.
+Check the rally’s minimum tier and whether multiple contributions are permitted. Use available healthy matching troops and a free march slot. No duplicate heroes, third hero before TC 17, new march from merely assembling a pair, or automatic restoration of gathering presets. Fund extra cavalry development only for a recurring alliance job.
 
 ## Current stock and readiness decisions
 
 |Available or running|Use it for|
 |---|---|
-|18,276 T2 and1,486 T3 archers in citadel|Price useful T2 promotions; deployed archers are3,040 II +3,829 III. Total archers26,631.|
+|18,276 T2 and 1,486 T3 archers in citadel|Price useful T2 promotions; deployed archers are 3,040 II +3,829 III. Total archers 26,631.|
 |23,250 T2 pikemen in citadel|Joan/WuWei backup when class/tier rules permit; promote only a useful requested batch.|
 |15,173 T2 swordsmen in citadel|Josephine/Gao backup when useful; do not assume all are promoted.|
-|18,673 T2 cavalry in citadel|Eligible cavalry contribution; another7,827 are deployed and may need recalling.|
-|Hospital13, upgrading14|Check current capacity, wounded/free space and healing price; old capacity is not a fresh budget.|
-|24,270 Empire Coins|Preserve6,000;18,270 above reserve needs a specific useful milestone.|
-|Excess Gathering|When ready, check actual12h citadel-production payout;3 villagers and2-day cooldown. Never count it as12h world gathering.|
-|King Derrick1 / Leonidas I1 / Hammurabi1|Owned reserves; fund only a defined useful role. Hammurabi has0 full stars and1/1 innate skills; no automatic leveling.|
+|18,673 T2 cavalry in citadel|Eligible cavalry contribution; another 7,827 are deployed and may need recalling.|
+|Hospital 13, upgrading 14|Check current capacity, wounded/free space and healing price; old capacity is not a fresh budget.|
+|24,270 Empire Coins|Preserve 6,000; 18,270 above reserve needs a specific useful milestone.|
+|Excess Gathering|When ready, check actual 12h citadel-production payout; 3 villagers and 2-day cooldown. Never count it as 12h world gathering.|
+|King Derrick 1 / Leonidas I 1 / Hammurabi 1|Owned reserves; fund only a defined useful role. Hammurabi has 0 full stars and 1/1 innate skills; no automatic leveling.|

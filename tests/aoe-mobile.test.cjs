@@ -53,6 +53,19 @@ test('progression paths are readable in order without provenance clutter', () =>
   assert.ok(page.indexOf('id="master"') < page.indexOf('id="cheatsheets"'));
 });
 
+test('reader prose keeps spaces around numbers and duration components', () => {
+  for (const file of ['GUIDE.md', 'PLAYBOOK.md', 'CHEATSHEETS.md', 'TIPS.md']) {
+    const prose = fs.readFileSync(path.join(root, 'aoe-mobile', file), 'utf8')
+      .replace(/\]\([^\n]*?\)|`[^`\n]*`/g, '');
+    assert.doesNotMatch(prose, /\b[A-Za-z]{2,}\d/, `${file}: word or label joined to a number`);
+    assert.doesNotMatch(prose, /\d[dhms]\d/, `${file}: joined duration components`);
+    assert.doesNotMatch(prose, /,[A-Za-z]/, `${file}: missing space after comma`);
+  }
+  const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
+  const hero = page.match(/<header class="hero">([\s\S]*?)<\/header>/)[1].replace(/<[^>]*>/g, ' ');
+  assert.doesNotMatch(hero, /\b[A-Za-z]{2,}\d/);
+});
+
 
 test('reference research stays in files and outside page navigation and search', () => {
   const page = fs.readFileSync(path.join(root, 'aoe-mobile/index.html'), 'utf8');
