@@ -5,6 +5,7 @@ const auctionQuotes=typeof auctionPriceSnapshot==='undefined' ? {} : {...auction
 let plannerMarketState={source:'saved',snapshot:typeof auctionPriceSnapshot==='undefined' ? null : auctionPriceSnapshot};
 let selectedRecipe=plannerRecipes.find(recipe=>recipe.name==='Light Leather Pants')?.recipeId ?? plannerRecipes[0]?.recipeId;
 let selectedMaterial='Light Hide';
+let gatheredMaterialMode='buy-others';
 let saleDestination='vendor';
 let purchaseRoute=null;
 let selectedKeepMaterial=null;
@@ -317,6 +318,7 @@ function renderMaterialDetail() {
   const ah=metric('AH purchase quote',quote?.status==='available' ? money(quote.auctionCopper ?? null) : 'No quote');
   metrics.append(ah,metric('Vendor purchase price',quote?.vendorCopper!=null?money(quote.vendorCopper):'No known vendor source'));
   detail.append(metrics);
+  renderGatheredMaterialComparison(detail,name);
   const supplier=plannerRecipes.find(recipe=>recipe.name===name);
   if (supplier) {
     const conversion=node('section',undefined,'conversion-card');conversion.append(node('h3','You know how to craft this material'),
@@ -350,6 +352,44 @@ function renderMaterialDetail() {
     card.append(button);detail.append(card);
   }
   if (!uses.length) detail.append(node('p','No further known recipe uses this material.','empty-state'));
+}
+function renderGatheredMaterialComparison(detail,name) {
+  const section=node('section',undefined,'gathered-material-comparison');
+  section.append(node('h3','Found in game: auction or craft for vendor?'));
+  const label=node('label','Ingredients available');
+  const select=node('select');select.setAttribute('aria-label','Gathered material ingredient assumption');
+  for (const [value,text] of [['buy-others','I found this material — buy the others'],['owned','I own every ingredient — no purchases']]) {
+    const option=node('option',text);option.value=value;select.append(option);
+  }
+  select.value=gatheredMaterialMode;
+  select.addEventListener('change',()=>{gatheredMaterialMode=select.value;renderMaterialDetail();});
+  label.append(select);section.append(label);
+  const comparison=plannerGatheredComparisons(name,plannerRecipes,auctionQuotes,gatheredMaterialMode);
+  section.append(node('p',gatheredMaterialMode==='owned'
+    ? 'Assumes you already own enough of every listed ingredient. Compares vendoring the crafted output with auctioning that same ingredient basket. No purchases or gathering time charged.'
+    : 'The found material costs you nothing to purchase. Other ingredients are bought at current quotes; their cost is deducted from the vendor payout.','quiet'));
+  section.append(metric('AH proceeds per found material after 5% fee',money(comparison.auctionEach)));
+  const verdict=comparison.best
+    ? `${gatheredMaterialMode==='buy-others' ? 'Buy the other ingredients and craft' : 'Craft'} ${comparison.best.recipe.name} for vendor: ${money(comparison.best.gainPerMaterial)} extra per ${name} used.`
+    : !comparison.rows.length ? 'No known vendor recipe uses this material.'
+    : comparison.complete ? gatheredMaterialMode==='owned' ? 'Auction the materials: no compared vendor craft pays more.'
+      : 'Auction the found material rather than buying the rest: no compared vendor craft pays more.'
+    : 'Comparison incomplete: missing AH quotes. No recommendation for unpriced recipes.';
+  section.append(node('p',verdict,'material-target'));
+  if (gatheredMaterialMode==='buy-others') section.append(node('p','Prefer to wait for the other ingredients to drop? Switch to “I own every ingredient” to compare that future basket. Waiting has no purchase expense; the ingredients still have resale value. This does not predict how long gathering will take.','quiet'));
+  if (comparison.best && !comparison.complete) section.append(node('p','Best among priced recipes; some recipes are missing quotes.','quiet'));
+  for (const row of comparison.rows) {
+    const card=node('details',undefined,'material-recipe-card gathered-recipe-card');
+    card.append(node('summary',`${row.recipe.name} · ${row.gain===null ? 'Unknown' : row.gain>0 ? `Craft earns ${money(row.gain)} more` : row.gain<0 ? `Auction earns ${money(-row.gain)} more` : 'Same proceeds'} per craft`));
+    card.append(node('p',`Uses ${row.quantity} × ${name} · Vendor payout ${money(row.recipe.vendorCopper*row.recipe.unitsPerCraft)} · Other purchases ${money(row.otherCost)} · Auction alternative after fee ${money(row.auction)}`));
+    if (row.gain!==null) card.append(node('p',`Craft advantage per ${name}: ${money(row.gainPerMaterial)}`));
+    for (const input of row.inputs) card.append(node('p',`${input.quantity} × ${input.name} · ${gatheredMaterialMode==='owned' || input.name===name ? `Owned; AH proceeds ${money(input.auctionNet)}` : `Buy from ${input.source} at ${money(input.price)} each`}`,'quiet'));
+    card.append(node('p',`Craft in order: ${row.steps.join(' → ')}`,'quiet'));
+    if (row.missing.length) card.append(node('p',`Missing quotes: ${row.missing.join(', ')}. A missing listing does not mean zero value.`,'quiet'));
+    section.append(card);
+  }
+  section.append(node('p','Uses the loaded AH snapshot and assumes a successful sale. Fee rounded per ingredient stack; deposits lost on failed listings are excluded. Intermediate leftovers receive no sale credit. Compare the listed baskets; inventory quantities are not tracked.','quiet'));
+  detail.append(section);
 }
 function renderPlanner() {renderRecipes();renderMaterials();if(typeof renderPriceCalculator==='function') renderPriceCalculator();}
 $('#recipe-search').addEventListener('input',renderRecipes);

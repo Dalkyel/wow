@@ -1978,9 +1978,9 @@
         "Cerulean Dye": 62
       },
       "maximumBuyCopper": {
-        "Medium Leather": 59,
-        "Cured Light Hide": 59,
-        "Cerulean Dye": 62
+        "Medium Leather": 66,
+        "Cured Light Hide": 74,
+        "Cerulean Dye": 125
       },
       "craftInputPricesCopper": {
         "Light Leather": 40,
@@ -2001,9 +2001,9 @@
         "Cerulean Dye": 63
       },
       "maximumBuyCopper": {
-        "Medium Leather": 59,
-        "Cured Medium Hide": 60,
-        "Cerulean Dye": 63
+        "Medium Leather": 69,
+        "Cured Medium Hide": 123,
+        "Cerulean Dye": 189
       },
       "craftInputPricesCopper": {
         "Light Leather": 40,

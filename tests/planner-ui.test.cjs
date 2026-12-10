@@ -26,6 +26,22 @@ const text=element=>[element.textContent,...element.children.map(text)].join(' '
 function find(element,predicate) {if(predicate(element))return element;for(const child of element.children){const found=find(child,predicate);if(found)return found;}}
 function findAll(element,predicate) {return [...(predicate(element)?[element]:[]),...element.children.flatMap(child=>findAll(child,predicate))];}
 
+test('Materials gathered comparison switches assumptions and updates with auction quotes',()=>{
+  const {document,context}=page();
+  const panel=()=>find(document.querySelector('#material-detail'),e=>e.className==='gathered-material-comparison');
+  assert.match(text(panel()),/Other ingredients are bought.*Auction the found material/);
+  assert.match(text(panel()),/Buy from Vendor at 50c/);
+  const select=find(panel(),e=>e.tag==='select');select.value='owned';select.listeners.change();
+  assert.match(text(panel()),/No purchases.*Comparison incomplete.*Missing quotes: Salt/);
+  const buy=find(panel(),e=>e.tag==='select');buy.value='buy-others';buy.listeners.change();
+  vm.runInContext(`auctionQuotes['Light Hide'].auctionCopper=1;renderMaterials()`,context);
+  assert.match(text(panel()),/Buy the other ingredients and craft Cured Light Hide for vendor: 59c extra/);
+  const owned=find(panel(),e=>e.tag==='select');owned.value='owned';owned.listeners.change();
+  vm.runInContext(`auctionQuotes.Salt={auctionCopper:1,quantity:100,status:'available',vendorCopper:50};renderMaterials()`,context);
+  assert.match(text(panel()),/Craft Cured Light Hide for vendor: 1s 8c extra/);
+  assert.match(text(panel()),/Other purchases 0c/);
+});
+
 test('recipe list ranks both sale destinations after fees and includes AH-only profits',()=>{
   const {document,context}=page();
   vm.runInContext(`

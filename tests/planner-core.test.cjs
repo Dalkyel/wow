@@ -11,6 +11,44 @@ const recipes=[hide,pants];
 const available=price=>({auctionCopper:price,quantity:100,status:'available'});
 const quotes={'Light Hide':available(90),'Light Leather':available(35),'Cured Light Hide':available(220),Salt:{vendorCopper:50},'Fine Thread':{vendorCopper:100}};
 
+test('gathered materials compare the same owned basket after AH fees, not zero ingredient value',()=>{
+  const market={...quotes,Salt:{...available(50),vendorCopper:50},'Fine Thread':{...available(100),vendorCopper:100}};
+  const result=context.plannerGatheredComparisons('Light Hide',recipes,market);
+  const cured=result.rows.find(row=>row.recipe===hide);
+  assert.equal(cured.otherCost,0);
+  assert.equal(cured.auction,86+48);
+  assert.equal(cured.vendorNet,110);
+  assert.equal(cured.gain,-24);
+  assert.equal(cured.inputs.find(input=>input.name==='Salt').auctionNet,48);
+  const bought=context.plannerGatheredComparisons('Light Hide',recipes,market,'buy-others').rows.find(row=>row.recipe===hide);
+  assert.equal(bought.otherCost,50);assert.equal(bought.gain,110-50-86);
+  assert.equal(market.Salt.auctionCopper,50);
+});
+
+test('gathered comparisons retain unknown sale values and exclude unsupported vendor output',()=>{
+  const result=context.plannerGatheredComparisons('Light Hide',[...recipes,{...hide,name:'No vendor',vendorCopper:0}],quotes);
+  assert.equal(result.rows.length,2);assert.equal(result.complete,false);
+  assert.equal(result.best,null);assert.equal(result.rows[0].gain,null);
+  assert.ok(result.rows[0].missing.includes('Salt'));
+  const empty=context.plannerGatheredComparisons('Light Hide',recipes,{'Light Hide':{...available(90),quantity:0}});
+  assert.equal(empty.auctionEach,null);
+  const missingPurchase=context.plannerGatheredComparisons('Light Hide',[hide],{'Light Hide':available(90)},'buy-others').rows[0];
+  assert.equal(missingPurchase.otherCost,null);assert.equal(missingPurchase.vendorNet,null);
+  assert.equal(missingPurchase.gain,null);
+});
+
+test('gathered crafting follows whole conversion batches and ranks gain per found material',()=>{
+  const convert={name:'Leather',unitsPerCraft:2,vendorCopper:1,materials:[['Scraps',3]]};
+  const small={name:'Small',unitsPerCraft:2,vendorCopper:30,materials:[['Leather',3]]};
+  const large={name:'Large',unitsPerCraft:1,vendorCopper:80,materials:[['Scraps',12]]};
+  const result=context.plannerGatheredComparisons('Scraps',[convert,small,large],{Scraps:available(1)});
+  assert.equal(result.best.recipe.name,'Small');
+  assert.equal(result.best.quantity,6);assert.equal(result.best.vendorNet,60);
+  assert.equal(result.best.auction,6);assert.equal(result.best.gain,54);
+  assert.ok(result.best.steps.includes('2 × Leather'));
+  assert.equal(result.best.inputs.length,1);
+});
+
 test('a recipe separates current purchase cost from its complete budget-based targets',()=>{
   const view=context.plannerProjection(pants,recipes,quotes);
   assert.equal(view.gross,599);assert.equal(view.fee,0);assert.equal(view.net,599);

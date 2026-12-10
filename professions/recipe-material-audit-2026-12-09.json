@@ -1,0 +1,4978 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-09",
+  "game": "WoW Forever",
+  "scope": "Direct material identities and quantities for all 120 saved recipes, cross-referenced with the December 8 recipe hotfix. This is not an auction price refresh or a complete output-yield/vendor-price audit.",
+  "counts": {
+    "leatherworking": 80,
+    "cooking": 29,
+    "firstAid": 11,
+    "total": 120,
+    "corrected": 2,
+    "unchanged": 118
+  },
+  "sources": {
+    "hotfix": "https://mobalytics.gg/wow-forever/guides/crafting-cost-changes",
+    "dataminedHotfix": "https://www.wowhead.com/forever/news/massive-crafting-cost-nerfs-in-wow-forever-384156"
+  },
+  "caveats": [
+    "Forever Mastery identifies its base data as build 1.60.1.70888; some pages predate the hotfix. The two changed recipes use the newer Wowhead spell entries and hotfix instead.",
+    "Unchanged means material quantities matched the database and no change was listed in the December 8 hotfix; it is not an independent in-game confirmation.",
+    "Strider Stew remains at the player's observed one output per craft. Output quantities and vendor payouts were preserved.",
+    "Saved auction observations retain their original scan timestamps. Savings computed from them are historical comparisons, not current market quotes."
+  ],
+  "recipes": [
+    {
+      "recipeId": "leatherworking:murloc-scale-breastplate",
+      "name": "Murloc Scale Breastplate",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6703-murloc-scale-breastplate",
+      "materials": [
+        [
+          "Slimy Murloc Scale",
+          12
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Slimy Murloc Scale",
+          12
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Slimy Murloc Scale",
+          12
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:murloc-scale-belt",
+      "name": "Murloc Scale Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6702-murloc-scale-belt",
+      "materials": [
+        [
+          "Slimy Murloc Scale",
+          8
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Slimy Murloc Scale",
+          8
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Slimy Murloc Scale",
+          8
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:guardian-gloves",
+      "name": "Guardian Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7156-guardian-gloves",
+      "materials": [
+        [
+          "Heavy Leather",
+          4
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Silken Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          4
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Silken Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          4
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Silken Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:barbaric-harness",
+      "name": "Barbaric Harness",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6661-barbaric-harness",
+      "materials": [
+        [
+          "Heavy Leather",
+          14
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Iron Buckle",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          14
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Iron Buckle",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          14
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Iron Buckle",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dusky-bracers",
+      "name": "Dusky Bracers",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9201-dusky-bracers",
+      "materials": [
+        [
+          "Heavy Leather",
+          16
+        ],
+        [
+          "Black Dye",
+          1
+        ],
+        [
+          "Silken Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          16
+        ],
+        [
+          "Black Dye",
+          1
+        ],
+        [
+          "Silken Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          16
+        ],
+        [
+          "Black Dye",
+          1
+        ],
+        [
+          "Silken Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:frost-leather-cloak",
+      "name": "Frost Leather Cloak",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9198-frost-leather-cloak",
+      "materials": [
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Elemental Earth",
+          2
+        ],
+        [
+          "Elemental Water",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Elemental Earth",
+          2
+        ],
+        [
+          "Elemental Water",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Elemental Earth",
+          2
+        ],
+        [
+          "Elemental Water",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:green-leather-bracers",
+      "name": "Green Leather Bracers",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3776-green-leather-bracers",
+      "materials": [
+        [
+          "Cured Heavy Hide",
+          2
+        ],
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Green Dye",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Heavy Hide",
+          2
+        ],
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Green Dye",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Heavy Hide",
+          2
+        ],
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Green Dye",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:forceful-heavy-armor-kit",
+      "name": "Forceful Heavy Armor Kit",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255095-forceful-heavy-armor-kit",
+      "materials": [
+        [
+          "Heavy Armor Kit",
+          1
+        ],
+        [
+          "Soul Dust",
+          2
+        ],
+        [
+          "Elixir of Giant Growth",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Armor Kit",
+          1
+        ],
+        [
+          "Soul Dust",
+          2
+        ],
+        [
+          "Elixir of Giant Growth",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Armor Kit",
+          1
+        ],
+        [
+          "Soul Dust",
+          2
+        ],
+        [
+          "Elixir of Giant Growth",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:murloc-scale-bracers",
+      "name": "Murloc Scale Bracers",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6705-murloc-scale-bracers",
+      "materials": [
+        [
+          "Thick Murloc Scale",
+          16
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          14
+        ],
+        [
+          "Silken Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Thick Murloc Scale",
+          16
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          14
+        ],
+        [
+          "Silken Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Thick Murloc Scale",
+          16
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          14
+        ],
+        [
+          "Silken Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:thick-murloc-armor",
+      "name": "Thick Murloc Armor",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6704-thick-murloc-armor",
+      "materials": [
+        [
+          "Thick Murloc Scale",
+          12
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          10
+        ],
+        [
+          "Fine Thread",
+          3
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Thick Murloc Scale",
+          12
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          10
+        ],
+        [
+          "Fine Thread",
+          3
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Thick Murloc Scale",
+          12
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          10
+        ],
+        [
+          "Fine Thread",
+          3
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:stormriders-leather-helm",
+      "name": "Stormrider's Leather Helm",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255089-stormrider-s-leather-helm",
+      "materials": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Cerulean Dye",
+          3
+        ]
+      ],
+      "status": "corrected-from-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Cerulean Dye",
+          3
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Cerulean Dye",
+          1
+        ]
+      ],
+      "databaseNote": "Base database still lists the old dye quantity; overridden by the hotfix and updated Wowhead spell.",
+      "hotfixSourceUrl": "https://www.wowhead.com/forever/spell=1255089/stormriders-leather-helm",
+      "savedQuoteComparison": {
+        "label": "Historical saved quotes, not refreshed for this audit",
+        "market": {
+          "server": "forever-us",
+          "realm": "pve-forever-us",
+          "faction": "horde"
+        },
+        "inputs": [
+          {
+            "name": "Medium Leather",
+            "unitCopper": 98,
+            "scannedAt": "2026-12-02T17:04:38.000Z"
+          },
+          {
+            "name": "Cured Medium Hide",
+            "unitCopper": 444,
+            "scannedAt": "2026-11-30T19:26:18.000Z"
+          },
+          {
+            "name": "Cerulean Dye",
+            "unitCopper": 8165,
+            "scannedAt": "2026-12-02T17:04:38.000Z"
+          }
+        ],
+        "beforeCostCopper": 26559,
+        "afterCostCopper": 10229,
+        "savingsCopper": 16330,
+        "vendorPayoutCopper": 1018,
+        "vendorProfitCopper": -9211
+      },
+      "savedPlan": {
+        "buyPricesCopper": {
+          "Medium Leather": 59,
+          "Cured Medium Hide": 60,
+          "Cerulean Dye": 63
+        },
+        "maximumBuyCopper": {
+          "Medium Leather": 69,
+          "Cured Medium Hide": 123,
+          "Cerulean Dye": 189
+        },
+        "profitCopper": 127,
+        "minimumProfitCopper": 1
+      }
+    },
+    {
+      "recipeId": "leatherworking:stormriders-leather-pants",
+      "name": "Stormrider's Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255111-stormrider-s-leather-pants",
+      "materials": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          4
+        ],
+        [
+          "Cerulean Dye",
+          2
+        ]
+      ],
+      "status": "corrected-from-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          4
+        ],
+        [
+          "Cerulean Dye",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          4
+        ],
+        [
+          "Cerulean Dye",
+          1
+        ]
+      ],
+      "databaseNote": "Base database still lists the old dye quantity; overridden by the hotfix and updated Wowhead spell.",
+      "hotfixSourceUrl": "https://www.wowhead.com/forever/spell=1255111/stormriders-leather-pants",
+      "savedQuoteComparison": {
+        "label": "Historical saved quotes, not refreshed for this audit",
+        "market": {
+          "server": "forever-us",
+          "realm": "pve-forever-us",
+          "faction": "horde"
+        },
+        "inputs": [
+          {
+            "name": "Medium Leather",
+            "unitCopper": 98,
+            "scannedAt": "2026-12-02T17:04:38.000Z"
+          },
+          {
+            "name": "Cured Light Hide",
+            "unitCopper": 133,
+            "scannedAt": "2026-12-04T23:04:44.000Z"
+          },
+          {
+            "name": "Cerulean Dye",
+            "unitCopper": 8165,
+            "scannedAt": "2026-12-02T17:04:38.000Z"
+          }
+        ],
+        "beforeCostCopper": 17646,
+        "afterCostCopper": 9481,
+        "savingsCopper": 8165,
+        "vendorPayoutCopper": 834,
+        "vendorProfitCopper": -8647
+      },
+      "savedPlan": {
+        "buyPricesCopper": {
+          "Medium Leather": 59,
+          "Cured Light Hide": 59,
+          "Cerulean Dye": 62
+        },
+        "maximumBuyCopper": {
+          "Medium Leather": 66,
+          "Cured Light Hide": 74,
+          "Cerulean Dye": 125
+        },
+        "profitCopper": 64,
+        "minimumProfitCopper": 1
+      }
+    },
+    {
+      "recipeId": "leatherworking:barbaric-gloves",
+      "name": "Barbaric Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3771-barbaric-gloves",
+      "materials": [
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Large Fang",
+          2
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Large Fang",
+          2
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          6
+        ],
+        [
+          "Large Fang",
+          2
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:stormriders-leather-armor",
+      "name": "Stormrider's Leather Armor",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255132-stormrider-s-leather-armor",
+      "materials": [
+        [
+          "Light Leather",
+          16
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Cerulean Dye",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          16
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Cerulean Dye",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          16
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Cerulean Dye",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:guardian-armor",
+      "name": "Guardian Armor",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3773-guardian-armor",
+      "materials": [
+        [
+          "Cured Heavy Hide",
+          2
+        ],
+        [
+          "Heavy Leather",
+          12
+        ],
+        [
+          "Shadow Oil",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Heavy Hide",
+          2
+        ],
+        [
+          "Heavy Leather",
+          12
+        ],
+        [
+          "Shadow Oil",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Heavy Hide",
+          2
+        ],
+        [
+          "Heavy Leather",
+          12
+        ],
+        [
+          "Shadow Oil",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:wisdoms-leather-pants",
+      "name": "Wisdom's Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255110-wisdom-s-leather-pants",
+      "materials": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          4
+        ],
+        [
+          "Small Lustrous Pearl",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          4
+        ],
+        [
+          "Small Lustrous Pearl",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          4
+        ],
+        [
+          "Small Lustrous Pearl",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dusky-leather-armor",
+      "name": "Dusky Leather Armor",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9196-dusky-leather-armor",
+      "materials": [
+        [
+          "Heavy Leather",
+          10
+        ],
+        [
+          "Shadow Oil",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          10
+        ],
+        [
+          "Shadow Oil",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          10
+        ],
+        [
+          "Shadow Oil",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:barbaric-shoulders",
+      "name": "Barbaric Shoulders",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7151-barbaric-shoulders",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:guardian-pants",
+      "name": "Guardian Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7147-guardian-pants",
+      "materials": [
+        [
+          "Heavy Leather",
+          12
+        ],
+        [
+          "Bolt of Silk Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          12
+        ],
+        [
+          "Bolt of Silk Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          12
+        ],
+        [
+          "Bolt of Silk Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:green-leather-belt",
+      "name": "Green Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3774-green-leather-belt",
+      "materials": [
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Green Dye",
+          1
+        ],
+        [
+          "Iron Buckle",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Green Dye",
+          1
+        ],
+        [
+          "Iron Buckle",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Heavy Hide",
+          1
+        ],
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Green Dye",
+          1
+        ],
+        [
+          "Iron Buckle",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:wardens-leather-belt",
+      "name": "Warden's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255078-warden-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Earth",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Earth",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Earth",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:stalkers-leather-belt",
+      "name": "Stalker's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255079-stalker-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Air",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Air",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Air",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:skycallers-leather-belt",
+      "name": "Skycaller's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255076-skycaller-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Water",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Water",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elemental Water",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:skulkers-leather-belt",
+      "name": "Skulker's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255080-skulker-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Spider's Silk",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Spider's Silk",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Spider's Silk",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:skirmishers-leather-belt",
+      "name": "Skirmisher's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255077-skirmisher-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Citrine",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Citrine",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Citrine",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:prowlers-leather-belt",
+      "name": "Prowler's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255081-prowler-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Jade",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Jade",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Jade",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:menders-leather-belt",
+      "name": "Mender's Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255075-mender-s-leather-belt",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Iridescent Pearl",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Iridescent Pearl",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Iridescent Pearl",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:heavy-earthen-gloves",
+      "name": "Heavy Earthen Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9149-heavy-earthen-gloves",
+      "materials": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Elemental Earth",
+          2
+        ],
+        [
+          "Bolt of Woolen Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Elemental Earth",
+          2
+        ],
+        [
+          "Bolt of Woolen Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Elemental Earth",
+          2
+        ],
+        [
+          "Bolt of Woolen Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:heavy-leather-ball",
+      "name": "Heavy Leather Ball",
+      "sourceUrl": "https://forevermastery.com/en/recipes/23190-heavy-leather-ball",
+      "materials": [
+        [
+          "Heavy Leather",
+          2
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          2
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          2
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dark-leather-tunic",
+      "name": "Dark Leather Tunic",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2169-dark-leather-tunic",
+      "materials": [
+        [
+          "Medium Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:hillmans-belt",
+      "name": "Hillman's Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3767-hillman-s-belt",
+      "materials": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Elixir of Wisdom",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Elixir of Wisdom",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Elixir of Wisdom",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dark-leather-gloves",
+      "name": "Dark Leather Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3765-dark-leather-gloves",
+      "materials": [
+        [
+          "Fine Leather Gloves",
+          1
+        ],
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Fine Leather Gloves",
+          1
+        ],
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Fine Leather Gloves",
+          1
+        ],
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:fine-leather-boots",
+      "name": "Fine Leather Boots",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2158-fine-leather-boots",
+      "materials": [
+        [
+          "Light Leather",
+          7
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          7
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          7
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:white-leather-jerkin",
+      "name": "White Leather Jerkin",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2163-white-leather-jerkin",
+      "materials": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          2
+        ],
+        [
+          "Bleach",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          2
+        ],
+        [
+          "Bleach",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          2
+        ],
+        [
+          "Bleach",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:hillmans-leather-vest",
+      "name": "Hillman's Leather Vest",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3762-hillman-s-leather-vest",
+      "materials": [
+        [
+          "Fine Leather Tunic",
+          1
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Fine Leather Tunic",
+          1
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Fine Leather Tunic",
+          1
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:heavy-leather",
+      "name": "Heavy Leather",
+      "sourceUrl": "https://forevermastery.com/en/recipes/20649-heavy-leather",
+      "materials": [
+        [
+          "Medium Leather",
+          5
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          5
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          5
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:mystic-heavy-armor-kit",
+      "name": "Mystic Heavy Armor Kit",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255096-mystic-heavy-armor-kit",
+      "materials": [
+        [
+          "Heavy Armor Kit",
+          1
+        ],
+        [
+          "Soul Dust",
+          2
+        ],
+        [
+          "Lesser Mana Potion",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Armor Kit",
+          1
+        ],
+        [
+          "Soul Dust",
+          2
+        ],
+        [
+          "Lesser Mana Potion",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Armor Kit",
+          1
+        ],
+        [
+          "Soul Dust",
+          2
+        ],
+        [
+          "Lesser Mana Potion",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:heavy-armor-kit",
+      "name": "Heavy Armor Kit",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3780-heavy-armor-kit",
+      "materials": [
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:hillmans-cloak",
+      "name": "Hillman's Cloak",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3760-hillman-s-cloak",
+      "materials": [
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          5
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:heavy-quiver",
+      "name": "Heavy Quiver",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9193-heavy-quiver",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:heavy-leather-ammo-pouch",
+      "name": "Heavy Leather Ammo Pouch",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9194-heavy-leather-ammo-pouch",
+      "materials": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:cured-heavy-hide",
+      "name": "Cured Heavy Hide",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3818-cured-heavy-hide",
+      "materials": [
+        [
+          "Heavy Hide",
+          1
+        ],
+        [
+          "Salt",
+          3
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Heavy Hide",
+          1
+        ],
+        [
+          "Salt",
+          3
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Heavy Hide",
+          1
+        ],
+        [
+          "Salt",
+          3
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:hillmans-leather-gloves",
+      "name": "Hillman's Leather Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3764-hillman-s-leather-gloves",
+      "materials": [
+        [
+          "Medium Leather",
+          14
+        ],
+        [
+          "Fine Thread",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          14
+        ],
+        [
+          "Fine Thread",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          14
+        ],
+        [
+          "Fine Thread",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:embossed-leather-boots",
+      "name": "Embossed Leather Boots",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2161-embossed-leather-boots",
+      "materials": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          5
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          5
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          5
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:embossed-leather-pants",
+      "name": "Embossed Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3759-embossed-leather-pants",
+      "materials": [
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:embossed-leather-vest",
+      "name": "Embossed Leather Vest",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2160-embossed-leather-vest",
+      "materials": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:fine-leather-belt",
+      "name": "Fine Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3763-fine-leather-belt",
+      "materials": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:fine-leather-gloves",
+      "name": "Fine Leather Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2164-fine-leather-gloves",
+      "materials": [
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:medium-armor-kit",
+      "name": "Medium Armor Kit",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2165-medium-armor-kit",
+      "materials": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:cured-medium-hide",
+      "name": "Cured Medium Hide",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3817-cured-medium-hide",
+      "materials": [
+        [
+          "Medium Hide",
+          1
+        ],
+        [
+          "Salt",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Hide",
+          1
+        ],
+        [
+          "Salt",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Hide",
+          1
+        ],
+        [
+          "Salt",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:medium-leather",
+      "name": "Medium Leather",
+      "sourceUrl": "https://forevermastery.com/en/recipes/20648-medium-leather",
+      "materials": [
+        [
+          "Light Leather",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:light-leather",
+      "name": "Light Leather",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2881-light-leather",
+      "materials": [
+        [
+          "Ruined Leather Scraps",
+          3
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Ruined Leather Scraps",
+          3
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Ruined Leather Scraps",
+          3
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:cured-light-hide",
+      "name": "Cured Light Hide",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3816-cured-light-hide",
+      "materials": [
+        [
+          "Light Hide",
+          1
+        ],
+        [
+          "Salt",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Hide",
+          1
+        ],
+        [
+          "Salt",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Hide",
+          1
+        ],
+        [
+          "Salt",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:kodo-hide-bag",
+      "name": "Kodo Hide Bag",
+      "sourceUrl": "https://forevermastery.com/en/recipes/5244-kodo-hide-bag",
+      "materials": [
+        [
+          "Thin Kodo Leather",
+          3
+        ],
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Thin Kodo Leather",
+          3
+        ],
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Thin Kodo Leather",
+          3
+        ],
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:light-leather-reagent-bag",
+      "name": "Light Leather Reagent Bag",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1302604-light-leather-reagent-bag",
+      "materials": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Coarse Thread",
+          3
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Coarse Thread",
+          3
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          8
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Coarse Thread",
+          3
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dark-leather-cloak",
+      "name": "Dark Leather Cloak",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2168-dark-leather-cloak",
+      "materials": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Fine Thread",
+          1
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:fine-leather-cloak",
+      "name": "Fine Leather Cloak",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2159-fine-leather-cloak",
+      "materials": [
+        [
+          "Light Leather",
+          10
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          10
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          10
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:embossed-leather-cloak",
+      "name": "Embossed Leather Cloak",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2162-embossed-leather-cloak",
+      "materials": [
+        [
+          "Light Leather",
+          5
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          5
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          5
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:handstitched-leather-vest",
+      "name": "Handstitched Leather Vest",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7126-handstitched-leather-vest",
+      "materials": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:hillmans-shoulders",
+      "name": "Hillman's Shoulders",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3768-hillman-s-shoulders",
+      "materials": [
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:toughened-leather-armor",
+      "name": "Toughened Leather Armor",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2166-toughened-leather-armor",
+      "materials": [
+        [
+          "Medium Leather",
+          10
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          10
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          10
+        ],
+        [
+          "Cured Light Hide",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:fine-leather-tunic",
+      "name": "Fine Leather Tunic",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3761-fine-leather-tunic",
+      "materials": [
+        [
+          "Cured Light Hide",
+          3
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Cured Light Hide",
+          3
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Cured Light Hide",
+          3
+        ],
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:light-leather-bracers",
+      "name": "Light Leather Bracers",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9065-light-leather-bracers",
+      "materials": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:handstitched-leather-bracers",
+      "name": "Handstitched Leather Bracers",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9059-handstitched-leather-bracers",
+      "materials": [
+        [
+          "Light Leather",
+          2
+        ],
+        [
+          "Coarse Thread",
+          3
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          2
+        ],
+        [
+          "Coarse Thread",
+          3
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          2
+        ],
+        [
+          "Coarse Thread",
+          3
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:toughened-leather-gloves",
+      "name": "Toughened Leather Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3770-toughened-leather-gloves",
+      "materials": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elixir of Lesser Defense",
+          2
+        ],
+        [
+          "Spider's Silk",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elixir of Lesser Defense",
+          2
+        ],
+        [
+          "Spider's Silk",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Cured Medium Hide",
+          2
+        ],
+        [
+          "Elixir of Lesser Defense",
+          2
+        ],
+        [
+          "Spider's Silk",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:fletchers-gloves",
+      "name": "Fletcher's Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9145-fletcher-s-gloves",
+      "materials": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Long Tail Feather",
+          4
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Long Tail Feather",
+          4
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          8
+        ],
+        [
+          "Long Tail Feather",
+          4
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:nimble-leather-gloves",
+      "name": "Nimble Leather Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9074-nimble-leather-gloves",
+      "materials": [
+        [
+          "Elixir of Minor Agility",
+          1
+        ],
+        [
+          "Medium Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Elixir of Minor Agility",
+          1
+        ],
+        [
+          "Medium Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Elixir of Minor Agility",
+          1
+        ],
+        [
+          "Medium Leather",
+          6
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:embossed-leather-gloves",
+      "name": "Embossed Leather Gloves",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3756-embossed-leather-gloves",
+      "materials": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dark-leather-belt",
+      "name": "Dark Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3766-dark-leather-belt",
+      "materials": [
+        [
+          "Fine Leather Belt",
+          1
+        ],
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Fine Leather Belt",
+          1
+        ],
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Fine Leather Belt",
+          1
+        ],
+        [
+          "Cured Medium Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:handstitched-leather-belt",
+      "name": "Handstitched Leather Belt",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3753-handstitched-leather-belt",
+      "materials": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          6
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:dark-leather-pants",
+      "name": "Dark Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7135-dark-leather-pants",
+      "materials": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Gray Dye",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Gray Dye",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          12
+        ],
+        [
+          "Gray Dye",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:light-leather-pants",
+      "name": "Light Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9068-light-leather-pants",
+      "materials": [
+        [
+          "Light Leather",
+          10
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          10
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          10
+        ],
+        [
+          "Cured Light Hide",
+          1
+        ],
+        [
+          "Fine Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:rugged-leather-pants",
+      "name": "Rugged Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9064-rugged-leather-pants",
+      "materials": [
+        [
+          "Light Leather",
+          5
+        ],
+        [
+          "Coarse Thread",
+          5
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          5
+        ],
+        [
+          "Coarse Thread",
+          5
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          5
+        ],
+        [
+          "Coarse Thread",
+          5
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:handstitched-leather-pants",
+      "name": "Handstitched Leather Pants",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2153-handstitched-leather-pants",
+      "materials": [
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:gray-leather-boots",
+      "name": "Gray Leather Boots",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2167-gray-leather-boots",
+      "materials": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Leather",
+          4
+        ],
+        [
+          "Fine Thread",
+          2
+        ],
+        [
+          "Gray Dye",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:handstitched-leather-boots",
+      "name": "Handstitched Leather Boots",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2149-handstitched-leather-boots",
+      "materials": [
+        [
+          "Light Leather",
+          2
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          2
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          2
+        ],
+        [
+          "Coarse Thread",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:forceful-medium-armor-kit",
+      "name": "Forceful Medium Armor Kit",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1255123-forceful-medium-armor-kit",
+      "materials": [
+        [
+          "Medium Armor Kit",
+          1
+        ],
+        [
+          "Strange Dust",
+          2
+        ],
+        [
+          "Elixir of Minor Strength",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Medium Armor Kit",
+          1
+        ],
+        [
+          "Strange Dust",
+          2
+        ],
+        [
+          "Elixir of Minor Strength",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Medium Armor Kit",
+          1
+        ],
+        [
+          "Strange Dust",
+          2
+        ],
+        [
+          "Elixir of Minor Strength",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:light-armor-kit",
+      "name": "Light Armor Kit",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2152-light-armor-kit",
+      "materials": [
+        [
+          "Light Leather",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:light-leather-quiver",
+      "name": "Light Leather Quiver",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9060-light-leather-quiver",
+      "materials": [
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          4
+        ],
+        [
+          "Coarse Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "leatherworking:small-leather-ammo-pouch",
+      "name": "Small Leather Ammo Pouch",
+      "sourceUrl": "https://forevermastery.com/en/recipes/9062-small-leather-ammo-pouch",
+      "materials": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Light Leather",
+          3
+        ],
+        [
+          "Coarse Thread",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:smoked-bear-meat",
+      "name": "Smoked Bear Meat",
+      "sourceUrl": "https://forevermastery.com/en/recipes/8607-smoked-bear-meat",
+      "materials": [
+        [
+          "Bear Meat",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Bear Meat",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Bear Meat",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:filet-of-redgill",
+      "name": "Filet of Redgill",
+      "sourceUrl": "https://forevermastery.com/en/recipes/18241-filet-of-redgill",
+      "materials": [
+        [
+          "Raw Redgill",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Redgill",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Redgill",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:cooked-glossy-mightfish",
+      "name": "Cooked Glossy Mightfish",
+      "sourceUrl": "https://forevermastery.com/en/recipes/18239-cooked-glossy-mightfish",
+      "materials": [
+        [
+          "Raw Glossy Mightfish",
+          1
+        ],
+        [
+          "Soothing Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Glossy Mightfish",
+          1
+        ],
+        [
+          "Soothing Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Glossy Mightfish",
+          1
+        ],
+        [
+          "Soothing Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:giant-clam-scorcho",
+      "name": "Giant Clam Scorcho",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7213-giant-clam-scorcho",
+      "materials": [
+        [
+          "Giant Clam Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Giant Clam Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Giant Clam Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:rockscale-cod",
+      "name": "Rockscale Cod",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7828-rockscale-cod",
+      "materials": [
+        [
+          "Raw Rockscale Cod",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Rockscale Cod",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Rockscale Cod",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:mithril-headed-trout",
+      "name": "Mithril Headed Trout",
+      "sourceUrl": "https://forevermastery.com/en/recipes/20916-mithril-headed-trout",
+      "materials": [
+        [
+          "Raw Mithril Head Trout",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Mithril Head Trout",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Mithril Head Trout",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:spider-sausage",
+      "name": "Spider Sausage",
+      "sourceUrl": "https://forevermastery.com/en/recipes/21175-spider-sausage",
+      "materials": [
+        [
+          "White Spider Meat",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "White Spider Meat",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "White Spider Meat",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:sagefish-delight",
+      "name": "Sagefish Delight",
+      "sourceUrl": "https://forevermastery.com/en/recipes/25954-sagefish-delight",
+      "materials": [
+        [
+          "Raw Greater Sagefish",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Greater Sagefish",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Greater Sagefish",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:scorpid-surprise",
+      "name": "Scorpid Surprise",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6413-scorpid-surprise",
+      "materials": [
+        [
+          "Scorpid Stinger",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Scorpid Stinger",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Scorpid Stinger",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:hot-lion-chops",
+      "name": "Hot Lion Chops",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3398-hot-lion-chops",
+      "materials": [
+        [
+          "Lion Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Lion Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Lion Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:boiled-clams",
+      "name": "Boiled Clams",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6499-boiled-clams",
+      "materials": [
+        [
+          "Clam Meat",
+          1
+        ],
+        [
+          "Refreshing Spring Water",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Clam Meat",
+          1
+        ],
+        [
+          "Refreshing Spring Water",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Clam Meat",
+          1
+        ],
+        [
+          "Refreshing Spring Water",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:charred-wolf-meat",
+      "name": "Charred Wolf Meat",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2538-charred-wolf-meat",
+      "materials": [
+        [
+          "Stringy Wolf Meat",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Stringy Wolf Meat",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Stringy Wolf Meat",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:roasted-kodo-meat",
+      "name": "Roasted Kodo Meat",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6414-roasted-kodo-meat",
+      "materials": [
+        [
+          "Kodo Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Kodo Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Kodo Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:herb-baked-egg",
+      "name": "Herb Baked Egg",
+      "sourceUrl": "https://forevermastery.com/en/recipes/8604-herb-baked-egg",
+      "materials": [
+        [
+          "Small Egg",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Small Egg",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Small Egg",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:dry-pork-ribs",
+      "name": "Dry Pork Ribs",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2546-dry-pork-ribs",
+      "materials": [
+        [
+          "Boar Ribs",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Boar Ribs",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Boar Ribs",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:roasted-boar-meat",
+      "name": "Roasted Boar Meat",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2540-roasted-boar-meat",
+      "materials": [
+        [
+          "Chunk of Boar Meat",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Chunk of Boar Meat",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Chunk of Boar Meat",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:coyote-steak",
+      "name": "Coyote Steak",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2541-coyote-steak",
+      "materials": [
+        [
+          "Coyote Meat",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Coyote Meat",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Coyote Meat",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:spiced-wolf-meat",
+      "name": "Spiced Wolf Meat",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2539-spiced-wolf-meat",
+      "materials": [
+        [
+          "Stringy Wolf Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Stringy Wolf Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Stringy Wolf Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:crab-cake",
+      "name": "Crab Cake",
+      "sourceUrl": "https://forevermastery.com/en/recipes/2544-crab-cake",
+      "materials": [
+        [
+          "Crawler Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Crawler Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Crawler Meat",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:tasty-raptor-bites",
+      "name": "Tasty Raptor Bites",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1250156-tasty-raptor-bites",
+      "materials": [
+        [
+          "Raptor Egg",
+          1
+        ],
+        [
+          "Mild Spices",
+          4
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raptor Egg",
+          1
+        ],
+        [
+          "Mild Spices",
+          4
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raptor Egg",
+          1
+        ],
+        [
+          "Mild Spices",
+          4
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:smoked-sagefish",
+      "name": "Smoked Sagefish",
+      "sourceUrl": "https://forevermastery.com/en/recipes/25704-smoked-sagefish",
+      "materials": [
+        [
+          "Raw Sagefish",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Sagefish",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Sagefish",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:rainbow-fin-albacore",
+      "name": "Rainbow Fin Albacore",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7827-rainbow-fin-albacore",
+      "materials": [
+        [
+          "Raw Rainbow Fin Albacore",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Rainbow Fin Albacore",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Rainbow Fin Albacore",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:longjaw-mud-snapper",
+      "name": "Longjaw Mud Snapper",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7753-longjaw-mud-snapper",
+      "materials": [
+        [
+          "Raw Longjaw Mud Snapper",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Longjaw Mud Snapper",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Longjaw Mud Snapper",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:brilliant-smallfish",
+      "name": "Brilliant Smallfish",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7751-brilliant-smallfish",
+      "materials": [
+        [
+          "Raw Brilliant Smallfish",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Brilliant Smallfish",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Brilliant Smallfish",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:slitherskin-mackerel",
+      "name": "Slitherskin Mackerel",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7752-slitherskin-mackerel",
+      "materials": [
+        [
+          "Raw Slitherskin Mackerel",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Slitherskin Mackerel",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Slitherskin Mackerel",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:bristle-whisker-catfish",
+      "name": "Bristle Whisker Catfish",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7755-bristle-whisker-catfish",
+      "materials": [
+        [
+          "Raw Bristle Whisker Catfish",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Raw Bristle Whisker Catfish",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Raw Bristle Whisker Catfish",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:crispy-lizard-tail",
+      "name": "Crispy Lizard Tail",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6418-crispy-lizard-tail",
+      "materials": [
+        [
+          "Thunder Lizard Tail",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Thunder Lizard Tail",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Thunder Lizard Tail",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:strider-stew",
+      "name": "Strider Stew",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6416-strider-stew",
+      "materials": [
+        [
+          "Strider Meat",
+          1
+        ],
+        [
+          "Shiny Red Apple",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Strider Meat",
+          1
+        ],
+        [
+          "Shiny Red Apple",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Strider Meat",
+          1
+        ],
+        [
+          "Shiny Red Apple",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "cooking:goblin-deviled-clams",
+      "name": "Goblin Deviled Clams",
+      "sourceUrl": "https://forevermastery.com/en/recipes/6500-goblin-deviled-clams",
+      "materials": [
+        [
+          "Tangy Clam Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Tangy Clam Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Tangy Clam Meat",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:greater-healing-potion",
+      "name": "Greater Healing Potion",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1244434-greater-healing-potion",
+      "materials": [
+        [
+          "Leaded Vial",
+          1
+        ],
+        [
+          "Hot Spices",
+          3
+        ],
+        [
+          "Liferoot",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Leaded Vial",
+          1
+        ],
+        [
+          "Hot Spices",
+          3
+        ],
+        [
+          "Liferoot",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Leaded Vial",
+          1
+        ],
+        [
+          "Hot Spices",
+          3
+        ],
+        [
+          "Liferoot",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:healing-potion",
+      "name": "Healing Potion",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1244433-healing-potion",
+      "materials": [
+        [
+          "Leaded Vial",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ],
+        [
+          "Bruiseweed",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Leaded Vial",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ],
+        [
+          "Bruiseweed",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Leaded Vial",
+          1
+        ],
+        [
+          "Hot Spices",
+          1
+        ],
+        [
+          "Bruiseweed",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:woolen-tourniquet",
+      "name": "Woolen Tourniquet",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1259347-woolen-tourniquet",
+      "materials": [
+        [
+          "Wool Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Wool Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Wool Cloth",
+          2
+        ],
+        [
+          "Fine Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:heavy-wool-bandage",
+      "name": "Heavy Wool Bandage",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3278-heavy-wool-bandage",
+      "materials": [
+        [
+          "Wool Cloth",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Wool Cloth",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Wool Cloth",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:wool-bandage",
+      "name": "Wool Bandage",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3277-wool-bandage",
+      "materials": [
+        [
+          "Wool Cloth",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Wool Cloth",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Wool Cloth",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:heavy-linen-bandage",
+      "name": "Heavy Linen Bandage",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3276-heavy-linen-bandage",
+      "materials": [
+        [
+          "Linen Cloth",
+          2
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Linen Cloth",
+          2
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Linen Cloth",
+          2
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:linen-bandage",
+      "name": "Linen Bandage",
+      "sourceUrl": "https://forevermastery.com/en/recipes/3275-linen-bandage",
+      "materials": [
+        [
+          "Linen Cloth",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Linen Cloth",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Linen Cloth",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:simple-poultice",
+      "name": "Simple Poultice",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1259342-simple-poultice",
+      "materials": [
+        [
+          "Spider Ichor",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ],
+        [
+          "Bottle of Dalaran Noir",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Spider Ichor",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ],
+        [
+          "Bottle of Dalaran Noir",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Spider Ichor",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ],
+        [
+          "Bottle of Dalaran Noir",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:anti-venom",
+      "name": "Anti-Venom",
+      "sourceUrl": "https://forevermastery.com/en/recipes/7934-anti-venom",
+      "materials": [
+        [
+          "Small Venom Sac",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Small Venom Sac",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Small Venom Sac",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:lesser-healing-potion",
+      "name": "Lesser Healing Potion",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1244432-lesser-healing-potion",
+      "materials": [
+        [
+          "Empty Vial",
+          1
+        ],
+        [
+          "Mild Spices",
+          2
+        ],
+        [
+          "Briarthorn",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Empty Vial",
+          1
+        ],
+        [
+          "Mild Spices",
+          2
+        ],
+        [
+          "Briarthorn",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Empty Vial",
+          1
+        ],
+        [
+          "Mild Spices",
+          2
+        ],
+        [
+          "Briarthorn",
+          1
+        ]
+      ]
+    },
+    {
+      "recipeId": "first-aid:minor-healing-potion",
+      "name": "Minor Healing Potion",
+      "sourceUrl": "https://forevermastery.com/en/recipes/1244431-minor-healing-potion",
+      "materials": [
+        [
+          "Empty Vial",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ],
+        [
+          "Peacebloom",
+          1
+        ]
+      ],
+      "status": "database-match-no-listed-hotfix",
+      "materialsBefore": [
+        [
+          "Empty Vial",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ],
+        [
+          "Peacebloom",
+          1
+        ]
+      ],
+      "materialsAfter": [
+        [
+          "Empty Vial",
+          1
+        ],
+        [
+          "Mild Spices",
+          1
+        ],
+        [
+          "Peacebloom",
+          1
+        ]
+      ]
+    }
+  ]
+}

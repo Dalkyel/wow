@@ -11,7 +11,8 @@
     "plans:sync": "node scripts/sync-recipe-profit-plans.cjs",
     "roleplay:sync": "node scripts/sync-roleplay.cjs",
     "creatures:refresh": "python3 .claude/skills/sync-creature-journal/scripts/extract_kills.py KillTrackerForever.lua --output-dir bestiary && node scripts/sync-creature-lore.cjs",
-    "prestart": "npm run plans:sync && npm run roleplay:sync"
+    "prestart": "npm run plans:sync && npm run roleplay:sync",
+    "abilities:sync": "node scripts/sync-abilities.cjs"
   },
   "engines": {
     "node": ">=18"

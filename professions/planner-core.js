@@ -54,6 +54,38 @@ function plannerUsesMaterial(recipe, target, recipes) {
   return recipe.name!==target && recipe.materials.some(([name])=>reaches(name,new Set([recipe.name])));
 }
 
+// Owned ingredients have no purchase expense, but crafting gives up their AH proceeds.
+// Compare identical whole-craft baskets; never use vendor buy prices as sale prices.
+function plannerGatheredComparisons(target, recipes, quotes, mode='owned') {
+  function auctionNet(name, quantity) {
+    const quote=quotes[name];
+    if (quote?.status!=='available' || !(quote.quantity>0) ||
+        !Number.isSafeInteger(quote.auctionCopper) || quote.auctionCopper<0) return null;
+    const gross=quote.auctionCopper*quantity;
+    return gross-Math.floor(gross*5/100);
+  }
+  const rows=recipes.filter(recipe=>plannerUsesMaterial(recipe,target,recipes) && recipe.vendorCopper>0).map(recipe=>{
+    // Expand only conversions needed to use the selected material. All other inputs
+    // must already be owned (or bought explicitly in the alternate mode).
+    const view=plannerProjection(recipe,recipes,quotes,{route:'buy',keepMaterial:target});
+    const inputs=view.inputs.map(input=>({...input,auctionNet:auctionNet(input.name,input.quantity)}));
+    const quantity=inputs.find(input=>input.name===target)?.quantity ?? 0;
+    const missing=inputs.filter(input=>mode==='owned' || input.name===target
+      ? input.auctionNet===null : input.price===null).map(input=>input.name);
+    const others=inputs.filter(input=>input.name!==target);
+    const otherCost=mode==='owned' ? 0 : others.some(input=>input.price===null) ? null
+      : others.reduce((sum,input)=>sum+input.quantity*input.price,0);
+    const vendorNet=otherCost===null ? null : view.net-otherCost;
+    const auction=missing.length || !quantity || view.plan.status==='unknown' ? null
+      : inputs.filter(input=>mode==='owned' || input.name===target).reduce((sum,input)=>sum+input.auctionNet,0);
+    const gain=auction===null || vendorNet===null ? null : vendorNet-auction;
+    return {recipe,inputs,quantity,missing,otherCost,vendorNet,auction,gain,
+      gainPerMaterial:gain===null ? null : gain/quantity,steps:view.plan.steps ?? []};
+  }).sort((a,b)=>(b.gainPerMaterial ?? -Infinity)-(a.gainPerMaterial ?? -Infinity) || a.recipe.name.localeCompare(b.recipe.name));
+  return {rows,auctionEach:auctionNet(target,1),best:rows.find(row=>row.gain>0) ?? null,
+    complete:rows.every(row=>row.gain!==null)};
+}
+
 // Compare complete selected routes, including intermediate crafts and output yields.
 // A larger per-craft profit alone says nothing about competing uses of inventory.
 function plannerRecipeComparisons(recipes, quotes, optionsById={}) {
