@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "character": "Orken Stonewalker",
   "game": "World of Warcraft: Forever",
-  "observedOn": "2026-12-09",
+  "observedOn": "2026-12-10",
   "researchCheckedOn": "2026-12-09",
   "sourceImages": [
     {
@@ -20,13 +20,17 @@
     {
       "file": "IMG_7782.heic",
       "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7782.heic"
+    },
+    {
+      "file": "IMG_7795.heic",
+      "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7795.heic"
     }
   ],
   "limitations": [
-    "Only visible spellbook entries are recorded; missing entries are not proof of being unlearned.",
+    "The records combine visible spellbook entries with your December 10 purchase confirmation; missing entries are not proof of being unlearned.",
     "A null rank means no numeric rank is displayed, not rank 1.",
-    "Aspect, Pet Utilities and Tracking are collapsed groups; their children are unconfirmed.",
-    "The photos do not show character level, full talent allocation, pet spellbook, detailed tooltips or live macro bindings. Level 25 is from the earlier December 7 record.",
+    "Aspect, Pet Utilities and Tracking were collapsed in the December 9 spellbook photos. Track Elementals is now purchase-confirmed; other children remain unconfirmed.",
+    "The December 10 trainer image lists level-26 requirements. Your purchase confirmation establishes at least level 26, not an exact current level. Full talents, pet spellbook, detailed tooltips and live bindings remain unconfirmed.",
     "Research describes mechanics and recommendations, not observed tooltip values or successful macro execution."
   ],
   "sources": [
@@ -294,7 +298,7 @@
       "sourceImage": "IMG_7781.heic",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Melee threat reduction, not a backward leap.",
+      "rotationRole": "Stop cast and attack, send pet, then attempt melee threat reduction. Same with Ctrl; no backward leap or attack restart.",
       "macroAnchor": "macro-disengage",
       "researchSources": [
         "blizzard-hunter",
@@ -318,14 +322,23 @@
       "id": "immolation-trap",
       "name": "Immolation Trap",
       "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
-      "rank": 1,
+      "sourceImage": "IMG_7795.heic",
+      "rank": 2,
       "kind": "active",
       "rotationRole": "Optional planned single-target damage trap; not mandatory in every ranged pull.",
       "macroAnchor": "macro-fire-trap",
       "researchSources": [
         "blizzard-hunter"
-      ]
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "User confirmed purchase; trainer image lists this rank and a level-26 requirement."
     },
     {
       "id": "mongoose-bite",
@@ -360,7 +373,7 @@
       "sourceImage": "IMG_7781.heic",
       "rank": null,
       "kind": "collapsed-group",
-      "rotationRole": "Contents not shown; no individual tracking spell or Improved Tracking talent confirmed.",
+      "rotationRole": "Collapsed group in the earlier photo; Track Elementals is now purchase-confirmed. Other tracking children remain unconfirmed.",
       "macroAnchor": null,
       "researchSources": []
     },
@@ -489,15 +502,55 @@
       "id": "serpent-sting",
       "name": "Serpent Sting",
       "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": 3,
+      "sourceImage": "IMG_7795.heic",
+      "rank": 4,
       "kind": "active",
       "rotationRole": "Slot 4 on enemies that live long enough; avoid early refresh and frozen targets.",
       "macroAnchor": "combined-utility",
       "researchSources": [
         "leveling",
         "scorpid"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": 3,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "User confirmed purchase; trainer image lists this rank and a level-26 requirement."
+    },
+    {
+      "id": "rapid-fire",
+      "name": "Rapid Fire",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7795.heic",
+      "rank": null,
+      "kind": "active",
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "User confirmed purchase; trainer lists level 26.",
+      "rotationRole": "Slot 10: intentional burst on a durable enemy while you can keep shooting. Same with Ctrl; no modifier branch.",
+      "macroAnchor": "combined-burst",
+      "researchSources": [
+        "trainer",
+        "leveling"
       ]
+    },
+    {
+      "id": "track-elementals",
+      "name": "Track Elementals",
+      "category": "Tracking",
+      "sourceImage": "IMG_7795.heic",
+      "rank": null,
+      "kind": "active",
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "User confirmed purchase; trainer lists level 26.",
+      "rotationRole": "Optional scouting utility to find elementals. Same with Ctrl; keep outside the damage rotation.",
+      "macroAnchor": "observed-track-elementals",
+      "researchSources": []
     }
-  ]
+  ],
+  "observationSummary": "36 recorded entries from five photos, including three collapsed groups. December 10 purchases confirmed by you: Rapid Fire, Serpent Sting rank 4, Immolation Trap rank 2 and Track Elementals. The new image is a trainer listing; learned status comes from your purchase confirmation. Summon Hawk rank 1 was visible in the earlier spellbook.",
+  "coverageSummary": "Your main bar now includes slot 10: Rapid Fire. Serpent Sting and Immolation Trap macros keep rank-free spell names and use your newly learned ranks. Track Elementals has a separate optional utility macro. Feign Death, Intimidation and Bestial Wrath remain future or unconfirmed. Aspect and Pet Utilities were collapsed: their children still need a separate check."
 }

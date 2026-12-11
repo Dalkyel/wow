@@ -226,6 +226,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/cured-medium-hide-4233"
     },
+    "Dig Rat": {
+      "name": "Dig Rat",
+      "itemId": 5051,
+      "auctionCopper": 498,
+      "vendorCopper": null,
+      "purchaseCopper": 498,
+      "quantity": 226,
+      "status": "available",
+      "scannedAt": "2026-12-10T22:30:01.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/5051?hours=1"
+    },
     "Dusky Leather Armor": {
       "name": "Dusky Leather Armor",
       "itemId": 7374,
@@ -251,12 +262,12 @@ const auctionPriceSnapshot = {
     "Elemental Earth": {
       "name": "Elemental Earth",
       "itemId": 7067,
-      "auctionCopper": 3999,
+      "auctionCopper": 6590,
       "vendorCopper": null,
-      "purchaseCopper": 3999,
-      "quantity": 532,
+      "purchaseCopper": 6590,
+      "quantity": 573,
       "status": "available",
-      "scannedAt": "2026-12-04T17:04:38.000Z",
+      "scannedAt": "2026-12-10T16:29:53.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/7067?hours=1"
     },
     "Elemental Water": {
@@ -372,12 +383,12 @@ const auctionPriceSnapshot = {
     "Fine Thread": {
       "name": "Fine Thread",
       "itemId": 2321,
-      "auctionCopper": 98,
+      "auctionCopper": 100,
       "vendorCopper": 100,
       "purchaseCopper": 100,
-      "quantity": 8294,
+      "quantity": 1853,
       "status": "available",
-      "scannedAt": "2026-12-04T23:04:44.000Z",
+      "scannedAt": "2026-12-10T16:29:53.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2321?hours=1"
     },
     "Forceful Heavy Armor Kit": {
@@ -482,12 +493,12 @@ const auctionPriceSnapshot = {
     "Hot Spices": {
       "name": "Hot Spices",
       "itemId": 2692,
-      "auctionCopper": 49,
+      "auctionCopper": 58,
       "vendorCopper": 40,
       "purchaseCopper": 40,
-      "quantity": 1871,
+      "quantity": 3276,
       "status": "available",
-      "scannedAt": "2026-12-02T22:04:43.000Z",
+      "scannedAt": "2026-12-10T17:29:53.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2692?hours=1"
     },
     "Iridescent Pearl": {
@@ -658,12 +669,12 @@ const auctionPriceSnapshot = {
     "Medium Leather": {
       "name": "Medium Leather",
       "itemId": 2319,
-      "auctionCopper": 98,
+      "auctionCopper": 109,
       "vendorCopper": null,
-      "purchaseCopper": 98,
-      "quantity": 6381,
+      "purchaseCopper": 109,
+      "quantity": 8886,
       "status": "available",
-      "scannedAt": "2026-12-02T17:04:38.000Z",
+      "scannedAt": "2026-12-10T16:29:53.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/2319?hours=1"
     },
     "Mild Spices": {
@@ -702,13 +713,24 @@ const auctionPriceSnapshot = {
     "Raptor Egg": {
       "name": "Raptor Egg",
       "itemId": 3685,
-      "auctionCopper": 169,
-      "quantity": 268,
+      "auctionCopper": 100,
       "vendorCopper": null,
-      "purchaseCopper": 169,
+      "purchaseCopper": 100,
+      "quantity": 2002,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/raptor-egg-3685"
+      "scannedAt": "2026-12-10T17:29:53.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/3685?hours=1"
+    },
+    "Raptor Flesh": {
+      "name": "Raptor Flesh",
+      "itemId": 12184,
+      "auctionCopper": 309,
+      "vendorCopper": null,
+      "purchaseCopper": 309,
+      "quantity": 2625,
+      "status": "available",
+      "scannedAt": "2026-12-10T17:29:53.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/12184?hours=1"
     },
     "Raw Brilliant Smallfish": {
       "name": "Raw Brilliant Smallfish",
@@ -834,13 +856,13 @@ const auctionPriceSnapshot = {
     "Refreshing Spring Water": {
       "name": "Refreshing Spring Water",
       "itemId": 159,
-      "auctionCopper": 6,
-      "quantity": 1511,
+      "auctionCopper": 9,
       "vendorCopper": 5,
       "purchaseCopper": 5,
+      "quantity": 968,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/refreshing-spring-water-159"
+      "scannedAt": "2026-12-10T17:29:53.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/159?hours=1"
     },
     "Ruined Leather Scraps": {
       "name": "Ruined Leather Scraps",
@@ -889,13 +911,13 @@ const auctionPriceSnapshot = {
     "Shiny Red Apple": {
       "name": "Shiny Red Apple",
       "itemId": 4536,
-      "auctionCopper": 6,
-      "quantity": 269,
+      "auctionCopper": 11,
       "vendorCopper": 5,
       "purchaseCopper": 5,
+      "quantity": 1650,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/shiny-red-apple-4536"
+      "scannedAt": "2026-12-10T17:29:53.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/4536?hours=1"
     },
     "Silken Thread": {
       "name": "Silken Thread",
@@ -1040,6 +1062,17 @@ const auctionPriceSnapshot = {
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/tangy-clam-meat-5504"
     },
+    "Tender Crab Meat": {
+      "name": "Tender Crab Meat",
+      "itemId": 12206,
+      "auctionCopper": 656,
+      "vendorCopper": null,
+      "purchaseCopper": 656,
+      "quantity": 1091,
+      "status": "available",
+      "scannedAt": "2026-12-10T17:29:53.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/12206?hours=1"
+    },
     "Thick Murloc Scale": {
       "name": "Thick Murloc Scale",
       "itemId": 5785,
@@ -1072,6 +1105,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thunder-lizard-tail-5470"
+    },
+    "Tiger Meat": {
+      "name": "Tiger Meat",
+      "itemId": 12202,
+      "auctionCopper": 599,
+      "vendorCopper": null,
+      "purchaseCopper": 599,
+      "quantity": 3498,
+      "status": "available",
+      "scannedAt": "2026-12-10T17:29:53.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/12202?hours=1"
     },
     "White Spider Meat": {
       "name": "White Spider Meat",

@@ -1,5 +1,13 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:earthen-leather-shoulders",
+    name: "Earthen Leather Shoulders",
+    unitsPerCraft: 1,
+    vendorCopper: 1306,
+    materials: [["Medium Leather", 6, 96], ["Elemental Earth", 1, 2433], ["Fine Thread", 2, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=9147/earthen-leather-shoulders",
+  },
+  {
     recipeId: "leatherworking:murloc-scale-breastplate",
     name: "Murloc Scale Breastplate",
     unitsPerCraft: 1,
@@ -644,6 +652,55 @@ const knownRecipes = [
 ];
 
 const cookingRecipes = [
+  {
+    recipeId: "cooking:dig-rat-stew",
+    name: "Dig Rat Stew",
+    unitsPerCraft: 2,
+    vendorCopper: 70,
+    materials: [["Dig Rat", 1, 498]],
+    stockMaterials: ["Dig Rat"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=6417/dig-rat-stew",
+  },
+  {
+    recipeId: "cooking:spiced-chili-crab",
+    name: "Spiced Chili Crab",
+    unitsPerCraft: 1,
+    vendorCopper: 300,
+    materials: [["Tender Crab Meat", 1, 656], ["Hot Spices", 2, 40]],
+    stockMaterials: ["Tender Crab Meat", "Hot Spices"],
+    buyIfMissing: ["Hot Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=15915/spiced-chili-crab",
+  },
+  {
+    recipeId: "cooking:curiously-tasty-omelet",
+    name: "Curiously Tasty Omelet",
+    unitsPerCraft: 1,
+    vendorCopper: 150,
+    materials: [["Raptor Egg", 1, 100], ["Hot Spices", 1, 40]],
+    stockMaterials: ["Raptor Egg", "Hot Spices"],
+    buyIfMissing: ["Hot Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3376/curiously-tasty-omelet",
+  },
+  {
+    recipeId: "cooking:jungle-stew",
+    name: "Jungle Stew",
+    unitsPerCraft: 2,
+    vendorCopper: 300,
+    materials: [["Tiger Meat", 1, 599], ["Refreshing Spring Water", 1, 5], ["Shiny Red Apple", 2, 5]],
+    stockMaterials: ["Tiger Meat", "Refreshing Spring Water", "Shiny Red Apple"],
+    buyIfMissing: ["Refreshing Spring Water", "Shiny Red Apple"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=15861/jungle-stew",
+  },
+  {
+    recipeId: "cooking:roast-raptor",
+    name: "Roast Raptor",
+    unitsPerCraft: 1,
+    vendorCopper: 300,
+    materials: [["Raptor Flesh", 1, 309], ["Hot Spices", 1, 40]],
+    stockMaterials: ["Raptor Flesh", "Hot Spices"],
+    buyIfMissing: ["Hot Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=15855/roast-raptor",
+  },
   {
     recipeId: "cooking:smoked-bear-meat",
     name: "Smoked Bear Meat",

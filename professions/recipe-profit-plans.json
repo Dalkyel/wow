@@ -2309,6 +2309,107 @@
         "Bear Meat": 5
       },
       "craftInputPricesCopper": {}
+    },
+    "leatherworking:earthen-leather-shoulders": {
+      "recipeName": "Earthen Leather Shoulders",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Medium Leather": 157,
+        "Elemental Earth": 163,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Medium Leather": 157,
+        "Elemental Earth": 163,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Light Leather": 42,
+        "Ruined Leather Scraps": 20
+      }
+    },
+    "cooking:roast-raptor": {
+      "recipeName": "Roast Raptor",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Raptor Flesh": 259,
+        "Hot Spices": 40
+      },
+      "maximumBuyCopper": {
+        "Raptor Flesh": 259,
+        "Hot Spices": 40
+      },
+      "craftInputPricesCopper": {}
+    },
+    "cooking:jungle-stew": {
+      "recipeName": "Jungle Stew",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Tiger Meat": 584,
+        "Refreshing Spring Water": 5,
+        "Shiny Red Apple": 5
+      },
+      "maximumBuyCopper": {
+        "Tiger Meat": 584,
+        "Refreshing Spring Water": 5,
+        "Shiny Red Apple": 5
+      },
+      "craftInputPricesCopper": {}
+    },
+    "cooking:curiously-tasty-omelet": {
+      "recipeName": "Curiously Tasty Omelet",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Raptor Egg": 109,
+        "Hot Spices": 40
+      },
+      "maximumBuyCopper": {
+        "Raptor Egg": 109,
+        "Hot Spices": 40
+      },
+      "craftInputPricesCopper": {}
+    },
+    "cooking:spiced-chili-crab": {
+      "recipeName": "Spiced Chili Crab",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Tender Crab Meat": 219,
+        "Hot Spices": 40
+      },
+      "maximumBuyCopper": {
+        "Tender Crab Meat": 219,
+        "Hot Spices": 40
+      },
+      "craftInputPricesCopper": {}
+    },
+    "cooking:dig-rat-stew": {
+      "recipeName": "Dig Rat Stew",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Dig Rat": 139
+      },
+      "maximumBuyCopper": {
+        "Dig Rat": 139
+      },
+      "craftInputPricesCopper": {}
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."
