@@ -3,7 +3,7 @@
   "character": "Orken Stonewalker",
   "game": "World of Warcraft: Forever",
   "observedOn": "2026-12-10",
-  "researchCheckedOn": "2026-12-09",
+  "researchCheckedOn": "2026-12-10",
   "sourceImages": [
     {
       "file": "IMG_7779.heic",
@@ -24,13 +24,29 @@
     {
       "file": "IMG_7795.heic",
       "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7795.heic"
+    },
+    {
+      "file": "IMG_7798.heic",
+      "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7798.heic"
+    },
+    {
+      "file": "IMG_7799.heic",
+      "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7799.heic"
+    },
+    {
+      "file": "IMG_7800.heic",
+      "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7800.heic"
+    },
+    {
+      "file": "IMG_7801.heic",
+      "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_7801.heic"
     }
   ],
   "limitations": [
     "The records combine visible spellbook entries with your December 10 purchase confirmation; missing entries are not proof of being unlearned.",
     "A null rank means no numeric rank is displayed, not rank 1.",
-    "Aspect, Pet Utilities and Tracking were collapsed in the December 9 spellbook photos. Track Elementals is now purchase-confirmed; other children remain unconfirmed.",
-    "The December 10 trainer image lists level-26 requirements. Your purchase confirmation establishes at least level 26, not an exact current level. Full talents, pet spellbook, detailed tooltips and live bindings remain unconfirmed.",
+    "Aspect, Pet Utilities and Tracking are collapsed in the recent spellbook photos. Track Elementals is purchase-confirmed; other child spells and ranks remain unconfirmed.",
+    "Level 28 is explicitly user-confirmed. The new photos do not show full talents, pet levels or training, detailed tooltips, item names or live bindings. Older character stats and pet observations retain their own dates.",
     "Research describes mechanics and recommendations, not observed tooltip values or successful macro execution."
   ],
   "sources": [
@@ -44,25 +60,25 @@
       "id": "leveling",
       "title": "Staedt / Progress — BM leveling priority, updated December 8",
       "url": "https://mobalytics.gg/wow-forever/classes/beast-mastery-hunter-guide-progress",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "trainer",
       "title": "Method — Hunter trainer and talent milestones",
       "url": "https://www.method.gg/wow-forever/all-class-spells/hunter",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "racials",
       "title": "WoW Forever DB — Orc racials (community reference)",
       "url": "https://wowfdb.com/races/orc/racials/",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "scorpid",
       "title": "Wowhead — Forever Scorpid Sting tooltip",
       "url": "https://www.wowhead.com/forever/spell=3043/scorpid-sting",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "spell-reference",
@@ -75,6 +91,192 @@
       "title": "Classic Hunter community — macro command examples",
       "url": "https://github.com/classic-hunter/forever-hunter/wiki/Hunter-Macros",
       "checkedOn": "2026-12-09"
+    },
+    {
+      "id": "frost-trap",
+      "title": "MetaForge — Forever Frost Trap tooltip",
+      "url": "https://metaforge.app/wow-forever/database/spells/hunter-frost-trap",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "trap-cooldown",
+      "title": "Blizzard — November 2 notes: all traps share a 30-second cooldown",
+      "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "december-hotfix",
+      "title": "Blizzard — December 8–9 Hunter hotfixes",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "auto-timing",
+      "title": "Classic Hunter community — Forever shot mechanics",
+      "url": "https://github.com/classic-hunter/forever-hunter/wiki/Shot-Mechanics",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "general-spellbook",
+      "title": "Forever Tavern — Hunter spellbook overview",
+      "url": "https://forever-tavern.com/classes/hunter/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "attack-record",
+      "title": "Wowhead Forever — Attack",
+      "url": "https://www.wowhead.com/forever/spell=6603/attack",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "dodge-record",
+      "title": "Wowhead Forever — Dodge",
+      "url": "https://www.wowhead.com/forever/spell=81/dodge",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "parry-record",
+      "title": "Wowhead Forever — Parry",
+      "url": "https://www.wowhead.com/forever/spell=3127/parry",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "dual-record",
+      "title": "Wowhead Forever — Dual Wield",
+      "url": "https://www.wowhead.com/forever/spell=674/dual-wield",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "throw-record",
+      "title": "Wowhead Forever — Throw",
+      "url": "https://www.wowhead.com/forever/spell=2764/throw",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "eagle-record",
+      "title": "Wowhead Forever — Eagle Eye",
+      "url": "https://www.wowhead.com/forever/spell=6197/eagle-eye",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "eyes-record",
+      "title": "Client extraction — Eyes of the Beast",
+      "url": "https://mattjcr.github.io/wowforeverultimatecalculator/en/classes/hunter/abilities/eyes-of-the-beast/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "mend-record",
+      "title": "RaidDex — Mend Pet rank 3 base channel (pre-hotfix numbers)",
+      "url": "https://raiddex.com/en/wow-forever/spells/mend-pet-rank-3",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "scare-record",
+      "title": "Forever spell record — Scare Beast rank 1",
+      "url": "https://wow-forever.gg/db/spells/1513-scare-beast/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "hawk-record",
+      "title": "ForeverDiff — Summon Hawk, December 9 client",
+      "url": "https://foreverdiff.com/spells/summon-hawk/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "disengage-record",
+      "title": "ForeverDB — Disengage rank 1",
+      "url": "https://foreverdb.net/spell/781",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "freeze-record",
+      "title": "RaidDex — Freezing Trap rank 1",
+      "url": "https://raiddex.com/en/wow-forever/spells/freezing-trap-rank-1",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "fire-record",
+      "title": "ForgeWoW — Immolation Trap rank 2",
+      "url": "https://forgewowdatabase.com/forever/record.html?id=14302&type=spells",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "mongoose-record",
+      "title": "ForeverDiff — Mongoose Bite, December 9 client",
+      "url": "https://foreverdiff.com/spells/mongoose-bite/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "raptor-record",
+      "title": "Wowhead Forever — Raptor Strike rank 4",
+      "url": "https://www.wowhead.com/forever/spell=14262/raptor-strike",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "wing-record",
+      "title": "Wowhead Forever — Wing Clip rank 1",
+      "url": "https://www.wowhead.com/forever/spell=2974/wing-clip",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "aimed-record",
+      "title": "Forever spell record — Aimed Shot rank 2",
+      "url": "https://wow-forever.gg/db/spells/20900-aimed-shot/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "arcane-record",
+      "title": "RaidDex — Arcane Shot rank 4",
+      "url": "https://raiddex.com/en/wow-forever/spells/arcane-shot-rank-4",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "concussive-record",
+      "title": "Wowhead Forever — Concussive Shot",
+      "url": "https://www.wowhead.com/forever/changes/spellbook/hunter/concussive-shot",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "distracting-record",
+      "title": "Wowhead Forever — Distracting Shot rank 2",
+      "url": "https://www.wowhead.com/forever/spell=14274/distracting-shot",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "mark-record",
+      "title": "Wowhead Forever — Hunter’s Mark rank 2",
+      "url": "https://www.wowhead.com/forever/spell=14323/hunters-mark",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "multi-record",
+      "title": "WCLBox — Multi-Shot spell data",
+      "url": "https://wowforever.wclbox.com/en/fashu/hunter/hunter-multi-shot",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "sting-record",
+      "title": "Forever spell record — Serpent Sting rank 4",
+      "url": "https://wow-forever.gg/db/spells/13551-serpent-sting/",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "rapid-record",
+      "title": "Wowhead Forever — Rapid Fire",
+      "url": "https://www.wowhead.com/forever/spell=3045/rapid-fire",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "elementals-record",
+      "title": "ForeverDB — Track Elementals",
+      "url": "https://foreverdb.net/spell/19880",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "hawk-aspect-check",
+      "title": "ForeverDB — Aspect of the Hawk rank 3 training",
+      "url": "https://www.foreverdb.app/en/forever/spells/14319/aspect-of-the-hawk",
+      "checkedOn": "2026-12-10"
     }
   ],
   "entries": [
@@ -82,255 +284,589 @@
       "id": "attack",
       "name": "Attack",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "active",
-      "rotationRole": "Melee auto attack; fallback when caught in melee.",
+      "rotationRole": "Use slot 8 with Ctrl for free melee swings; favor ranged spacing when safe.",
       "macroAnchor": "combined-free-attack",
-      "researchSources": []
+      "researchSources": [
+        "attack-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Melee swings are a repeatable weapon attack with no mana cost.",
+        "recommendation": "Use slot 8 with Ctrl for free melee swings; favor ranged spacing when safe.",
+        "sourceIds": [
+          "attack-record"
+        ]
+      }
     },
     {
       "id": "blood-fury",
       "name": "Blood Fury",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "racial-active",
-      "rotationRole": "Intentional damage window on a durable target with the pet engaged.",
+      "rotationRole": "Use a direct spell button during a worthwhile damage window, optionally alongside Rapid Fire; do not auto-spend on every shot.",
       "macroAnchor": "observed-blood-fury",
       "researchSources": [
-        "racials"
+        "racials",
+        "trap-cooldown"
       ],
-      "buttonType": "spell"
+      "buttonType": "spell",
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Orc damage cooldown: 10% Attack Power and Spell Power for 15 seconds; two-minute cooldown.",
+        "recommendation": "Use a direct spell button during a worthwhile damage window, optionally alongside Rapid Fire; do not auto-spend on every shot.",
+        "sourceIds": [
+          "racials",
+          "trap-cooldown"
+        ]
+      }
     },
     {
       "id": "shatter-curse",
       "name": "Shatter Curse",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "racial-active",
-      "rotationRole": "Reactive curse removal or magic defense; keep available independently of damage.",
+      "rotationRole": "Keep a direct defensive binding. Use for a relevant curse or incoming magic, rather than adding it to damage spam.",
       "macroAnchor": "observed-shatter-curse",
       "researchSources": [
         "racials"
       ],
-      "buttonType": "spell"
+      "buttonType": "spell",
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Removes Curses and Banes; briefly reduces magical damage taken. It is not a universal dispel or stun break.",
+        "recommendation": "Keep a direct defensive binding. Use for a relevant curse or incoming magic, rather than adding it to damage spam.",
+        "sourceIds": [
+          "racials"
+        ]
+      }
     },
     {
       "id": "throw",
       "name": "Throw",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "active",
-      "rotationRole": "Situational thrown-weapon attack; not the bow-based ranged priority.",
+      "rotationRole": "Leave off your normal bow/gun rotation; the photographed entry alone does not show a thrown weapon equipped.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "throw-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Uses an equipped thrown weapon; it is not the same ranged action as bow/gun Auto Shot.",
+        "recommendation": "Leave off your normal bow/gun rotation; the photographed entry alone does not show a thrown weapon equipped.",
+        "sourceIds": [
+          "throw-record"
+        ]
+      }
     },
     {
       "id": "armor-proficiency",
       "name": "Armor Proficiency",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "passive",
-      "rotationRole": "Equipment proficiency; no rotation button.",
+      "rotationRole": "No macro or combat binding. At 28, this entry does not establish mail training or list every permitted armor type.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "general-spellbook"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Passive equipment proficiency; the photographed entry is not an active defensive cooldown.",
+        "recommendation": "No macro or combat binding. At 28, this entry does not establish mail training or list every permitted armor type.",
+        "sourceIds": [
+          "general-spellbook"
+        ]
+      }
     },
     {
       "id": "command",
       "name": "Command",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "racial-passive",
-      "rotationRole": "Passive pet damage benefit; no cast or macro.",
+      "rotationRole": "Already active as a passive; do not create a button or add a cast line.",
       "macroAnchor": null,
       "researchSources": [
-        "racials"
-      ]
+        "racials",
+        "trap-cooldown"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Orc passive increases Hunter pet damage by 5%.",
+        "recommendation": "Already active as a passive; do not create a button or add a cast line.",
+        "sourceIds": [
+          "racials",
+          "trap-cooldown"
+        ]
+      }
     },
     {
       "id": "dodge",
       "name": "Dodge",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "passive",
-      "rotationRole": "Passive avoidance; not a button.",
+      "rotationRole": "A successful personal dodge can enable Mongoose Bite; do not deliberately take hits to fish for it.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "dodge-record",
+        "mongoose-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Passive chance to avoid an eligible attack; it is not a manually activated dodge.",
+        "recommendation": "A successful personal dodge can enable Mongoose Bite; do not deliberately take hits to fish for it.",
+        "sourceIds": [
+          "dodge-record",
+          "mongoose-record"
+        ]
+      }
     },
     {
       "id": "dual-wield",
       "name": "Dual Wield",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "passive",
-      "rotationRole": "Weapon proficiency; does not establish equipped weapons.",
+      "rotationRole": "Choose actual weapon stats and your loadout. The lantern swap still needs a named usable one-handed weapon; no cast button.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "dual-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Permits compatible one-handed/off-hand weapons in the off hand. It does not permit a lantern alongside a two-handed weapon.",
+        "recommendation": "Choose actual weapon stats and your loadout. The lantern swap still needs a named usable one-handed weapon; no cast button.",
+        "sourceIds": [
+          "dual-record"
+        ]
+      }
     },
     {
       "id": "hardiness",
       "name": "Hardiness",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "racial-passive",
-      "rotationRole": "Passive stun-duration reduction; not an active stun break.",
+      "rotationRole": "No binding needed. Do not treat Shatter Curse as its active version.",
       "macroAnchor": null,
       "researchSources": [
         "racials"
-      ]
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Orc passive shortens stuns by 20%; it does not remove a stun on demand.",
+        "recommendation": "No binding needed. Do not treat Shatter Curse as its active version.",
+        "sourceIds": [
+          "racials"
+        ]
+      }
     },
     {
       "id": "languages",
       "name": "Languages",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "passive",
-      "rotationRole": "Language entry; no combat action.",
+      "rotationRole": "No rotation or macro action. The collapsed details of specific languages are not part of this audit.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "general-spellbook"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Passive language knowledge shown in General; not a combat ability.",
+        "recommendation": "No rotation or macro action. The collapsed details of specific languages are not part of this audit.",
+        "sourceIds": [
+          "general-spellbook"
+        ]
+      }
     },
     {
       "id": "parry",
       "name": "Parry",
       "category": "General",
-      "sourceImage": "IMG_7779.heic",
+      "sourceImage": "IMG_7799.heic",
       "rank": null,
       "kind": "passive",
-      "rotationRole": "Passive avoidance; not a button.",
+      "rotationRole": "No button; do not confuse a parry with the personal dodge requirement of Mongoose Bite.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "parry-record",
+        "mongoose-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7779.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Passive chance to deflect an eligible melee attack while a melee weapon is equipped.",
+        "recommendation": "No button; do not confuse a parry with the personal dodge requirement of Mongoose Bite.",
+        "sourceIds": [
+          "parry-record",
+          "mongoose-record"
+        ]
+      }
     },
     {
       "id": "aspect",
       "name": "Aspect",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
+      "sourceImage": "IMG_7798.heic",
       "rank": null,
       "kind": "collapsed-group",
-      "rotationRole": "Contents and ranks not shown. Hawk/Cheetah macro components need a separate spellbook check.",
+      "rotationRole": "Keep combat Hawk / safe-travel Cheetah layout. Check Hawk rank 3 at the level-28 trainer, but do not mark it learned from this collapsed photo.",
       "macroAnchor": "combined-aspect",
-      "researchSources": []
+      "researchSources": [
+        "hawk-aspect-check",
+        "trainer"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "group-contents-unconfirmed",
+        "mechanics": "Collapsed spellbook group. Only one Aspect is active at a time; individual learned ranks are not visible.",
+        "recommendation": "Keep combat Hawk / safe-travel Cheetah layout. Check Hawk rank 3 at the level-28 trainer, but do not mark it learned from this collapsed photo.",
+        "sourceIds": [
+          "hawk-aspect-check",
+          "trainer"
+        ]
+      }
     },
     {
       "id": "eagle-eye",
       "name": "Eagle Eye",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
+      "sourceImage": "IMG_7798.heic",
       "rank": null,
       "kind": "active",
-      "rotationRole": "Scouting outside the damage priority; ordinary spellbook button.",
+      "rotationRole": "Use a normal spell button before a risky route or pull; your body remains at its original position.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "eagle-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Channeled outdoor scouting view. It does not move your character to the viewed location.",
+        "recommendation": "Use a normal spell button before a risky route or pull; your body remains at its original position.",
+        "sourceIds": [
+          "eagle-record"
+        ]
+      }
     },
     {
       "id": "eyes-of-the-beast",
       "name": "Eyes of the Beast",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
+      "sourceImage": "IMG_7798.heic",
       "rank": null,
       "kind": "active",
-      "rotationRole": "Pet scouting/control outside the damage priority; ordinary spellbook button.",
+      "rotationRole": "Scout deliberately from a safe location; avoid sending the pet into extra enemies while your character is unattended.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "eyes-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Channeled direct control of your pet and its viewpoint.",
+        "recommendation": "Scout deliberately from a safe location; avoid sending the pet into extra enemies while your character is unattended.",
+        "sourceIds": [
+          "eyes-record"
+        ]
+      }
     },
     {
       "id": "mend-pet",
       "name": "Mend Pet",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
-      "rank": 2,
+      "sourceImage": "IMG_7798.heic",
+      "rank": 3,
       "kind": "active",
-      "rotationRole": "Heal proactively; pet care normal press with a living pet.",
+      "rotationRole": "Heal before pet health is critical, stay in range and let useful ticks complete. Slot 5 now ignores repeated presses during Mend Pet.",
       "macroAnchor": "combined-care",
       "researchSources": [
-        "leveling"
-      ]
+        "mend-record",
+        "december-hotfix"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": 2,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 3 is a five-second channeled pet heal. December 8 increased healing by 25%; older base tooltips can understate it.",
+        "recommendation": "Heal before pet health is critical, stay in range and let useful ticks complete. Slot 5 now ignores repeated presses during Mend Pet.",
+        "sourceIds": [
+          "mend-record",
+          "december-hotfix"
+        ]
+      }
     },
     {
       "id": "pet-utilities",
       "name": "Pet Utilities",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
+      "sourceImage": "IMG_7798.heic",
       "rank": null,
       "kind": "collapsed-group",
-      "rotationRole": "Contents not shown. Call/Revive/Feed/Dismiss and other children are not individually confirmed.",
+      "rotationRole": "Keep existing care layout conditional on learned spells. Check these children in game; no food item or pet-training rank is established here.",
       "macroAnchor": "combined-care",
-      "researchSources": []
+      "researchSources": [
+        "trainer",
+        "december-hotfix"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "group-contents-unconfirmed",
+        "mechanics": "Collapsed group; Call, Revive, Feed and Dismiss are not individually visible in the new photos.",
+        "recommendation": "Keep existing care layout conditional on learned spells. Check these children in game; no food item or pet-training rank is established here.",
+        "sourceIds": [
+          "trainer",
+          "december-hotfix"
+        ]
+      }
     },
     {
       "id": "scare-beast",
       "name": "Scare Beast",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
+      "sourceImage": "IMG_7798.heic",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Situational beast control; avoid fearing into additional enemies.",
+      "rotationRole": "Situational backup, not a general interrupt. Fear only where fleeing will not bring more enemies. Mouseover targeting makes its optional macro useful.",
       "macroAnchor": "macro-scare",
       "researchSources": [
-        "leveling"
-      ]
+        "scare-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 1 is a cast-time fear for beasts; damage may end it and only one beast can be feared at once.",
+        "recommendation": "Situational backup, not a general interrupt. Fear only where fleeing will not bring more enemies. Mouseover targeting makes its optional macro useful.",
+        "sourceIds": [
+          "scare-record"
+        ]
+      }
     },
     {
       "id": "summon-hawk",
       "name": "Summon Hawk",
       "category": "Beast Mastery",
-      "sourceImage": "IMG_7780.heic",
+      "sourceImage": "IMG_7798.heic",
       "rank": 1,
       "kind": "talent-active",
-      "rotationRole": "Confirmed learned. Prefer when its attacks have time to matter; at most two hawks. Shares cooldown with Arcane.",
+      "rotationRole": "Favor sustained targets or useful carryover. With two healthy-duration hawks, choose Arcane or conserve mana. Cancel hawk portrait icons before relying on a freeze.",
       "macroAnchor": "combined-main",
       "researchSources": [
-        "blizzard-hunter",
-        "leveling"
-      ]
+        "hawk-record",
+        "december-hotfix"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7780.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Up to two temporary hawks for 18 seconds; shares a six-second cooldown with Arcane. Hawks can attack even with the main pet on Passive.",
+        "recommendation": "Favor sustained targets or useful carryover. With two healthy-duration hawks, choose Arcane or conserve mana. Cancel hawk portrait icons before relying on a freeze.",
+        "sourceIds": [
+          "hawk-record",
+          "december-hotfix"
+        ]
+      }
     },
     {
       "id": "disengage",
       "name": "Disengage",
       "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
+      "sourceImage": "IMG_7800.heic",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Stop cast and attack, send pet, then attempt melee threat reduction. Same with Ctrl; no backward leap or attack restart.",
+      "rotationRole": "Use when an enemy is on you in melee and the pet can regain attention; stop damage while threat settles. No guaranteed threat transfer.",
       "macroAnchor": "macro-disengage",
       "researchSources": [
-        "blizzard-hunter",
-        "leveling"
-      ]
-    },
-    {
-      "id": "freezing-trap",
-      "name": "Freezing Trap",
-      "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
-      "rank": 1,
-      "kind": "active",
-      "rotationRole": "Ctrl + slot 6: stop cast/attacks, recall pet and place Freezing Trap for control. Normal slot 6 places Immolation Trap without stopping the pet. Existing damage may break freeze.",
-      "macroAnchor": "combined-control",
-      "researchSources": [
-        "blizzard-hunter"
-      ]
-    },
-    {
-      "id": "immolation-trap",
-      "name": "Immolation Trap",
-      "category": "Survival",
-      "sourceImage": "IMG_7795.heic",
-      "rank": 2,
-      "kind": "active",
-      "rotationRole": "Normal slot 6: place Immolation Trap for damage while your pet keeps fighting. Ctrl + slot 6 chooses Freezing Trap and stops/recalls. Fire damage can break a freeze.",
-      "macroAnchor": "combined-control",
-      "researchSources": [
-        "blizzard-hunter"
+        "disengage-record"
       ],
       "previousObservations": [
         {
@@ -340,180 +876,263 @@
         }
       ],
       "observedOn": "2026-12-10",
-      "learnedEvidence": "User confirmed purchase; trainer image lists this rank and a level-26 requirement."
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Short-range threat reduction, not a backward jump or guaranteed combat drop.",
+        "recommendation": "Use when an enemy is on you in melee and the pet can regain attention; stop damage while threat settles. No guaranteed threat transfer.",
+        "sourceIds": [
+          "disengage-record"
+        ]
+      }
+    },
+    {
+      "id": "freezing-trap",
+      "name": "Freezing Trap",
+      "category": "Survival",
+      "sourceImage": "IMG_7800.heic",
+      "rank": 1,
+      "kind": "active",
+      "rotationRole": "Ctrl + 6 for control. Avoid existing damage, cancel attacking hawks if necessary, verify the freeze, then move. Do not immediately shoot the frozen enemy.",
+      "macroAnchor": "combined-control",
+      "researchSources": [
+        "freeze-record",
+        "trap-cooldown",
+        "december-hotfix"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 1 can stop the triggering enemy for up to ten seconds; damage breaks it. Traps share a 30-second cooldown.",
+        "recommendation": "Ctrl + 6 for control. Avoid existing damage, cancel attacking hawks if necessary, verify the freeze, then move. Do not immediately shoot the frozen enemy.",
+        "sourceIds": [
+          "freeze-record",
+          "trap-cooldown",
+          "december-hotfix"
+        ]
+      }
+    },
+    {
+      "id": "immolation-trap",
+      "name": "Immolation Trap",
+      "category": "Survival",
+      "sourceImage": "IMG_7800.heic",
+      "rank": 2,
+      "kind": "active",
+      "rotationRole": "Normal 6 for a safe, worthwhile damage opportunity. Save the trap cooldown when you may need freeze or area slow. Avoid risky melee trips solely to place fire.",
+      "macroAnchor": "combined-control",
+      "researchSources": [
+        "fire-record",
+        "trap-cooldown"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        },
+        {
+          "sourceImage": "IMG_7795.heic",
+          "rank": 2,
+          "observedOn": "2026-12-10"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 2 burns the triggering enemy over time. It neither immobilizes nor slows; using it spends the shared trap cooldown.",
+        "recommendation": "Normal 6 for a safe, worthwhile damage opportunity. Save the trap cooldown when you may need freeze or area slow. Avoid risky melee trips solely to place fire.",
+        "sourceIds": [
+          "fire-record",
+          "trap-cooldown"
+        ]
+      }
     },
     {
       "id": "mongoose-bite",
       "name": "Mongoose Bite",
       "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
+      "sourceImage": "IMG_7800.heic",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Reactive melee fallback when usable; normal slot 9 attempts it.",
+      "rotationRole": "Slot 9 normal only attempts it when available. A pet dodge does not establish your trigger; do not sacrifice ranged uptime trying to force it.",
       "macroAnchor": "combined-melee",
       "researchSources": [
-        "macro-patterns"
-      ]
+        "mongoose-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Personal dodge enables this reactive melee attack. Survival talents can add other triggers, but those are not confirmed for Orken.",
+        "recommendation": "Slot 9 normal only attempts it when available. A pet dodge does not establish your trigger; do not sacrifice ranged uptime trying to force it.",
+        "sourceIds": [
+          "mongoose-record"
+        ]
+      }
     },
     {
       "id": "raptor-strike",
       "name": "Raptor Strike",
       "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
+      "sourceImage": "IMG_7800.heic",
       "rank": 4,
       "kind": "active",
-      "rotationRole": "Queue a melee swing when caught in melee; slot 9 attempts it.",
+      "rotationRole": "Useful on an unavoidable melee swing; it can queue alongside Wing Clip or an available Mongoose Bite. Queuing is not an immediate hit.",
       "macroAnchor": "combined-melee",
       "researchSources": [
-        "macro-patterns"
-      ]
+        "raptor-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": 4,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 4 queues extra damage on your next melee swing and is off the global cooldown.",
+        "recommendation": "Useful on an unavoidable melee swing; it can queue alongside Wing Clip or an available Mongoose Bite. Queuing is not an immediate hit.",
+        "sourceIds": [
+          "raptor-record"
+        ]
+      }
     },
     {
       "id": "tracking",
       "name": "Tracking",
       "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
+      "sourceImage": "IMG_7800.heic",
       "rank": null,
       "kind": "collapsed-group",
-      "rotationRole": "Collapsed group in the earlier photo; Track Elementals is now purchase-confirmed. Other tracking children remain unconfirmed.",
+      "rotationRole": "Use tracking to locate objectives. Improved Tracking damage requires its talent, which the photographs do not establish.",
       "macroAnchor": null,
-      "researchSources": []
+      "researchSources": [
+        "elementals-record",
+        "leveling"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "group-contents-unconfirmed",
+        "mechanics": "Collapsed group; the only individually purchase-confirmed child in this record is Track Elementals.",
+        "recommendation": "Use tracking to locate objectives. Improved Tracking damage requires its talent, which the photographs do not establish.",
+        "sourceIds": [
+          "elementals-record",
+          "leveling"
+        ]
+      }
     },
     {
       "id": "wing-clip",
       "name": "Wing Clip",
       "category": "Survival",
-      "sourceImage": "IMG_7781.heic",
+      "sourceImage": "IMG_7800.heic",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Ctrl + slot 9 for melee slow, then regain range.",
+      "rotationRole": "Ctrl + 9, then move to range. Do not spam the slow on an already slowed target without a reason; Raptor may remain queued.",
       "macroAnchor": "combined-melee",
       "researchSources": [
-        "leveling"
-      ]
+        "wing-record",
+        "raptor-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7781.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 1 deals a small melee hit and slows movement for ten seconds. It has a global cooldown.",
+        "recommendation": "Ctrl + 9, then move to range. Do not spam the slow on an already slowed target without a reason; Raptor may remain queued.",
+        "sourceIds": [
+          "wing-record",
+          "raptor-record"
+        ]
+      }
     },
     {
       "id": "aimed-shot",
       "name": "Aimed Shot",
       "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": 1,
+      "sourceImage": "IMG_7801.heic",
+      "rank": 2,
       "kind": "active",
-      "rotationRole": "Single-target cast when safe; shares cooldown with Multi-Shot.",
+      "rotationRole": "Use when pet threat, mana and a stationary cast window support it; do not assume Aimed inherently stops Auto Shot.",
       "macroAnchor": "combined-aimed",
       "researchSources": [
-        "blizzard-hunter",
-        "leveling"
-      ]
+        "aimed-record",
+        "auto-timing"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": 1,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 2 has a two-second base cast and shares a six-second cooldown with Multi. Already-active Auto Shot can continue during it.",
+        "recommendation": "Use when pet threat, mana and a stationary cast window support it; do not assume Aimed inherently stops Auto Shot.",
+        "sourceIds": [
+          "aimed-record",
+          "auto-timing"
+        ]
+      }
     },
     {
       "id": "arcane-shot",
       "name": "Arcane Shot",
       "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": 3,
-      "kind": "active",
-      "rotationRole": "Ctrl + slot 2 for immediate damage; shares cooldown with Summon Hawk.",
-      "macroAnchor": "combined-main",
-      "researchSources": [
-        "blizzard-hunter",
-        "leveling"
-      ]
-    },
-    {
-      "id": "auto-shot",
-      "name": "Auto Shot",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": null,
-      "kind": "active",
-      "rotationRole": "Sustained ranged foundation. Start before Aimed and preserve shooting opportunities.",
-      "macroAnchor": "combined-free-attack",
-      "researchSources": [
-        "leveling"
-      ]
-    },
-    {
-      "id": "concussive-shot",
-      "name": "Concussive Shot",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": null,
-      "kind": "active",
-      "rotationRole": "Ctrl + slot 4 slows an approaching enemy; regain range.",
-      "macroAnchor": "combined-utility",
-      "researchSources": [
-        "leveling"
-      ]
-    },
-    {
-      "id": "distracting-shot",
-      "name": "Distracting Shot",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": 2,
-      "kind": "active",
-      "rotationRole": "Creates threat on you; deliberate rescue only, outside damage spam.",
-      "macroAnchor": "observed-distracting",
-      "researchSources": [
-        "spell-reference"
-      ],
-      "buttonType": "spell"
-    },
-    {
-      "id": "hunters-mark",
-      "name": "Hunter's Mark",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": 2,
-      "kind": "active",
-      "rotationRole": "Slot 1 opener on durable targets; Ctrl skips Mark and still sends pet.",
-      "macroAnchor": "combined-opener",
-      "researchSources": [
-        "leveling"
-      ]
-    },
-    {
-      "id": "multi-shot",
-      "name": "Multi-Shot",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": null,
-      "kind": "active",
-      "rotationRole": "Ctrl + slot 3 only for safe additional targets; alternative to Aimed.",
-      "macroAnchor": "combined-aimed",
-      "researchSources": [
-        "blizzard-hunter",
-        "leveling"
-      ]
-    },
-    {
-      "id": "scorpid-sting",
-      "name": "Scorpid Sting",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7782.heic",
-      "rank": null,
-      "kind": "active",
-      "rotationRole": "Defensive alternative to Serpent: reduces attack hit chance; your Stings cannot coexist on one target.",
-      "macroAnchor": "observed-scorpid",
-      "researchSources": [
-        "blizzard-hunter",
-        "scorpid"
-      ],
-      "buttonType": "spell"
-    },
-    {
-      "id": "serpent-sting",
-      "name": "Serpent Sting",
-      "category": "Marksmanship",
-      "sourceImage": "IMG_7795.heic",
+      "sourceImage": "IMG_7801.heic",
       "rank": 4,
       "kind": "active",
-      "rotationRole": "Slot 4 on enemies that live long enough; avoid early refresh and frozen targets.",
-      "macroAnchor": "combined-utility",
+      "rotationRole": "Ctrl + 2 for immediate damage or a useful opening with two active hawks. You may conserve mana instead on easy finishes.",
+      "macroAnchor": "combined-main",
       "researchSources": [
-        "leveling",
-        "scorpid"
+        "arcane-record",
+        "december-hotfix"
       ],
       "previousObservations": [
         {
@@ -523,24 +1142,279 @@
         }
       ],
       "observedOn": "2026-12-10",
-      "learnedEvidence": "User confirmed purchase; trainer image lists this rank and a level-26 requirement."
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Instant damage; shares the six-second Hawk cooldown. Latest damage tuning supersedes early beta values.",
+        "recommendation": "Ctrl + 2 for immediate damage or a useful opening with two active hawks. You may conserve mana instead on easy finishes.",
+        "sourceIds": [
+          "arcane-record",
+          "december-hotfix"
+        ]
+      }
+    },
+    {
+      "id": "auto-shot",
+      "name": "Auto Shot",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": null,
+      "kind": "active",
+      "rotationRole": "Start it after the pet engages. Move between shots, stop to fire, and verify range and ammunition. No-mana does not mean free ammunition.",
+      "macroAnchor": "combined-free-attack",
+      "researchSources": [
+        "auto-timing"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Needs a brief stationary windup; movement can delay shots. It can overlap compatible casts such as Aimed.",
+        "recommendation": "Start it after the pet engages. Move between shots, stop to fire, and verify range and ammunition. No-mana does not mean free ammunition.",
+        "sourceIds": [
+          "auto-timing"
+        ]
+      }
+    },
+    {
+      "id": "concussive-shot",
+      "name": "Concussive Shot",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": null,
+      "kind": "active",
+      "rotationRole": "Ctrl + 4 while the enemy is still at range, then reposition. Do not consume mana/GCD just to slow an enemy safely held by the pet.",
+      "macroAnchor": "combined-utility",
+      "researchSources": [
+        "concussive-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Four-second movement slow on a twelve-second cooldown. A slow alone is not an interrupt.",
+        "recommendation": "Ctrl + 4 while the enemy is still at range, then reposition. Do not consume mana/GCD just to slow an enemy safely held by the pet.",
+        "sourceIds": [
+          "concussive-record"
+        ]
+      }
+    },
+    {
+      "id": "distracting-shot",
+      "name": "Distracting Shot",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": 2,
+      "kind": "active",
+      "rotationRole": "Direct spell button for a deliberate rescue; avoid it in routine solo damage because it works against pet tanking.",
+      "macroAnchor": "observed-distracting",
+      "researchSources": [
+        "distracting-record"
+      ],
+      "buttonType": "spell",
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": 2,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 2 adds threat to you. It is not a modern forced-target taunt or a damage filler.",
+        "recommendation": "Direct spell button for a deliberate rescue; avoid it in routine solo damage because it works against pet tanking.",
+        "sourceIds": [
+          "distracting-record"
+        ]
+      }
+    },
+    {
+      "id": "hunters-mark",
+      "name": "Hunter's Mark",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": 2,
+      "kind": "active",
+      "rotationRole": "Use slot 1 on worthwhile targets; Ctrl + 1 skips the mana/GCD for short fights while still sending the pet.",
+      "macroAnchor": "combined-opener",
+      "researchSources": [
+        "mark-record",
+        "december-hotfix"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": 2,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Target debuff increases ranged attackers’ Attack Power; the effect was reduced in December. It does not directly deal damage.",
+        "recommendation": "Use slot 1 on worthwhile targets; Ctrl + 1 skips the mana/GCD for short fights while still sending the pet.",
+        "sourceIds": [
+          "mark-record",
+          "december-hotfix"
+        ]
+      }
+    },
+    {
+      "id": "multi-shot",
+      "name": "Multi-Shot",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": null,
+      "kind": "active",
+      "rotationRole": "Ctrl + 3 for a safe pack. A single-target instant fallback is situational, but never use it where collateral damage risks another pull or freeze.",
+      "macroAnchor": "combined-aimed",
+      "researchSources": [
+        "multi-record"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Instant ranged attack hitting up to three targets; shares Aimed’s cooldown and costs substantial mana.",
+        "recommendation": "Ctrl + 3 for a safe pack. A single-target instant fallback is situational, but never use it where collateral damage risks another pull or freeze.",
+        "sourceIds": [
+          "multi-record"
+        ]
+      }
+    },
+    {
+      "id": "scorpid-sting",
+      "name": "Scorpid Sting",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": null,
+      "kind": "active",
+      "rotationRole": "Optional defensive trade against an attack-heavy enemy, not a mandatory rotation step or protection from all spell damage.",
+      "macroAnchor": "observed-scorpid",
+      "researchSources": [
+        "scorpid"
+      ],
+      "buttonType": "spell",
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": null,
+          "observedOn": "2026-12-09"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Reduces attack hit chance by two percentage points for twenty seconds. One Sting per Hunter per target; it replaces your Serpent.",
+        "recommendation": "Optional defensive trade against an attack-heavy enemy, not a mandatory rotation step or protection from all spell damage.",
+        "sourceIds": [
+          "scorpid"
+        ]
+      }
+    },
+    {
+      "id": "serpent-sting",
+      "name": "Serpent Sting",
+      "category": "Marksmanship",
+      "sourceImage": "IMG_7801.heic",
+      "rank": 4,
+      "kind": "active",
+      "rotationRole": "Apply only when enough duration remains. Do not refresh early or use on a target you intend to keep frozen; no exact kill-time threshold is established.",
+      "macroAnchor": "combined-utility",
+      "researchSources": [
+        "sting-record",
+        "scorpid"
+      ],
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7782.heic",
+          "rank": 3,
+          "observedOn": "2026-12-09"
+        },
+        {
+          "sourceImage": "IMG_7795.heic",
+          "rank": 4,
+          "observedOn": "2026-12-10"
+        }
+      ],
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 4 applies Nature damage over fifteen seconds; its benefit accumulates through ticks and it excludes your other Stings.",
+        "recommendation": "Apply only when enough duration remains. Do not refresh early or use on a target you intend to keep frozen; no exact kill-time threshold is established.",
+        "sourceIds": [
+          "sting-record",
+          "scorpid"
+        ]
+      }
     },
     {
       "id": "rapid-fire",
       "name": "Rapid Fire",
       "category": "Marksmanship",
-      "sourceImage": "IMG_7795.heic",
+      "sourceImage": "IMG_7801.heic",
       "rank": null,
       "kind": "active",
       "observedOn": "2026-12-10",
-      "learnedEvidence": "User confirmed purchase; trainer lists level 26.",
-      "rotationRole": "Slot 10: intentional burst on a durable enemy while you can keep shooting. Same with Ctrl; no modifier branch.",
+      "learnedEvidence": "Visible in the level-28 spellbook screenshot; character level confirmed by user.",
+      "rotationRole": "Keep the direct slot-10 button. Use on a durable fight with usable attack uptime; align Blood Fury deliberately, not automatically on a dying target.",
       "macroAnchor": "combined-burst",
       "researchSources": [
-        "trainer",
-        "leveling"
+        "rapid-record",
+        "racials"
       ],
-      "buttonType": "spell"
+      "buttonType": "spell",
+      "previousObservations": [
+        {
+          "sourceImage": "IMG_7795.heic",
+          "rank": null,
+          "observedOn": "2026-12-10"
+        }
+      ],
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Forty percent faster ranged and melee attacks for fifteen seconds; five-minute cooldown, off the global cooldown.",
+        "recommendation": "Keep the direct slot-10 button. Use on a durable fight with usable attack uptime; align Blood Fury deliberately, not automatically on a dying target.",
+        "sourceIds": [
+          "rapid-record",
+          "racials"
+        ]
+      }
     },
     {
       "id": "track-elementals",
@@ -551,12 +1425,73 @@
       "kind": "active",
       "observedOn": "2026-12-10",
       "learnedEvidence": "User confirmed purchase; trainer lists level 26.",
-      "rotationRole": "Optional scouting utility to find elementals. Same with Ctrl; keep outside the damage rotation.",
+      "rotationRole": "Use an ordinary spell button for relevant objectives. No Improved Tracking damage bonus is assumed without the talent.",
       "macroAnchor": "observed-track-elementals",
-      "researchSources": [],
-      "buttonType": "spell"
+      "researchSources": [
+        "elementals-record",
+        "leveling"
+      ],
+      "buttonType": "spell",
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Displays nearby elementals on the minimap; this is navigation utility, not a damage spell.",
+        "recommendation": "Use an ordinary spell button for relevant objectives. No Improved Tracking damage bonus is assumed without the talent.",
+        "sourceIds": [
+          "elementals-record",
+          "leveling"
+        ]
+      }
+    },
+    {
+      "id": "frost-trap",
+      "name": "Frost Trap",
+      "category": "Survival",
+      "sourceImage": "IMG_7800.heic",
+      "rank": null,
+      "kind": "active",
+      "observedOn": "2026-12-10",
+      "learnedEvidence": "Visible learned spell; no numeric rank shown in this photo.",
+      "rotationRole": "Separate ordinary spell button for kiting while dealing damage. Choose before spending the cooldown; it is not a freeze or an interrupt.",
+      "macroAnchor": "macro-frost",
+      "buttonType": "spell",
+      "researchSources": [
+        "frost-trap",
+        "trap-cooldown"
+      ],
+      "audit": {
+        "checkedOn": "2026-12-10",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Creates a slowing area, unlike Freezing’s single-target stop. All traps share the thirty-second cooldown.",
+        "recommendation": "Separate ordinary spell button for kiting while dealing damage. Choose before spending the cooldown; it is not a freeze or an interrupt.",
+        "sourceIds": [
+          "frost-trap",
+          "trap-cooldown"
+        ]
+      }
     }
   ],
-  "observationSummary": "36 recorded entries from five photos, including three collapsed groups. December 10 purchases confirmed by you: Rapid Fire, Serpent Sting rank 4, Immolation Trap rank 2 and Track Elementals. The new image is a trainer listing; learned status comes from your purchase confirmation. Summon Hawk rank 1 was visible in the earlier spellbook.",
-  "coverageSummary": "Your main bar has nine combined macros plus the ordinary Rapid Fire spell button in slot 10. Serpent Sting rank 4 works through your existing combined Sting/slow macro; Slot 6 places Immolation Trap rank 2 normally; Ctrl stops attacks, recalls the pet and places Freezing Trap. The fire branch keeps the pet fighting. Track Elementals uses an ordinary spellbook button. Feign Death, Intimidation and Bestial Wrath remain future or unconfirmed. Aspect and Pet Utilities were collapsed: their children still need a separate check."
+  "observationSummary": "Orken is level 28, confirmed by you. The four new spellbook photos show Aimed Shot rank 2 (was 1), Arcane Shot rank 4 (was 3), Mend Pet rank 3 (was 2), and newly recorded Frost Trap with no numeric rank shown. Other visible entries match the prior records. There are 37 recorded entries across nine source photos, including three collapsed groups and the earlier purchase-confirmed Track Elementals.",
+  "coverageSummary": "All 37 recorded entries have been reviewed against mechanics and the current level-28 setup. Three collapsed groups still need their children inspected: Aspect, Pet Utilities and Tracking. The bar stays nine macros plus Rapid Fire; ordinary single spells remain spellbook buttons. Slot 5 protects an active Mend Pet channel. Repeated damage buttons now require your selected living enemy; only the opener deliberately acquires the next target.",
+  "level": 28,
+  "levelConfirmedOn": "2026-12-10",
+  "levelEvidence": "User explicitly confirmed Orken is level 28.",
+  "auditSummary": {
+    "checkedOn": "2026-12-10",
+    "reviewedEntries": 37,
+    "unexpandedGroups": [
+      "aspect",
+      "pet-utilities",
+      "tracking"
+    ],
+    "method": "Photographs establish learned entries and ranks. Later Blizzard notes override previews; spell records check mechanics; practitioner guides inform strategy. This is not a live-client test or a numerical DPS simulation.",
+    "numericalLimits": "Exact heal and damage totals depend on server tuning, gear and talents; conflicting historical tooltip values were not promoted to guaranteed live values.",
+    "priorities": [
+      "Keep pet alive and establish its threat before burst.",
+      "Preserve Auto Shot windows; Aimed can overlap existing Auto Shot.",
+      "Choose spells by remaining fight duration, mana and shared cooldowns.",
+      "Choose a trap before spending the shared 30-second cooldown.",
+      "Keep control targets free of DoTs, pet attacks and hawks."
+    ]
+  }
 }

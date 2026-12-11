@@ -65,3 +65,5 @@
 @media print{.guide-overview{display:none}.guide-disclosure,.macro-notes{border:1px solid #bbb;background:none}.guide-disclosure>summary{color:#222}.press-options p{background:none;color:#222}.press-options span{color:#222}}
 
 .direct-spell{padding:18px;border:1px solid #819d9c66;border-radius:5px;background:#819d9c12;margin:16px 0}.direct-spell strong{display:block;color:#b9d3d0;font-size:15px}.direct-spell p{font-size:15px;line-height:1.7;color:#d2d8ce;margin:10px 0 0}.spell-card .macro-heading{margin-bottom:10px}
+.combat-priority{margin:26px 0;padding:22px;border:1px solid #819d9c55;border-radius:6px;background:#819d9c0a}.combat-priority h3{margin-top:0;color:#edc57d}.combat-priority li{font-size:16px;line-height:1.8}.ability-audit{margin-top:12px;padding:10px;border-left:2px solid #819d9c;background:#819d9c0a}.ability-audit summary{cursor:pointer;font-size:12px;color:#b9d3d0}.ability-audit p{font-size:13px;line-height:1.7;margin:10px 0 0;color:#c9c7bd}
+@media(max-width:600px){.combat-priority{padding:17px}.combat-priority li{font-size:15px}}
