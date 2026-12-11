@@ -10,12 +10,12 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |Army|Mulan/Attila have 6,261/25,500 T3 archers; replenish from current stock before combat.|Useful T3 main formation|
 |Research|Archers’ Attack 2 rank 1 paid and running; all four Health 1 nodes 3/5 and Deployable Troops 1 complete.|Collect archer improvement; use fourth march|
 |Economy|Gather wood/stone for the next quoted purchase; keep full productive assignments and use Market capacity only when needed.|Funded requirements and recovery|
-|Heroes|Mulan 40 + Attila 38 for damage, Josephine for recovery. Use 78.6K shared skill points selectively; shown cap 65 permits planning later skills.|One strong pair; no mass reserve leveling|
+|Heroes|Mulan 40 + Attila 38 for damage, Josephine for recovery. Use 54.4K shared skill points selectively; shown cap 65 permits planning later skills.|One strong pair; no mass reserve leveling|
 
 ## Reward and spending pass
 
 1. Claim idle mode income and offered free attempts; use the client reset and cap, not a fixed external schedule.
-2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing 78.6K skill points before buying more. Current building/research stocks are substantial; use them for funded milestones before purchasing more.
+2. In Alliance Treasury, retain usable emergency protection/relocation, then compare useful main-team materials with current stock and prices. Check the existing 54.4K skill points before buying more. Current building/research stocks are substantial; use them for funded milestones before purchasing more.
 3. VIP 6 is complete. Keep 6,000 of the last confirmed 12,060 Empire Coins in reserve; retain the 6,060 remainder for a useful defined milestone.
 4. Use Island placement/cards, arena counters where allowed, Borderland buffs and Survivor movement before buying materials for an assumed mode benefit. Keep Bloodnight's defense grid separate.
 
@@ -61,13 +61,17 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 ## Next hero session
 
+Rani is 25 with Warrior Queen 4 and confirmed Sunder 4; Armor Piercer/slot 2 is locked. Keep her current talents (Mastery 1/1, blue-star balance 0) and hold level 25. All gear slots are empty and next medal step is 0/3 with first-star enhancement locked. No combat spending is needed for her current gathering job; Derrick 25 remains the next economy XP target.
+
+Josephine is 30 with Warcry 10 and confirmed Sunder 2; slot 2/Infuriation is locked. Keep her combat talents and hold level 30 while gathering. Her blue-star balance is 1, four gear slots are empty, and next medal step is 22/25 with Rank IV damage reduction locked. Do not fund these combat upgrades for gathering alone. Shared points are 54.4K and visible XP tomes total 7,697,500.
+
 **Skill spending:** compare Mulan’s Starchaser 8 → 9, Attila’s Annihilator 8 → 9 and the useful equipped slots. Buy an actual affordable improvement and include Attila’s equipped Armor Piercer 8 and Infuriation 1. Fund working gathering skills when the next speed gain improves a useful trip; there is no automatic skill 5/10/15 target.
 
-**Levels and skills both matter. Mulan 40 is reached; hold more XP and retain commander skill 20 from that milestone; Attila is already 38. Compare useful Mulan/Attila skill upgrades using the shared 78.6K points. Keep gatherers at 25 and reserves on hold.**
+**Levels and skills both matter. Mulan 40 is reached; hold more XP and retain commander skill 20 from that milestone; Attila is already 38. Compare useful Mulan/Attila skill upgrades using the shared 54.4K points. Keep gatherers at 25 and reserves on hold.**
 
 1. Mulan has reached 40; hold further XP and reassess a useful next skill or talent. Military Tactics Mastery 1/1, Intrepid Warrior 1/1 and both early Hero Damage copies are already active. Keep them. The displayed blue-star balance is 0; keep the allocation and check the next node’s requirements after leveling. Compare the next combat route to Strength in Numbers; do not fill every repeated label automatically or reset this useful allocation.
 2. Use Attila 38 as Mulan’s default archer damage partner; choose Josephine 30 when recovery limits repeated fights. Rani 25 remains a compatible fallback. No full partner-testing rotation is required.
-3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat 78.6K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
+3. Develop the chosen pair for its job. Compare one Mulan skill upgrade with Attila’s useful next unlock; treat 54.4K as one shared stock. Use battle comparisons only to resolve a specific poor result or close investment.
 4. Keep Mulan’s Armor Piercer 8 and Infuriation 1. Price Infuriation 1 → 2, Armor Piercer 8 → 9 and Starchaser 8 → 9; exact next effects and costs are unshown. Attila also equips Armor Piercer 8 and Infuriation 1; do not buy those unlocks again. Do not substitute a level-56 endgame loadout.
 5. Keep gatherers at 25 and reserves unfunded until a specific reachable benefit or new formation requires them.
 6. Keep Attila’s activated Military Tactics Mastery and Intrepid Warrior; review a connected node’s name/effect/cost before using his blue-star balance of 2. Review his next combat talents and Josephine's Might-scaled recovery. Check owner/commander/troop scope, activity conditions and one-copy restrictions before duplicating a major talent; no reset or exact new route is prescribed.

@@ -35,7 +35,7 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 |Mulan — Armor Piercer 8 and Infuriation 1|Keep both equipped. Compare their next rank with Starchaser; the level-1 slot comes first only if its actual gain is better.|Hold a slot whose effect does not serve the formation; low level alone does not justify spending.|
 |Attila — Annihilator 8|Inspect 8 → 9 alongside Mulan's candidates. Look for a change in double-attack chance, duration or another active effect.|Hold if the current rank preview provides no useful change. A star-rank evolution is a separate medal decision.|
 |Attila — Armor Piercer 8 and Infuriation 1|Both are equipped. Compare their next effects and prices with Annihilator; do not buy either skill again.|No automatic skill 5 → 10 sequence; retain points for the useful new slot.|
-|Josephine — Warcry 10 and equipped slot 2|Hold while she is unused. If recovery makes her the active partner, compare Warcry 10 → 11 and the useful equipped slot 2 → 3.|Fund useful damage/recovery for actual fights; no automatic Warcry 15 target.|
+|Josephine — Warcry 10 and Sunder 2|Hold while she is unused. If recovery makes her the active partner, compare Warcry 10 → 11 and Sunder 2 → 3.|Fund useful damage/recovery for actual fights; no automatic Warcry 15 target.|
 |Cleopatra / Darius — economy slots 4 / 5|Efficient Harvest is confirmed equipped on both: Cleopatra 4, Darius 5. Allow 260 points for Cleopatra 4 → 5 and 330 for Darius 5 → 6; choose by useful gathering work.|Hold if the saving cannot help a useful collection or earlier redeployment. No automatic level 10 target.|
 |Nino / Narses — economy slots 1 / 1|Rapid Gathering 1 is confirmed equipped on both heroes. Budget 110 points each for ordinary 1 → 2 on a working march. Rare-scroll Advance remains separate and blocked.|Stop when the next gain is less useful than the active pair's improvement. Do not fund idle gathering heroes.|
 |Backups, reserves and gatherers' combat signatures|Keep current levels unless the hero has an active combat job.|No blanket minimum skill level.|
@@ -53,7 +53,7 @@ Use these planning budgets without collecting another set of standard upgrade sc
 |Darius Efficient Harvest 5 → 6|330|Keep him 25; buy only for a useful working march.|
 |Nino or Narses Rapid Gathering 1 → 2|110 each|Zero Rare Scrolls blocks Advance, not the separately budgeted ordinary level. Check the confirmation and keep the gathering skill equipped.|
 
-Ordinary levels use the shared **78.6K skill points**; the separate **Advance** action uses scrolls of the skill’s rarity. Hero level and hero-medal advancement are separate again. These budgets cover learned skills, not new acquisition or every later unlock. Do not assume the same next effect at different skill ranks or add a scroll Advance to every ordinary level.
+Ordinary levels use the shared **54.4K skill points**; the separate **Advance** action uses scrolls of the skill’s rarity. Hero level and hero-medal advancement are separate again. These budgets cover learned skills, not new acquisition or every later unlock. Do not assume the same next effect at different skill ranks or add a scroll Advance to every ordinary level.
 
 |Skill Advance|Current → next all-resource gathering-speed contribution|Requirement and action|
 |---|---|---|
@@ -64,6 +64,10 @@ Ordinary levels use the shared **78.6K skill points**; the separate **Advance** 
 
 You have **31 Epic Skill Scrolls**, enough for one of the two Efficient Harvest Advances, leaving 11. Both offer the same +1.80 percentage-point contribution; choose by the march doing useful work. Keep **Rare Scrolls at 0** until earned. No need to buy coins or scrolls to complete both. Later skill ranks have larger material budgets; do not treat the current 20-scroll quote as every future rank’s price.
 
+**Josephine now:** hold **30**, keep **Warcry 10 + Sunder 2**, and retain her combat talents while she gathers. Sunder’s second slot/Infuriation is locked; consider 38 only for an actual combat need. Her blue-star balance is **1**; use a named relevant node only when its effect and requirements are clear, without resetting. Four gear slots are empty; fund combat gear only when she needs it. The next hero advance is **22/25 medals**, three short for the next step; Rank IV damage reduction is still locked. Do not spend universal medals merely to close this gap. Her level-40 commander upgrade is unnecessary for the planned support position under Mulan.
+
+**Rani now:** keep **25**, **Warrior Queen 4 + Sunder 4**, and her current combat allocation while gathering. Armor Piercer/slot 2 is locked; hero 38 is a conditional combat unlock, not an economy target. Mastery is 1/1, blue-star balance 0, and all four gear slots are empty. Her first star is incomplete with **0/3 medals** for the next step; the Warrior Queen Might enhancement remains locked. Hold combat levels, gear spending and universal medals for the gathering job. Keep the Josephine → Derrick march transition; Sunder does not improve gathering speed.
+
 ### Spend the shared points in this order
 
 1. Keep **Mulan + Attila** as the default damage pair. Compare Starchaser's next rank with Annihilator and the useful equipped skills; prefer the improvement that actually strengthens this formation. This is a role-based priority, not a promise that one named skill always wins on cost.
@@ -72,13 +76,13 @@ You have **31 Epic Skill Scrolls**, enough for one of the two Efficient Harvest 
 4. Check whether the shorter gathering time lets you collect or resend sooner. If a node already finishes well before you return, extra speed alone may add no resources to that absence. Travel time and load can also limit the return.
 5. Use Josephine's useful upgrades instead when she is the active recovery partner. Leave unused heroes' skills at their current levels.
 
-Use the saved **78.6K shared points** as one budget. The exact spending limit still needs the current rank-to-rank effects, prices and any item gates. Keep uncommitted points until a useful next purchase is clear; do not interpret a published maximum effect as the gain from your next level.
+Use the saved **54.4K shared points** as one budget. The exact spending limit still needs the current rank-to-rank effects, prices and any item gates. Keep uncommitted points until a useful next purchase is clear; do not interpret a published maximum effect as the gain from your next level.
 
 ### Your next hero purchases, in order
 
 1. Keep the Mulan/Attila archer pair as the default damage formation. Use Josephine when recovery limits repeated fights.
 2. Hold Mulan at her reached level 40; the commander milestone is complete. Attila is already 38 with both slots equipped; keep him supporting while Mulan leads.
-3. Start with the active pair's next useful rank using the table above. Include working economy skills when the time saving helps a real collection. The saved **78.6K skill points are one shared balance**; retain room for the selected partner and avoid automatic 5/10/15 batches.
+3. Start with the active pair's next useful rank using the table above. Include working economy skills when the time saving helps a real collection. The saved **54.4K skill points are one shared balance**; retain room for the selected partner and avoid automatic 5/10/15 batches.
 4. Spend available talent points on useful reachable nodes for both active heroes. Keep Mulan's working allocation and the gatherers' economy builds; talent points are separate from skill points.
 5. Reassess after the useful unlock or upgrade. No automatic level 50/56 push, reserve leveling or reset is required.
 
@@ -443,7 +447,7 @@ The large circles are milestones along the tree. The small circles around them a
 3. If a useful node needs a connection, buy only the required connecting ranks. **0/2 means no ranks learned; 1/2 means one learned with one remaining; 2/2 means full.** You do not have to finish every small node around a large circle before continuing: Intrepid is already active while nearby nodes remain 0/2.
 4. Open **Strength in Numbers**, the next planned central milestone, and check its current level and spent-point requirements. Work toward it with useful combat purchases; do not level solely for an unpriced later milestone. Leave **Crushing Blow, War Hardened and Bulwark** for their later gates.
 5. Keep **Field Battle XP** optional for tribe leveling. Skip optional gathering, siege and rally-only purchases for Mulan’s current field-combat role. Choose protection when battle results show survival is the problem.
-6. The blue-star balance is **0**. Keep the working allocation and do not plan a purchase from that empty balance. Its currency remains separate from the shared 78.6K skill points; check the next node’s actual requirements after leveling.
+6. The blue-star balance is **0**. Keep the working allocation and do not plan a purchase from that empty balance. Its currency remains separate from the shared 54.4K skill points; check the next node’s actual requirements after leveling.
 
 **Next useful detail:** the tooltips for the unlearned combat candidates beside Intrepid Warrior, plus Strength in Numbers’ lock requirements. The names, effects and activation of your current early talents are already known; you do not need to show them again.
 
@@ -470,7 +474,7 @@ The large circles are milestones along the tree. The small circles around them a
 ### Step 3 — hold Mulan 40 and improve the working formation
 
 1. Mulan is **40**, with Attila **38** supporting. The short level-40 target is complete; pause further XP until a defined benefit justifies it. Her previously displayed automatic commander milestone is skill 20; ordinary skill slots were not reopened.
-2. Tome inventory and Mulan’s exact current XP are not refreshed. Do not spend more books to complete an already reached target or treat the saved tome stock as current after leveling.
+2. Shared visible XP tomes total **7,697,500**; Mulan’s exact current XP is not refreshed. Do not spend more books to complete an already reached target or allocate the same shared tome stock twice.
 3. Keep **Armor Piercer 8 + Infuriation 1** as her last confirmed equipped skills. Compare useful ordinary upgrades with Starchaser 8; no automatic level 56 push or combat talent reset.
 4. Mulan/Attila are currently gathering with **6,261/25,500 T3 archers**. Recall when combat needs them, then replenish using current available troops and inspect the hospital.
 5. Keep her last confirmed gear allocation and one completed star. Price a compatible chest piece only if useful; gear, medal stock and talent points have not been reopened after leveling.
@@ -478,9 +482,9 @@ The large circles are milestones along the tree. The small circles around them a
 
 ### Step 4 — allocate the shared skill-point stock
 
-1. Treat the **78.6K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
+1. Treat the **54.4K skill points** as one shared budget. Choose the partner first, then inspect the next upgrade’s actual price and effect.
 2. Compare **Mulan’s Starchaser 8 → 9**, **Armor Piercer 8 → 9** and **Infuriation 1 → 2**. Compare actual effects and prices; level 1 alone does not prove best value.
-3. If using Attila, compare **Annihilator 8 → 9** with **Armor Piercer 8 → 9** and **Infuriation 1 → 2**. If using Josephine, compare **Warcry 10 → 11** with her equipped slot 2 → 3. The lower slot level alone does not prove better value.
+3. If using Attila, compare **Annihilator 8 → 9** with **Armor Piercer 8 → 9** and **Infuriation 1 → 2**. If using Josephine, compare **Warcry 10 → 11** with her equipped Sunder 2 → 3. The lower slot level alone does not prove better value.
 4. Spend on Rani’s signature or equipped skill, both level 4, only if she remains active. Save the rest for useful equipped-skill improvements and the selected partner; do not divide the balance among all 23 heroes.
 5. Give gatherers’ actual economy skills a budget only when the next gain improves worthwhile trips. Save points on their combat signatures. Skill points, talent points, scrolls and medals are separate resources.
 
@@ -572,7 +576,7 @@ Keep the city and research queues moving while playing these modes. Use the curr
 
 ## Missing information — make the next upgrade clearer
 
-**TC 16, Imperial Age and the fourth-march unlock are complete.** All four marches are gathering. Next decisions are Walls 16/Market 16, collecting paid archer research and replenishing the main formation before combat. Shared skill points are 78.6K and shown hero cap 65. The following gaps are only those that change a next purchase or deployment.
+**TC 16, Imperial Age and the fourth-march unlock are complete.** All four marches are gathering. Next decisions are Walls 16/Market 16, collecting paid archer research and replenishing the main formation before combat. Shared skill points are 54.4K and shown hero cap 65. The following gaps are only those that change a next purchase or deployment.
 
 ### First for PvE — diagnose the two defeats
 

@@ -15,7 +15,7 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Marches / heroes|4 deployed, all gathering; two heroes per formation; third slot locked until TC 17|
 |Stamina / merits|100/100 natural; item stock not refreshed; current combined stamina unknown. Merits 11|
 |Banked wood / food / stone / gold|540K / 122K / 143K / 35K, displayed rounded bank|
-|Shared skill points|About 78.6K|
+|Shared skill points|About 54.4K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
 Resource abbreviations are rounded. Bank is refreshed in the technology panel. Resource items and speedup stocks are last recorded and not reopened; current combined resource totals are unknown. Epic Skill Scroll stock is 31 and Rare Skill Scroll stock is 0; other scroll stocks, resource denominations and new purchase prices remain unshown; visible XP-book and Mulan-medal counts are recorded in the hero reference. Paid TC 16 is excluded from new spending budgets.
@@ -144,7 +144,7 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 
 ## Hero roster
 
-23 owned heroes, including Miyamoto Musashi at level 1. His panel shows cap **65**; check the selected main hero before committing to a level 56 route. Skill points: **about 78.6K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
+23 owned heroes, including Miyamoto Musashi at level 1. His panel shows cap **65**; check the selected main hero before committing to a level 56 route. Skill points: **about 54.4K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
@@ -195,15 +195,15 @@ Talent access is open on the level-25/30 heroes and locked until 20 on Axel and 
 
 Mulan has one completed star (Rank I), with partial Rank II progress not quantified. Current Advance preview shows a +2.5 Might step, locked Rank II troop damage +2.5%, and 0/8 Hua Mulan Medals for the next step. Eight medals is not established as the whole-rank bill; universal medal stock remains unknown. Equipped skills are now confirmed: Armor Piercer 8 in slot 1 and Infuriation 1 in slot 2. Armor Piercer displays 20% activation, triggers after a normal attack, deals Might damage and reduces all enemy heroes’ Armor for 3s. Exact damage/debuff amount and next-level effect are unshown. Ordinary 8 → 9 has a 580-point planning budget; skill Advance costs are separate. Other four pool options are locked. Starchaser remains 8 and commander skill 15.
 
-Mulan is level 40, cap 65 last recorded. Exact current XP and individual capacity are not reopened; her march with Attila has capacity 25,500. Commander skill 20 follows the previously displayed automatic level-40 milestone, rather than a reopened skill tooltip. Signature/customizable levels remain last confirmed 8/8/1. XP tome inventory is not refreshed after leveling; the last recorded visible shared 7.820M is not a current spendable balance. Mulan has three equipped blue-quality pieces at level 1 (head, hands and boots); chest slot is empty. Names, stats, unit compatibility, material costs and exact equipment star state remain unshown. Do not identify the old forged hood as one of these pieces without its name.
+Mulan is level 40, cap 65 last recorded. Exact current XP and individual capacity are not reopened; her march with Attila has capacity 25,500. Commander skill 20 follows the previously displayed automatic level-40 milestone, rather than a reopened skill tooltip. Signature/customizable levels remain last confirmed 8/8/1. The shared visible tome inventory is 7,697,500 XP; count it once across heroes. Mulan has three equipped blue-quality pieces at level 1 (head, hands and boots); chest slot is empty. Names, stats, unit compatibility, material costs and exact equipment star state remain unshown. Do not identify the old forged hood as one of these pieces without its name.
 
 Attila is 38/65, XP 500/160,500, capacity 7,800 and zero completed stars. Commander/signature/slots are 15/8/8/1, with Armor Piercer 8 and Infuriation 1 equipped. Armor Piercer displays 20% activation and after-normal-attack Might damage plus all-enemy-hero Armor reduction for 3s; exact effect values are unshown; ordinary 8 → 9 has a 580-point planning budget. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight remain locked. Four blue-quality level-1 pieces are equipped (head, hands, chest and boots); names, stats and upgrade prices are not shown.
 
 Attila’s next advance preview shows +2 Might and 0/3 Attila Medals for the next step. His first completed-star Annihilator evolution remains locked: when Annihilator activates, increase the commander’s Might by 50 (Might bonus) for 3s. Do not count that effect as active, assume a three-medal whole-star price or infer universal medal stock. His hero level 40 automatically upgrades commander skill 15 → 20, but that commander skill does not apply while Mulan leads. Mulan 40 is complete; Attila holds at 38 in the support role unless a distinct benefit justifies further levels. Remaining XP to Attila 39 is 160,000; the next step to 40 is unshown.
 
-Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1. Mastery upper-right small node is 1/2 and immediately-right is 0/2; four adjacent Intrepid branch nodes show 0/2. Their exact names, effects and costs are unshown and are not identified from icons. His displayed blue-star balance is 2, separate from Mulan’s displayed 0 and the shared 78.6K skill points. Read the currency and node tooltip before prescribing exact spending; no reset is recommended.
+Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1. Mastery upper-right small node is 1/2 and immediately-right is 0/2; four adjacent Intrepid branch nodes show 0/2. Their exact names, effects and costs are unshown and are not identified from icons. His displayed blue-star balance is 2, separate from Mulan’s displayed 0 and the shared 54.4K skill points. Read the currency and node tooltip before prescribing exact spending; no reset is recommended.
 
-Mulan leads Attila in deployed gathering march 1, 6,261/25,500 T3 archers, load 540,012 and gathering bonus 13%. XP tomes are one shared inventory across heroes; the saved 7.820M visible-row total is not refreshed after Mulan leveling.
+Mulan leads Attila in deployed gathering march 1, 6,261/25,500 T3 archers, load 540,012 and gathering bonus 13%. XP tomes are one shared inventory across heroes; the latest visible-row total is 7,697,500 XP, counted once.
 
 ## PvE progression and defense selection
 
@@ -214,6 +214,26 @@ Mulan leads Attila in deployed gathering march 1, 6,261/25,500 T3 archers, load 
 
 Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island formation and cards remain unrecorded.
 
+## Rani’s current setup
+
+Rani Durgavati is 25/65, XP 57,900/86,500, individual capacity 5,200, zero completed stars. Commander/signature/customizable levels are 15/4/4/locked. Sunder 4 is confirmed equipped in slot 1: 20% activation, after a normal attack deals Might damage and inflicts rout, dealing Might damage each second for 3s. Exact damage and next-level effect are unshown. Armor Piercer is marked for locked slot 2 and is not active; Bloodthirst, Spirited Pursuit, King’s Blade and Warrior’s Hymn are also locked. Warrior Queen remains 4; its next-hero support scope does not make Sunder a gathering effect.
+
+Military Tactics Mastery is 1/1. Upper-right and immediately-right small nodes are 0/2; two lower branch nodes are 0/2. Lit left-side nodes have no visible names or rank counters; do not identify them or infer full ranks from icons. Lower central node is partly visible and locked, with identity unconfirmed. Displayed blue-star balance is 0. Keep the combat allocation; no reset or additional talent purchase prescribed.
+
+All four gear slots are empty. Next hero advancement step shows +1 Might and Rani Durgavati Medals 0/3; three short for this step, not a complete first-star bill. First-star Warrior Queen Might-increase enhancement of 30 points remains locked. Universal legendary medal stock is unshown. XP to level 26 is 28,600. Hero 40 automatically upgrades commander skill 15 → 20; no gathering benefit is established and the commander skill does not apply in a support position.
+
+Keep 25 in the current Josephine/Rani gathering pair and as the planned Derrick partner after TC 17. Consider hero 38 for Armor Piercer only for a defined active combat role, not for gathering. Shared 54.4K skill points and visible tomes of 105 ×500, 365 ×1,000, 393 ×10,000 and 67 ×50,000 match the current 7,697,500 XP inventory; count each stock once. No changes to deployment, other heroes or spending inferred.
+
+## Josephine’s current setup
+
+Josephine is 30/65, XP 17,800/112,500, individual capacity 6,200, three completed stars with partial Rank IV progress unquantified. Commander/signature/customizable levels are 15/10/2/locked. Sunder 2 is confirmed equipped in slot 1: 20% activation, after a normal attack deals Might damage and inflicts rout that deals Might damage each second for 3s. Exact numeric damage and next-level effects are unshown. Infuriation is marked for locked slot 2, not active; Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack are also locked. Warcry remains 10; ordinary Sunder leveling and skill Advance are separate purchases.
+
+Military Tactics Mastery is 1/1. The top adjacent small node shows 1/2, immediately-right 0/2, and two lower branch nodes 0/2; small-node names/effects are unshown. The lower central node is partially visible and active but its name/rank is not established by this view. Displayed blue-star balance is 1, separate from the shared 54.4K skill points. Do not infer all talent ranks from lit icons, total points or a new named route; keep her combat allocation without a reset.
+
+All four gear slots are empty. Next hero advancement step shows +2 Might and Josephine Medals 22/25, three short for that step, not the entire fourth-star bill. Rank IV’s 2.5% troop damage reduction remains locked. Universal legendary medal stock is unshown. XP to level 31 is 94,700. Level 40 automatically upgrades commander skill 15 → 20; that leader-only milestone is not required for her future support role under Mulan.
+
+Keep 30 for current gathering with Rani, the recovery alternative and the planned TC 17 third hero. Warcry 10 and Sunder 2 are combat skills, not gathering upgrades. Consider hero 38 for the Infuriation pool only when she needs that additional combat slot; no automatic 40 push, combat signature spending for gathering or medal purchase now. Four-march deployment details remain the last observed troop-editor state. Shared visible XP tomes total 7,697,500 and are one inventory; the balance change does not establish which heroes or skills received materials.
+
 ## Nino’s gathering setup
 
 Nino is level 25/65, XP 4,000/86,500, capacity 5,200, zero completed stars with partial Rank I progress unquantified. Skills are commander 15, signature 6, Rapid Gathering 1 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and +8.20% gathering speed for all resources. Its separate skill Advance preview offers +9.70% for 20 Rare Skill Scrolls; shared stock is 0, so blocked. This matches Narses’s quote but does not establish shared skill progression. No purchase recorded. Ordinary level 1 → 2 planning budget is 110 skill points; exact next effect remains unconfirmed. Activation is not +100% speed. Surprise Attack is marked for the locked second slot and is not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver are locked.
@@ -222,7 +242,7 @@ All four gear slots are empty. Military Tactics Mastery is 1/1; immediately-left
 
 Next advancement step shows +1 Strategy and Nino Medals 2/3, one short for this step, not a full-star bill. The first completed-star bonus increases Combo Strike activation chance by 2.5% and remains locked. Universal epic medal stock is unshown. His level-40 commander upgrade 15 → 20 does not establish a gathering benefit. Hold level 25 alongside Cleopatra and compare actual Rapid Gathering 1 → 2 with Efficient Harvest 4 → 5 before spending; defer combat signature, medal and commander investment for the economy role.
 
-XP to level 26 is 82,500. The four visible tome stacks match the last-recorded 7.820M shared inventory, not refreshed after Mulan leveling, counted once. Nino supports Cleopatra in deployed gathering march 3; current load 540,063, gathering bonus 60%, target (1357,201). Cargo and resource type remain unknown.
+XP to level 26 is 82,500. The shared visible tome inventory is 7,697,500 XP, counted once. Nino supports Cleopatra in deployed gathering march 3; current load 540,063, gathering bonus 60%, target (1357,201). Cargo and resource type remain unknown.
 
 ## Cleopatra’s gathering setup
 
@@ -232,7 +252,7 @@ One blue-quality level-1 headpiece is equipped; hands, chest and boots are empty
 
 Next advancement step shows +2 Strategy and Cleopatra Medals 2/8, six short. The first completed-star bonus increases Mesmerization’s damage rate by 30% and remains locked; eight medals is not a full-star bill. Her level-40 commander upgrade 15 → 20 is visible but does not establish a gathering benefit. Hold level 25 and combat advancement for the economy role. XP to level 26 is 53,000.
 
-Cleopatra leads Nino in gathering march 3, 6,402/19,900 units, load 540,063 and gathering bonus 60%; target (1357,201). Cargo and resource type remain unshown. The four visible tome stacks match the last-recorded 7.820M shared inventory, not refreshed after Mulan leveling and are counted once.
+Cleopatra leads Nino in gathering march 3, 6,402/19,900 units, load 540,063 and gathering bonus 60%; target (1357,201). Cargo and resource type remain unshown. The shared visible tome inventory is 7,697,500 XP, counted once.
 
 ## Narses’s gathering setup
 
@@ -242,7 +262,7 @@ All four gear slots are empty. Military Tactics Mastery is 1/1; the immediately-
 
 Next advancement preview: +1 Might, Narses Medals 3/8, five short for the next step; Rank II troop damage +2.5% remains locked. Eight medals is not a full-rank cost. His level-40 commander upgrade 15 → 20 does not establish a gathering benefit. Keep him 25 alongside Darius for the economy job; combat signature, medals and combat gear remain lower priority without an active combat need.
 
-XP to level 26 is 82,500. Latest visible shared XP tomes are 106 ×500, 497 ×1,000, 392 ×10,000 and 67 ×50,000 = 7,820,000 XP, counted once across heroes. Narses supports Darius in gathering march 2: target (1344,183), load 540,029 and gathering bonus 55%; cargo/resource type unshown.
+XP to level 26 is 82,500. Latest visible shared XP tomes are 105 ×500, 365 ×1,000, 393 ×10,000 and 67 ×50,000 = 7,697,500 XP, counted once across heroes. Narses supports Darius in gathering march 2: target (1344,183), load 540,029 and gathering bonus 55%; cargo/resource type unshown.
 
 ## Darius’s gathering setup
 
@@ -252,7 +272,7 @@ A blue-quality level-1 headpiece is equipped; hands, chest and boots are empty. 
 
 Advance preview: next step +1 Might, Darius Medals 5/8 (three short). Rank II troop damage +2.5% remains locked; eight medals is not the full-rank bill. Universal medal stock is unshown. Hero level 40 would automatically upgrade commander skill 15 → 20, but no gathering improvement is established by that milestone. Keep him at 25 for the economy job; combat leveling and medals remain lower priority.
 
-XP to level 26 is 53,000. The saved 7.820M tome inventory is shared and not refreshed after Mulan leveling. Darius leads Narses in gathering march 2, 7,133/19,900 units, load 540,029, gathering bonus 55%, target (1344,183); cargo/resource type unshown.
+XP to level 26 is 53,000. The visible 7,697,500 XP tome inventory is shared and counted once. Darius leads Narses in gathering march 2, 7,133/19,900 units, load 540,029, gathering bonus 55%, target (1344,183); cargo/resource type unshown.
 
 Cleopatra and Darius each have a quoted Efficient Harvest Advance costing 20 of the same 31 Epic Skill Scrolls. The stock covers one, not both; either purchase would leave 11. Both offer +1.80 percentage points to their skill contribution. Prioritize Cleopatra while her march actively gathers the bottleneck wood; choose Darius instead if his active march is addressing the more urgent shortage. No completed skill Advance or spending inferred.
 
@@ -264,4 +284,4 @@ VIP 6 contributions are building speed 3%, gathering speed 8%, each resource pro
 
 ## Four-march development policy
 
-Observed march 4 remains Josephine 30 → Rani 25, gathering. Recommended next economy XP target is King Derrick 1 → 25 for Efficient Harvest; then Josephine 30 + Derrick 25 archers, after the current march returns. No leveling or skill acquisition is recorded. Keep Josephine’s combat talents for her recovery role. At TC 17 recommend Mulan 40 + Attila 38 + Josephine 30 and move march 4 to Derrick 25 + Rani 25. Keep Darius/Narses and Cleopatra/Nino at 25. Existing march 4 can continue until Derrick is funded; current tome stock is unknown. Queen Dido, Yi Sun-shin and Léo remain later options rather than simultaneous new leveling projects.
+Observed march 4 remains Josephine 30 → Rani 25, gathering. Recommended next economy XP target is King Derrick 1 → 25 for Efficient Harvest; then Josephine 30 + Derrick 25 archers, after the current march returns. No leveling or skill acquisition is recorded. Keep Josephine’s combat talents for her recovery role. At TC 17 recommend Mulan 40 + Attila 38 + Josephine 30 and move march 4 to Derrick 25 + Rani 25. Keep Darius/Narses and Cleopatra/Nino at 25. Existing march 4 can continue until Derrick is funded; visible shared tome stock is 7,697,500 XP. Queen Dido, Yi Sun-shin and Léo remain later options rather than simultaneous new leveling projects.

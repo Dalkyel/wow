@@ -22,8 +22,8 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Universal legendary medals|Concentrate on a chosen core hero’s useful next rank.|
 |Universal epic medals|Use for an active specialist’s worthwhile next rank.|
 |Hero-specific medals|Use when that hero’s next rank helps the plan; time to events when convenient.|
-|Hero XP tomes|Mulan is already 40; hold further XP and keep Attila 38. Tome balance is not refreshed after Mulan leveling. Keep gatherers at 25 unless a specific benefit pays off.|
-|Skill points|About 78.6K shared. Compare Mulan first, then the selected partner; retain budget for useful equipped skills and the selected partner.|
+|Hero XP tomes|Mulan is already 40; hold further XP and keep Attila 38. Visible shared tomes total 7,697,500 XP. King Derrick 25 remains the named economy target; count the stock once. Keep gatherers at 25 unless a specific benefit pays off.|
+|Skill points|About 54.4K shared. Compare Mulan first, then the selected partner; retain budget for useful equipped skills and the selected partner.|
 |Empire Coins|Preserve 6,000. Spend the remaining 6,060 only for a clear useful milestone.|
 |Stamina items|Save non-expiring items for worthwhile rewards; spend natural regeneration regularly.|
 |Recruitment tokens|Take free pulls; time optional tokens to attainable rewards when waiting is cheap.|
@@ -150,7 +150,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 |---|---|---|
 |Mulan 40|Level 40 reached; hold further XP; both customizable slots are equipped.|Keep activated Mastery 1/1, Intrepid Warrior 1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full 2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
 |Attila 38|Hold 38 as support; his level-40 commander upgrade applies only when he leads.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
-|Josephine 30|Target 38 after Mulan if selected; otherwise hold for the planned TC 17 sustain slot.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
+|Josephine 30|Hold for gathering and planned TC 17 support. Consider 38 for Infuriation only when an active combat job needs that slot; no automatic 40 target.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
 |Rani 25|Hold at 25 as fallback; target 38 only for an active role needing its unlock.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
 |Darius 25 / Narses 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
 |Cleopatra 25 / Nino 25|Hold at 25 unless a reachable economic node is worth its XP.|Connected Gathering Speed → Gather Resources; safety nodes only for a relevant benefit or required connection.|
@@ -161,7 +161,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 
 Follow the connected tree and spend only the points actually available. Support heroes contribute talents too. Check scope and one-copy restrictions before duplicating troop effects. Read the reset price before changing a build. **Shown cap 65 permits planning level 56 skills; actual hero level, lock and cost still matter.**
 
-## Your 78.6K skill-point spending cheat sheet
+## Your 54.4K skill-point spending cheat sheet
 
 **XP priority:** Mulan 40 reached; hold further XP; Attila is already 38. **Skill priority:** useful equipped/signature upgrades for the active Mulan/Attila pair. Josephine is the recovery alternative; gatherers stay at 25. These are parallel choices using different resources.
 
@@ -175,7 +175,7 @@ Follow the connected tree and spend only the points actually available. Support 
 |Mulan — Armor Piercer 8 and Infuriation 1|Budget 580 for 8 → 9 and 110 for 1 → 2; compare useful effects.|No automatic preference for the lowest slot.|
 |Attila — Annihilator 8 and Armor Piercer 8|Budget 580 points for each 8 → 9 candidate.|Buy an actual useful effect; star evolution uses a separate medal budget.|
 |Attila — Infuriation 1, equipped|Budget 110 points for 1 → 2; no new acquisition.|Retain budget; no automatic skill 5/10 target.|
-|Josephine — Warcry 10 / equipped slot 2|10 → 11 / 2 → 3 only when she is active.|Hold while unused; recovery need decides her priority.|
+|Josephine — Warcry 10 / Sunder 2|10 → 11 / 2 → 3 only when she is active.|Hold while unused; recovery need decides her priority.|
 |Cleopatra / Darius — economy slots 4 / 5|Efficient Harvest is equipped on both: allow 260 for Cleopatra 4 → 5 and 330 for Darius 5 → 6; choose by useful work.|Fund only a useful gathering-time saving; no automatic level 10 target.|
 |Nino / Narses — economy slots 1|Rapid Gathering 1 is confirmed equipped on both; budget 110 points each for ordinary 1 → 2; Advance is separate.|Improve working marches, especially the bottleneck resource; no universal level 5 baseline.|
 |Unused reserves / gatherers' combat signatures|None until a combat job exists.|Keep current levels.|
@@ -183,7 +183,7 @@ Follow the connected tree and spend only the points actually available. Support 
 
 **Default priority:** useful Mulan/Attila combat improvement, Attila’s already-equipped Infuriation, then worthwhile economy gains on working marches. Use Josephine when recovery is the active need. **Do not batch-buy to 5, 10 or 15 just to match a target.**
 
-The displayed 78.6K is a rounded shared balance. Ordinary level planning budgets are 110 points for 1 → 2, allow 260 for 4 → 5, 330 for 5 → 6, and 580 for 8 → 9. Check the confirmation locally; report only a material difference. Scroll Advance, talent points and hero medals have separate budgets.
+The displayed 54.4K is a rounded shared balance. Ordinary level planning budgets are 110 points for 1 → 2, allow 260 for 4 → 5, 330 for 5 → 6, and 580 for 8 → 9. Check the confirmation locally; report only a material difference. Scroll Advance, talent points and hero medals have separate budgets.
 
 ## Shops and optional spending
 
@@ -203,7 +203,7 @@ Spend toward a useful milestone. Compare prices within the same currency; a disc
 
 |Currency or token|Recommended policy|
 |---|---|
-|Alliance Coins|Keep a usable emergency shield or relocation option. Building 19d 06h 21m and research 15d 09h 31m are already stocked; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 78.6K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
+|Alliance Coins|Keep a usable emergency shield or relocation option. Building 19d 06h 21m and research 15d 09h 31m are already stocked; defer more until a quoted gap appears. Compare useful selected-hero materials with existing stock. With about 54.4K points already saved, check upgrade costs before buying more. XP needs a chosen level target; ordinary resources and random recruitment are lower priority.|
 |Empire Coins|VIP 6 complete. Keep 6,000 of 12,060 in reserve; 6,060 remains for a defined useful milestone. Avoid routine coin timer finishes, resources and scattered spins.|
 |Tactic Coins|Compare useful skill points with materials for equipment you can actually forge and use. Buy XP for a chosen unlock; collect mode income regularly.|
 |Arena Silver|Compare useful selected-hero medals and skill points. Save gear or ring purchases for an available system and a named upgrade. Use free attempts before considering extra entries.|
@@ -367,7 +367,7 @@ These are VIP contributions, not refreshed total account bonuses. Current VIP XP
 
 ## Mulan’s current next steps
 
-1. Hold Mulan at reached hero level 40. The commander milestone is complete; exact current XP and tome balance are not refreshed.
+1. Hold Mulan at reached hero level 40. The commander milestone is complete; exact current XP is unshown; shared visible tomes total 7,697,500 XP.
 2. Keep Armor Piercer 8 and Infuriation 1 equipped. Compare their next normal-level effects and costs with Starchaser 8 → 9; no automatic skill 5/10/15 target.
 3. Keep Military Tactics Mastery 1/1 and Intrepid Warrior 1/1. Blue-star balance is 0; do not reset merely to fill optional ranks.
 4. Inspect a compatible chest piece before further gear spending. Head, gloves and boots are blue level 1 and equipped; chest is empty.
@@ -424,3 +424,27 @@ These are VIP contributions, not refreshed total account bonuses. Current VIP XP
 |Talents|Mastery 1/1, left small node 2/2 with unconfirmed name, blue-star balance 0. Keep the allocation.|
 |Advancement:2/3 Nino Medals|First star incomplete; one short for the next step. Hold combat medal spending while gathering.|
 |Gear|Four empty slots. Fund only a demonstrated useful gathering or safety effect.|
+
+## Josephine — preserve recovery support
+
+|Decision|Current policy|
+|---|---|
+|Hero 30 / Warcry 10|Hold while gathering; retain as Mulan’s recovery alternative and planned TC 17 support.|
+|Sunder 2|Equipped, combat-only normal-attack follow-up and 3s rout. Compare 2 → 3 only for a combat job.|
+|Infuriation / slot 2|Locked; hero 38 is a conditional combat unlock, not a gathering target.|
+|Talents|Mastery 1/1, blue-star balance 1. Keep combat allocation; read a named reachable node before spending.|
+|Hero advancement 22/25 medals|Three short for the next step, not the full fourth star. Damage reduction at Rank IV remains locked; save universal medals.|
+|Gear|All four slots empty. Equip useful compatible owned combat gear when she needs the role; no gear spending merely to gather.|
+|Hero 40|Commander 15 → 20 milestone is for leading; lower priority as planned Mulan support.|
+
+## Rani — hold the current support investment
+
+|Decision|Current policy|
+|---|---|
+|Hero 25 / Warrior Queen 4|Hold for current gathering and future Derrick pairing. Combat support is directed to the next hero; no gathering speed from the signature.|
+|Sunder 4|Equipped, 20% activation, normal-attack Might damage plus 3s rout. Keep; no upgrade solely for gathering.|
+|Armor Piercer / slot 2|Locked; 38 is a conditional combat unlock, not the next economy XP target.|
+|Talents|Mastery 1/1, blue-star balance 0. Keep allocation; no reset.|
+|Hero advancement 0/3 medals|First star incomplete; Might enhancement locked. Save universal medals; three is the next-step quote.|
+|Gear|Four empty slots. Fund useful compatible gear only for an actual combat job.|
+|Hero 40|Commander 15 → 20 milestone does not improve gathering or activate from support.|
