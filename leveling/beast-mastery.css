@@ -50,7 +50,7 @@
 @media(max-width:1000px){.combat-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.combat-decisions{grid-template-columns:1fr}}
 @media(max-width:600px){.combat-flow,.combat-responses{grid-template-columns:1fr}.combat-flow li,.combat-decisions article{padding:18px}.combat-prep{align-items:flex-start;flex-direction:column;gap:10px}}
 @media print{.combat-flow,.combat-decisions,.combat-responses{display:block}.combat-flow li,.combat-decisions article,.combat-responses article{break-inside:avoid;background:none;border:1px solid #bbb;margin:12px 0}.combat-step,.combat-prep span,.combat-responses h4{color:#222}.button-reference{min-width:0}.button-reference th,.button-reference td{min-width:0;font-size:10px}.combat-flow p,.combat-decisions p,.combat-responses p{color:#222}}
-/* The current guide has four destinations; long-form reference stays collapsed. */
+/* The current guide has five destinations; long-form reference stays collapsed. */
 .guide-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0 8px}
 .guide-overview a{display:flex;gap:16px;align-items:center;padding:18px;border:1px solid #819d9c55;border-radius:6px;background:#819d9c0b;text-decoration:none}
 .guide-overview a:hover{border-color:#c9933a;background:#c9933a10}.guide-overview strong{color:#edc57d;font-size:22px}.guide-overview span{font-size:18px;color:#e0d5bb}.guide-overview small{display:block;font-size:13px;color:#aebeb6;margin-top:3px}

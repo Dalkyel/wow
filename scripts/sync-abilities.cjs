@@ -13,15 +13,15 @@ function renderAbilities(data) {
       return `<a href="#ability-source-${escape(id)}">${escape(sources.get(id).title)}</a>`;
     }).join(' · ');
     const audit = a.audit ? `<details class="ability-audit"><summary>Mechanics check · ${a.audit.status === 'group-contents-unconfirmed' ? 'expand group in game' : 'reviewed ' + escape(a.audit.checkedOn)}</summary><p>${escape(a.audit.mechanics)}</p></details>` : '';
-    return `<tr><th scope="row">${escape(a.name)}</th><td>${escape(a.category)}<br>${a.rank === null ? 'No numeric rank shown' : 'Rank ' + a.rank}<br><small>${escape(a.kind)} · ${escape(a.sourceImage)}</small></td><td>${escape(a.rotationRole)}${a.macroAnchor ? ` <a href="#${escape(a.macroAnchor)}">${a.buttonType === 'spell' ? 'Open spell button' : 'Open macro'} →</a>` : ''}${audit}${citations ? `<br><small>${citations}</small>` : ''}</td></tr>`;
+    return `<tr><th scope="row">${escape(a.name)}</th><td>${escape(a.category)}<br>${a.rank === null ? 'Rank unconfirmed' : 'Rank ' + a.rank}<br><small>${escape(a.kind)}</small></td><td>${escape(a.rotationRole)}${a.macroAnchor ? ` <a href="#${escape(a.macroAnchor)}">${a.buttonType === 'spell' ? 'Open spell button' : 'Open macro'} →</a>` : ''}${audit}${citations ? `<br><small>${citations}</small>` : ''}</td></tr>`;
   }).join('\n');
   return `<section id="known-abilities" class="section" aria-labelledby="known-abilities-title">
 <p class="eyebrow">SPELLBOOK &amp; PURCHASE OBSERVATIONS · ${escape(data.observedOn)}</p><h2 id="known-abilities-title">Your confirmed abilities &amp; button cross-reference.</h2>
-<p>${escape(data.observationSummary)} Numeric ranks come from the photos; combat roles come from the linked research. <a href="abilities.json">Open the ability database (JSON)</a>.</p>
+<p>${escape(data.observationSummary)} Combat roles and recommendations are supported by the linked research. <a href="abilities.json">Open the ability database (JSON)</a>.</p>
 <p>${escape(data.coverageSummary)}</p>
 ${data.auditSummary ? `<aside class="callout"><strong>${data.auditSummary.reviewedEntries} / ${data.entries.length} recorded entries audited.</strong> ${escape(data.auditSummary.method)} ${escape(data.auditSummary.numericalLimits)}</aside>` : ''}
 <details><summary>Evidence limits</summary><ul>${data.limitations.map(x=>`<li>${escape(x)}</li>`).join('')}</ul></details>
-<div class="table-scroll"><table class="button-reference"><caption>Visible entry → photographed rank → role and macro</caption><thead><tr><th scope="col">Entry</th><th scope="col">Evidence</th><th scope="col">How to use it</th></tr></thead><tbody>${rows}</tbody></table></div>
+<div class="table-scroll"><table class="button-reference"><caption>Ability → recorded rank → role and macro</caption><thead><tr><th scope="col">Entry</th><th scope="col">Ability details</th><th scope="col">How to use it</th></tr></thead><tbody>${rows}</tbody></table></div>
 <details><summary>Research checked ${escape(data.researchCheckedOn)}</summary><ul>${data.sources.map(s=>`<li id="ability-source-${escape(s.id)}"><a href="${escape(s.url)}">${escape(s.title)}</a></li>`).join('')}</ul><p>Blizzard supports the Forever cooldown and trap changes. The leveling guide informs practical priorities; community spell references inform situational effects. Classic macro examples support command patterns only. The macros still need an in-game check.</p></details>
 </section>`;
 }

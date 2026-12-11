@@ -61,13 +61,13 @@
 .skill-list{margin:18px 0;font-size:16px}
 .skill-list>div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 14px;padding:9px 0;border-bottom:1px solid #ffffff12}
 .skill-list dd{color:#cfdec1;font-variant-numeric:tabular-nums}
-.photo-details,.armory-reference{margin-top:25px;padding:20px 24px;border:1px solid #c9933a44;border-radius:5px}
-.photo-details summary,.armory-reference summary{color:var(--gold-lt);cursor:pointer;font-family:'Cinzel',serif;font-size:16px}
-.photo-details summary:focus-visible,.armory-reference summary:focus-visible{outline:2px solid var(--gold-lt);outline-offset:6px}
-.armory-reference>p,.photo-details>p{margin-top:15px}
+.record-details,.armory-reference{margin-top:25px;padding:20px 24px;border:1px solid #c9933a44;border-radius:5px}
+.record-details summary,.armory-reference summary{color:var(--gold-lt);cursor:pointer;font-family:'Cinzel',serif;font-size:16px}
+.record-details summary:focus-visible,.armory-reference summary:focus-visible{outline:2px solid var(--gold-lt);outline-offset:6px}
+.armory-reference>p,.record-details>p{margin-top:15px}
 .armory-reference .character-profile{width:100%;max-width:850px;margin:20px 0 0}
 .gear-list{display:grid;grid-template-columns:1fr 1fr;gap:15px 30px;margin:22px 0;font-size:17px}
 .gear-list dd{color:#cfdec1}
 @media(max-width:800px){.character-overview{grid-template-columns:1fr}}
-@media(max-width:480px){.snapshot-panel{padding:20px}.snapshot-stats,.gear-list{grid-template-columns:1fr}.photo-details,.armory-reference{padding:18px}.amount span{font-size:16px}}
+@media(max-width:480px){.snapshot-panel{padding:20px}.snapshot-stats,.gear-list{grid-template-columns:1fr}.record-details,.armory-reference{padding:18px}.amount span{font-size:16px}}
 @media print{.snapshot-panel{background:none}.snapshot-stats dd,.skill-list dd,.gear-list dd{color:#222}.character-profile{break-inside:avoid}.character-portrait-frame{display:none}}
