@@ -100,7 +100,8 @@
       "macroAnchor": "observed-blood-fury",
       "researchSources": [
         "racials"
-      ]
+      ],
+      "buttonType": "spell"
     },
     {
       "id": "shatter-curse",
@@ -113,7 +114,8 @@
       "macroAnchor": "observed-shatter-curse",
       "researchSources": [
         "racials"
-      ]
+      ],
+      "buttonType": "spell"
     },
     {
       "id": "throw",
@@ -312,7 +314,7 @@
       "sourceImage": "IMG_7781.heic",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Stop/recall first; place at feet to control an extra enemy. Existing damage may break freeze.",
+      "rotationRole": "Ctrl + slot 6: stop cast/attacks, recall pet and place Freezing Trap for control. Normal slot 6 places Immolation Trap without stopping the pet. Existing damage may break freeze.",
       "macroAnchor": "combined-control",
       "researchSources": [
         "blizzard-hunter"
@@ -325,8 +327,8 @@
       "sourceImage": "IMG_7795.heic",
       "rank": 2,
       "kind": "active",
-      "rotationRole": "Optional planned single-target damage trap; not mandatory in every ranged pull.",
-      "macroAnchor": "macro-fire-trap",
+      "rotationRole": "Normal slot 6: place Immolation Trap for damage while your pet keeps fighting. Ctrl + slot 6 chooses Freezing Trap and stops/recalls. Fire damage can break a freeze.",
+      "macroAnchor": "combined-control",
       "researchSources": [
         "blizzard-hunter"
       ],
@@ -455,7 +457,8 @@
       "macroAnchor": "observed-distracting",
       "researchSources": [
         "spell-reference"
-      ]
+      ],
+      "buttonType": "spell"
     },
     {
       "id": "hunters-mark",
@@ -496,7 +499,8 @@
       "researchSources": [
         "blizzard-hunter",
         "scorpid"
-      ]
+      ],
+      "buttonType": "spell"
     },
     {
       "id": "serpent-sting",
@@ -535,7 +539,8 @@
       "researchSources": [
         "trainer",
         "leveling"
-      ]
+      ],
+      "buttonType": "spell"
     },
     {
       "id": "track-elementals",
@@ -548,9 +553,10 @@
       "learnedEvidence": "User confirmed purchase; trainer lists level 26.",
       "rotationRole": "Optional scouting utility to find elementals. Same with Ctrl; keep outside the damage rotation.",
       "macroAnchor": "observed-track-elementals",
-      "researchSources": []
+      "researchSources": [],
+      "buttonType": "spell"
     }
   ],
   "observationSummary": "36 recorded entries from five photos, including three collapsed groups. December 10 purchases confirmed by you: Rapid Fire, Serpent Sting rank 4, Immolation Trap rank 2 and Track Elementals. The new image is a trainer listing; learned status comes from your purchase confirmation. Summon Hawk rank 1 was visible in the earlier spellbook.",
-  "coverageSummary": "Your main bar now includes slot 10: Rapid Fire. Serpent Sting and Immolation Trap macros keep rank-free spell names and use your newly learned ranks. Track Elementals has a separate optional utility macro. Feign Death, Intimidation and Bestial Wrath remain future or unconfirmed. Aspect and Pet Utilities were collapsed: their children still need a separate check."
+  "coverageSummary": "Your main bar has nine combined macros plus the ordinary Rapid Fire spell button in slot 10. Serpent Sting rank 4 works through your existing combined Sting/slow macro; Slot 6 places Immolation Trap rank 2 normally; Ctrl stops attacks, recalls the pet and places Freezing Trap. The fire branch keeps the pet fighting. Track Elementals uses an ordinary spellbook button. Feign Death, Intimidation and Bestial Wrath remain future or unconfirmed. Aspect and Pet Utilities were collapsed: their children still need a separate check."
 }

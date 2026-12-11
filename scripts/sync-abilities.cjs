@@ -12,10 +12,10 @@ function renderAbilities(data) {
       if (!sources.has(id)) throw new Error('Unknown research source: ' + id);
       return `<a href="#ability-source-${escape(id)}">${escape(sources.get(id).title)}</a>`;
     }).join(' · ');
-    return `<tr><th scope="row">${escape(a.name)}</th><td>${escape(a.category)}<br>${a.rank === null ? 'No numeric rank shown' : 'Rank ' + a.rank}<br><small>${escape(a.kind)} · ${escape(a.sourceImage)}</small></td><td>${escape(a.rotationRole)}${a.macroAnchor ? ` <a href="#${escape(a.macroAnchor)}">Open macro →</a>` : ''}${citations ? `<br><small>${citations}</small>` : ''}</td></tr>`;
+    return `<tr><th scope="row">${escape(a.name)}</th><td>${escape(a.category)}<br>${a.rank === null ? 'No numeric rank shown' : 'Rank ' + a.rank}<br><small>${escape(a.kind)} · ${escape(a.sourceImage)}</small></td><td>${escape(a.rotationRole)}${a.macroAnchor ? ` <a href="#${escape(a.macroAnchor)}">${a.buttonType === 'spell' ? 'Open spell button' : 'Open macro'} →</a>` : ''}${citations ? `<br><small>${citations}</small>` : ''}</td></tr>`;
   }).join('\n');
   return `<section id="known-abilities" class="section" aria-labelledby="known-abilities-title">
-<p class="eyebrow">SPELLBOOK &amp; PURCHASE OBSERVATIONS · ${escape(data.observedOn)}</p><h2 id="known-abilities-title">Your confirmed abilities &amp; macro cross-reference.</h2>
+<p class="eyebrow">SPELLBOOK &amp; PURCHASE OBSERVATIONS · ${escape(data.observedOn)}</p><h2 id="known-abilities-title">Your confirmed abilities &amp; button cross-reference.</h2>
 <p>${escape(data.observationSummary)} Numeric ranks come from the photos; combat roles come from the linked research. <a href="abilities.json">Open the ability database (JSON)</a>.</p>
 <p>${escape(data.coverageSummary)}</p>
 <details><summary>Evidence limits</summary><ul>${data.limitations.map(x=>`<li>${escape(x)}</li>`).join('')}</ul></details>

@@ -3,7 +3,7 @@
   const levelInput = document.getElementById('bm-level');
   const futureInput = document.getElementById('show-future');
   const stages = [...document.querySelectorAll('.level-stage')];
-  const cards = [...document.querySelectorAll('#macros .macro-card')];
+  const cards = [...document.querySelectorAll('#macros .macro-card, #macros .spell-card')];
   if (!levelInput || !futureInput) return;
 
   document.querySelectorAll('.level-tools, .macro-tools, .copy-macro').forEach(el => { el.hidden = false; });
@@ -27,7 +27,7 @@
   function updateCards() {
     cards.forEach(el => { el.hidden = !futureInput.checked && Number(el.dataset.minLevel) > previewLevel; });
     const visible = cards.filter(el => !el.hidden).length;
-    document.getElementById('macro-count').textContent = `${visible} of ${cards.length} macros shown · level ${previewLevel} preview. Talent and tome requirements are listed on each card.`;
+    document.getElementById('macro-count').textContent = `${visible} of ${cards.length} buttons shown · level ${previewLevel} preview. Talent and tome requirements are listed on each card.`;
   }
   function openAncestors(target) {
     for (let parent = target; parent; parent = parent.parentElement) {
@@ -39,7 +39,7 @@
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
     openAncestors(target);
-    if (target?.classList.contains('macro-card') && target.hidden) {
+    if (target?.matches('.macro-card, .spell-card') && target.hidden) {
       futureInput.checked = true;
       updateCards();
       target.scrollIntoView({ block: 'start' });
