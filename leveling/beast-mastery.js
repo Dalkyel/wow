@@ -29,12 +29,16 @@
     const visible = cards.filter(el => !el.hidden).length;
     document.getElementById('macro-count').textContent = `${visible} of ${cards.length} macros shown · level ${previewLevel} preview. Talent and tome requirements are listed on each card.`;
   }
+  function openAncestors(target) {
+    for (let parent = target; parent; parent = parent.parentElement) {
+      if (parent.tagName === 'DETAILS') parent.open = true;
+    }
+  }
   function revealHash() {
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
-    const disclosure = target?.closest('details');
-    if (disclosure) disclosure.open = true;
+    openAncestors(target);
     if (target?.classList.contains('macro-card') && target.hidden) {
       futureInput.checked = true;
       updateCards();
@@ -45,11 +49,10 @@
   futureInput.addEventListener('change', () => { updateCards(); });
   window.addEventListener('hashchange', revealHash);
   // A second click on the same hash does not dispatch hashchange.
-  document.querySelectorAll('a[href^="#macro-"]').forEach(link => {
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', () => {
       const target = document.getElementById(link.hash.slice(1));
-      const disclosure = target?.closest('details');
-      if (disclosure) disclosure.open = true;
+      openAncestors(target);
       if (target?.hidden) {
         futureInput.checked = true;
         updateCards();
