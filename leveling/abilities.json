@@ -1161,7 +1161,7 @@
       "sourceImage": "IMG_7801.heic",
       "rank": null,
       "kind": "active",
-      "rotationRole": "Start it after the pet engages. Move between shots, stop to fire, and verify range and ammunition. No-mana does not mean free ammunition.",
+      "rotationRole": "Normal slot 8 acquires an enemy when your target is missing or dead and starts shooting without Mark or a pet command; a living target is kept. For pet-first combat, Ctrl + 1, wait, then 8. Keep a separate target button to switch deliberately. Move between shots, stop to fire, and check range and ammunition.",
       "macroAnchor": "combined-free-attack",
       "researchSources": [
         "auto-timing"
@@ -1179,7 +1179,7 @@
         "checkedOn": "2026-12-10",
         "status": "mechanics-cross-checked",
         "mechanics": "Needs a brief stationary windup; movement can delay shots. It can overlap compatible casts such as Aimed.",
-        "recommendation": "Start it after the pet engages. Move between shots, stop to fire, and verify range and ammunition. No-mana does not mean free ammunition.",
+        "recommendation": "Normal slot 8 acquires an enemy when your target is missing or dead and starts shooting without Mark or a pet command; a living target is kept. For pet-first combat, Ctrl + 1, wait, then 8. Keep a separate target button to switch deliberately. Move between shots, stop to fire, and check range and ammunition.",
         "sourceIds": [
           "auto-timing"
         ]
@@ -1472,7 +1472,7 @@
     }
   ],
   "observationSummary": "Orken is level 28, confirmed by you. The four new spellbook photos show Aimed Shot rank 2 (was 1), Arcane Shot rank 4 (was 3), Mend Pet rank 3 (was 2), and newly recorded Frost Trap with no numeric rank shown. Other visible entries match the prior records. There are 37 recorded entries across nine source photos, including three collapsed groups and the earlier purchase-confirmed Track Elementals.",
-  "coverageSummary": "All 37 recorded entries have been reviewed against mechanics and the current level-28 setup. Three collapsed groups still need their children inspected: Aspect, Pet Utilities and Tracking. The bar stays nine macros plus Rapid Fire; ordinary single spells remain spellbook buttons. Slot 5 protects an active Mend Pet channel. Repeated damage buttons now require your selected living enemy; only the opener deliberately acquires the next target.",
+  "coverageSummary": "All 37 recorded entries have been reviewed against mechanics and the current level-28 setup. Three collapsed groups still need their children inspected: Aspect, Pet Utilities and Tracking. The bar stays nine macros plus Rapid Fire; ordinary single spells remain spellbook buttons. Slot 5 protects an active Mend Pet channel. Slots 2, 3, 4 and 9 require your selected living enemy. The opener and normal slot 8 can acquire an enemy when your target is missing or dead. Normal 8 starts Auto Shot without Mark or a pet command; Ctrl + 8 remains selected-target melee. Keep a separate enemy-selection button to cycle deliberately.",
   "level": 28,
   "levelConfirmedOn": "2026-12-10",
   "levelEvidence": "User explicitly confirmed Orken is level 28.",
