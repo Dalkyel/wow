@@ -12,7 +12,7 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Shared resource chests|Choose the missing resource and open only the amount needed. Count each shared stack once.|
 |Safe resource chests|Keep flexibility for major unlocks and recovery; use them when they fund a worthwhile step.|
 |Construction speedups|Finish a required build when a useful funded follow-up can start. Collect help first.|
-|Research speedups|Prioritize Health research and Deployable Troops for the fourth march; all Skilled unlocks are complete.|
+|Research speedups|Use after help on paid Archers’ Attack 2 rank 1 when timing matters; Health 3 and Deployable Troops 1 are complete.|
 |Training speedups|Use for a needed T3 promotion batch or required troop replacement.|
 |Healing speedups|Recover a force needed for an important alliance objective.|
 |Universal speedups|Use for the critical remainder after the correct specialized category.|
@@ -22,7 +22,7 @@ Use this while playing. The Progression guide gives the step-by-step city, econo
 |Universal legendary medals|Concentrate on a chosen core hero’s useful next rank.|
 |Universal epic medals|Use for an active specialist’s worthwhile next rank.|
 |Hero-specific medals|Use when that hero’s next rank helps the plan; time to events when convenient.|
-|Hero XP tomes|Target Mulan 40 for commander skill 15 → 20; Attila is already 38. Four visible tome stacks total 7.820M XP. Keep gatherers at 25 unless a specific benefit pays off.|
+|Hero XP tomes|Mulan is already 40; hold further XP and keep Attila 38. Tome balance is not refreshed after Mulan leveling. Keep gatherers at 25 unless a specific benefit pays off.|
 |Skill points|About 78.6K shared. Compare Mulan first, then the selected partner; retain budget for useful equipped skills and the selected partner.|
 |Empire Coins|Preserve 6,000. Spend the remaining 6,060 only for a clear useful milestone.|
 |Stamina items|Save non-expiring items for worthwhile rewards; spend natural regeneration regularly.|
@@ -38,20 +38,20 @@ Resource totals and five speedup categories are refreshed. Forging stock is last
 
 |Reserve or paid work|Recommended use|
 |---|---|
-|Wood:3.66M items,4.62M total|Use bank then matching items for a quoted new purchase; total includes items.|
-|Food:4.75M items,5.56M total|Allocate across city, research, promotions and recovery.|
-|Stone:3.02M items,3.47M total|Keep enough for Walls 16, Market 16 and TC 17; replenish against the next quote.|
-|Gold:2.83M items,4.38M total|Budget the next requirements alongside useful research and recovery.|
+|Wood:540K bank|Use bank then current matching items for a quoted purchase. Item balance and combined total need checking.|
+|Food:122K bank|Allocate across city, research, promotions and recovery.|
+|Stone:143K bank|Keep enough for Walls 16, Market 16 and TC 17; replenish against the next quote.|
+|Gold:35K bank|Budget the next requirements alongside useful research and recovery.|
 |Custom chests:65.2M shared value|Allocate once across choices; inspect selected-resource yield and open only the gap.|
-|Building:19d 06h 21m|Use for paid TC 16 after its 12/12 help, then useful funded prerequisites.|
-|Research:15d 09h 31m|Use after available help on paid Pikemen Health rank 3, then swordsmen rank 3 and deployment.|
+|Building:19d 06h 21m|Last recorded stock; use for useful funded Walls 16/Market 16 work after help, not completed TC 16.|
+|Research:15d 09h 31m|Last recorded stock, not refreshed. Use after available help on paid Archers’ Attack 2 rank 1 when useful.|
 |Training:4d 07h 18m|Use for current production or a useful promotion deadline under actual panel rules.|
 |Universal:17d 19h 09m|Preserve flexibility while specialized stock covers the task.|
 |Healing:2d 04h 06m|Keep for a force needed at a real combat deadline.|
 |Forging:20m|Use only for a useful forge deadline; the current hood is not confirmed finished.|
-|Stamina:60 in items,118 total|About 58 natural; use regeneration on useful activities and retain non-expiring supplies for worthwhile rewards.|
+|Stamina:100/100 natural|Item stock and combined total are not refreshed; use regeneration on useful activities and retain non-expiring supplies for worthwhile rewards.|
 
-TC 16 is already paid. Matching totals cover TC 17’s standalone 2.3M-each quote; its prerequisites, research and recovery cost extra. Do not repay running work or buy more speedups merely to stockpile them. Item denominations and custom-chest conversion remain to check for an exact budget.
+TC 16 is complete. Current matching-item totals are unknown; TC 17’s standalone quote is 2.3M each, and its prerequisites, research and recovery cost extra. Do not repay running work or buy more speedups merely to stockpile them. Item denominations and custom-chest conversion remain to check for an exact budget.
 
 ## What not to do
 
@@ -86,12 +86,12 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 
 |Queue|Next action|
 |---|---|
-|TC 15 → 16|Paid and running,05:26:54 last shown,12/12 help. Collect before counting the new benefits.|
+|TC 16|Complete; prepare Walls 16 and Market 16.|
 |One House 12 → 13|Paid,12/12 help; collect when finished, then use the builder for a useful funded requirement.|
 |Hospital 15|Complete; do not budget another prerequisite purchase for TC 16.|
-|Walls at least 15|TC 16 prerequisites satisfied; next price Walls 16 for TC 17.|
-|Pikemen Health 1 rank 3|Paid; last shown 01:33:53. Obtain available help before research items.|
-|Archer force / production|27,393 T3 archers owned. Current production queue is unconfirmed; use existing stock first.|
+|Walls 15 / Market 15|Both need level 16 for TC 17; price each new requirement.|
+|Archers’ Attack 2 rank 1|Paid, researching, 08:10:08 last shown; completed rank 0/5. Obtain available help before justified speedups.|
+|Archer force / production|Mulan/Attila: 6,261/25,500; Josephine/Rani: 6,261/20,900 T3 archers. Full inventory and production are not refreshed.|
 |Forge hood|Running; saved 00:35:56. Inspect item name/stats and equip eligibility after collection.|
 |Villagers and codes|Assignments/readiness not refreshed; check current panel before reallocating or activating.|
 
@@ -102,8 +102,8 @@ These rules protect your current Town Center, T3 archer and fourth-march plan. R
 |Town Center 15|Complete; Imperial Age confirmed.|
 |Town Center 16|Paid and upgrading; collect, then prepare Walls 16 and Market 16.|
 |Town Center 17|Walls 16 and Market 16 → 2.3M each for TC 17 itself → third hero slot.|
-|Useful T3 archers|All 27,393 shown archers are T3; fill the main formation and check recovery before buying more.|
-|Fourth march|Paid pikemen Health rank 3 completes → swordsmen Health rank 3 → Deployable Troops 1.|
+|Useful T3 archers|Two deployed archer marches each have 6,261 T3 units; replenish the main force from current stock before combat.|
+|Fourth march|Complete and deployed: Josephine 30 leads Rani 25, gathering with 6,261/20,900 T3 archers and 13% gathering bonus.|
 
 Prerequisite buildings, research, promotion and recovery cost extra. Do not re-budget paid construction or completed Skilled unlocks.
 
@@ -112,21 +112,25 @@ Prerequisite buildings, research, promotion and recovery cost extra. Do not re-b
 |Technology / target|Next decision|
 |---|---|
 |All four Skilled unlocks|Complete 1/1; no research purchase remains.|
-|Pikemen Health 1:2 → 3|Paid and running; obtain available help, then collect.|
-|Archer / Cavalry Health 1|Already 3/5; no more ranks needed for the fourth-march gate.|
-|Swordsmen Health 1:2 → 3|Next new Health purchase after the paid result.|
-|Deployable Troops 1:0 → 1|After all four Health 1 reach 3.|
+|Archers’ Attack 2:0 → 1|Paid and running; obtain available help, then collect.|
+|All four Health 1 nodes|3/5 each; no additional rank needed for the completed deployment unlock.|
+|Swordsmen / Pikemen / Cavalry Attack 2|0/5 each; no blanket equalization needed.|
+|Deployable Troops 1|Complete 1/1; use the fourth march.|
 |Research Speed 1 / Building Speed 1: last 4 → 5|University gate met by TC 15 prerequisites; confirm actual current rank/price and future payoff.|
 |Wood Gathering 1: last 4 → 5|Only for repeated wood shortages.|
 |Stone / Gold Gathering 1: last 1 → 2|Choose the repeated actual shortage.|
-|Gathering-combat / Production 2 / Speed 2 chains|Hold behind fourth march and TC 16 while they compete.|
+|Gathering-combat / Production 2 / Speed 2 chains|Hold behind useful archer research, fourth-march setup and TC 17 prerequisites while they compete.|
 |Later systems|Inspect actual unlock, currency and quote before planning.|
 
 ## Hero and formation priorities
 
+**March 4 transition:** Josephine 30 + Rani 25 now → Josephine 30 + King Derrick 25 after Derrick equips Efficient Harvest → Derrick 25 + Rani 25 at TC 17 when Josephine joins Mulan/Attila. King Derrick 25 is the next economy XP target; hold Mulan 40, Attila 38 and the four established gatherers 25. Keep the current pair working until ready; no two-new-hero project or four complete three-hero teams required.
+
+All four marches are deployed and gathering. Mulan 40 → Attila 38: 6,261/25,500 T3 archers, 13% gathering bonus; Darius 25 → Narses 25: 7,133/19,900 cavalry, 55%; Cleopatra 25 → Nino 25: 6,402/19,900 swords, 60%; Josephine 30 → Rani 25: 6,261/20,900 T3 archers, 13%. Each has about 540K carrying load. Recall before editing or combat replenishment; resource types and actual cargo remain unshown.
+
 |Hero or formation|Next recommendation|
 |---|---|
-|Mulan 38, archers|Target 40 for commander skill 20; keep Armor Piercer 8 and Infuriation 1.|
+|Mulan 40, archers|Level 40 reached; hold further XP; keep Armor Piercer 8 and Infuriation 1.|
 |Attila 38|Default Mulan damage partner now; Annihilator’s all-hero double attack supports Mulan’s follow-ups. Hold 38 while Mulan leads; Armor Piercer 8 and Infuriation 1 are equipped.|
 |Josephine 30, three stars|Choose for recovery and repeated fights; Warcry is already 10. Planned sustain third hero at TC 17.|
 |Rani 25|Compatible fallback; Warrior Queen targets the next hero. Hold at 25 without a specific assigned unlock.|
@@ -144,7 +148,7 @@ For Mulan, use the named early combat branch below; for gatherers, use Gathering
 
 |Hero|Next level decision|Talent priority when points are available|
 |---|---|---|
-|Mulan 38|Target 40 for commander skill 20; both customizable slots are equipped.|Keep activated Mastery 1/1, Intrepid Warrior 1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full 2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
+|Mulan 40|Level 40 reached; hold further XP; both customizable slots are equipped.|Keep activated Mastery 1/1, Intrepid Warrior 1/1 and both early Hero Damage copies. Mastery’s Hero Damage is full 2/2. Compare next combat nodes near Intrepid; do not max every repeated name automatically.|
 |Attila 38|Hold 38 as support; his level-40 commander upgrade applies only when he leads.|Archer matching → relevant troop support and Might effects → useful follow-up damage and survival.|
 |Josephine 30|Target 38 after Mulan if selected; otherwise hold for the planned TC 17 sustain slot.|Archer matching → Might for Warcry damage/recovery → compatible follow-up and recovery nodes.|
 |Rani 25|Hold at 25 as fallback; target 38 only for an active role needing its unlock.|Match the deployed troop → Might-scaled support → needed survival; read who receives the buff.|
@@ -159,7 +163,7 @@ Follow the connected tree and spend only the points actually available. Support 
 
 ## Your 78.6K skill-point spending cheat sheet
 
-**XP priority:** Mulan 38 → 40 for commander skill 20; Attila is already 38. **Skill priority:** useful equipped/signature upgrades for the active Mulan/Attila pair. Josephine is the recovery alternative; gatherers stay at 25. These are parallel choices using different resources.
+**XP priority:** Mulan 40 reached; hold further XP; Attila is already 38. **Skill priority:** useful equipped/signature upgrades for the active Mulan/Attila pair. Josephine is the recovery alternative; gatherers stay at 25. These are parallel choices using different resources.
 
 1. Choose Attila for Mulan’s default damage pair or Josephine for recovery. Comparable fights are only a check for a specific unresolved problem, not a requirement to choose.
 2. Use the planning costs below, inspect the selected effect and check the in-game confirmation before spending. Share a screen only for a consequential difference or lock; standard pricing does not need another upload.
@@ -280,7 +284,7 @@ Keep the next main-path purchase and healing funded before optional construction
 
 |Activity|Send or do|
 |---|---|
-|Routine affordable tribes|Mulan 38 + Attila 38 with archers.|
+|Routine affordable tribes|Mulan 40 + Attila 38 with archers.|
 |Repeated tribes with costly wounds|Mulan + Josephine 30, or reduce target level.|
 |Timed normal-formation PvE damage|Mulan + Attila; protect survival enough to keep dealing damage.|
 |Join a PvP rally requesting eligible archers|Mulan + Attila unless the leader specifies another lineup; satisfy minimum tier.|
@@ -293,7 +297,7 @@ Choosing recovery is about the limiting factor, not a blanket rule that PvE need
 
 |Job|Initial two-hero formation|
 |---|---|
-|Main damage|Mulan 38 + Attila 38, archers.|
+|Main damage|Mulan 40 + Attila 38, archers.|
 |Recovery/defensive support|Josephine 30 + Gao Meng 25, swordsmen; Gao’s Bulwark is only 1.|
 |Cavalry interception|Joan 25 + Wu Wei 25, pikemen.|
 |World-map economy|Keep Cleopatra/Nino swords and Darius/Narses cavalry configured for gathering.|
@@ -338,10 +342,10 @@ Check the rally’s minimum tier and whether multiple contributions are permitte
 
 |Available or running|Use it for|
 |---|---|
-|21,132 T3 archers in citadel|Use existing stock first; another 6,261 T3 are deployed. Total archers 27,393.|
-|20,096 T2 pikemen in citadel|Joan/WuWei backup when class/tier rules permit; promote only a useful requested batch.|
-|12,399 T2 swordsmen in citadel|Josephine/Gao backup when useful; do not assume all are promoted.|
-|15,899 T2 cavalry in citadel|Eligible cavalry contribution; another 7,827 are deployed and may need recalling.|
+|Two deployed T3 archer marches|6,261 units each; full current citadel stock unknown. Replenish Mulan/Attila before combat.|
+|Pikemen: current citadel stock not refreshed|Joan/WuWei backup when class/tier rules permit; promote only a useful requested batch.|
+|Swordsmen: current citadel stock not refreshed|Josephine/Gao backup when useful; do not assume all are promoted.|
+|Cavalry: current citadel stock not refreshed|Darius/Narses are gathering with 7,133 units; recall only for a worthwhile compatible objective.|
 |Hospital 15 complete|Check current capacity, wounded/free space and healing price; old capacity is not a fresh budget.|
 |12,060 Empire Coins|Preserve 6,000; 6,060 above reserve needs a specific useful milestone.|
 |Excess Gathering|When ready, check actual 12h citadel-production payout; 3 villagers and 2-day cooldown. Never count it as 12h world gathering.|
@@ -349,7 +353,7 @@ Check the rally’s minimum tier and whether multiple contributions are permitte
 
 ## VIP 6 — completed
 
-VIP 6 is complete. Current coins are **12,060**; retain **6,000**, leaving **6,060** for a useful defined milestone. Claim the eligible free daily chest and save toward later complete upgrades; no automatic partial VIP 7 purchase.
+VIP 6 is complete. Last confirmed Empire Coins are **12,060**; retain **6,000**, leaving **6,060** for a useful defined milestone. Claim the eligible free daily chest and save toward later complete upgrades; no automatic partial VIP 7 purchase.
 
 |VIP 6 contribution|Use|
 |---|---|
@@ -363,7 +367,7 @@ These are VIP contributions, not refreshed total account bonuses. Current VIP XP
 
 ## Mulan’s current next steps
 
-1. Raise hero level 38 → 40 for the displayed automatic commander skill 15 → 20 upgrade, then pause. Current XP is 35,600/160,500; read the final level-40 quote before selecting tomes.
+1. Hold Mulan at reached hero level 40. The commander milestone is complete; exact current XP and tome balance are not refreshed.
 2. Keep Armor Piercer 8 and Infuriation 1 equipped. Compare their next normal-level effects and costs with Starchaser 8 → 9; no automatic skill 5/10/15 target.
 3. Keep Military Tactics Mastery 1/1 and Intrepid Warrior 1/1. Blue-star balance is 0; do not reset merely to fill optional ranks.
 4. Inspect a compatible chest piece before further gear spending. Head, gloves and boots are blue level 1 and equipped; chest is empty.

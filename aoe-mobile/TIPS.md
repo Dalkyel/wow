@@ -11,7 +11,7 @@ Use 16d 03h 28m building and 9d 06h 27m research stock for useful funded transit
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC 15 is complete; Hospital 14 and Walls 15 are paid and running. Use a useful completion to advance the next Hospital/Walls requirement or needed promotion; keep the next purchase funded.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC 16 and Hospital 15 are complete; Walls and Market are 15. Accelerate only a useful funded prerequisite or needed promotion; keep the next purchase funded.
 
 ## Get more from gathering
 
@@ -125,7 +125,7 @@ Use exact client tooltips for mastery requirements and reset prices. Do not budg
 
 ## Level and rank heroes for a specific benefit
 
-1. Raise Mulan 38 → 40 for commander skill 20, then reassess. Hold Attila 38 in support; fund useful skills before level 1 reserves.
+1. Raise Mulan 40 reached; hold further XP, then reassess. Hold Attila 38 in support; fund useful skills before level 1 reserves.
 2. Inspect the next star's actual effect and medal cost for the chosen main team. Josephine already has 3 full stars; do not apply an all-heroes-to-three-stars rule blindly.
 3. Count only remaining ranks for an owned hero. Recruitment cost is not another payment for ownership, and a partial star is not a completed star.
 4. Inspect each hero's own skill pool and current locks. A level 56 option is a potential investment only when its specific effect and full material route justify it.

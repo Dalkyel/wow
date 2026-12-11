@@ -1,17 +1,17 @@
 # Dalkyel’s progression guide
 
-Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**, and unlock a **fourth march** to support your economy. Work on construction and research in parallel. Stay free-to-play and keep 6,000 Empire Coins in reserve.
+Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**, and put the unlocked **fourth march** to work for your economy. Work on construction and research in parallel. Stay free-to-play and keep 6,000 Empire Coins in reserve.
 
 ## Start here — your next session
 
-1. **Finish paid TC 16.** It is upgrading with 05:26:54 last shown and all 12/12 alliance helps received. Use building speedups if you can use the unlock now; no extra resource payment is needed for this running job.
-2. **Prepare TC 17's next requirements.** Hospital 15 is complete. Price Walls 16 and Market 16, keeping their new costs separate from the paid TC 16 upgrade.
-3. **Finish paid Pikemen Health 1 rank 3.** Rank 2 is complete and rank 3 is running. Then buy Swordsmen Health 1 rank 3 and Deployable Troops 1; archer and cavalry Health are already rank 3.
-4. **Use your existing T3 archers.** You own 27,393: 21,132 in citadel and 6,261 deployed. Fill the useful main formation and check recovery before buying more troops; no T2 archers appear in the current stock.
+1. **Prepare Walls 16 and Market 16.** TC 16 is complete; Walls and Market are both 15. Price their next levels before opening items for TC 17.
+2. **Budget TC 17 separately from its prerequisites.** Its quote is 2.3M of each resource. Current bank does not cover it; check current matching items and the shared chest stock before allocating the gap.
+3. **Keep all four gathering marches working.** Josephine 30 + Rani 25 already use the fourth slot. Archers’ Attack 2 rank 1 is paid and researching; obtain available help and collect when complete.
+4. **Replenish the main archers before combat.** Mulan 40 + Attila 38 are gathering with 6,261/25,500 T3 archers. Recall when needed, then use current available troops and check recovery before buying more. Total troop inventory is not refreshed.
 5. **Collect and inspect the forged hood.** Forge is active. Read its unit compatibility, stats and equip requirements before assigning it; no item name or equipped gear is confirmed.
-6. **Keep the main hero plan focused.** Mulan/Attila for damage, Josephine for recovery, dedicated gatherers and Joan/Wu Wei backup. Miyamoto Musashi 1 joins the reserves; keep him and Hammurabi unfunded until a priced sword role justifies development.
+6. **Keep the main hero plan focused.** Mulan 40/Attila 38 for damage, Josephine for recovery, dedicated gatherers and Joan/Wu Wei backup. Miyamoto Musashi 1 joins the reserves; keep him and Hammurabi unfunded until a priced sword role justifies development.
 
-**Move on when:** TC 16 is collected, its next useful requirements are funded, and Health research advances. Inspect the hood forge result without assuming timer completion.
+**Move on when:** a TC 17 prerequisite is funded, four marches remain productive, and paid archer research is collected. Inspect the hood forge result without assuming timer completion.
 
 ## Heroes — should I improve levels or skills?
 
@@ -19,7 +19,7 @@ Your plan is to reach **Town Center 17**, build one strong **Mulan archer army**
 
 |Hero|Spend XP on levels?|Spend skill points?|
 |---|---|---|
-|Mulan 38|Next target 40: her commander skill automatically rises from 15 to 20. Stop at 40 before choosing a longer route.|Yes. Compare Starchaser 8 → 9, Armor Piercer 8 → 9 and Infuriation 1 → 2; the lowest level is not automatically the best purchase.|
+|Mulan 40|Hold; the level-40 commander milestone is reached. Choose a specific benefit before more XP.|Yes. Compare Starchaser 8 → 9, Armor Piercer 8 → 9 and Infuriation 1 → 2; the lowest level is not automatically the best purchase.|
 |Attila 38|Hold at 38 while Mulan leads. His level-40 commander upgrade is less urgent because only the leader uses the commander skill.|Yes. Compare Annihilator 8 → 9, Armor Piercer 8 → 9 and Infuriation 1 → 2; his support helps Mulan.|
 |Josephine 30|Keep at 30 while developing Attila. Choose her 38 target instead if recovery is the active limitation.|Improve Warcry or a useful equipped skill when she is active and the recovery/damage gain is worth the cost.|
 |Cleopatra, Nino, Darius and Narses 25|Keep all four at 25.|Improve their actual gathering skills only when the next gain pays off in useful trips. Hold their combat-signature spending while they gather.|
@@ -77,7 +77,7 @@ Use the saved **78.6K shared points** as one budget. The exact spending limit st
 ### Your next hero purchases, in order
 
 1. Keep the Mulan/Attila archer pair as the default damage formation. Use Josephine when recovery limits repeated fights.
-2. Raise Mulan from 38 toward 40 for the displayed automatic commander-skill upgrade 15 → 20. Attila is already 38 with both slots equipped; keep him supporting while Mulan leads.
+2. Hold Mulan at her reached level 40; the commander milestone is complete. Attila is already 38 with both slots equipped; keep him supporting while Mulan leads.
 3. Start with the active pair's next useful rank using the table above. Include working economy skills when the time saving helps a real collection. The saved **78.6K skill points are one shared balance**; retain room for the selected partner and avoid automatic 5/10/15 batches.
 4. Spend available talent points on useful reachable nodes for both active heroes. Keep Mulan's working allocation and the gatherers' economy builds; talent points are separate from skill points.
 5. Reassess after the useful unlock or upgrade. No automatic level 50/56 push, reserve leveling or reset is required.
@@ -90,7 +90,7 @@ Use the saved **78.6K shared points** as one budget. The exact spending limit st
 
 ## VIP — level 6 complete; keep the reserve
 
-**VIP 6 is complete. Keep 6,000 of your 12,060 Empire Coins in reserve.** The remaining **6,060** needs a specific useful purpose; do not buy partial VIP 7 points automatically.
+**VIP 6 is complete. Keep 6,000 of the last confirmed 12,060 Empire Coins in reserve.** The remaining **6,060** needs a specific useful purpose; do not buy partial VIP 7 points automatically.
 
 1. Claim the eligible free daily VIP chest.
 2. Use the permanent benefits for useful building, gathering and recovery work. VIP 6 contributes building speed 3%, gathering and each resource production 8%, training capacity +320 and healing speed 8%; these are not your total account bonuses.
@@ -102,30 +102,30 @@ Use the saved **78.6K shared points** as one budget. The exact spending limit st
 ## Spend and collect around your current bottleneck
 
 1. Keep an emergency protection or relocation option usable under its actual restrictions. You hold 19d 06h 21m building and 15d 09h 31m research speedups; use the matching category for useful funded work before buying more. Compare useful main-team materials with current stock and prices.
-2. VIP 6 is complete. Preserve 6,000 of the current 12,060 coins; avoid routine timer finishes, resource bundles and automatic partial VIP 7 spending.
+2. VIP 6 is complete. Preserve 6,000 of the last confirmed 12,060 Empire Coins; avoid routine timer finishes, resource bundles and automatic partial VIP 7 spending.
 3. Collect idle mode rewards and use available free attempts. In Island 40 and Bloodnight 6, improve the mode-specific lineup, positioning or cards before funding normal hero upgrades for an unconfirmed benefit.
 4. Upgrade buildings for the next requirement, research gate, useful hero cap or worthwhile recurring saving. Your shown hero cap 65 is not an instruction to upgrade the Tavern or raise the entire roster immediately.
 5. Keep medals, XP and skill materials focused on the main team. Check partner talents and the next actual effect; do not apply a generic three-star or level 56 target to every hero.
 
-**Move on when:** routine claims are collected, each optional purchase has a useful named benefit, and construction, fourth-march research and recovery remain funded. Use the currency table in Cheat sheets and the mode/combat routines in Tips and tricks for individual decisions.
+**Move on when:** routine claims are collected, each optional purchase has a useful named benefit, and construction, fourth-march setup and recovery remain funded. Use the currency table in Cheat sheets and the mode/combat routines in Tips and tricks for individual decisions.
 
 ## Civilization — reach Town Center 17
 
-Keep Egyptians. **TC 15 and Imperial Age are complete; TC 16 is paid and upgrading.** Hospital 15 is complete and the TC 16 prerequisites are satisfied.
+Keep Egyptians. **TC 16 and Imperial Age are complete.** Walls and Market are both 15; raise each to 16 for TC 17. Hospital 15 is complete.
 
-### Step 1 — finish the paid Town Center upgrade
+### Step 1 — use TC 16 and prepare its next requirements
 
-1. TC 15 → 16 has 05:26:54 last shown and 12/12 alliance help. Use matching building speedups for a useful completion; the resource bill is already paid.
-2. Collect TC 16 before counting its 9,500 city capacity component or third Quarry limit. Neither is whole-march capacity.
+1. Keep TC 16 as complete; no collection or acceleration remains for that level. Its city capacity component is 9,500, not the whole march capacity.
+2. Walls and Market are both 15. Price their 15 → 16 requirements and start one useful funded prerequisite.
 3. Confirm the House and hood forge results when convenient; their old timers do not prove collection or equipping.
-4. Check Task Mobilization readiness and useful remaining construction timers before activation; do not assume an old cooldown has expired.
+4. Check Task Mobilization readiness against useful running construction before activation.
 
-**Move on when:** TC 16 is actually collected.
+**Move on when:** Walls 16 or Market 16 can start without consuming recovery funds.
 
 ### Step 2 — prepare the next funded purchase
 
 1. Price Walls 16 and Market 16, including the requirements shown for each. Do not buy Hospital 14/15 or pay TC 16 again.
-2. Reserve **2.3M of each resource** for TC 17 itself after funding its prerequisites; maintain recovery and fourth-march research.
+2. Reserve **2.3M of each resource** for TC 17 itself after funding its prerequisites; maintain recovery and a useful fourth-march setup.
 3. Inspect the forged hood's name, stats, troop compatibility and equip gate after collection. No equipped item is assumed.
 
 **Move on when:** a useful TC 17 prerequisite can start without consuming the recovery budget.
@@ -135,35 +135,65 @@ Keep Egyptians. **TC 15 and Imperial Age are complete; TC 16 is paid and upgradi
 1. Bring Walls to 16 and Market to 16, completing the requirements shown for each.
 2. Fund **2.3M of each resource** for TC 17 itself, plus prerequisites separately.
 3. Start and collect TC 17. Add a compatible third hero to the main archer formation; the balanced plan is Mulan + Attila + Josephine.
-4. Keep Deployable Troops 1 moving separately for the fourth march. Do not confuse heroes per troop with deployable formations.
+4. Use the completed Deployable Troops 1 unlock for a fourth march. TC 17’s third hero slot is a separate goal; it is not required to use this research unlock.
 
 **Move on when:** TC 17 is collected and the third hero is actually assigned.
 
 ### When a builder is free but the next Town Center step is blocked
 
-1. Price the ready Walls 16 or Market 16 branch and its named prerequisites; TC 16 is already paid. Respect the current building cap.
+1. Price the ready Walls 16 or Market 16 branch and its named prerequisites; TC 16 is complete. Respect the current building cap.
 2. Remove a real research/promotion building lock. Upgrade Archery Range again only for an actual useful benefit or requirement, not merely because it is below the city cap.
 3. Compare Lumber Camp or Quarry when wood or stone repeatedly blocks the plan. Read the actual gain; staff new worker capacity if needed.
 4. Use Hospital, Warehouse or Embassy for an identified recovery, protection or alliance benefit. Use the available forge for a useful archer item only when affordable.
 5. Leave the builder idle when an optional purchase would delay the next useful requirement or consume recovery resources. Keep coins and speedups rather than filling a queue for its own sake.
 
-**Budget:** TC 17 alone needs **2.3M of each resource**; Walls 16, Market 16, research and healing are additional. The running TC 16 upgrade is already paid.
+**Budget:** TC 17 alone needs **2.3M of each resource**; Walls 16, Market 16, research and healing are additional. TC 16 is complete and needs no further payment.
 
 ## Economy — fund your next unlock
 
-Your refreshed totals, including matching items and bank, are **4.62M wood, 5.56M food, 3.47M stone and 4.38M gold**. You also hold **65.2M displayed shared custom-chest value**. TC 16 is already paid. These matching totals cover TC 17's standalone 2.3M-each quote, but Walls 16, Market 16, research and recovery cost extra.
+Current bank is **540K wood, 122K food, 143K stone and 35K gold**. Resource items and shared chest inventory are not refreshed, so current combined totals are unknown. TC 16 and the running archer research are already paid. Check available matching items before funding Walls 16, Market 16, TC 17 or recovery.
 
-Use bank and matching items first, then select only the remaining gap from shared chests. Current bank is approximately **957K wood, 815K food, 449K stone and 1.54M gold**. Totals already include matching items; never add them twice or allocate the shared chest pool independently to every resource.
+Use bank and matching items first, then select only the remaining gap from shared chests. Current bank is approximately **540K wood, 122K food, 143K stone and 35K gold**. Count matching items once and use the shared chest pool only for the next quoted gap; its saved balance needs checking before a new allocation.
 
 ### Step 1 — give each economic march a job
 
 1. Keep a wood march working while wood is the largest gap for your next purchase. Use Cleopatra and Nino for an available economic march.
-2. Check active nodes and assigned heroes before redirecting a returning march. Send an economic march to stone when the next quote makes it a shortage; current node assignments are not refreshed.
+2. Check active nodes and assigned heroes before redirecting a returning march. Send an economic march to stone when the next quote makes it a shortage; all four marches are gathering; current resource types and remaining node amounts are unshown.
 3. When Mulan has no combat job, use her march for the next shortage on a safe route. Prioritize wood rather than automatically repeating the same resource.
 4. Check the amount left in the node against the march’s carrying capacity. Send enough troops to bring home the useful amount.
 5. Renew gathering after each return. Count the resources in your spending budget after they reach your bank.
 
-The last measured T2 load was **69 resources per unit**; recheck the current troop editor, especially for mixed T2/T3 forces. A 540K node needs 7,827 units; 16,400 units carry 1,131,600. More carrying capacity helps with a larger node; it does not by itself increase gathering speed.
+Current loads are about **540K per march**: Mulan/Attila and Josephine/Rani 540,012 each, Darius/Narses 540,029 and Cleopatra/Nino 540,063. Use those actual loads rather than a universal troop-count rule. More carrying capacity helps with a larger node; it does not by itself increase gathering speed.
+
+### Current four deployed gathering marches
+
+|Ordered pair|Units / capacity|Displayed gathering bonus|Action|
+|---|---|---|---|
+|Mulan 40 → Attila 38, T3 archers|6,261 / 25,500|13%|Gather while combat is idle; recall and replenish before fighting.|
+|Darius 25 → Narses 25, cavalry|7,133 / 19,900|55%|Keep gathering the next shortage; preserve the economy build.|
+|Cleopatra 25 → Nino 25, swords|6,402 / 19,900|60%|Keep on scarce wood when its node is suitable; redirect after return as needs change.|
+|Josephine 30 → Rani 25, T3 archers|6,261 / 20,900|13%|Fourth march already productive; keep it working rather than leveling reserves merely to fill the slot.|
+
+These bonuses are the displayed march totals; do not add individual skill percentages again. Each march has about 540K load, not a recorded cargo amount. Resource types and remaining node amounts are unshown. All four are deployed, so wait for return or recall before editing.
+
+### Four-march hero plan — keep the core, develop one economy replacement
+
+The fourth slot adds productive work; it does not require a second fully developed combat army. Keep Mulan’s combat allocation and the two established economy pairs. Josephine/Rani are the current fourth gathering team, not a reason to buy more combat levels for them.
+
+|March|Use now|Development decision|
+|---|---|---|
+|1: Mulan 40 → Attila 38, archers|Main combat pair; gather safely at 13% while idle.|Hold current hero levels. Replenish before combat and prioritize useful learned combat skills.|
+|2: Darius 25 → Narses 25, cavalry|Dedicated gathering, displayed 55%.|Keep both 25 with Efficient Harvest and Rapid Gathering; no combat rebuild.|
+|3: Cleopatra 25 → Nino 25, swords|Dedicated gathering, displayed 60%.|Keep both 25. Assign the next shortage rather than treating them as resource-specific heroes.|
+|4: Josephine 30 → Rani 25, archers|Temporary gathering, displayed 13%; also available for a defined combat need.|Keep working now. Do not raise either for gathering alone; the next economy hero to develop is King Derrick.|
+
+1. Keep all four marches collecting while you fund Walls 16/Market 16. Recall only for a useful combat task, reconfiguration or replenishment.
+2. For the next dedicated economy investment, raise **owned King Derrick 1 → 25**, equip his available **Efficient Harvest**, and use reachable named gathering talents. Check available XP and the unlock confirmation locally; do not buy coin materials or push him to 38/56 for this job. His future displayed march bonus is not known in advance.
+3. After the current fourth march returns, use **Josephine 30 leading + King Derrick 25 supporting**, with archers. They share archers and Warrior style. Derrick supplies the economy skill; keep Josephine’s combat talents intact so she remains the recovery alternative. Rani waits as a compatible combat/support reserve. This is a proposed replacement, not the currently deployed pair.
+4. If you need Josephine with Mulan for recovery before TC 17, use **King Derrick 25 + Rani 25** for march 4 instead. They share archers and Warrior style; no second new hero must be leveled to preserve the fourth gathering slot.
+5. At **TC 17**, default the main formation to **Mulan 40 leading + Attila 38 + Josephine 30**. Move march 4 to **King Derrick 25 + Rani 25**, archers. Keep Darius/Narses and Cleopatra/Nino intact; the economy marches can remain two-hero teams until an additional hero offers enough benefit for the cost. Do not fund twelve heroes simply because four third slots open.
+
+**Spending boundary:** King Derrick 25 becomes the next named economy XP target, not an instruction to stop useful main-pair skill work or delay funded city prerequisites. If books are insufficient, Josephine/Rani can keep gathering until he is ready. Queen Dido, Yi Sun-shin and Léo remain later economy options; do not raise two level-1 gatherers simultaneously when one Derrick can reuse a developed partner. No talent reset, signature investment or skill-star purchase is required merely to test this owned-hero plan.
 
 ### Your recommended gathering teams
 
@@ -190,7 +220,7 @@ Keep these two dedicated pairs. **No partner-testing rotation is needed:** each 
 3. Assign resources by your next shortage. These economy skills affect **all resources**; Cleopatra is not inherently a wood specialist and Darius is not inherently a stone specialist. Redirect them when the budget changes.
 4. Send enough troops to carry the useful amount left in the node. More load does not itself increase gathering speed; avoid excess troops when their capacity is unused.
 5. Use the formation’s displayed total once. Do not add its component skills or talents to that total again. Compare full-trip useful returns only if a displayed effect is unclear; no routine reshuffling is required.
-6. For the fourth march, inspect available unused heroes’ gathering pools and the cost of reaching their useful unlock. King Derrick has Efficient Harvest available at level 25 and is a candidate to price. Léo, Queen Dido and Yi Sun-shin are also owned at level 1; compare compatible pairs and their actual useful pools rather than raising all candidates. Fund one compatible pair only when the fourth formation is close to deployment. TC 17’s third hero slot is a different unlock; plan each team’s extra economy member after it opens.
+6. Develop one additional economy hero: King Derrick 1 → 25 for Efficient Harvest, then Josephine/Derrick archers for march 4. At TC 17, Josephine joins Mulan/Attila and Derrick gathers with Rani. Keep the existing fourth pair working until Derrick is ready; no second level-1 investment or third hero in every economy march is required.
 
 **Read the three economy effects separately:** gathering speed reduces time at a node; extra gathered resources improve yield under that effect’s rules; carrying capacity limits the load you can bring home. Travel time also affects resources per hour. Compare current totals only once; a percentage-point difference is not the same as that percentage more whole-trip income.
 
@@ -203,7 +233,7 @@ Keep these two dedicated pairs. **No partner-testing rotation is needed:** each 
 5. Check the selected resource before confirming. The same chest stack appears in different resource tabs; it is one pool.
 6. Start the purchase and leave the remaining chests closed.
 
-**Fund the next new requirement:** Pikemen Health rank 3 is already paid. Price Swordsmen Health rank 3 and Deployable Troops 1, alongside the next ready Walls 16 or Market 16 requirement. TC 16 is already paid; forge collection remains unconfirmed. Use existing T3 archers before buying more troops; keep healing funded.
+**Fund the next new requirement:** Health rank 3 and Deployable Troops 1 are complete; Archers’ Attack 2 rank 1 is already paid. Price the next ready Walls 16 or Market 16 requirement and keep the fourth march productive. TC 16 is complete; forge collection remains unconfirmed. Use existing T3 archers before buying more troops; keep healing funded.
 
 Use available safe chests for worthwhile upgrades and recovery. Save flexibility, but do not leave a useful unlock blocked just to preserve every chest. Use gathering and available chests for these purchases; keep Empire Coins for a useful milestone.
 
@@ -230,41 +260,39 @@ Food Gathering 1, Troop Load, Resource Protection 1 and the first Mill, Lumber C
 
 ## Army — unlock and field T3 archers
 
-**All four Skilled unit unlocks are complete, and all 27,393 shown archers are T3.** Use that force effectively before spending on additional recruitment or promotions.
+**All four Skilled unit unlocks are complete. Two deployed archer marches each have 6,261 T3 units.** Current full inventory is not refreshed; use available stock before spending on recruitment or promotions.
 
 ### Step 1 — use the existing T3 stock
 
 1. Check the selected Mulan/Attila formation's current capacity and wounded status.
-2. Use the **21,132 T3 archers in citadel** to fill a useful combat formation; another **6,261 T3 archers are deployed**. Recall only what the actual task requires.
-3. No T2 archers appear in the current stock, so the previous archer-promotion batch is no longer a pending purchase.
+2. Mulan/Attila currently have **6,261/25,500 T3 archers** and Josephine/Rani have **6,261/20,900**. Recall the main pair for combat and replenish from current available stock; do not infer the remaining citadel inventory.
+3. Both shown archer marches use T3. Inspect current stock before deciding that another promotion or recruitment batch is needed.
 4. Inspect the current training queue before using speedups; its quantity and job are not refreshed. Buy more troops only for a useful capacity shortfall or defined alliance task.
-5. Preserve resources for Swordsmen Health rank 3, Deployable Troops 1, TC 17 prerequisites and healing.
+5. Preserve resources for TC 17 prerequisites, a useful fourth-march setup and healing; completed Health and deployment research need no further payment.
 
 ### Step 2 — field the right force for the task
 
-1. Use **Mulan 38 + Attila 38 with archers** as the default damage pair; use Josephine 30 for attrition-limited repeated fights. Neither recommended pair is recorded as newly deployed.
+1. Use **Mulan 40 + Attila 38 with archers** as the default damage pair; use Josephine 30 for attrition-limited repeated fights. Mulan leads Attila in deployed march 1; Josephine currently leads Rani in march 4.
 2. Fight affordable tribes and join rallies that accept the actual class/tier you can provide. Your current archer stock is T3; other classes remain T2 in the troop panel.
 3. Hospital level has progressed; check current capacity, wounded count, free space and healing price before repeated combat. Older capacity and healing-speed readings are not a refreshed recovery budget.
 4. Promote backup classes only for a useful active task. Pikes 20,096, swords 12,399 and cavalry 15,899 are currently in the citadel at T2; other troops are deployed separately.
 
-**Move on when:** the main archer formation has a useful affordable T3 force and sustainable combat costs. Keep the fourth-march Health path running alongside promotions.
+**Move on when:** the main archer formation has a useful affordable T3 force and sustainable combat costs. Collect the paid archer research and put the completed fourth-march unlock to work alongside any justified promotions.
 
-## Army — unlock the fourth march
+## Army — use the unlocked fourth march
 
-All four Skilled unlocks are 1/1. **Archer and cavalry Health 1 are 3/5; swordsmen and pikemen are 2/5. Pikemen rank 3 is paid and running, with 01:33:53 last shown. Deployable Troops 1 is 0/1 and locked.**
+**Deployable Troops 1 is complete at 1/1. All four Health 1 nodes are 3/5.** No additional Health rank or deployment purchase is required for this unlock.
 
-1. Finish and collect paid Pikemen Health 1 rank 3. Obtain available alliance help before using research speedups; the current help count is unshown.
-2. Buy Swordsmen Health 1 from 2 → 3, then collect the result.
-3. Once all four Health nodes reach 3, fund and complete Deployable Troops 1. Read the actual quote and any differing lock before purchase.
-4. Confirm the fourth formation deploys, then assign a useful economy or backup pair while keeping city prerequisites and recovery funded.
+1. Keep the four working pairs: Mulan/Attila, Darius/Narses, Cleopatra/Nino and Josephine/Rani. All four are gathering; edit a deployed troop only after its return or recall.
+2. Keep Josephine 30 + Rani 25 working until King Derrick reaches 25 for Efficient Harvest. Then use Josephine/Derrick archers; at TC 17 use Derrick/Rani after Josephine joins the main formation. Joan/Wu Wei remain the pike backup.
+3. Assign a resource by the next purchase shortage and verify load and actual dispatch. Keep recovery and TC 17 prerequisites funded.
+4. Leave extra Health ranks and Deployable Troops 2 behind a useful working fourth march. TC 17’s third hero slot is a different unlock.
 
-After the paid pikemen result, **one new Health rank plus Deployable Troops 1** remain. Do not buy unrelated ranks 4/5 for this unlock.
-
-**Move on when:** the fourth formation actually deploys. Keep T4 and Deployable Troops 2 behind this useful T3/economy milestone.
+**Move on when:** all four gathering marches stay productive after return; recall a combat pair only when its task warrants the interruption.
 
 ## Army — backup troops for alliance rallies
 
-Keep **Mulan 38 + Attila 38 with archers** as the main combat formation. When they are committed, choose a distinct available pair matching the rally's class and tier request. Check whether another contribution from your account is permitted; a spare formation does not prove same-rally multi-contribution eligibility.
+Keep **Mulan 40 + Attila 38 with archers** as the main combat formation. When they are committed, choose a distinct available pair matching the rally's class and tier request. Check whether another contribution from your account is permitted; a spare formation does not prove same-rally multi-contribution eligibility.
 
 ### Pick the requested backup class
 
@@ -284,32 +312,32 @@ These are **two-hero formations available from the saved roster**, not completed
 3. **Prepare cavalry when actually requested.** Use Rani/Narses without resetting gathering talents. A one-off request does not justify leveling both to 38. Narses’ Rapid Gathering does nothing for combat, and his other early slot is currently locked; do not pretend the existing gathering loadout is a full combat build.
 4. If repeated cavalry calls justify a permanent second combat army, price Narses’ useful level 38 combat-slot unlock and Rani’s relevant support upgrades against the main archer and city budget. Check learned skills and replacement costs first. Preserve the economy by planning a replacement gatherer only when this role is sustained; do not raise every level 1 candidate now.
 5. All matching **Skilled** unlocks are already complete. If the alliance requires T3, use the matching promotion panel. Fund an affordable promotion batch only after the actual class, troop availability, minimum tier and recovery cost are known. Do not max all troop buildings or mass-promote all classes for hypothetical rallies.
-6. Use a free existing march slot. If all slots are working, recall the least disruptive gathering march when the alliance objective warrants it. A different hero pair does not unlock another march; **Deployable Troops 1** remains the separate fourth-march goal.
+6. Use a free existing march slot. If all slots are working, recall the least disruptive gathering march when the alliance objective warrants it. A different hero pair does not unlock another march; **Deployable Troops 1** is complete; use its fourth slot when free.
 7. After the call, return borrowed gathering heroes to their economy job and verify the correct troops, skill loadout and node. Do not assume the game automatically restores a prior preset.
 
-**Before sending:** confirm target, class/tier, leader’s lineup instructions, troop count, free march slot, allowed contribution count and hospital/recovery budget. At TC 15, retain two heroes per formation; TC 17’s third slot is still pending. Do not assume Josephine heals all rally participants or a normal-march signature applies alliance-wide.
+**Before sending:** confirm target, class/tier, leader’s lineup instructions, troop count, free march slot, allowed contribution count and hospital/recovery budget. At TC 16, retain two heroes per formation; TC 17’s third slot is still pending. Do not assume Josephine heals all rally participants or a normal-march signature applies alliance-wide.
 
 **Move on when:** you can supply the requested eligible class using a distinct available pair without duplicating committed heroes, and the recovery cost is affordable. No exhaustive partner testing is required.
 
 ## University — choose your next research
 
-### Step 1 — finish the fourth-march path
+### Step 1 — collect paid archer research and use the new march
 
-1. Finish paid Pikemen’s Health 1 rank 3; saved remaining time 01:33:53. Obtain available help before research speedups.
-2. Fund Swordsmen’s Health 1 from 2 → 3; archer and cavalry Health are already 3.
-3. Fund Deployable Troops 1 after all four Health nodes reach 3. Read each new quote before opening chests; the current pikemen research is already paid.
-4. Leave completed Skilled research alone. Promotions consume training resources, not another Skilled research purchase.
+1. Keep Archers’ Attack 2 rank 1 running; current rank is 0/5 and last shown remaining time is 08:10:08. Obtain available alliance help before justified research speedups; help count is unshown.
+2. Collect when complete. The running research is paid; do not open resources to buy it again or count rank 1 as learned before collection.
+3. All four Health 1 nodes are 3/5 and Deployable Troops 1 is 1/1. Use the fourth march rather than purchasing those completed requirements again.
+4. Continue using the existing T3 archers and price the next relevant archer improvement only when the queue is free and city/recovery funding is secure. The other three Attack 2 nodes are 0/5; no blanket equalization is needed.
 
-**Move on when:** the research queue is buying the next useful Health rank, then the fourth march.
+**Move on when:** paid archer research is collected and the fourth formation is doing useful work.
 
 ### Step 2 — choose a justified economic detour
 
-1. Stay on Health → Deployable Troops unless a repeated economic blocker makes a reachable detour worthwhile.
+1. Finish the paid archer research first; then choose a useful archer improvement or an economy node that addresses a repeated blocker.
 2. Compare Wood Gathering 1's last recorded 4 → 5 if wood repeatedly blocks useful purchases. Stone or Gold Gathering ranks are alternatives when that resource is the persistent shortage.
 3. Research Speed 1 and Building Speed 1 were last recorded 4/5. Their rank 5 University 13 planning gate is now met by the TC 15 prerequisites. Check the actual rank and cost before buying; displayed total research 18% and building 8% are not individual research ranks.
-4. Delay gathering-combat ranks and the long Production 2/Speed 2 chain while they compete with the fourth march and TC 17 plan.
+4. Delay gathering-combat ranks and the long Production 2/Speed 2 chain while they compete with putting the fourth march to work and the TC 17 plan.
 
-**Move on when:** an economic purchase fixes a repeated shortage or saves enough useful future time to justify delaying the deployment unlock.
+**Move on when:** an economic purchase fixes a repeated shortage or saves enough useful future time to justify delaying the next archer improvement.
 
 ### Step 3 — know which other trees deserve attention
 
@@ -329,22 +357,22 @@ These are **two-hero formations available from the saved roster**, not completed
 
 |Purpose|Recommended formation from your roster|Why this pair makes sense|
 |---|---|---|
-|Default archer damage, affordable tribes and field combat|**Mulan 38 leading + Attila 38**|Both support archers and the Warrior style. Attila’s **Annihilator** can give all heroes double attack; additional normal attacks support Mulan’s **Starchaser** follow-ups. Attila is 38 with Annihilator 8. This is the recommended development pair, not a guarantee of the best result against every enemy.|
-|Recovery, repeated fights or a formation that collapses early|**Mulan 38 leading + Josephine 30**|Josephine’s **Warcry** combines damage and unit recovery after normal attacks. She already has three stars and Warcry 10. Choose her when preserving units is worth more than the damage-support slot.|
-|Compatible fallback when Attila is unavailable|**Mulan 38 + Rani 25**|**Warrior Queen** grants double attack and Might to the next hero. Check who receives that effect in the actual slot order; it is targeted support, unlike Attila’s all-hero effect. Keep her available without automatically funding another partner to 38.|
+|Default archer damage, affordable tribes and field combat|**Mulan 40 leading + Attila 38**|Both support archers and the Warrior style. Attila’s **Annihilator** can give all heroes double attack; additional normal attacks support Mulan’s **Starchaser** follow-ups. Attila is 38 with Annihilator 8. This is the recommended development pair, not a guarantee of the best result against every enemy.|
+|Recovery, repeated fights or a formation that collapses early|**Mulan 40 leading + Josephine 30**|Josephine’s **Warcry** combines damage and unit recovery after normal attacks. She already has three stars and Warcry 10. Choose her when preserving units is worth more than the damage-support slot.|
+|Compatible fallback when Attila is unavailable|**Mulan 40 + Rani 25**|**Warrior Queen** grants double attack and Might to the next hero. Check who receives that effect in the actual slot order; it is targeted support, unlike Attila’s all-hero effect. Keep her available without automatically funding another partner to 38.|
 |Balanced third-hero formation after TC 17|**Mulan + Attila + Josephine**|Combines Mulan’s damage, Attila’s double-attack support and Josephine’s recovery. This is a future recommendation; the third slot is not unlocked yet.|
 
 ### Compare your owned heroes by the job you need
 
 |Job|First choices from your developed roster|Reserve or next decision|
 |---|---|---|
-|Main archer damage|Mulan 38 leading, Attila 38 supporting.|Josephine 30 joins atTC 17; Rani 25 is a compatible targeted-support fallback.|
+|Main archer damage|Mulan 40 leading, Attila 38 supporting.|Josephine 30 joins atTC 17; Rani 25 is a compatible targeted-support fallback.|
 |Recovery for the main archers|Josephine 30; Warcry damage and recovery scale with Might.|Keep her normal-attack synergy; do not switch her to Strategy merely because she heals.|
 |Pike backup|Joan 25 + Wu Wei 25, with normal-attack counterattack signatures.|Leonidas 1 remains a future candidate; compare funded development and actual effects before replacing this pair.|
 |Sword backup|Josephine 30 + Gao Meng 25, when Josephine can leave the main force.|Gao Meng's signature protection and commander support scale with Armor. A low personal damage score does not measure that support contribution.|
 |Cavalry backup|Rani 25 + Narses 25 when requested and eligible.|Darius 25 + Narses 25 is a fallback that borrows both from economy. Do not dismantle productive gathering for routine combat.|
 |Current gathering|Cleopatra 25 + Nino 25; Darius 25 + Narses 25.|Keep the actual economy skills and talents; their combat signatures do not set gathering returns.|
-|Fourth gathering march|Price King Derrick 1 → 25 for Efficient Harvest and a compatible unused partner.|Queen Dido's sword compatibility makes her a candidate to inspect; check her useful economy pool and full cost. Preserve established pairs.|
+|Fourth gathering march|Current Josephine 30 + Rani 25; next Josephine 30 + King Derrick 25, archers, after Derrick’s economy unlock.|At TC 17 Josephine joins the main three; Derrick + Rani preserve march 4. No second level-1 gatherer needed.|
 |Other reserves|Hold Axel 15, Tokugawa 1, Queen Dido 1, Henry V 1, Yi Sun-shin 1, Sejong 1, Cui Ruyi 1 and Léo 1 unless a defined formation needs them.|A different damage type, support kit or directory rank is not an instruction to level another team.|
 
 The full comparison covers every library hero separately. Your personal spending order depends on ownership, current investment, useful unlocks and activity; later-season or preview heroes do not enter the budget merely because their maximum stats are larger.
@@ -354,7 +382,7 @@ The full comparison covers every library hero separately. Your personal spending
 Keep **Mulan leading with Attila as the damage partner**, using archers. Annihilator can give all heroes in this formation double attack, supporting Mulan's normal-attack follow-ups. It does not establish a buff to every allied formation in a rally. Nomadic Strength is Attila's commander skill and does not activate while Mulan leads.
 
 1. Keep **Annihilator 8, Armor Piercer 8 and Infuriation 1**. Price the next useful normal skill level; all three are already available, so no new acquisition is needed for this loadout.
-2. Hold Attila at **38** while Mulan leads. His level-40 commander skill upgrade 15 → 20 is real, but it does not activate from the support slot. Prioritize Mulan 40 first; choose another defined benefit before more Attila XP.
+2. Hold Attila at **38** while Mulan leads. His level-40 commander skill upgrade 15 → 20 is real, but it does not activate from the support slot. Mulan is already 40; choose another defined benefit before more Attila XP.
 3. Keep the first-star evolution separate from skill levels. He has **0 full stars and 0/3 Attila Medals** for the next advance step. The completed first star adds a commander Might buff when Annihilator activates; it is currently locked. Three medals is not a confirmed whole-star bill.
 4. Keep **Military Tactics Mastery 1/1 and Intrepid Warrior 1/1**. His blue-star balance is **2**, and several adjacent branches are 0/2. Read a candidate’s name, effect, scope and cost before assigning it; do not copy Mulan’s node layout by icon.
 5. His four equipped gear pieces are blue level 1. Check their stats and compatibility before upgrading; no missing chest purchase is needed for Attila. Mulan’s chest is the empty one.
@@ -366,11 +394,11 @@ Do not apply a final-star Annihilator preview to your current zero-star hero. A 
 
 |Activity|Default decision for your account|When to change it|
 |---|---|---|
-|Routine world-map tribes you can comfortably beat|**Mulan 38 leading + Attila 38, archers.** Prioritize efficient damage and useful rewards.|If normal farming leaves costly wounds, use **Mulan + Josephine 30**, or lower the tribe level. Recovery is not needed simply because an activity is PvE.|
+|Routine world-map tribes you can comfortably beat|**Mulan 40 leading + Attila 38, archers.** Prioritize efficient damage and useful rewards.|If normal farming leaves costly wounds, use **Mulan + Josephine 30**, or lower the tribe level. Recovery is not needed simply because an activity is PvE.|
 |Harder tribe fights or several fights without returning|**Mulan + Josephine**, when maintaining unit strength is the limiting factor.|Use Attila instead when you already survive comfortably and faster damage is the useful improvement. Do not push a costly target solely because recovery is available.|
 |Timed PvE damage objective|**Mulan + Attila**, if the mode uses normal formations and supports archers.|Use Josephine only if the formation dies too early to deliver useful damage. Separate minigame rules still apply.|
 |Joining an alliance PvP rally|**Follow the rally leader’s requested troop type and minimum tier first.** If your archers qualify and no special lineup is requested, Mulan + Attila is your default archer submission.|If the rally requests another class, send a compatible formation of that class or another eligible rally. Do not put cavalry under Mulan merely to keep the pair, substitute Josephine automatically because it is PvP, or assume your support skill affects every allied march.|
-|Leading an alliance PvP rally|Let the alliance’s designated developed rally leader lead. Your current plan is to contribute eligible troops while developing the TC 15 archer army.|If the alliance assigns you the lead, choose for that exact target and rally rules. Mulan + Attila is the starting archer damage pair, not proof that this account is ready to lead against a particular defense. Check target, troop tier, rally capacity and applicable bonuses first.|
+|Leading an alliance PvP rally|Let the alliance’s designated developed rally leader lead. Your current plan is to contribute eligible troops while developing the TC 16 archer army.|If the alliance assigns you the lead, choose for that exact target and rally rules. Mulan + Attila is the starting archer damage pair, not proof that this account is ready to lead against a particular defense. Check target, troop tier, rally capacity and applicable bonuses first.|
 
 **Your quick rule:** ordinary tribes → **Mulan + Attila**; costly repeated tribe fights → **Mulan + Josephine**; PvP rally participation → **the requested eligible troops first**, then your default compatible pair. No rotation through every partner is required. The PvE/PvP label alone does not select a partner: killing speed, survival, counters and your role do.
 
@@ -381,16 +409,16 @@ For rally-specific advice, only the rally’s requested class/tier, target and w
 1. **Matching bonuses:** use heroes whose unit specialties support your deployed archers. These candidates also share Warrior style. A bonus shared by all three candidate pairs explains why they are compatible; it does not by itself make Attila better than Rani or Josephine. Read the actual troop Bonuses panel and learned masteries before assigning a percentage.
 2. **Skill interactions:** extra normal attacks can create more opportunities for after-normal-attack effects. Recovery can keep more units fighting. A next-hero buff must reach the intended recipient. These interactions distinguish partners even when their matching bonuses are the same.
 3. **Commander scope:** only the leading hero contributes the commander skill. With Mulan leading, count Attila’s Annihilator, not his commander-only Nomadic Strength. An Attila-led formation is a different setup because it changes the active commander skill; do not add both commander skills to one pair’s forecast.
-4. **Current investment:** compare your actual rank, signature level, talents and equipped skills. A guide’s fully developed three-hero formation is not a numerical prediction for a TC 15 pair with level 25–38 heroes.
+4. **Current investment:** compare your actual rank, signature level, talents and equipped skills. A guide’s fully developed three-hero formation is not a numerical prediction for a TC 16 pair with level 25–40 heroes.
 5. **Overlap and conditions:** a second double-attack source is not automatically twice the benefit. Duration overlap, trigger rules, target, immunity/control and the opponent affect useful output. Do not add every displayed percentage as if it were a direct damage multiplier.
 
-**Development order:** use Attila 38 as the default damage partner. Mulan’s skills are confirmed as Armor Piercer 8 and Infuriation 1; next XP target is Mulan 40 for commander skill 20. Attila also equips Armor Piercer 8 and Infuriation 1; compare their actual next upgrades. Keep Josephine 30 available for sustain; raise her further only for that active job. Hold Rani 25 unless she has an assigned role that needs another unlock. Do not spend scarce medals across all three merely to compare them.
+**Development order:** use Attila 38 as the default damage partner. Mulan’s skills are confirmed as Armor Piercer 8 and Infuriation 1; Mulan is already 40, so hold further XP without a named benefit. King Derrick 25 is the next economy XP target for march 4. Attila also equips Armor Piercer 8 and Infuriation 1; compare their actual next upgrades. Keep Josephine 30 available for sustain; raise her further only for that active job. Hold Rani 25 unless she has an assigned role that needs another unlock. Do not spend scarce medals across all three merely to compare them.
 
 **When a battle comparison helps:** only when the recommended pair performs poorly, a special enemy changes the goal, or two costly upgrades remain close after checking their actual effects. Compare that specific alternative under similar conditions. Routine play can supply those reports; exhaustive partner testing is not a prerequisite to progress. These normal-march recommendations do not override Bloodnight’s restricted roster or a minigame’s separate rules.
 
 ### Step 2 — understand Mulan’s talents and choose the next node
 
-Use **Mulan 38**, plan her short level-40 commander upgrade, keep Attila as her default damage partner, and retain her current combat allocation. **Military Tactics Mastery 1/1 and Intrepid Warrior 1/1 are already activated.** Hero Damage is activated in both regions. You do not need to reset or buy either central talent again.
+Use **Mulan 40**, hold further XP after the completed commander milestone, keep Attila as her default damage partner, and retain her current combat allocation. **Military Tactics Mastery 1/1 and Intrepid Warrior 1/1 are already activated.** Hero Damage is activated in both regions. You do not need to reset or buy either central talent again.
 
 The large circles are milestones along the tree. The small circles around them are separate upgrades connected by paths. **The same name can occur at several locations:** Hero Damage near Military Tactics Mastery and Hero Damage beside Intrepid Warrior are separate purchases. Learning the later milestone does not replace the earlier learned nodes. These two regions are not an either/or specialization choice.
 
@@ -423,7 +451,7 @@ The large circles are milestones along the tree. The small circles around them a
 
 |Hero or role|Next useful review|Hold or avoid|
 |---|---|---|
-|Mulan 38, leader|Keep Military Tactics Mastery and Intrepid Warrior. Compare an unlearned combat node beside Intrepid with the connected route and actual gate for Strength in Numbers.|Do not repurchase learned nodes, fill every optional rank, or reset a working build.|
+|Mulan 40, leader|Keep Military Tactics Mastery and Intrepid Warrior. Compare an unlearned combat node beside Intrepid with the connected route and actual gate for Strength in Numbers.|Do not repurchase learned nodes, fill every optional rank, or reset a working build.|
 |Attila 38, damage partner|Keep his activated Military Tactics Mastery and Intrepid Warrior. Read an unlearned connected node’s effect and price before using the displayed blue-star balance of 2.|Do not assume Mulan's allocation covers Attila or that the same named talent is available at the same location.|
 |Josephine 30, recovery alternative and planned third hero|Warcry's normal-attack follow-up damage and troop recovery both use Might scaling; prioritize relevant Might/recovery and useful troop or commander effects. Read personal damage and recovery bonuses separately.|Do not copy a Strategy build solely from a generic hero-style example.|
 |Joan 25 and Wu Wei 25, pike backup|Use reachable troop-matching, relevant damage and survival effects for their actual formation. Check whether rally-specific nodes require leading rather than merely joining.|Avoid a reset or new level target for an occasional rally contribution.|
@@ -439,15 +467,14 @@ The large circles are milestones along the tree. The small circles around them a
 
 **Move on when:** Mulan has the reachable combat landmarks, your gatherers use reachable Gathering Speed/Gather Resources nodes, and further spending would require a new level or a poor-value detour. If a name, effect or connection differs in the game, check that one node before spending; you do not need to map every unchanged node again.
 
-### Step 3 — reach Mulan 40, then pause
+### Step 3 — hold Mulan 40 and improve the working formation
 
-1. Mulan is **38/65**, with **35,600/160,500 XP**. Her screen explicitly gives the next useful milestone: **hero level 40 automatically upgrades commander skill 15 → 20**. Use earned XP toward that target; stop at 40 and reassess before a larger push.
-2. Your four visible tome stacks contain **7.820M XP** in total, shared across heroes. Read the amount needed for 40 in the client and use suitable denominations; no coin XP purchase is needed for the next single level. Reaching 39 requires 124,900 more XP; the final step to 40 still needs its quote.
-3. Attila is already **38** with Armor Piercer 8 and Infuriation 1 equipped. Hold his XP while Mulan leads; no skill acquisition is needed for this loadout. Keep Josephine 30 available for recovery and gatherers at 25.
-4. Keep Mulan’s **Armor Piercer 8 + Infuriation 1** equipped. The locked pool options and skill Advance button are separate from a normal level upgrade; do not buy a skill she already equips.
-5. Mulan has a level-1 blue headpiece, gloves and boots equipped; her chest slot is empty. Price a compatible chest piece and inspect the three items’ stats before more forging or upgrades. Red dots do not establish that every upgrade is worthwhile.
-6. Keep her one completed star. The next advance shows **0/8 Hua Mulan Medals**; Rank II’s +2.5% troop damage remains locked. Do not count it as active or treat eight medals as the full-rank price.
-7. Hold Axel and the level-1 reserves. The cap 65 allows later plans, but no automatic level 56 route or roster-wide leveling is required.
+1. Mulan is **40**, with Attila **38** supporting. The short level-40 target is complete; pause further XP until a defined benefit justifies it. Her previously displayed automatic commander milestone is skill 20; ordinary skill slots were not reopened.
+2. Tome inventory and Mulan’s exact current XP are not refreshed. Do not spend more books to complete an already reached target or treat the saved tome stock as current after leveling.
+3. Keep **Armor Piercer 8 + Infuriation 1** as her last confirmed equipped skills. Compare useful ordinary upgrades with Starchaser 8; no automatic level 56 push or combat talent reset.
+4. Mulan/Attila are currently gathering with **6,261/25,500 T3 archers**. Recall when combat needs them, then replenish using current available troops and inspect the hospital.
+5. Keep her last confirmed gear allocation and one completed star. Price a compatible chest piece only if useful; gear, medal stock and talent points have not been reopened after leveling.
+6. Keep gatherers 25 and Josephine 30/Rani 25 working in the fourth march. No new reserve pair is needed merely to fill a slot that is already productive.
 
 ### Step 4 — allocate the shared skill-point stock
 
@@ -461,7 +488,7 @@ The large circles are milestones along the tree. The small circles around them a
 
 ## PvE — retry Bloodnight Assault 6
 
-Your defense is **Mulan 38, Josephine 30 and Joan of Arc 25**, with all three slots filled. Keep this trio for the first positioning test. Bloodnight has its own defense selection; choose only heroes offered there. Darius 25 and Axel 15 are alternatives available in that selection, but neither needs investment yet.
+Your defense is **Mulan 40, Josephine 30 and Joan of Arc 25**, with all three slots filled. Keep this trio for the first positioning test. Bloodnight has its own defense selection; choose only heroes offered there. Darius 25 and Axel 15 are alternatives available in that selection, but neither needs investment yet.
 
 ### Step 1 — find what causes the defeat
 
@@ -492,7 +519,7 @@ If your Island editor permits **three formations with two heroes each**, use thi
 
 |Formation|Heroes and troops|Purpose and placement|
 |---|---|---|
-|Main damage|**Mulan 38 leading + Attila 38; archers**|Primary damage formation. Place behind the actual contact line, protected from cavalry. Keep the established combat talents and damage skills.|
+|Main damage|**Mulan 40 leading + Attila 38; archers**|Primary damage formation. Place behind the actual contact line, protected from cavalry. Keep the established combat talents and damage skills.|
 |Recovery and defensive support|**Josephine 30 leading + Gao Meng 25; swordsmen**|Josephine’s Warcry adds unit recovery; Gao Meng’s Bulwark signature supplies defensive support. Use to meet suitable enemy pressure, especially pikemen, while protecting the archers. Gao Meng’s signature is currently only 1, so do not treat this as an already strong tank team.|
 |Counter-cavalry/contact formation|**Joan 25 leading + Wu Wei 25; pikemen**|Compatible pike pair. Place on an incoming cavalry lane when present; Joan’s counterattacks benefit from receiving normal attacks. Avoid exposing it to enemy swordsmen. This is not proof it can absorb every stage’s damage.|
 
@@ -507,7 +534,7 @@ If your Island editor permits **three formations with two heroes each**, use thi
 ### Step 1 — prepare the battle
 
 1. Inspect the enemy formation, troop classes and elite skill descriptions. Check which of your heroes and attributes the mode uses before buying upgrades for it.
-2. If the mode offers your normal hero pairings, start with **Mulan 38 + Attila 38** as the main damage formation, supported by the suitable combat teams above. Keep Mulan away from the enemy’s first contact and from cavalry pressure. If the mode instead offers individual heroes or a fixed roster, arrange those offered units; do not force a world-map march into it.
+2. If the mode offers your normal hero pairings, start with **Mulan 40 + Attila 38** as the main damage formation, supported by the suitable combat teams above. Keep Mulan away from the enemy’s first contact and from cavalry pressure. If the mode instead offers individual heroes or a fixed roster, arrange those offered units; do not force a world-map march into it.
 3. Match counters where the available roster permits: **archers → swordsmen → pikemen → cavalry → archers**. Put a suitable screening unit where it actually intercepts attackers; avoid leaving your damage dealer exposed.
 4. Select cards for the failure you saw: protection or recovery for an early collapse, damage for a timeout. Read the offered card names and effects; a generic goal such as “more damage” is not a node or card name to search for.
 
@@ -517,7 +544,7 @@ If your Island editor permits **three formations with two heroes each**, use thi
 2. If Mulan’s group is wiped out early, test safer positioning first. If using only one normal pair, choose Josephine 30 instead of Attila when recovery is needed. In the three-team setup, keep Josephine with Gao Meng rather than duplicating her.
 3. If your group survives but time expires, improve target focus and damage-card timing. Keep Attila with Mulan for the damage setup; check cards and target access before replacing a supporting team.
 4. Keep the enemy stage, available starting units and other choices unchanged during each comparison. Do not duplicate a hero across formations if the mode forbids it.
-5. Only after a useful free test, price the relevant hero improvement. Mulan is already 38 with skills 15 / 8 / 8 / 1; price Armor Piercer 8 → 9 and Infuriation 1 → 2 before allocating the shared skill points. Use normal XP toward her displayed level-40 milestone only where normal hero progression applies.
+5. Only after a useful free test, price the relevant hero improvement. Mulan is already 40; signature/customizable skills were last confirmed 8 / 8 / 1; price Armor Piercer 8 → 9 and Infuriation 1 → 2 before allocating the shared skill points. Hold further XP after her reached level-40 milestone.
 
 ### Step 3 — collect useful progression rewards
 
@@ -545,7 +572,7 @@ Keep the city and research queues moving while playing these modes. Use the curr
 
 ## Missing information — make the next upgrade clearer
 
-**TC 15 and Imperial Age are complete; all four Skilled unlocks are complete.** The next account decisions are collecting paid TC 16 and pricing TC 17 prerequisites, using the existing T3 archer force and the remaining Health → Deployable Troops path. Shared skill points are 78.6K, shown hero cap 65 and three marches remain available. The following gaps are only those that change a next purchase or deployment.
+**TC 16, Imperial Age and the fourth-march unlock are complete.** All four marches are gathering. Next decisions are Walls 16/Market 16, collecting paid archer research and replenishing the main formation before combat. Shared skill points are 78.6K and shown hero cap 65. The following gaps are only those that change a next purchase or deployment.
 
 ### First for PvE — diagnose the two defeats
 
@@ -563,18 +590,18 @@ Bloodnight’s identity, stage and three deployed heroes are already known. The 
 
 ### First — confirm progress and fund the next step
 
-1. **Confirm results when collected:** TC 16, House 13, paid Pikemen Health rank 3 and hood forge job. Hospital 15 is complete; other queue results remain unconfirmed. Do not resend unchanged queues merely to update countdowns.
-2. **Price a new ready purchase:** show Walls 16, Market 16 or a remaining Health/deployment quote when choosing between them. Hospital 15 is complete and TC 16 is already paid.
+1. **Confirm results when collected:** House 13, paid Archers’ Attack 2 rank 1 and hood forge job. Hospital 15 is complete; other queue results remain unconfirmed. Do not resend unchanged queues merely to update countdowns.
+2. **Price a new ready purchase:** show Walls 16 or Market 16 when choosing between them. Hospital 15 is complete and TC 16 is complete.
 3. **For an exact budget, show the next purchase quote and custom-chest use preview.** Resource and five speedup-category totals are current; share the next new quote and selected-resource chest yield only when an exact allocation is needed. Item denominations still matter for exact timer coverage.
-4. **Refresh the main formation and wounded status** before more combat spending. All shown archers are T3; hero assignment, hospital count and current march capacity are unconfirmed.
-5. **Use the established Health route:** archers/cavalry 3, swords/pikes 2 with pikemen rank 3 paid → swords rank 3 → Deployable Troops 1. Share a lock only if it differs, or new ranks after purchases; no repeat of the complete early tree is needed.
+4. **Refresh the main formation and wounded status** before more combat spending. All shown archers are T3; Mulan leads Attila with 6,261/25,500 T3 archers; hospital count and available replenishment stock are unconfirmed.
+5. **Use the unlocked fourth march:** all four Health 1 nodes are 3/5 and Deployable Troops 1 is complete. All four marches are already gathering; no repeat of the completed tree or unchanged deployment panels is needed.
 6. **For Excess Gathering pricing,** show its actual activation preview or current city production total only when ready to use it. Its 12h payout does not use world gathering rates.
 
 **Enough to continue:** collect paid work, keep Health research moving, gather wood/stone and fund one useful promotion or new construction step. New code, power and troop totals do not require more screenshots before those actions.
 
 ### When another progression tree unlocks
 
-Only when you can open Mercenary Camp research, Castle Facilities, War Horse Insights or Imperial Strategy, show the actual system name, current branch/stage, relevant purchased ranks, currency balance and one useful next node’s requirements/price. Their database entries have partial coverage; a listed system does not establish that your account has unlocked it. For Alliance Science, show the alliance-selected donation target now if you want a donation budget; officers choose that tree. For a kingdom buff, show its actual active window only when timing an activity around it. Do not collect every later-system screen before collecting paid TC 16 or preparing its next requirements.
+Only when you can open Mercenary Camp research, Castle Facilities, War Horse Insights or Imperial Strategy, show the actual system name, current branch/stage, relevant purchased ranks, currency balance and one useful next node’s requirements/price. Their database entries have partial coverage; a listed system does not establish that your account has unlocked it. For Alliance Science, show the alliance-selected donation target now if you want a donation budget; officers choose that tree. For a kingdom buff, show its actual active window only when timing an activity around it. Do not collect every later-system screen before preparing Walls 16 or Market 16.
 
 ### Before changing hero investment
 
@@ -611,8 +638,8 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 ### Use remaining stored speedups for the critical path
 
 1. Use the current stocks: building 19d 06h 21m, research 15d 09h 31m, training 4d 07h 18m, healing 2d 04h 06m, last-reported forging 20m and universal 17d 19h 09m. Check item denominations before matching an exact timer.
-2. Use building items on paid TC 16, which has 12/12 help, if you can use its unlock now. Price Walls 16 or Market 16 before accelerating merely to start another timer.
-3. Use research items on paid pikemen Health rank 3 after available help, then fund swordsmen Health rank 3 and the deployment unlock.
+2. Use building items only on a funded useful Walls 16 or Market 16 job after available help. TC 16 is complete; no acceleration remains for it.
+3. Use research items on paid Archers’ Attack 2 rank 1 only after available help and for a useful timing benefit; then collect it. Keep the fourth march working.
 4. Use the existing T3 force and inspect the current production queue and hood forge result before further spending. Use only the matching category for a useful deadline.
 5. Preserve universal flexibility and recovery stock. Requote each next task; no whole-route instant completion is established.
 
@@ -631,4 +658,4 @@ Keep labels, requirements and costs readable; use more than one image for a scro
 3. Keep enough resources for recovery and your next planned purchase.
 4. Follow the alliance’s safety and relocation plan. Check destination eligibility and the offered alliance-land option before consuming a targeted relocation item.
 
-**Coin rule:** VIP 6 is complete. Keep 6,000 of your 12,060 Empire Coins in reserve; the remaining 6,060 needs a useful defined purpose. Save toward later complete milestones and avoid routine resources, coin timer finishes or scattered wheel spins.
+**Coin rule:** VIP 6 is complete. Keep 6,000 of the last confirmed 12,060 Empire Coins in reserve; the remaining 6,060 needs a useful defined purpose. Save toward later complete milestones and avoid routine resources, coin timer finishes or scattered wheel spins.

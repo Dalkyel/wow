@@ -100,7 +100,7 @@ The separate HERO_COMPARISON.md compares all 131 catalog entries by compatibilit
 4. Treat seasonal availability separately from ownership. The account roster establishes ownership; a directory listing does not.
 5. Keep preview heroes unfunded and use automatic rankings only as questions to investigate, not a purchase order.
 
-For the fourth economy march, King Derrick's Efficient Harvest at 25 makes him a candidate to price alongside compatible unused partners. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
+For the fourth economy march, King Derrick 25 for Efficient Harvest is the next named economy XP target. Use Josephine 30 + Derrick 25 with archers, reusing one developed partner; at TC 17 Josephine joins Mulan/Attila and Derrick/Rani keep march 4 working. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
 
 ## Spend skill points where they work
 
@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan 38 + Attila 38 is the recommended normal-march archer damage pair; Mulan + Josephine 30 is the recovery alternative; Rani 25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC 17. Current deployed hero assignment remains unconfirmed; this is a recommended formation.
+Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan 40 + Attila 38 is the recommended normal-march archer damage pair; Mulan + Josephine 30 is the recovery alternative; Rani 25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC 17. Mulan leads Attila in deployed march 1; Josephine leads Rani in deployed march 4, both gathering.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -214,11 +214,11 @@ The refreshed hero panels show level cap 65. Level 56 pools are no longer exclud
 
 ## Dalkyel’s Mulan setup
 
-Mulan is 38/65 with commander/signature/slot levels 15/8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. Next XP recommendation is hero 40 for the directly displayed automatic commander upgrade 15 → 20, then reassess; Attila is already hero 38. Keep the current talents. The blue-star balance is 0, and exact new node requirements remain to inspect. Her equipped head, gloves and boots are blue level 1; chest is empty. Next star step shows 0/8 Mulan Medals, not enough to advance. Price ordinary skill upgrades separately from the skill Advance action.
+Mulan is 40, with cap 65 last recorded. Commander 20 follows the displayed milestone; signature/customizable skills remain last confirmed 8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. The level-40 milestone is reached; hold further XP before a specific new unlock; Attila is already hero 38. Keep the current talents. The blue-star balance is 0, and exact new node requirements remain to inspect. Her equipped head, gloves and boots are blue level 1; chest is empty. Next star step shows 0/8 Mulan Medals, not enough to advance. Price ordinary skill upgrades separately from the skill Advance action.
 
 ## Dalkyel’s Attila setup
 
-Attila is 38/65, XP 500/160,500, capacity 7,800, zero full stars, skills 15/8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. Mastery and Intrepid Warrior are 1/1; displayed blue-star balance 2 needs a named next-node quote before exact allocation. All four blue level-1 gear pieces are equipped. Next advance shows 0/3 Attila Medals; the first-star Annihilator commander Might buff is locked. His level-40 commander upgrade is separate from his support signature, so keep Mulan 40 ahead of further Attila XP while she leads. No acquisition, full-star cost, gear upgrade or reset inferred.
+Attila is 38/65, XP 500/160,500, capacity 7,800, zero full stars, skills 15/8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. Mastery and Intrepid Warrior are 1/1; displayed blue-star balance 2 needs a named next-node quote before exact allocation. All four blue level-1 gear pieces are equipped. Next advance shows 0/3 Attila Medals; the first-star Annihilator commander Might buff is locked. His level-40 commander upgrade is separate from his support signature, so hold further Attila XP without a specific support benefit while Mulan leads. No acquisition, full-star cost, gear upgrade or reset inferred.
 
 ## Dalkyel’s Darius setup
 
