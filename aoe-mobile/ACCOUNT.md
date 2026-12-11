@@ -8,66 +8,65 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |---|---|
 |Governor / civilization / age|Dalkyel / Egyptians / Imperial Age|
 |Alliance / region|[FLG] MajorLeague / Kyuno|
-|Town Center|15 complete; 16 not started|
-|Power|831,628|
-|VIP / XP|5 / about 27.9K toward 52.5K; not refreshed|
-|Empire Coins|24,270; reserve 6,000; above reserve 18,270|
+|Town Center|15 complete; 16 upgrading, paid|
+|Power|1,001,464|
+|VIP / XP|6 confirmed by user; current VIP XP not reopened|
+|Empire Coins|12,060; reserve 6,000; above reserve 6,060|
 |Marches / heroes|3 deployable marches; two heroes per formation; third slot atTC 17|
-|Stamina / merits|12 natural inferred; 60 in items,72 total; merits 11 not refreshed|
-|Banked wood / food / stone / gold|About 120K /580K /70K /460K, inferred from rounded totals minus items|
-|Shared skill points|About 64.5K|
+|Stamina / merits|58 natural inferred; 60 in items, 118 total; merits 11 last recorded|
+|Banked wood / food / stone / gold|957K / 815K / 449K / 1.54M, displayed rounded bank|
+|Shared skill points|About 78.6K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource abbreviations are rounded. Current bank is inferred from rounded total-minus-items values. Resource/speedup summary stocks are refreshed; denominations, XP books, medals, scrolls and new purchase prices remain unshown. Previously paid construction/research/production is excluded from new spending budgets.
+Resource abbreviations are rounded. Resource items, combined totals and five speedup categories are refreshed. Bank is directly displayed in the TC panel; small differences from summary subtraction can reflect rounding or capture timing. Epic Skill Scroll stock is 31 and Rare Skill Scroll stock is 0; other scroll stocks, resource denominations and new purchase prices remain unshown; visible XP-book and Mulan-medal counts are recorded in the hero reference. Paid TC 16 is excluded from new spending budgets.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
 |One House 12 → 13|Running; paid|00:10:52|12/12|
-|Hospital 13 → 14|Running; paid|03:46:12|12/12|
-|Walls 14 → 15|Running; paid|09:11:43|8/12|
-|Cavalry’s Health 1|1/5 complete; researching rank 2, paid|04:10:38|2/12|
-|Skilled Archers production|Running; quantity and training-versus-promotion detail unshown|03:08:20|Not shown|
+|Town Center 15 → 16|Running; paid|05:26:54|12/12|
+|Pikemen’s Health 1|2/5 complete; researching rank 3, paid|01:33:53|Not shown|
+|Archer production|Current queue not reopened; completed stock is recorded below|Unknown|Not shown|
 |Forge, unnamed hood item|Running; item level/stats not shown|00:35:56|Not shown|
 
-Construction 3/3, research 1/1, training 1/4 and forge 1/1 occupied. TC 15 and Hospital 13 complete. Archery Range at least 12 is a planning inference from the replaced upgrade queue; exact current panel not reopened. Walls remain 14 and Hospital 13 until their paid results are collected. The House row is one House, not proof every House has the same level. University/Tavern at least 14 from TC 15 prerequisite chain; Embassy last confirmed 13. Forge access is confirmed; gear slots are visible on Hammurabi and empty, not equipped. No timer completion inferred.
+TC 16 is paid and upgrading; Hospital 15 is complete. Walls at least 15 follows from the started TC 16 prerequisite chain; exact current Walls panel is not reopened. One construction queue and the last observed research queue are occupied; remaining occupancy is unconfirmed. The House and hood forge rows retain their last observed state; no completion is inferred from elapsed time. Archery Range at least 12, University/Tavern at least 14 and Embassy last confirmed 13. Miyamoto’s gear slots are accessible and empty; no new gear assignment inferred.
 
 ## Next construction requirements
 
 |Target|Required path|Planning cost for Town Center alone|State|
 |---|---|---|---|
 |TC 15|Complete|Already paid|Collected|
-|TC 16|Walls 15 and Hospital 15, plus their current-panel prerequisites|1.8M each resource; prerequisites extra|Not started|
+|TC 16|Prerequisites satisfied; Hospital 15 confirmed|Already paid; displayed quote 1.8M each is not a new bill|Upgrading|
 |TC 17|Walls 16 and Market 16, plus their current-panel prerequisites|2.3M each resource; prerequisites extra|Not started|
 
-Last recorded building/research-speed bonuses are 8% and 18%; not refreshed. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. TC 15's capacity component is 8,000; TC 16 preview 9,500, not the whole march capacity. Reinforcement limit 490,000 is not personal rally capacity. Forge is active; inspect the item and recipient requirements after collection. Equipment ownership/equipping is not established by empty slots.
+Last recorded building/research-speed bonuses are 8% and 18%; not refreshed. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. TC 15's capacity component is 8,000; TC 16 preview 9,500, not the whole march capacity. Reinforcement limit 490,000 is not personal rally capacity. Forge collection is unconfirmed; inspect the item and recipient requirements after collection. Equipment ownership/equipping is not established by empty slots.
 
 ## Production and resource stock
 
 |Resource|In items|Total including bank|
 |---|---:|---:|
-|Wood|3.05M|3.17M|
-|Food|4.79M|5.37M|
-|Stone|2.85M|2.92M|
-|Gold|3.09M|3.55M|
-|Custom Resource Chest|55.9M shared displayed value|55.9M shared displayed value|
-|Stamina|60|72 including natural stamina|
+|Wood|3.66M|4.62M|
+|Food|4.75M|5.56M|
+|Stone|3.02M|3.47M|
+|Gold|2.83M|4.38M|
+|Custom Resource Chest|65.2M shared displayed value|65.2M shared displayed value|
+|Stamina|60|118|
 
-Bank differences are approximately 120K wood,580K food,70K stone,460K gold and 12 natural stamina. Rounded subtraction is not an exact bank reading. Resource totals already contain matching in-items amounts; do not add them again. Custom chests form one shared pool, not 55.9M per resource. Selected-resource conversion and item denominations need the use preview; gathering cargo is excluded.
+Direct bank display: 957K wood, 815K food, 449K stone and 1.54M gold. Summary differences imply approximately 960K, 810K, 450K and 1.55M; keep direct bank as the latest display rather than forcing exact equality between rounded readings. Stamina implies 58 natural. Totals already contain matching items; do not add them again. Custom chests are one shared pool, not 65.2M per resource. Selected-resource conversion and denominations remain unshown; gathering cargo is excluded.
 
 |Speedup category|Saved stock|Minutes|
 |---|---|---:|
-|Universal|14d 05h 49m|20,509|
-|Building|16d 03h 28m|23,248|
-|Research|9d 06h 27m|13,347|
-|Training|2d 19h 22m|4,042|
-|Healing|1d 19h 09m|2,589|
-|Forging|20m|20|
+|Universal|17d 19h 09m|25,629|
+|Building|19d 06h 21m|27,741|
+|Research|15d 09h 31m|22,171|
+|Training|4d 07h 18m|6,198|
+|Healing|2d 04h 06m|3,126|
+|Forging|20m, last reported; not reopened|20, last reported|
 
 Overlapping speedup rows counted once. Universal is one shared flexible pool, not a full extra allocation to every category. Current quantities are inventory, not a spending ledger; gains and spending cannot be separated from balance changes alone. No queue completion inferred.
 
-TC 16 alone needs 1.8M of each resource: matching resource totals cover this without custom chests in isolation, but Hospital 15, research, promotions and recovery also consume the same reserves. Price and allocate these before choosing acceleration. Current total hourly production and gathering rates remain unconfirmed; do not derive Excess Gathering's payout from these stocks.
+TC 16 is already paid. TC 17 alone has a planning quote of 2.3M each resource, covered by the refreshed matching totals in isolation; Walls 16, Market 16, research and recovery consume the same stock and cost extra. Price those new requirements before acceleration. Current hourly production and gathering rates remain unconfirmed.
 
 ## Villagers and codes
 
@@ -108,13 +107,13 @@ Military 22/71. All four Skilled unlocks are complete. Health ranks, rather than
 |Hospital Capacity 1|5/5, last recorded|
 |All four Defense 1 nodes|At least 3/5, established by completed Skilled unlocks; current exact ranks not reopened|
 |Skilled Swordsmen / Pikemen / Cavalry / Archers|1/1 each|
-|Archers’ Health 1|2/5|
-|Swordsmen’s Health 1|1/5|
-|Pikemen’s Health 1|1/5|
-|Cavalry’s Health 1|1/5; researching rank 2|
+|Archers’ Health 1|3/5|
+|Swordsmen’s Health 1|2/5|
+|Pikemen’s Health 1|2/5; researching rank 3, paid|
+|Cavalry’s Health 1|3/5|
 |Deployable Troops 1|0/1, locked|
 
-After the paid cavalry rank 2 completes,6 further Health rank purchases reach all-four rank 3, then one Deployable Troops purchase. A fourth march is not yet available.
+After the paid pikemen rank 3 completes, one new Swordsmen Health rank purchase reaches all-four rank 3, then one Deployable Troops purchase. A fourth march is not yet available.
 
 ## Economy research
 
@@ -122,40 +121,40 @@ Exact node ranks not refreshed: economy 13/41 last recorded; Resource Protection
 
 ## Troops and formations
 
-99,381 units:76,858 in citadel,22,523 deployed. These counts do not show hospital wounded, battle losses, current heroes or march capacity. Do not infer casualties from the difference with an earlier total.
+91,441 units: 69,526 in citadel and 21,915 deployed. These counts do not establish hospital wounded, deaths, current heroes or march capacity. Do not infer battle casualties from a total change.
 
 |Class|In citadel|Deployed|Total|Tier detail|
 |---|---:|---:|---:|---|
-|Archers|19,762|6,869|26,631|Citadel:1,486 III +18,276 II; deployed:3,829 III +3,040 II|
-|Swordsmen|15,173|7,827|23,000|II|
-|Pikemen|23,250|No row shown|23,250|II in citadel|
-|Cavalry|18,673|7,827|26,500|II|
+|Archers|21,132|6,261|27,393|III throughout shown stock|
+|Swordsmen|12,399|7,827|20,226|II|
+|Pikemen|20,096|0 by complete deployed subtotal|20,096|II|
+|Cavalry|15,899|7,827|23,726|II|
 
-Archers total 5,315 III and 21,316 II. Only 1,486 III and 18,276 II archers are in citadel; deployed forces must return before they are available for a local purchase. Current production is running, but its quantity and completion are not assumed. Formation hero assignments, cargo, healthy/wounded split and current capacity remain unconfirmed. Last measured T2 load 69/unit needs checking for mixed-tier formations.
+All 27,393 shown archers are T3; no T2 archer stock remains in this troop panel. Use the existing force before funding more promotions or recruitment. Formation hero assignments, cargo, wounded count and current capacity remain unconfirmed. Last measured T2 load 69/unit does not establish T3 archer load. Current production queue was not reopened.
 
 Last recorded training speed 31.5%, batch capacities swords 730/pikes 830/cavalry 730/archers 780, hospital capacity 120,000 and healing speed 12% are not refreshed after city progression. Do not size the current production or free hospital space from them. Previous combat bonuses are superseded by new Health research; final bonuses need a current detail panel.
 
 ## Power and city-size goals
 
-Current power 831,628; component breakdown not reopened. TC 15 contributes 8,000 capacity; TC 16 preview 9,500, not whole-march capacity. Reinforcement and wall stats not refreshed.
+Current power 1,001,464; component breakdown not reopened. TC 15 contributes 8,000 capacity; TC 16 preview 9,500, not whole-march capacity. Reinforcement and wall stats not refreshed.
 
 City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/5,400, Town Center 10/10, Military 0/4,000, Technology 1/1, Island Tactics 40/50. These are objective counters, not current population 28, TC 10, army 0 or total production 5,400. Island counter 40/50 supports progress toward 50, but is not a stage 41 clear or a new defeat diagnosis. Governor Imperial Age and City Size EmpireII are separate labels.
 
 ## Hero roster
 
-22 owned heroes. Refreshed hero screens show cap **60**; check the selected main hero before committing to a level 56 route. Skill points: **about 64.5K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
+23 owned heroes, including Miyamoto Musashi at level 1. His panel shows cap **65**; check the selected main hero before committing to a level 56 route. Skill points: **about 78.6K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
 |Hua Mulan|Legendary|38|1|15 / 8 / 8 / 1|Archer Warrior|
 |Rani Durgavati|Legendary|25|0|15 / 4 / 4 / locked|Archer/Cavalry Warrior|
-|Attila the Hun|Legendary|30|0|15 / 8 / 8 / locked|Archer/Cavalry Warrior|
+|Attila the Hun|Legendary|38|0|15 / 8 / 8 / 1|Archer/Cavalry Warrior|
 |Josephine|Legendary|30|3|15 / 10 / 2 / locked|Sword/Archer Warrior|
 |Joan of Arc|Legendary|25|2|15 / 8 / 8 / locked|Pike Warrior|
 |Darius the Great|Legendary|25|1|15 / 5 / 5 / locked|Pike/Cavalry Warrior|
-|Cleopatra VII|Legendary|25|1|15 / 4 / 4 / locked|Cavalry/Sword Tactician|
+|Cleopatra VII|Legendary|25|0|15 / 4 / 4 / locked|Cavalry/Sword Tactician|
 |Narses|Epic|25|1|15 / 6 / 1 / locked|Cavalry Warrior|
-|Nino|Epic|25|1|15 / 6 / 1 / locked|Sword Tactician|
+|Nino|Epic|25|0|15 / 6 / 1 / locked|Sword Tactician|
 |Wu Wei|Epic|25|0|15 / 4 / 4 / locked|Pike Warrior|
 |Gao Meng|Epic|25|0|15 / 1 / 2 / locked|Sword Warrior|
 |Axel|Epic|15|1|10 / 8 / locked / locked|Cavalry/Sword Marshal|
@@ -169,11 +168,13 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 |King Derrick|Legendary|1|1|1 / 1 / locked / locked|Sword/Archer Warrior|
 |Leonidas I|Legendary|1|0|1 / 1 / locked / locked|Pike Warrior|
 |Hammurabi|Legendary|1|0|1 / 1 / locked / locked|Sword Warrior|
+|Miyamoto Musashi|Legendary|1|0|1 / 1 / locked / locked|Sword Warrior|
 
 |Hero|XP toward next level|Individual unit capacity|
 |---|---|---:|
-|Hua Mulan|100/160,500|7,800|
-|Attila the Hun|75,000/112,500|6,200|
+|Miyamoto Musashi|0/500|400|
+|Hua Mulan|35,600/160,500|7,800|
+|Attila the Hun|500/160,500|7,800|
 |Josephine|17,800/112,500|6,200|
 |Rani Durgavati|57,900/86,500|5,200|
 |Joan of Arc|4,600/86,500|5,200|
@@ -184,13 +185,23 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 |Wu Wei|4,900/86,500|5,200|
 |Gao Meng|21,300/86,500|5,200|
 |Axel|4,000/40,500|3,200|
-|Ten level-1 reserves|Hammurabi 0/500 freshly shown; prior five refreshed heroes 0/500, others not reopened|400 each|
+|Eleven level-1 reserves|Hammurabi 0/500 freshly shown; prior five refreshed heroes 0/500, others not reopened|400 each|
 
 Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. No partner swap is recorded as completed. Check current march assignment, capacity and troop count before fighting or promoting.
 
-Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Mulan’s confirmed allocation: Military Tactics Mastery 1/1; its left Might Increase active (+3 Might), upper-left Normal Attack Damage active (+3%), top Skill Damage active (+1.5%), upper-right Hero Damage 2/2 active (+1.2%). Intrepid Warrior 1/1 active (+4.5% troop Might damage), with the immediately-left Hero Damage active (+1.2%, rank fraction not shown). Intrepid’s panel shows hero level 38/30 and talent points spent 8/5; do not infer a universal point-earning formula or full allocation total from that counter. Several other Intrepid-region nodes show 0/2 but names remain unconfirmed. Blue-star balance 2; its currency tooltip and purchase cost are unshown. User identifies these as Mulan’s talents. Exact next-node route, Strength in Numbers gate, reset price and precise stacking formula remain unconfirmed. No reset recommended. Exact XP-book, medal and scroll inventory and next upgrade prices remain unknown. The shown cap 60 permits a level 56 plan in principle, but actual level, pool gates, XP stock and price still control eligibility. Keep the current 38 plan until a specific advanced upgrade earns its cost.
+Talent access is open on the level-25/30 heroes and locked until 20 on Axel and the level-1 heroes. Mulan’s confirmed allocation: Military Tactics Mastery 1/1; its left Might Increase active (+3 Might), upper-left Normal Attack Damage active (+3%), top Skill Damage active (+1.5%), upper-right Hero Damage 2/2 active (+1.2%). Intrepid Warrior 1/1 active (+4.5% troop Might damage), with the immediately-left Hero Damage active (+1.2%, rank fraction not shown). Intrepid’s panel shows hero level 38/30 and talent points spent 8/5; do not infer a universal point-earning formula or full allocation total from that counter. The Intrepid upper-left small node shows 1/2; upper-right, lower-left and lower-right adjacent nodes show 0/2. Names for these fractions remain unconfirmed without matching tooltips. Blue-star balance 0; its currency tooltip and purchase cost are unshown. User identifies these as Mulan’s talents. Exact next-node route, Strength in Numbers gate, reset price and precise stacking formula remain unconfirmed. No reset recommended. Visible XP-book rows and Mulan-specific medals are recorded below; other medal stocks and Legendary Skill Scroll stock remain unknown. Ordinary next skill-level costs have planning estimates; Cleopatra’s and Darius’s Efficient Harvest and Nino’s and Narses’s Rapid Gathering Advance quotes are recorded below. The shown cap 65 permits a level 56 plan in principle, but actual level, pool gates, XP stock and price still control eligibility. Next recommended XP milestone is Mulan 40 for the explicitly displayed commander-skill upgrade; stop there before a longer level-56 plan.
 
-Mulan’s last confirmed rank is one completed star (Rank I); her rank panel was not reopened. The Advance panel previews Rank II, a +2.5 Might step and a locked troop damage+2.5% benefit; the last next-step quote was 8 Hua Mulan Medals; current medal stock is unconfirmed. This is not a completed advance or a quote for the whole rank. Both purple skills are equipped at 8 and 1; names remain unconfirmed without tooltips.
+Mulan has one completed star (Rank I), with partial Rank II progress not quantified. Current Advance preview shows a +2.5 Might step, locked Rank II troop damage +2.5%, and 0/8 Hua Mulan Medals for the next step. Eight medals is not established as the whole-rank bill; universal medal stock remains unknown. Equipped skills are now confirmed: Armor Piercer 8 in slot 1 and Infuriation 1 in slot 2. Armor Piercer displays 20% activation, triggers after a normal attack, deals Might damage and reduces all enemy heroes’ Armor for 3s. Exact damage/debuff amount and next-level effect are unshown. Ordinary 8 → 9 has a 580-point planning budget; skill Advance costs are separate. Other four pool options are locked. Starchaser remains 8 and commander skill 15.
+
+Mulan is level 38/65, XP 35,600/160,500 and capacity 7,800. The upgrade screen explicitly states hero level 40 automatically upgrades her commander skill 15 → 20. Remaining XP to level 39 is 124,900; level 39 → 40 cost is not shown. Visible XP tomes: 106 × 500, 497 × 1,000, 392 × 10,000 and 67 × 50,000 = 7,820,000 XP across those four rows. Treat this as the visible shared inventory, not a separate allocation to every hero or a confirmed full-bag total. Mulan has three equipped blue-quality pieces at level 1 (head, hands and boots); chest slot is empty. Names, stats, unit compatibility, material costs and exact equipment star state remain unshown. Do not identify the old forged hood as one of these pieces without its name.
+
+Attila is 38/65, XP 500/160,500, capacity 7,800 and zero completed stars. Commander/signature/slots are 15/8/8/1, with Armor Piercer 8 and Infuriation 1 equipped. Armor Piercer displays 20% activation and after-normal-attack Might damage plus all-enemy-hero Armor reduction for 3s; exact effect values are unshown; ordinary 8 → 9 has a 580-point planning budget. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight remain locked. Four blue-quality level-1 pieces are equipped (head, hands, chest and boots); names, stats and upgrade prices are not shown.
+
+Attila’s next advance preview shows +2 Might and 0/3 Attila Medals for the next step. His first completed-star Annihilator evolution remains locked: when Annihilator activates, increase the commander’s Might by 50 (Might bonus) for 3s. Do not count that effect as active, assume a three-medal whole-star price or infer universal medal stock. His hero level 40 automatically upgrades commander skill 15 → 20, but that commander skill does not apply while Mulan leads. Mulan 40 remains the first XP recommendation; Attila holds at 38 in the support role unless a distinct benefit justifies further levels. Remaining XP to Attila 39 is 160,000; the next step to 40 is unshown.
+
+Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1. Mastery upper-right small node is 1/2 and immediately-right is 0/2; four adjacent Intrepid branch nodes show 0/2. Their exact names, effects and costs are unshown and are not identified from icons. His displayed blue-star balance is 2, separate from Mulan’s displayed 0 and the shared 78.6K skill points. Read the currency and node tooltip before prescribing exact spending; no reset is recommended.
+
+Both heroes show a formation-1 badge, which does not by itself establish troop count, leader order or current deployment activity. XP tomes are one shared inventory across heroes; the latest four visible rows total 7.820M, not a separate stock for each hero.
 
 ## PvE progression and defense selection
 
@@ -200,3 +211,51 @@ Mulan’s last confirmed rank is one completed star (Rank I); her rank panel was
 |Island Tactics|City Size Island progress 40/50; defeat around 40 previously reported|Exact failed stage, enemy lineup, cards, deployment, imported stats and defeat condition remain unknown. Do not infer stage 39 cleared.|
 
 Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island formation and cards remain unrecorded.
+
+## Nino’s gathering setup
+
+Nino is level 25/65, XP 4,000/86,500, capacity 5,200, zero completed stars with partial Rank I progress unquantified. Skills are commander 15, signature 6, Rapid Gathering 1 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and +8.20% gathering speed for all resources. Its separate skill Advance preview offers +9.70% for 20 Rare Skill Scrolls; shared stock is 0, so blocked. This matches Narses’s quote but does not establish shared skill progression. No purchase recorded. Ordinary level 1 → 2 planning budget is 110 skill points; exact next effect remains unconfirmed. Activation is not +100% speed. Surprise Attack is marked for the locked second slot and is not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver are locked.
+
+All four gear slots are empty. Military Tactics Mastery is 1/1; immediately-left small node 2/2, immediately-right and two lower branch nodes 0/2. Small-node names/effects are unshown; a partially visible locked lower central node is not identified. Blue-star balance 0. Keep the allocation without a reset or an unpriced next-node purchase.
+
+Next advancement step shows +1 Strategy and Nino Medals 2/3, one short for this step, not a full-star bill. The first completed-star bonus increases Combo Strike activation chance by 2.5% and remains locked. Universal epic medal stock is unshown. His level-40 commander upgrade 15 → 20 does not establish a gathering benefit. Hold level 25 alongside Cleopatra and compare actual Rapid Gathering 1 → 2 with Efficient Harvest 4 → 5 before spending; defer combat signature, medal and commander investment for the economy role.
+
+XP to level 26 is 82,500. The four visible tome stacks match the current 7.820M shared inventory, counted once. Formation-3 badges on Nino and Cleopatra do not establish leader order, current node, load, cargo or deployment activity.
+
+## Cleopatra’s gathering setup
+
+Cleopatra VII is level 25/65, XP 33,500/86,500, capacity 5,200, zero completed stars with partial Rank I progress unquantified. Skills are commander 15, signature 4, Efficient Harvest 4 equipped in slot 1, second slot locked. Efficient Harvest displays 100% activation and +15.40% gathering speed for all resources. Its separate skill Advance preview offers +17.20% for 20 Epic Skill Scrolls, with 31 owned in the shared stock. No purchase recorded. Ordinary level 4 → 5 planning allowance is 260 skill points; exact next effect remains unconfirmed. Activation is not +100% gathering speed. Sowing Discord is marked for the locked second slot and is not active. Windfall, War Tactic, Double Attack and Crushing Impact are locked.
+
+One blue-quality level-1 headpiece is equipped; hands, chest and boots are empty. Item name, stats and price remain unshown. Military Tactics Mastery is 1/1, immediately-left small node 2/2, immediately-right 0/2 and two lower branch nodes 0/2. Small-node names/effects are unshown; a partially visible lower central node is locked and not identified. Blue-star balance 0. No reset or additional talent purchase recommended.
+
+Next advancement step shows +2 Strategy and Cleopatra Medals 2/8, six short. The first completed-star bonus increases Mesmerization’s damage rate by 30% and remains locked; eight medals is not a full-star bill. Her level-40 commander upgrade 15 → 20 is visible but does not establish a gathering benefit. Hold level 25 and combat advancement for the economy role. XP to level 26 is 53,000.
+
+Formation-3 badges appear on Cleopatra and Nino, but current node, cargo, load and deployment activity are not established. The four visible tome stacks match the current 7.820M shared inventory and are counted once.
+
+## Narses’s gathering setup
+
+Narses is level 25/65, XP 4,000/86,500, capacity 5,200, one completed star with partial Rank II progress unquantified. Skills are commander 15, signature 6, Rapid Gathering 1 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and +8.20% gathering speed for all resources. Its separate skill Advance preview offers +9.70% for 20 Rare Skill Scrolls; stock is 0, so this advancement is blocked. No purchase recorded. Ordinary level 1 → 2 planning budget is 110 skill points; exact next effect remains unconfirmed. Activation is not +100% gathering speed. Double Strike is marked for the locked second slot and is not active; Fast Retreat, Pacifying Strike, Infuriation and Armor Piercer are also locked.
+
+All four gear slots are empty. Military Tactics Mastery is 1/1; the immediately-left small node is full 2/2, immediately-right 0/2 and two lower branch nodes 0/2. The small-node names/effects are unshown; do not infer them from icons. A lower central locked node is only partially visible and not identified. Blue-star balance 0. No reset or new talent purchase recommended.
+
+Next advancement preview: +1 Might, Narses Medals 3/8, five short for the next step; Rank II troop damage +2.5% remains locked. Eight medals is not a full-rank cost. His level-40 commander upgrade 15 → 20 does not establish a gathering benefit. Keep him 25 alongside Darius for the economy job; combat signature, medals and combat gear remain lower priority without an active combat need.
+
+XP to level 26 is 82,500. Latest visible shared XP tomes are 106 ×500, 497 ×1,000, 392 ×10,000 and 67 ×50,000 = 7,820,000 XP, counted once across heroes. Formation-2 badge is visible, but current gathering node, load, cargo and live activity are not established.
+
+## Darius’s gathering setup
+
+Darius is level 25/65, XP 33,500/86,500, capacity 5,200, one completed star with partial Rank II progress not quantified. Skills are commander 15, signature 5, Efficient Harvest 5 equipped in slot 1, second slot locked. Efficient Harvest shows 100% activation and +15.75% gathering speed for all resources. Its separate skill Advance preview raises that contribution to +17.55% for 20 Epic Skill Scrolls, with 31 owned. This is an affordable quote, not a completed purchase; 11 scrolls would remain if bought. Ordinary level 5 → 6 planning budget is 330 skill points; exact next effect remains unconfirmed. Activation is not +100% gathering speed. Sunder, Supplies Transportation, Spirited Pursuit, Roar of Victory and Weak Spot Attack are locked in the pool; Sunder is marked for the locked second slot, not currently equipped and active.
+
+A blue-quality level-1 headpiece is equipped; hands, chest and boots are empty. Item name, stats, compatibility and upgrade price remain unshown. Military Tactics Mastery is 1/1. The immediately-left small node is 1/2, immediately-right 0/2 and two lower branch nodes 0/2. Exact small-node names/effects and next central-node identity are unshown; do not identify them from icons. Displayed blue-star balance is 0. No reset or additional talent purchase recorded.
+
+Advance preview: next step +1 Might, Darius Medals 5/8 (three short). Rank II troop damage +2.5% remains locked; eight medals is not the full-rank bill. Universal medal stock is unshown. Hero level 40 would automatically upgrade commander skill 15 → 20, but no gathering improvement is established by that milestone. Keep him at 25 for the economy job; combat leveling and medals remain lower priority.
+
+XP to level 26 is 53,000. The latest visible tome inventory is shared and totals 7.820M, not another inventory for Darius. Formation-2 badge is visible on Darius and Narses; this does not establish current node, cargo, troop load, leader order or deployment activity.
+
+Cleopatra and Darius each have a quoted Efficient Harvest Advance costing 20 of the same 31 Epic Skill Scrolls. The stock covers one, not both; either purchase would leave 11. Both offer +1.80 percentage points to their skill contribution. Prioritize Cleopatra while her march actively gathers the bottleneck wood; choose Darius instead if his active march is addressing the more urgent shortage. No completed skill Advance or spending inferred.
+
+## VIP policy
+
+VIP 6 is confirmed by the user. Current coins are 12,060: preserve 6,000 and treat the remaining 6,060 as available only for a defined useful milestone. Current VIP XP and the actual transaction cost are not reopened; do not infer them from the old quote or balance change. Claim eligible free daily VIP rewards and save toward later milestones without buying partial VIP 7 XP automatically.
+
+VIP 6 contributions are building speed 3%, gathering speed 8%, each resource production 8%, training capacity +320 and healing speed 8%. These are not refreshed total account bonuses. No VIP research-speed bonus at level 6; no paid exclusive chest recommended.

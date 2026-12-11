@@ -767,3 +767,178 @@ If both pre-upgrade and post-upgrade trips finish before the user next collects/
 Role-based editorial priority remains Mulan + Attila for damage, Josephine when recovery limits activity, working economy skills before gatherers' unused combat signatures. Mulan hero 38 holds; Attila hero 30 → 38 is a reachable skill-unlock plan conditional on acquisition/material funding, not a proven XP optimum. No further generic gatherer leveling or reserve investment added.
 
 Exact next purchases need current → next effect and cost for Starchaser 8 → 9, Annihilator 8 → 9, Mulan's unnamed equipped skills at 8 and 1, Josephine's useful equipped skill at 2 if active, and equipped Efficient Harvest/Rapid Gathering on working marches. Include any hero-level/item/skill-star gates. Gathering speed, travel time, load and collection schedule determine economy payoff. The page's Missing information entry was updated with these narrow requests. No exact clicks, percentages, scroll counts or full-roster affordability were invented.
+
+## Current account replacement and VIP decision — December 11, 2026
+
+Directly inspected the five supplied images. Capture date is not supplied separately; received December 11. No game purchase executed.
+
+- IMG_7803: VIP upgrade preview 5 → 6; XP 30,850/52,500; selected total reaches 52,500; quote 21,650 Empire Coins; current coins 31,610. This establishes a 1:1 conversion for this quoted gap, not every VIP item or promotion. Remain VIP 5 until completion evidence.
+- IMG_7808: Miyamoto Musashi owned, level 1/65, XP 0/500, capacity 400, no full gold stars, commander/signature 1/1, both equipped slots locked; talent gate 20, accessible empty gear slots. Sword/Warrior, Attack/Active. Shared points 78.6K. Roster now 23, level-1 reserves 11; no main hero levels or equipped skill names refreshed. Cap 65 is directly seen on Miyamoto, not a new level for every hero.
+- IMG_7809: Dalkyel, Egyptians, [FLG] MajorLeague, Imperial Age, TC 15, power 1,001,464, stamina 57/100, merits 11. Power components, hospital/wounds and construction results not shown.
+- IMG_7810: bank wood 944K, food 802K, stone 438K, gold 1.53M; separate red emblem balance 0, not the coin balance. Military 22/71; Health 1 swords 2/5, pikes 2/5 with rank 3 researching and 01:33:53 left, cavalry 3/5, archers 3/5. Deployable Troops 1 locked 0/1. Help count unshown. After the paid pikemen result, only Swordsmen Health 2 → 3 and Deployable Troops 0 → 1 are new purchases on the established rank-3 path. No ranks 4/5 required for that recorded dependency. Research total 22/71 is not summed purchased ranks.
+- IMG_7811: total 91,441 = 69,526 citadel + 21,915 deployed. Citadel: archers 21,132 III, swords 12,399 II, pikes 20,096 II, cavalry 15,899 II (sum 69,526). Deployed: archers 6,261 III + swords 7,827 II + cavalry 7,827 II = 21,915; pikes zero by complete subtotal. Class totals archers 27,393 III, swords 20,226 II, pikes 20,096 II, cavalry 23,726 II (sum 91,441). No T2 archers shown. Does not prove casualty causes, hospital count or a new formation capacity. Current production not reopened; remove the old archer production timer as active evidence.
+
+Inventory quantities were not reopened. Current bank must not be added to old item stocks to assert current combined totals. Replaced resource total claims with current bank plus an inventory-refresh condition. Bank-only TC 16 gaps against its 1.8M-each quote: wood 856K, food 998K, stone 1.362M, gold 270K, before Hospital 15 and other new work. Prior construction/forge results remain unconfirmed; no elapsed-timer inference.
+
+### VIP benefits and purchase reasoning
+
+Opened December 11: [Theria VIP table](https://theriagames.com/aoe/calculators/vip), updated December 1, 2026; [AoE Mobile Guides VIP table](https://aoemobileguides.com/age-of-empires-mobile-vip-guide/), dated April 17, 2024; [Bulbaritos VIP breakdown](https://www.bulbaritos.com/age-of-empires-mobile/guides/complete-vip-breakdown). These are community publications, not official current-client confirmation; tables can share upstream data. All support 52,500 total XP for VIP 6, matching the direct preview.
+
+Theria and AoE Mobile Guides agree on VIP 5 → 6 contributions: building speed 2% → 3%, gathering and four resource production bonuses 7% → 8%, training capacity +280 → +320, healing speed 0% → 8%, no VIP research speed at either level. These are percentage-point deltas, not an 8% healing resource discount or final timer reduction. Do not add the complete VIP 6 contribution on top of the already-included VIP 5 contribution. The tables put 5% research speed at VIP 8. No new stamina, hero-slot or march-capacity benefit asserted for VIP 6. No claim that existing paid timers update retroactively.
+
+Theria free daily chest rows show VIP 5 and 6 have the same 20 level-2 XP tomes; universal speedups 5 × 5m → 6 × 5m; each basic resource 5K → 8K. Increment is 5m universal plus 3K of each resource per claimed day. Exclusive chest is a separate column; not included in the F2P recommendation. Miyamoto ownership does not establish purchase of an exclusive chest or any real-money spending.
+
+AOEMDB [economy/VIP guide](https://aoemdb.com/en/guides/economy-and-vip/) was also opened: its listed VIP 6 threshold is 90,000, contradicting the direct 52,500 target. Excluded that threshold and its cash-equivalent ROI from the account decision. Current client quote takes precedence. Detailed official publisher benefit confirmation was not obtained.
+
+Arithmetic: 52,500 − 30,850 = 21,650 XP; 31,610 − 21,650 = 9,960 coins; 9,960 − 6,000 = 3,960 discretionary remainder. Current pre-purchase headroom is 25,610. Recommend completing VIP 6 with earned coins after consuming already-owned free VIP points, then retain coins rather than buying partial VIP 7 XP. Rationale is a permanent reachable milestone supporting repeated building, economy and recovery while retaining the agreed reserve; this is strategy judgment, not a demonstrated exact payback horizon or best possible event ROI. No specific superior expiring coin offer is shown. Recheck current benefit list and actual reduced quote before confirming. Page/account remain VIP 5 and 31,610 until purchase is reported.
+
+## Current VIP, inventory and paid TC 16 — December 11, 2026
+
+User explicitly confirms VIP 6. IMG_7814 shows 12,060 Empire Coins: 6,060 above the 6,000 reserve. Do not replace this observed balance with the previous 9,960 projection, or infer the actual VIP transaction price/current XP from the difference. Replaced pending purchase advice with claim/save policy; no new online mechanic claim needed.
+
+IMG_7814: TC 15 → 16 is upgrading, paid, remaining 05:26:54 with 12/12 help. Hospital requirement is green 15/15: Hospital 15 complete. Walls at least 15 follows from the recorded TC 16 prerequisite chain and started upgrade; current exact Walls level is not directly reopened. The displayed 1.8M each red resource quote is not an unpaid bill for the running job. Do not budget another TC 16 resource deficit. Current 8K → 9.5K city capacity and Quarry limit 2 → 3 are pending benefits, not completed upgrades or whole-march capacity. Current bank wood 957K, food 815K, stone 449K, gold 1.54M. No new House, research, forge, hero or troop completion inferred.
+
+IMG_7812 current resource summary: wood 3.66M items /4.62M total, food 4.75M /5.56M, stone 3.02M /3.47M, gold 2.83M /4.38M. Totals include matching items; do not sum again. Custom Resource Chest 65.2M is one shared displayed pool, not per resource; conversion remains unshown. Stamina 60 items /118 total implies 58 natural. Small differences between summary-subtracted bank (960K/810K/450K/1.55M) and the direct bank panel are compatible with rounding/capture timing; retain the direct bank and the observed summary separately, not a forced exact reconciliation.
+
+IMG_7813 five speedup categories: universal 17d 19h 09m =25,629 minutes; building 19d 06h 21m =27,741; research 15d 09h 31m =22,171; training 4d 07h 18m =6,198; healing 2d 04h 06m =3,126. Forging is outside this image; retain last reported 20m with not-refreshed qualifier. Universal stock is counted once and not allocated fully to each category. No cause of inventory gains inferred.
+
+Replaced obsolete Hospital 14/15 and Walls 15 purchase steps, TC 16 deficits and pending VIP advice across master, playbook, cheat sheets, account and page cards. New construction priority: collect paid TC 16 when useful, then price Walls 16/Market 16 and TC 17. TC 17 standalone 2.3M-each planning quote is covered by matching totals in isolation, but prerequisite/research/recovery costs still compete. With 12/12 help, building items may finish paid TC 16 for a useful unlock without new resource payment; no automatic instant completion or whole-route affordability claimed.
+
+## Mulan current-state replacement — December 11, 2026
+
+User identifies all six images as Mulan. Direct observations, no external mechanics inferred or purchase executed:
+
+- IMG_7821: Hua Mulan 38/65, XP 35,600/160,500, capacity 7,800, one completed star; skills commander 15, signature 8, customizable 8/1; shared skill points 78.6K. Blue-quality head/hands/boots each level 1 equipped; chest empty. Names, stats, troop compatibility and upgrade prices unshown. Do not identify a previous forge job by icon. Attila portrait directly shows 38 (level updated; signature/equipped skill detail not reopened), both have formation-1 badges. Does not prove leader order, exact capacity/troop count or live deployment activity.
+- IMG_7823: level-40 hero milestone explicitly upgrades commander skill 15 → 20 automatically. This supplies a concrete near-term breakpoint and replaces the previous hold-at-38 recommendation. XP needed for 39 =160,500−35,600=124,900. Cost 39 → 40 not shown, so no exact level-40 tome bill asserted. Visible stacks 106 ×500 +493 ×1,000 +392 ×10,000 +67 ×50,000 =7,816,000 XP, shared inventory and visible-row total only. No spend inferred. Prioritize Mulan 40, then reassess; no automatic 56 route.
+- IMG_7822: Rank I complete; Rank II partial next step preview +2.5 Might, locked troop damage +2.5%, Mulan Medal 0/8. No full Rank II, no 8-medal whole-rank conclusion, no universal medal stock inferred.
+- IMG_7824/7825: Military Tactics Mastery 1/1 and Intrepid Warrior 1/1. Mastery upper-right Hero Damage previously identified now visibly 2/2; Intrepid upper-left small node 1/2, three other adjacent nodes 0/2. Exact names of these fractional nodes are not inferred from icons. Existing previously named/effect-read nodes retained. Blue-star balance is now 0; currency identity/next-node costs remain unshown. Do not invent a total talent-point formula or recommend a reset. Keep separate from 78.6K skill points.
+- IMG_7826: slot 1 Armor Piercer 8; slot 2 Infuriation 1, both equipped, now conclusively named. Armor Piercer activation 20%, after-normal-attack Might damage plus all-enemy-hero Armor reduction for 3s. Exact damage/Armor value and next-level change not shown. Four other pool skills locked: Act of Mercy, Weak Spot Attack, Double Attack, Furious Charge. Skill Advance button shown, price/gates not opened; do not equate it to ordinary skill-point leveling or assert a refund/transfer rule. Ornament colors/pips not treated as confirmed complete skill stars without a rank panel.
+
+Updated account, master, playbook, cheat sheets and hero reference. Removed obsolete instructions to identify Mulan's equipped names and level Attila 30 → 38; retained narrow requests for actual skill current/next effects/costs, Attila's second slot, relevant node tooltips and gear stats. No source-derived optimal 5/10/15 skill targets restored. No changes to TC queue, VIP, coins, resources, troop inventory or research completion inferred from these hero screens.
+
+## Attila current-state replacement — December 11, 2026
+
+User identifies these six screens as Attila. Direct observations; no new public mechanics claim or purchase execution:
+
+- IMG_7827: Attila 38/65, XP 500/160,500, unit capacity 7,800, no completed stars. Commander/signature/slots 15/8/8/1. All four blue-quality level-1 pieces are equipped, names/stats/prices not shown. Do not infer the hood’s identity or exact gear star counts from art. Shared skill points remain 78.6K.
+- IMG_7832: slot 1 Armor Piercer 8, slot 2 Infuriation 1 equipped. Armor Piercer 20% activation, after-normal-attack Might damage and all-enemy-hero Armor reduction for 3s. Next-level numeric effects, price and Advance requirements unshown. Four other options locked: Act of Mercy, Weak Spot Attack, Warrior’s Hymn, Critical Insight. Do not infer complete skill-star ranks or a purchase solely from colored pips/red dots.
+- IMG_7828: zero full stars, Rank I selected as next progression. Next-step +2 Might and Attila Medal 0/3. Locked first-star effect: when Annihilator activates, commander Might +50 (Might bonus) for 3s. Not active now; three medals is only the next-step quote, not the entire first-star bill. Universal medal stock remains unknown.
+- IMG_7829: hero level 40 automatically upgrades commander skill 15 → 20. Current 500/160,500 leaves 160,000 XP to 39; 39 → 40 cost unshown. Same four tome stacks as Mulan: 106 ×500,493 ×1,000,392 ×10,000,67 ×50,000 =7,816,000 shared XP, counted once. Commander-only scope means this upgrade is lower priority than Mulan 40 while she leads; this is the existing formation rule applied to a new observed milestone, not a measured combat optimum.
+- IMG_7830/7831: Military Tactics Mastery 1/1 and Intrepid Warrior 1/1. Mastery upper-right node 1/2, immediately-right 0/2; four adjacent Intrepid branch nodes 0/2. Names/effects not derived from icons. Displayed blue-star balance 2 belongs to this Attila view; Mulan’s remains 0. No currency equivalence or exact node purchase prescribed without tooltip/price; no reset recommended.
+
+Replaced second-slot/acquisition unknowns and generic central-talent requests across account/master/playbook/cheats/hero reference. Keep current Mulan 40 first, Attila 38 support policy; price actual next skill levels and a named reachable talent before additional investment. No TC, VIP, coin, resource, troop or research completion inferred.
+
+## Darius current-state replacement — December 11, 2026
+
+Directly inspected five user images identified as Darius; no purchases or unrelated account changes inferred.
+
+- IMG_7833: Darius 25/65, XP 33,500/86,500, capacity 5,200, one complete star and partial Rank II progress not quantified. Skills 15/5/5/locked. One blue-quality level-1 headpiece equipped, three empty gear slots. Item names/stats/upgrade prices unshown. Formation-2 badges on Darius and Narses are not enough to establish leader order, troop load, node/cargo or live deployment activity. Shared skill points 78.6K.
+- IMG_7837: Efficient Harvest 5 equipped in slot 1. Activation 100%; effect says increases resource gathering speed, with no exact percentage or next-level gain/cost. Do not confuse activation with +100% speed. Slot 2 locked; Sunder carries NO.2 marking but has a lock and is not active. Other pool skills Supplies Transportation, Spirited Pursuit, Roar of Victory and Weak Spot Attack locked. Advance cost/pip meaning not opened; no full skill-star state or refund rule inferred.
+- IMG_7836: Military Tactics Mastery 1/1. Immediately-left node 1/2, immediately-right 0/2, two lower branch nodes 0/2. Small-node names/effects not given; do not label the bird/hourglass-like icon Gathering Speed without a tooltip. A lower central node is only partially visible and locked; do not name it or assert Intrepid Warrior learned. Blue-star balance 0. No reset recommended.
+- IMG_7834: Rank I complete, next Rank II step +1 Might with Darius Medal 5/8, short three. Rank II troop damage +2.5% locked. Quote is the next step, not eight medals for a whole rank. No universal medal stock or completed advance inferred.
+- IMG_7835: hero level 40 automatically upgrades commander skill 15 → 20. XP to 26 =86,500−33,500=53,000. Tome stacks 106 ×500 +493 ×1,000 +392 ×10,000 +67 ×50,000 match the existing 7,816,000 shared visible XP; counted once, not additive to earlier hero screens. No use observed.
+
+Updated account and personal guidance: hold Darius 25 for gathering, keep Efficient Harvest 5, and evaluate its next actual gain only against a useful collection. No gathering benefit is established by the level-40 combat commander milestone or Rank II damage unlock, so they remain behind the main combat formation. No invented exact skill target, talent name, speed percentage or gear benefit. Kept Cleopatra’s and Narses’s still-unconfirmed equipped names distinct from Darius’s now-confirmed skill.
+
+## Narses current-state replacement — December 11, 2026
+
+Five user screens explicitly identified as Narses. No external mechanics claims or purchases inferred.
+
+- IMG_7838: Narses 25/65, XP 4,000/86,500, capacity 5,200, one complete star with partial Rank II progress not quantified. Commander/signature/slots 15/6/1/locked. All four gear slots empty. Formation-2 badge does not prove current node, load, cargo, exact leader order or live deployment activity. Shared skill points remain 78.6K.
+- IMG_7841: Rapid Gathering 1 equipped, activation 100%, resource gathering-speed effect without a numeric speed bonus or next-level gain/cost. Activation is not +100% gathering speed. Second slot locked, Double Strike marked NO.2 but locked and not active. Fast Retreat, Pacifying Strike, Infuriation and Armor Piercer locked. Advance requirements and pip meanings not opened; no completed skill-star rank, refund or swap behavior asserted.
+- IMG_7840: Military Tactics Mastery 1/1. Immediately-left node 2/2; immediately-right and two lower branch nodes 0/2. Small-node names/effects unknown without tooltips; do not call the full left node Gathering Speed solely from icon. Lower central node partially visible and locked, identity unconfirmed. Blue-star balance 0, no reset recommended.
+- IMG_7839: next advance +1 Might, Narses Medal 3/8, five short for this step. Rank II troop damage +2.5% locked; eight medals is not the entire-rank bill. Universal epic medal inventory unshown.
+- IMG_7842: level-40 commander upgrade 15 → 20 displayed; no economy benefit established by that combat milestone. XP to 26 =86,500−4,000=82,500. Latest visible tome rows 106 ×500 +497 ×1,000 +392 ×10,000 +67 ×50,000 =7,820,000 shared XP. Replaced current 7.816M/493-row inventory claims rather than adding screenshots or inventing the source of the difference. No tome usage inferred.
+
+Updated account/master/playbook/cheats/hero reference. Darius Efficient Harvest 5 + Narses Rapid Gathering 1 is now a confirmed equipped economy-skill pair; deployment/cargo still unknown. Hold both at 25, compare actual next economy gains/costs, and retain combat XP/medals/gear for a defined role. No arbitrary 5/10 skill target or unshown talent route. No unrelated city, coin, research or troop completion inferred.
+
+## Cleopatra current-state replacement — December 11, 2026
+
+Direct observations from the five user-identified Cleopatra images; no new online mechanics claim or purchase execution.
+
+- IMG_7843: Cleopatra VII 25/65, XP 33,500/86,500, capacity 5,200, skills commander/signature/slots 15/4/4/locked, shared skill points 78.6K. First star is partially filled, not complete. Corrected prior saved one full star to zero; no star loss inferred. One blue-quality level-1 headpiece equipped; three slots empty. Names/stats/costs unshown. Formation-3 badges on Cleopatra and Nino do not establish current deployment/cargo/load or exact leader order.
+- IMG_7844: Rank I selected with incomplete star, +2 Strategy next step; Cleopatra Medal 2/8, six short for this step, not a complete-rank bill. Locked first-star bonus increases Mesmerization damage rate by 30%. Do not count it active or as extra gathering yield. Universal medals unshown.
+- IMG_7845: hero level 40 upgrades commander skill 15 → 20 automatically; no gathering benefit established by that combat milestone. XP to 26 =86,500−33,500=53,000. Stacks 106 ×500,497 ×1,000,392 ×10,000,67 ×50,000 match 7,820,000 shared visible XP, counted once.
+- IMG_7846: Military Tactics Mastery 1/1; immediately-left small node 2/2, immediately-right and two lower branch nodes 0/2. Small-node names/effects not inferred from icons. Lower central node partially visible/locked, name unconfirmed. Blue-star balance 0. No reset or exact next node prescribed.
+- IMG_7847: Efficient Harvest 4 equipped slot 1, 100% activation and resource gathering-speed effect with no numeric speed/next-rank gain/cost. Activation is not +100% gathering speed. Slot 2/Sowing Discord marked NO.2 but locked, not active. Windfall, War Tactic, Double Attack and Crushing Impact locked. Advance price/pip meaning not opened; no completed skill-star rank or transfer/refund behavior inferred.
+
+Updated account/master/playbook/cheats/hero reference. Cleopatra’s equipped name is now resolved; Nino’s still needs his own panel. Hold Cleopatra 25 for gathering, keep Efficient Harvest 4, compare actual next economy gains/costs and defer combat commander/star upgrades. No unrelated TC, VIP, coin, troop, research or inventory changes inferred.
+
+## Nino current-state replacement — December 11, 2026
+
+Direct observations from five user-identified Nino images; no purchases or new external mechanics claims.
+
+- IMG_7848: Nino 25/65, XP 4,000/86,500, unit capacity 5,200, skills commander/signature/slots 15/6/1/locked, shared skill points 78.6K. Attack/Gathering, swordsman Tactician. First star partially filled, not complete; corrected saved one full star to zero without inferring a loss. All four gear slots empty. Formation-3 badges do not prove leader order, live deployment, load, node or cargo.
+- IMG_7849: Rank I incomplete; next step +1 Strategy, Nino Medal 2/3, one short for this step. Three medals is not the entire first-star price. First-star Combo Strike activation chance +2.5% remains locked. Universal epic medals unshown.
+- IMG_7850: level-40 hero milestone automatically upgrades commander skill 15 → 20, without demonstrated economy benefit. XP to 26 =86,500−4,000=82,500. Visible stacks 106 ×500 +497 ×1,000 +392 ×10,000 +67 ×50,000 =7,820,000 shared XP, matching current inventory and counted once. No tome spending inferred.
+- IMG_7851: Military Tactics Mastery 1/1; immediately-left small node 2/2, immediately-right and two lower branch nodes 0/2. Names/effects unknown without tooltips; no identification from icons. Lower central node partially visible and locked, identity unconfirmed. Blue-star balance 0. No talent-point formula, reset or exact next-node purchase prescribed.
+- IMG_7852: Rapid Gathering 1 equipped slot 1, activation 100%, increases resource gathering speed without numeric speed/next-level effect/cost. Activation is not +100% speed. Second slot/Surprise Attack marked NO.2 but locked, not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver locked. Advance requirements and pip meanings unshown; no skill-star rank, affordability, refund or transfer behavior inferred from colored pips/red dot.
+
+Updated account/master/playbook/cheats/hero reference. Both dedicated gathering pairs now have their equipped economy-skill names confirmed. Hold all four at 25; compare Nino Rapid Gathering 1 → 2 against Cleopatra Efficient Harvest 4 → 5 using actual gains/prices and useful collections, without arbitrary fixed skill targets. No unrelated city, VIP, coin, troop or research changes inferred.
+
+## Darius Efficient Harvest Advance quote — December 11, 2026
+
+User identifies IMG_7853 as Darius’s Efficient Harvest. This is the skill Rank/Advance interface, separate from his ordinary equipped level 5 and from hero medal advancement. It shows current all-resource gathering-speed contribution 15.75% → preview 17.55%, activation 100% → 100%, and Epic Skill Scroll 31/20. Current stock is 31; quoted cost 20, hypothetical remainder 11. No click or purchase is recorded and the preview must not overwrite the current 15.75% effect. Four gold rank pips and a colored next pip are visible; record the displayed transition without inventing numeric skill-star rank terminology.
+
+Gain is 17.55−15.75=1.80 percentage points of the skill’s gathering-speed contribution, not +1.8% total march throughput or an ordinary skill 5 → 6 quote. Effective trip savings depend on total gathering bonuses, travel, load and useful collections; do not equate this with a measured 11.43% march-speed gain. Costs 20/31 of visible epic scroll stock; sharing across heroes is not extra inventory. No skill-point spend from 78.6K or universal/legendary scroll stock inferred. Affordable economy option for an active gathering march; compare another useful epic-skill Advance before spending most of the stock. No claim that this is the optimal scroll purchase without competing effect/cost quotes.
+
+Replaced unshown current effect and blanket scroll-stock unknowns in account/master/playbook/cheat sheets/hero reference. Retained ordinary next-level quotes and other scroll/medal inventories as unresolved.
+
+## Narses Rapid Gathering Advance quote — December 11, 2026
+
+User identifies IMG_7854 as Narses’s Rapid Gathering. Direct skill Rank/Advance preview: current gathering speed for all resources +8.20% → prospective +9.70%; activation 100% → 100%. Requirement Rare Skill Scroll 0/20: zero owned, twenty required, twenty short. The advancement is blocked and not purchased. Three gold rank pips and a colored next pip are visible; do not invent numeric skill-star terminology. Shared skill points remain 78.6K; no ordinary skill-point level or hero medal advancement occurs here.
+
+Gain is 9.70−8.20=1.50 percentage points of this skill’s speed contribution, not a measured 1.5% increase in total march throughput. Ordinary equipped skill level remains 1 and its 1 → 2 effect/cost is unshown. Darius’s Efficient Harvest Advance uses Epic Skill Scrolls (31 owned,20 required); this Rapid Gathering quote uses Rare Skill Scrolls (0 owned,20 required). The two prices do not compete for the same displayed stock. Do not automatically apply Narses’s effect/rank quote to Nino solely because both have ordinary Rapid Gathering level 1. Neither screen confirms purchase, scroll conversion or exchange rules. No outside mechanics claim requires public research for this direct account quote.
+
+Updated current effect, Rare Skill Scroll stock and blocked Advance status across private account and action guidance; retained ordinary skill-level comparisons as pending separate quotes. Keep Narses 25 with Darius. No unrelated account fields or completion inferred.
+
+## Cleopatra Efficient Harvest Advance quote — December 11, 2026
+
+User identifies IMG_7855 as Cleopatra’s Efficient Harvest. Direct skill Rank/Advance preview: current +15.40% gathering speed for all resources → prospective +17.20%, activation 100% → 100%, Epic Skill Scroll 31/20. Ordinary equipped level remains 4; ordinary 4 → 5 effect/cost not shown. Four gold rank pips and a colored next pip appear without numeric rank labels. No purchase/completed Advance inferred. Shared skill points remain 78.6K.
+
+Gain 17.20−15.40=1.80 percentage points matches Darius’s quoted 17.55−15.75=1.80 for the same 20 Epic Skill Scrolls. These are two quotes against one 31-scroll stock, not 62 owned: one purchase fits, would leave 11, both would require 40 (nine short). Neither higher final percentage nor lower ordinary skill level establishes a better marginal purchase. These gains are skill contributions, not measured total march throughput or whole-trip savings; total bonuses, travel/load and actual use still matter. Do not infer that skill rank is shared or an Advance automatically upgrades both heroes. Narses uses a separate Rare Skill Scroll stock, zero owned.
+
+Recommendation: among these two economy Advances, prioritize Cleopatra while her active wood march addresses the current bottleneck; choose Darius instead if his active march serves the more urgent shortage. This is an allocation judgment, not a globally optimal comparison against every epic combat skill. Keep hero 25, no combat medal push, and no need to buy both or spend earned coins for missing scrolls. Replaced the now-resolved request to compare another economy quote with this concrete conditional choice across current guidance. No unrelated account changes inferred.
+
+## Nino Rapid Gathering Advance quote — December 11, 2026
+
+User identifies IMG_7856 as Nino’s Rapid Gathering. Direct skill Rank/Advance preview: +8.20% current gathering speed for all resources → +9.70% prospective, activation 100% → 100%, Rare Skill Scroll 0/20. Three gold rank pips and a colored next pip shown without numeric rank labels. Ordinary equipped skill level remains 1; ordinary level 1 → 2 effect/cost unshown. Shared skill points remain 78.6K. No purchase recorded.
+
+This independently confirms the same current effect and next Advance quote as Narses: +1.50 percentage points for 20 Rare Skill Scrolls. The zero-scroll balance is one shared stock, not an additional shortfall inventory per hero. Each quoted Advance needs 20; neither is affordable. Matching previews do not establish shared skill progression or an automatic upgrade to both heroes. Keep Rare and Epic Skill Scroll stocks separate. Do not add the skills to assert a total march bonus or predict whole-trip time without stacking rules and total bonuses.
+
+Keep Nino 25 alongside Cleopatra. Both Rapid Gathering Advances remain pending; when 20 Rare Skill Scrolls are earned, prioritize the hero in the march addressing the active shortage, Nino by default while Cleopatra/Nino work on scarce wood. This is a conditional allocation choice, not an executed purchase or a global optimum against every rare skill. No unrelated changes inferred.
+
+## Published skill cost research and reduced screenshot requirements — December 11, 2026
+
+User requests online research and guide updates instead of collecting every standard price panel. Applied sync-aoe-mobile-guide. Reopened relevant public pages and interacted with visible calculators directly; no account spending or progress inferred.
+
+### Official coverage and source scope
+
+[Official AoE Mobile website](https://www.aoemobile.com/) exposed only an iframe to the web reader; focused official-domain searches did not locate a complete accessible skill-level/scroll-rank table. This is a coverage limit, not proof that no official guide exists. Do not call community numbers official.
+
+[Theria Hero and Skill Calculator](https://theriagames.com/aoe/calculators/hero-and-skill), tool dated July 24, 2026, is a community calculator. Selected only skill tier/level/rank controls, leaving hero fields unchanged. [AoE Mobile Guides calculator](https://aoemobileguides.com/age-of-empires-mobile-hero-exp-skill-and-medals-calculators/), page dated October 9, 2024, is explicitly an unofficial fan site. Used its 1–40 Hero Main Skill numeric calculator, not its misleadingly labelled 0–5 Skill Upgrade selector. They are different publishers, but independent data lineage is not established.
+
+### Ordinary point levels — tested visible outputs
+
+|From → to|Theria combined calculator|AoE Mobile Guides numeric calculator|Planning treatment|
+|---|---:|---:|---|
+|1 → 2|110 (Rare)|110|Budget 110; useful for learned Infuriation/Rapid Gathering, verify confirmation locally.|
+|4 → 5|250 (Epic)|260|Allow 260; unresolved ten-point discrepancy.|
+|5 → 6|330 (Epic)|330|Budget 330.|
+|8 → 9|580 (Legendary)|580|Budget 580; supported alongside prior Epic 8 → 10 sample, not a proof of every rarity/rank curve.|
+
+Theria Base → Base rank controls displayed zero additional scrolls for the ordinary-level samples. These figures price skill-point changes, not new skill acquisition or every future gate. No universal hero-level cap formula inferred. The exact effect gain for each ordinary level at each current rank is not provided by these calculators; pricing alone cannot establish a globally optimal level target. The saved account ordinary costs are still estimates, rather than screenshots pretending to confirm a purchase. The ten-point 4 → 5 conflict is small enough to budget conservatively without demanding another screenshot.
+
+### Skill Advance — tested visible outputs
+
+With levels held 1 → 1, Theria displayed Rare Base → 1 star =20 Rare scrolls; Epic Base → 1 star =20, 1 → 2=50, 2 → 3=100, 3 → 4=150 Epic scrolls, no skill points. These are that calculator’s labels; do not relabel the client’s four/three ornamental pips as four/three completed rank advances. The 20-scroll first-step outputs agree with the four account Advance previews; later steps are community-only planning data and not newly available account purchases. Do not extrapolate 20 to every future rank or mix rarity stocks. The old separate 0–5 calculator/default 590 was not used as ordinary level pricing.
+
+### Effects and applicability
+
+[AoE Mobile Guides skills list](https://aoemobileguides.com/all-age-of-empires-mobile-skills-list/), dated May 1, 2026, lists Efficient Harvest 14.35% and Rapid Gathering 8.20% but does not provide a complete labelled level/rank curve. Rapid Gathering matches both account current previews; Efficient Harvest does not replace Cleopatra’s observed15.40% or Darius’s15.75%. [AOEMDB Efficient Harvest](https://aoemdb.com/en/skills/efficient-harvest/) shows Lv.40 context 35.2%, and [Rapid Gathering](https://aoemdb.com/en/skills/rapid-gathering/) shows Lv.40 context20.5%, site build1.15.103.10017. These are not the account’s current values. No full per-level/rank effects curve was verified. AOEMDB’s demo combat/build tools are excluded from investment ranking.
+
+### Account recommendation and workflow change
+
+Retain observed effects and shared materials:31 Epic Skill Scrolls,0 Rare,78.6K skill points. Cleopatra’s and Darius’s20-Epic Advances each give+1.80percentage points; stock covers one, leaving11. Choose the active bottleneck march, Cleopatra by default for scarce wood. Both Rapid Gathering20-Rare Advances remain pending, but ordinary1→2 has a110-point planning budget and is a separate choice. The four next ordinary economy levels together budget up to810points (260+330+110+110); this is an optional opportunity-cost bound, not a command to buy all four or a verified optimal batch. Main-pair8→9 candidates budget580 each and Infuriation1→2 budget110; choose useful effects, not lowest level alone.
+
+Added actionable cost/requirements tables, replaced blanket unknown-price claims with qualified planning budgets, and narrowed Missing information to consequential conflicts, locks and changed account state. Standard research comes first; local confirmation before purchase does not require uploading screenshots. Full exact effect curves and a complete official progression table remain unverified. Unrelated city/account state unchanged.

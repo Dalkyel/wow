@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan 38 + Attila 30 is the recommended normal-march archer damage pair; Mulan + Josephine 30 is the recovery alternative; Rani 25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC 17. Current deployed hero assignment remains unconfirmed; this is a recommended formation.
+Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan 38 + Attila 38 is the recommended normal-march archer damage pair; Mulan + Josephine 30 is the recovery alternative; Rani 25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC 17. Current deployed hero assignment remains unconfirmed; this is a recommended formation.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -210,4 +210,34 @@ Battle comparisons are optional targeted verification for a poor outcome, a spec
 
 ## Current cap and reserve planning
 
-The refreshed hero panels show level cap 60. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. King Derrick and Leonidas I are owned at 1, and Tokugawa 1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+The refreshed hero panels show level cap 65. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. Miyamoto Musashi, King Derrick and Leonidas I are owned at 1, and Tokugawa 1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+
+## Dalkyel’s Mulan setup
+
+Mulan is 38/65 with commander/signature/slot levels 15/8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. Next XP recommendation is hero 40 for the directly displayed automatic commander upgrade 15 → 20, then reassess; Attila is already hero 38. Keep the current talents. The blue-star balance is 0, and exact new node requirements remain to inspect. Her equipped head, gloves and boots are blue level 1; chest is empty. Next star step shows 0/8 Mulan Medals, not enough to advance. Price ordinary skill upgrades separately from the skill Advance action.
+
+## Dalkyel’s Attila setup
+
+Attila is 38/65, XP 500/160,500, capacity 7,800, zero full stars, skills 15/8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. Mastery and Intrepid Warrior are 1/1; displayed blue-star balance 2 needs a named next-node quote before exact allocation. All four blue level-1 gear pieces are equipped. Next advance shows 0/3 Attila Medals; the first-star Annihilator commander Might buff is locked. His level-40 commander upgrade is separate from his support signature, so keep Mulan 40 ahead of further Attila XP while she leads. No acquisition, full-star cost, gear upgrade or reset inferred.
+
+## Dalkyel’s Darius setup
+
+Darius is 25/65, XP 33,500/86,500, capacity 5,200, one full star, skill levels 15/5/5/locked. Efficient Harvest 5 is equipped, with +15.75% gathering speed for all resources and 100% activation. A separate skill Advance offers +17.55% for 20 of 31 Epic Skill Scrolls; no purchase confirmed. Ordinary level 5 → 6 planning budget is 330 skill points; exact next effect remains unconfirmed. The second slot and remaining pool skills are locked. Mastery is 1/1, immediately-left small node 1/2 with unconfirmed name, blue-star balance 0. A blue level-1 headpiece is equipped; hands/chest/boots are empty. Next advance shows 5/8 Darius Medals and +1 Might; Rank II’s troop damage benefit remains locked. Keep him 25 for gathering, price a useful Efficient Harvest gain before spending, and hold combat leveling/medals. Level 40’s commander upgrade is not a demonstrated gathering improvement.
+
+## Dalkyel’s Narses setup
+
+Narses is 25/65, XP 4,000/86,500, capacity 5,200, one completed star and skills 15/6/1/locked. Rapid Gathering 1 is equipped, +8.20% gathering speed for all resources with 100% activation. Separate skill Advance offers +9.70% for 20 Rare Skill Scrolls; 0 owned, so blocked. Ordinary level 1 → 2 planning budget is 110 skill points; exact next effect remains unconfirmed. Mastery is 1/1, left small node 2/2 with unconfirmed name, blue-star balance 0. Four gear slots are empty. Next advance shows 3/8 Narses Medals and +1 Might; Rank II damage remains locked. Hold level 25 for gathering and compare the actual Rapid Gathering 1 → 2 gain/cost before investing. No level-40 combat commander target, combat-signature upgrade or gear purchase is required for this economy role.
+
+## Dalkyel’s Cleopatra setup
+
+Cleopatra is 25/65, XP 33,500/86,500, capacity 5,200, zero completed stars and skills 15/4/4/locked. Efficient Harvest 4 is equipped, +15.40% gathering speed for all resources at 100% activation. Separate skill Advance offers +17.20% for 20 of the shared 31 Epic Skill Scrolls, not a completed purchase or ordinary level 4 → 5 quote. Darius offers equal gain/cost; prioritize the active bottleneck march, with Cleopatra the default while gathering scarce wood. The second slot/Sowing Discord and the remaining pool options are locked. Mastery is 1/1, left small node 2/2 with unconfirmed name, blue-star balance 0. A blue level-1 headpiece is equipped; other slots empty. Next advance shows 2/8 Cleopatra Medals, +2 Strategy and a locked first-star Mesmerization damage-rate bonus. Hold 25 for gathering and compare actual Efficient Harvest 4 → 5 gains/costs; no combat XP/medal push or reset recommended.
+
+## Dalkyel’s Nino setup
+
+Nino is 25/65, XP 4,000/86,500, capacity 5,200, zero completed stars and skills 15/6/1/locked. Rapid Gathering 1 is equipped, +8.20% gathering speed for all resources with 100% activation. Separate Advance offers +9.70% for 20 Rare Skill Scrolls; shared stock 0, so blocked. Ordinary level 1 → 2 effect/cost remains unknown. Second slot/Surprise Attack and the remaining pool options are locked. Mastery is 1/1, left small node 2/2 with unconfirmed name, blue-star balance 0. All four gear slots are empty. Next advancement shows 2/3 Nino Medals and +1 Strategy; the first-star Combo Strike activation bonus remains locked. Hold 25 alongside Cleopatra and compare actual Rapid Gathering 1 → 2 and Efficient Harvest 4 → 5 gains/costs. No combat XP/medal push or reset recommended.
+
+## Current skill planning budgets
+
+Ordinary learned-skill levels use skill points; customizable skill Advance uses the skill rarity’s scrolls. Budget 110 points for 1 → 2, allow 260 for 4 → 5, 330 for 5 → 6 and 580 for 8 → 9. These are planning estimates, not observed purchases or a complete effect curve. Keep skill rank unchanged when estimating ordinary levels. Acquisition, hero-level locks, talents and hero-medal ranks are separate.
+
+For this account, the four current gathering Advance quotes already establish requirements and exact current/next effects. Do not request them again. Consult published tables first for future standard steps; request one focused screen only for a meaningful conflict, unexpected gate or unknown account state. Ordinary skill gains still need matching to the correct level/rank before claiming an optimal stopping point.

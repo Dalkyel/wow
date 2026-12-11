@@ -125,7 +125,7 @@ Use exact client tooltips for mastery requirements and reset prices. Do not budg
 
 ## Level and rank heroes for a specific benefit
 
-1. Keep Mulan at 38 while pricing a worthwhile next target. Give Attila or the selected recovery partner a useful reachable unlock before funding the level 1 reserves.
+1. Raise Mulan 38 → 40 for commander skill 20, then reassess. Hold Attila 38 in support; fund useful skills before level 1 reserves.
 2. Inspect the next star's actual effect and medal cost for the chosen main team. Josephine already has 3 full stars; do not apply an all-heroes-to-three-stars rule blindly.
 3. Count only remaining ranks for an owned hero. Recruitment cost is not another payment for ownership, and a partial star is not a completed star.
 4. Inspect each hero's own skill pool and current locks. A level 56 option is a potential investment only when its specific effect and full material route justify it.
@@ -138,3 +138,10 @@ Use exact client tooltips for mastery requirements and reset prices. Do not budg
 3. Adopt the method only if your game confirms a worthwhile reward per stamina. Do not promise free secondary attacks or send fragile reserves into losses.
 
 Keep productive gathering and scheduled alliance work ahead of this optional check. You currently have three world-map marches; a five-march example is not an available setup.
+
+## Use published budgets without collecting every screen
+
+1. Keep skill points, rarity-specific skill scrolls, hero medals and talent points separate. A blocked scroll Advance does not price an ordinary skill level.
+2. Use the saved point budgets to plan one improvement. Check the purchase confirmation yourself; report only an unexpected lock, materially different effect or price.
+3. Update changed balances or assignments in text. A screenshot is useful when the missing label or requirement changes the decision, not for every standard upgrade.
+4. Choose the gathering march addressing the next shortage. Cleopatra and Darius offer equal gains for their current Epic Scroll Advances; the shared stock funds one.
