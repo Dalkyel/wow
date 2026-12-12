@@ -98,3 +98,56 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Repeat costly fights for merits or event ranking.|Choose a reachable reward, lower the target or stop to recover.|
 |Infer a mode’s stats from world marches.|Use that mode’s editor, allowed heroes and actual failure point.|
 |Assume an old timer completed automatically.|Collect/check the result before treating the unlock as available.|
+
+## Alliance contribution cheat sheet
+
+|Priority / goal|Do this|Limit or mistake to avoid|
+|---|---|---|
+|First every login: useful assists|Tap Help/Assist for available requests; revisit while online, especially during organized recovery.|Personal coin caps do not make remaining useful helps worthless. Do not invent a fixed help quota.|
+|Alliance research|Current priority: Purification Mission; use resource donations, check your attempts/refill, then follow the next officer marker.|Your University queue and Alliance Technology are different. Avoid Empire Coin donations by default.|
+|Alliance Coins|Earn through eligible donations, assists and alliance events; use the current reward counters.|Coins, Honor and Merits are separate; daily limits may differ by action.|
+|Honor / Contribution|Follow the named panel’s earning tasks and the alliance’s stated requirement.|No universal donation-to-Honor conversion or verified current Honor formula is established for this account.|
+|Merits|Use eligible PvP at approved objectives with your group; read the resulting report and actual merit award.|No guaranteed merits per kill/tier, loss refund or fixed daily target. Tribe rewards are a different category.|
+|Rally usefulness|Bring the requested class/tier and arrive before launch; Mulan/Josephine/Attila is the archer default.|Do not occupy a slot with a token force unless the leader explicitly requests that amount.|
+|Boss events|Attend scheduled Trojan Turmoil, Giant’s Roar and other eligible calls; work toward the displayed useful reward.|Check your event’s stamina, attempt and casualty rules; no universal zero-loss assumption.|
+|Alliance Glory|Accept an achievable gathering, donation, help, training or upgrade task when actually offered and compatible with your plan.|Read the counter trigger, deadline and attempt rules first. Skip purchase/coin tasks and unwanted upgrades.|
+|Territory support|Respond to the officers’ marked building/defense target; use their requested troop amount and withdrawal instruction.|Gathering ordinary resources is not automatically the same as donating them to alliance funds. Do not relocate or build off-plan.|
+|Information|Share the relevant map pin, target, troop type and observation time in the correct channel.|Do not spam guesses or publish private alliance plans in world chat.|
+|Trust and promotion|Keep commitments, communicate availability and help newer members with accurate information.|Points do not guarantee rank; ask which contribution the alliance actually needs.|
+|Recovery|Use available healing help and suitable speedups for an agreed deadline; stop when the recovery budget fails.|Do not turn 71M in choice chests into an excuse to burn troops for a scoreboard.|
+
+## Alliance mistakes — useful alternatives
+
+|Avoid|Do this instead|
+|---|---|
+|Donate to your favorite tech while officers concentrate elsewhere.|Follow the marked project so the alliance finishes one useful bonus.|
+|Only tap Help when you need help yourself.|Clear requests on login and revisit during active sessions.|
+|Attack a neutral city or gatherer to raise merits.|Fight only approved opponents and objectives under alliance diplomacy.|
+|Lead an expensive rally because you want recognition.|Contribute reliably to the assigned leader; lead only when asked and equipped.|
+|Accept the largest Alliance Glory task before checking resources/time.|Choose one you can complete with planned useful work.|
+|Treat all Honor, Coins, Merits and event points as one reputation score.|Read each counter’s earning rules and the officers’ actual criteria.|
+|Stay in a losing fight to look committed.|Withdraw, heal and communicate when you can return.|
+
+## Upcoming alliance calls — preparation reference
+
+|Call|Action|
+|---|---|
+|December 13, 13:00 server time: Trojan Horse|Check server clock, rally eligibility and travel; have the developed archers ready if requested.|
+|December 13: level 3 target/area|Wait for the precise marker and time; do not interpret level 3 as troop tier.|
+|Four-flag route toward Wyvern (1418,303)|Volunteer for the marked construction task and requested troop amount; keep other gathering working.|
+|December 15 or 16: tentative Wyvern level 5 attack|Keep healthy troops and healing resources; confirm final hour, leader and role.|
+|Crossing once open|Wait for the opening and coordinated call; no exact schedule supplied.|
+
+No local-time conversion, task completion or personal commitment is implied by this announcement.
+
+## Purification Mission — donation and activation reference
+
+|Question|Current instruction|
+|---|---|
+|What should I fund?|Purification Mission first; possible Military research afterward is tentative.|
+|Which donation?|Affordable resource option; skip the premium-coin button.|
+|When should I revisit?|When your own attempts refill during normal sessions; another member’s example is not your current counter.|
+|Is +30% attack always active?|No. This is an activated 30-minute attack/defense/siege skill for qualifying home-region rallies against alliance strongholds/sub-strongholds/flags under construction.|
+|Does it cover Trojan Horse or Wyvern automatically?|Do not assume so; those targets are outside the stated structure-rally description.|
+|Who times it?|Responsible alliance leadership; join the assigned qualifying rally at the called time.|
+|What does donating reward?|Alliance Funds and Alliance Coins are shown; no Merit or exact Honor award is established.|

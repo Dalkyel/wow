@@ -98,6 +98,48 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 
 **Success means:** useful participation and rewards with manageable recovery, not maximum merits or power at any cost.
 
+## Alliance operation — prepare for the announced objectives
+
+1. December 13, 2026: Trojan Horse at **13:00 server time**. Check the server clock and latest mail; prepare the eligible combat march with travel time to spare.
+2. December 13: a **level 3 target/area** is planned, but no exact location or hour is specified. Follow the new marker and organizer’s troop requirements.
+3. Help the ordered expansion toward **City of Wyvern (1418,303), level 5**. Leadership estimates four flags and roughly two days of route work. Volunteer for a marked flag using the requested troop amount; retain productive gathering elsewhere.
+4. Prepare for the **tentative December 15 or 16 Wyvern attack**. Preserve the main archers and a healing budget; wait for the final hour and role assignment before recalling every gatherer or relocating.
+5. The **crossing** is to be attacked once open; its opening time is unknown. Wait for the officers’ call rather than starting an independent attack.
+
+The announced server time has no verified conversion to Bogotá. Target levels do not establish the required troop tier. These are planned objectives; none is recorded as captured, open or completed.
+
+
+## Alliance research target — Purification Mission
+
+**Donate resources to Purification Mission first.** The current alliance plan is to unlock this active skill, then probably return to Military technology. Follow a newer officer marker if the priority changes.
+
+1. Open Alliance Technology and select Purification Mission; use the resource donation option within your available attempts and budget. Avoid the premium-coin button and preserve 6,000 Empire Coins.
+2. Check your own donation-attempt refill timer during normal sessions. The example shared in chat shows regenerating attempts; another member’s attempt count is not your balance.
+3. Treat the skill as a timed tactical tool. Its 30-minute attack/defense/siege bonus is restricted to qualifying rally attacks against alliance strongholds, sub-strongholds and flags under construction in home regions. It is not a permanent all-combat bonus or a guaranteed boost against Trojan Horse or the level 5 city.
+4. Leave activation and timing to the responsible leadership. Be ready for the assigned qualifying rally when called; do not spend to accelerate an assumed activation deadline.
+5. After the unlock, follow the newly marked project. Returning to Military is tentative; do not split donations ahead of the actual decision.
+
+The alliance reports its initial level-1 research pass complete and all four resource types unlocked. This does not mean all economy technology is maxed or Purification Mission is already learned. Donation rewards shown are Alliance Funds and Alliance Coins; do not count them as Merits or a verified Honor award.
+
+## Alliance contribution — become a dependable MajorLeague member
+
+Your best role at TC 17 is a dependable contributor: quick assists, regular resource donations, achievable alliance quests, and an eligible archer march at the agreed time. Promotion and trust come from the officers’ judgment; no single points total guarantees them.
+
+1. **Every login: Help/Assist first.** Clear available ally requests, return to them while online, and request help on your own useful queues. Keep assisting even when a personal coin reward cap is reached if the game still allows useful helps.
+2. **Donate to Purification Mission, the current alliance priority.** Open the alliance’s technology menu, follow the recommended/leadership target and use affordable resource donations. Check available donations and their refill/reset display before leaving. This is separate from your University research; do not choose an archer-only alliance project merely because your own army uses archers.
+3. **Reserve participation time.** Read mail, markers and the event calendar; know the target, time and requested troop tier before recalling gatherers. If you commit to an event, arrive with time for travel. Tell the organizer early if you cannot attend.
+4. **Complete useful alliance-event work.** Join eligible Trojan Turmoil, Giant’s Roar or other scheduled boss rallies when available. In Alliance Glory, accept only a task you can finish with planned work; read whether donations, helps, gathering or completion must occur after acceptance. Avoid coin/purchase tasks and unnecessary building upgrades.
+5. **Use the Warrior Archers — Double Attack & Recovery march.** Mulan → Josephine → Attila, with healthy T3 archers, is your main contribution when eligible archers are requested. Use the latest saved 31,504/33,200 troop count as a readiness check, not a live troop promise. Follow the rally leader’s composition and send the requested useful amount.
+6. **Earn merits through coordinated eligible PvP.** Fight approved targets with the group, help focus the called enemy and withdraw when targeted or badly depleted. PvE tribe farming, research donations and assists are not interchangeable with normal PvP merits. Do not attack peaceful gatherers or allies merely to inflate a number.
+7. **Take a support job when your troops are below the requirement.** Offer assists, event tasks, approved territory construction, information or a scheduled replacement. Ask the organizer for a suitable job instead of joining with the wrong tier or sending an unsupported solo attack.
+8. **Recover and return.** Check battle rewards, wounds, hospital room and healing cost. Request healing help where available; use healing speedups for the agreed return deadline. Stop discretionary fighting before the next city/research budget or recovery becomes unsustainable.
+
+**Keep the counters separate:** Alliance Coins fund the Alliance Treasury; donations and helps are ordinary ways to earn them within current limits. Merits measure qualifying combat contribution and have their own rules. Honor/Contribution counters use the earning actions, caps and time window shown in their own panel; do not assume every donation or kill awards all three. Alliance Glory points are event scoring, not automatically permanent Honor or Merits.
+
+**A practical weekly standard:** make resource donations and useful assists part of each login, finish the event tasks you accept, attend the calls you committed to, and communicate absences. Use MajorLeague’s stated minimums where they exist; do not invent a personal merit quota that encourages bad fights.
+
+**Before pursuing Honor specifically:** read its earning rules and the alliance’s current contribution requirements. If a category is unclear, its named tooltip or a text copy of the rules is enough to identify the right activity. This does not block helping, donating or joining useful events now.
+
 ## PvE — retry Bloodnight Assault 6
 
 1. Keep Bloodnight’s eligible defense grid separate from world marches. The current selected defenders are Mulan, Josephine and Joan; a third world hero slot does not change this mode’s rules.

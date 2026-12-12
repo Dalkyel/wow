@@ -2,6 +2,30 @@
 
 Use this order for the current four-march account. Keep construction, research and economy working together; reserve 6,000 Empire Coins.
 
+## Alliance orders — December 13–16
+
+|Objective|Announced timing|Your preparation|
+|---|---|---|
+|Trojan Horse event|December 13, 2026 at 13:00 server time.|Be available before launch, allow travel time and join the assigned eligible rally. Confirm the server clock; no Bogotá conversion is established.|
+|Level 3 target/area|December 13, 2026; exact target and hour not specified.|Check the new marker/mail and troop requirements; prepare the combat march without choosing an independent target.|
+|Route toward City of Wyvern (1418,303), level 5|Leadership plans roughly two days of expansion and estimates four flags.|Help the marked flag construction or route task when requested, using the assigned force. The four flags are planned work, not completed territory.|
+|City of Wyvern attack|Tentative December 15 or 16, 2026; no exact hour.|Preserve healthy troops and healing resources; await the final attack time, rally leader, class/tier and deployment role.|
+|Crossing|Attack once it opens; opening time unshown.|Await the opening and officers’ attack call; do not march into it independently.|
+
+These are current announced plans, not completed attacks, captured territory or permission to initiate a solo fight. Server time is kept separate from local time.
+
+1. **Prioritize the scheduled Trojan event.** Offer your Warrior Archers — Double Attack & Recovery march when T3 archers are accepted; check event reward, stamina and loss rules before dispatch.
+2. **Volunteer for the route work.** Ask which marked flag needs builders and what troop amount to send. Keep the other economy marches gathering; do not put every march into construction without a request.
+3. **Protect readiness for Wyvern.** Leave enough resources for an actual healing batch and use available helps before acceleration. A city’s level 5 label is not a player troop-tier requirement.
+4. **Confirm the final details in alliance mail/markers.** Target level, location, departure time and troop eligibility matter more than adding another hero level immediately. Keep donations on the marked technology while the route progresses.
+
+## Current donation priority
+
+1. Donate resources to **Purification Mission** in Alliance Technology; skip premium-coin donations.
+2. Revisit your own available attempts and refill timer during normal play. Do not copy the attempt count from another member’s example.
+3. The alliance may return to Military afterward; wait for the next marked target.
+4. Its 30-minute bonus has specific home-region rally targets. Do not count it as a permanent buff to your archers or assume it works on Trojan Horse or City of Wyvern.
+
 ## Next session
 
 1. Save the selected Mulan 40 → Josephine 30 → Attila 38 archer trio when ready; it shows 31,504/33,200 units, power 370,359 and 90% matching bonus. No current rally deployment is confirmed.
@@ -55,3 +79,14 @@ Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat th
 3. On return: heal with available help, collect cargo and redirect gatherers to the next purchase’s deficits.
 4. Before leaving: start useful funded construction, research and training; send three gathering teams to suitable safe nodes. Use the combat march for extra gathering only when free of combat duties.
 5. Stop optional fights when healing stalls development; stop event spending at the chosen reachable reward; stop hero spending when the next unlock has no active job.
+
+## Better ally — your practical routine
+
+1. Each login: read mail and markers, clear available Help requests, make affordable resource donations to the marked technology and check the next call time.
+2. Before agreeing to a call: confirm class, minimum tier, target and time. Offer the Warrior Archers — Double Attack & Recovery formation when T3 archers are eligible; otherwise volunteer for an appropriate support task.
+3. During play: join eligible boss/event rallies, complete accepted alliance tasks and respond to marked objectives. Do the scoring action after accepting the task when required.
+4. After PvP: inspect actual merits and recovery, request healing help if available and state when you can return. Do not start random fights for a personal merit target.
+5. Before leaving: give available helps again, use affordable donation opportunities, collect eligible rewards, resume gathering and communicate if you cannot attend a promised event.
+6. Once per week: compare your participation with MajorLeague’s actual requirements and ask which job needs more support. There is no guaranteed promotion threshold or universal Honor formula.
+
+Suggested message to an officer, for you to send: “TC 17, T3 Warrior archers: Mulan/Josephine/Attila. I can donate and assist regularly. Which tech and events should I prioritize, and what tier do you need for rallies? I’m usually available at [your times, with time zone].”

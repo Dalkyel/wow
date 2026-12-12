@@ -52,13 +52,38 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 4. Save stamina items for worthwhile objectives and use natural stamina below its cap.
 5. Stop when the next reward needs an unwanted purchase or an expensive ranking chase.
 
-## Make alliance membership pay through participation
+## Gain alliance trust through reliable habits
 
-1. Give helps, request eligible help and donate affordably toward the alliance’s selected technology.
-2. Claim available gifts, shared rewards and eligible land income before expiry.
-3. Join suitable tribe and event rallies with the requested class and tier; check current participation and reward limits.
-4. Choose Alliance Glory tasks you can finish and seek eligible Warrior’s Trial help at a blocker when those events are active.
-5. Check relocation eligibility and safe destination before consuming an item or recalling productive marches.
+1. Open mail/markers first, clear available helps and donate resources to the marked technology. Revisit available donations and helps before logging off; use the actual refill/reset display.
+2. Keep one suitable combat march available around an agreed call. Schedule gathering returns around travel time instead of recalling three full trips at the last minute.
+3. When a fight is called, send a short factual reply: what class/tier you can contribute and when you can arrive. If below the minimum, offer another useful task.
+4. Share concise map information: pin, enemy movement or class, and when you observed it. Officers can act on a timed observation more easily than an unlocated warning.
+5. Ask experienced members for the alliance’s current priority and finish the job you volunteer for. Be helpful to newer players without presenting untested mechanics as facts.
+6. Claim earned gifts and eligible shared rewards before expiry. Keep normal growth useful; do not buy packs to generate alliance gifts.
+
+## Earn merits without making yourself unavailable
+
+1. Use Mulan/Josephine/Attila archers alongside allied forces at approved PvP objectives. Choose a favorable matchup and focus the called target.
+2. Watch movement and incoming pressure. Avoid wandering ahead, chasing retreating cavalry or staying surrounded to accumulate more combat time.
+3. After an engagement, compare the actual merits with wounds, deaths where applicable, healing cost and time until you can rejoin. Do not assume defeat or victory alone determines the award.
+4. Retreat before the next exchange becomes unaffordable. A healthy march returning for the next objective is more useful than a larger personal score followed by days of recovery.
+5. Use event-specific merit opportunities only when offered on your server and their eligibility/loss rules are clear. Do not apply a special no-loss event rule to ordinary world-map PvP.
+
+## Make alliance research contributions count
+
+1. Follow Purification Mission as the current alliance target, unless a newer officer marker supersedes it. Resource donations help advance alliance technology; giving Assist to a teammate shortens that teammate’s eligible queue. These are different useful actions.
+2. Use affordable resource donations across your normal sessions. If donations regenerate, avoid leaving them capped during time you are already playing; if the daily limit is reached, resume at the displayed reset.
+3. Read the cost before repeated taps. Keep your next construction/research purchase and recovery covered; skip coin donations by default and preserve 6,000 Empire Coins.
+4. When a project is ready but has not started, notify the responsible officer once. Donating does not confer permission to choose or launch alliance research.
+5. Save personal research speedups for your University unless the actual alliance interface explicitly offers a relevant use. Do not spend an item merely because both menus use the word research.
+
+## Prepare for events before doing the scoring action
+
+1. If an Alliance Glory task fits a purchase or gathering return you already planned, accept it before the counted action when its rules require that order.
+2. Check task duration and exact trigger: starting versus completing an upgrade, consuming versus earning an item, or returning cargo versus collecting city production.
+3. Coordinate boss-rally times with alliance organizers. Check troop-class requests and the current reward thresholds; no five-march example applies to your four-march account.
+4. Use natural stamina for appropriate content; preserve items for a worthwhile deadline. A stamina-free event, when explicitly labeled so, can be useful without consuming stamina items.
+5. Tell the organizer if you will miss a committed call. Do not promise constant availability or disrupt real-life obligations for attendance.
 
 ## Solve modes inside their own rules
 
