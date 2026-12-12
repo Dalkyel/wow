@@ -409,3 +409,53 @@ test('impossible-profit warnings distinguish free inputs, paid copper floors and
   assert.equal(context.plannerProfitBlocker(view(null)),null);
   assert.equal(context.plannerProfitBlocker({...view(8),plan:{status:'unknown'}}),null);
 });
+
+test('inventory guide compares combinations sharing stock, including selling leftovers',()=>{
+  const a={name:'Large',vendorCopper:100,unitsPerCraft:1,materials:[['Leather',6],['Hide',1]]};
+  const b={name:'Small',vendorCopper:70,unitsPerCraft:1,materials:[['Leather',4]]};
+  const result=context.plannerInventoryGuide('Leather',{Leather:10,Hide:1},[a,b],{Leather:available(1),Hide:available(1)});
+  assert.equal(result.best.crafts.Large,1);assert.equal(result.best.crafts.Small,1);
+  assert.equal(result.best.payout,170);assert.equal(result.best.cost,0);
+  assert.equal(result.best.stock.Leather,0);assert.equal(result.best.stock.Hide,0);
+  assert.equal(result.baseline,11);assert.equal(result.best.total-result.baseline,159);
+});
+
+test('inventory guide uses existing hides once, buys only missing supplies and never buys the focus material',()=>{
+  const inventory={'Light Leather':20,'Cured Light Hide':2};
+  const owned=context.plannerInventoryGuide('Light Leather',inventory,recipes,quotes);
+  assert.equal(owned.rows.length,0);
+  const result=context.plannerInventoryGuide('Light Leather',inventory,recipes,quotes,{allowPurchases:true});
+  const plan=result.rows.find(row=>row.crafts['Light Leather Pants']===2);
+  assert.ok(plan);assert.equal(plan.cost,200);assert.equal(plan.payout,1198);
+  assert.equal(plan.purchases['Fine Thread'],2);assert.equal(plan.purchases['Cured Light Hide'],undefined);
+  assert.equal(plan.stock['Light Leather'],0);assert.equal(inventory['Light Leather'],20);
+  assert.ok(result.rows.every(row=>!row.purchases['Light Leather']));
+});
+
+test('inventory guide keeps whole conversion leftovers and crafting order',()=>{
+  const conversion={name:'Leather',unitsPerCraft:2,vendorCopper:1,materials:[['Scraps',3]]};
+  const output={name:'Boots',unitsPerCraft:2,vendorCopper:20,materials:[['Leather',3]]};
+  const result=context.plannerInventoryGuide('Scraps',{Scraps:6},[conversion,output],{Scraps:available(1)});
+  assert.equal(result.best.payout,40);assert.equal(result.best.stock.Leather,1);
+  assert.equal(result.best.total,41);assert.deepEqual(Array.from(result.best.steps),['2 × Leather','1 × Boots']);
+});
+
+test('inventory guide excludes inactive final recipes, respects AH purchase quantity and preserves unknown values',()=>{
+  const output={recipeId:'output',name:'Boots',vendorCopper:100,unitsPerCraft:1,materials:[['Leather',1],['Thread',1]]};
+  const market={Leather:available(1),Thread:{...available(2),quantity:1}};
+  const plan=context.plannerInventoryGuide('Leather',{Leather:3},[output],market,{allowPurchases:true});
+  assert.equal(plan.best.crafts.Boots,1);assert.equal(plan.best.cost,2);
+  assert.equal(context.plannerInventoryGuide('Leather',{Leather:3},[output],market,{allowPurchases:true,isActive:()=>false}).rows.length,0);
+  const unknown=context.plannerInventoryGuide('Leather',{Leather:1,Thread:1},[output],{});
+  assert.equal(unknown.baseline,null);assert.equal(unknown.missingValues.length,2);
+  assert.equal(unknown.rows[0].payout,100);
+  const noQuote=context.plannerInventoryGuide('Leather',{Leather:1},[output],{}, {allowPurchases:true});
+  assert.equal(noQuote.rows.length,0);
+});
+
+test('inventory guide preserves a better direct-sale alternative and reports bounded search',()=>{
+  const output={name:'Boots',vendorCopper:2,unitsPerCraft:1,materials:[['Leather',1]]};
+  const result=context.plannerInventoryGuide('Leather',{Leather:5},[output],{Leather:available(100)});
+  assert.equal(result.best.depth,0);assert.equal(result.best.total,475);
+  assert.equal(context.plannerInventoryGuide('Leather',{Leather:5},[output],{}, {maxStates:1}).truncated,true);
+});

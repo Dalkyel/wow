@@ -13,12 +13,12 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |VIP / XP|6 confirmed by user; current VIP XP not reopened|
 |Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 15,860 without its label; identity unconfirmed.|
 |Marches / heroes|4 formation slots; marches 2–3 gathering, march 1 trio selected in editor, march 4 Derrick/Rani selected with 0 troops; third slot available|
-|Stamina / merits|100/100 natural; item stock not refreshed; current combined stamina unknown. Merits 31|
-|Banked wood / food / stone / gold|23.6K / 25.6K / 19.2K / 22.4K, displayed rounded bank|
+|Stamina / merits|71 natural inferred from 141 total minus 70 in items; cap last confirmed 100. Merits 31|
+|Banked wood / food / stone / gold|Exact open-bank balances not reopened; total including fixed items 4.54M / 6.45M / 4.27M / 3.48M, rounded|
 |Shared skill points|About 54.6K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource abbreviations are rounded. Bank is refreshed in the technology panel. Resource items and speedup stocks are last recorded and not reopened; current combined resource totals are unknown. Epic Skill Scroll stock is 31 and Rare Skill Scroll stock is 0; other scroll stocks, resource denominations and new purchase prices remain unshown; visible XP-book and Mulan-medal counts are recorded in the hero reference. Paid TC 17 is excluded from new spending budgets.
+Resource totals and speedup stocks are refreshed. Open-bank amounts are not separately displayed and cannot be recovered exactly by subtracting rounded totals. Resource totals already include fixed packs; the Custom Resource Chest is a separate 71M shared displayed pool, not 71M per resource. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after Derrick’s development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
 
 ## Construction and research queues
 
@@ -44,29 +44,29 @@ Last recorded building/research-speed bonuses are 8% and 18%; not refreshed. Req
 
 ## Production and resource stock
 
-|Resource|Last recorded in items, not refreshed|Current total including bank|
+|Resource|In items|Total including open bank|
 |---|---:|---:|
-|Wood|3.66M|Unknown|
-|Food|4.75M|Unknown|
-|Stone|3.02M|Unknown|
-|Gold|2.83M|Unknown|
-|Custom Resource Chest|65.2M shared displayed value|65.2M shared displayed value|
-|Stamina|60 last recorded, not refreshed|Unknown; natural balance 100/100|
+|Wood|4.52M|4.54M|
+|Food|6.43M|6.45M|
+|Stone|4.25M|4.27M|
+|Gold|3.47M|3.48M|
+|Custom Resource Chest|71M shared displayed value|71M shared displayed value|
+|Stamina|70|141|
 
-Direct bank display: 23.6K wood, 25.6K food, 19.2K stone and 22.4K gold. Resource items and shared chest stock are not refreshed; do not combine the new bank with stale item balances to assert current affordability. Natural stamina is 100/100; old combined stamina is invalid after the new balance. Totals already contain matching items; do not add them again. Custom chests are one shared pool, not 65.2M per resource. Selected-resource conversion and denominations remain unshown; gathering cargo is excluded.
+Totals are rounded. Fixed resource packs are already included in their resource totals; do not add them twice. Custom chests are a separate shared choice pool; inspect the selected-resource conversion before using them. Do not add 71M to every resource. Gathering cargo is excluded. Natural stamina is calculated as 71 from total 141 less 70 in items; the current cap is not reopened.
 
 |Speedup category|Saved stock|Minutes|
 |---|---|---:|
-|Universal|17d 19h 09m|25,629|
-|Building|19d 06h 21m|27,741|
-|Research|15d 09h 31m|22,171|
-|Training|4d 07h 18m|6,198|
-|Healing|2d 04h 06m|3,126|
-|Forging|20m, last reported; not reopened|20, last reported|
+|Universal|18d 15h 11m|26,831|
+|Building|20d 17h 23m|29,843|
+|Research|17d 20h 58m|25,738|
+|Training|4d 23h 11m|7,151|
+|Healing|2d 07h 18m|3,318|
+|Forging|09h 55m|595|
 
-Overlapping speedup rows counted once. Universal is one shared flexible pool, not a full extra allocation to every category. Current quantities are inventory, not a spending ledger; gains and spending cannot be separated from balance changes alone. No queue completion inferred.
+Repeated rows across the two panels count once. Universal is one shared flexible stock, not a full extra allocation to each category. Use specialized items first, after available help; resources and useful next work must be ready before acceleration. No queue completion or material spending is inferred from these inventories.
 
-TC 17 is complete and current Health research is already paid. Do not calculate another TC 17 deficit from the reduced bank. Price only the next new useful purchase and maintain recovery funding. Current hourly production and whole-trip gathering rates remain unconfirmed.
+TC 17 is complete and current Health research remains last observed paid and running. The displayed fixed-resource totals cover about 3M each for TC 18 itself; prerequisite upgrades, research, troop costs and healing must be budgeted separately. Gold has the smallest margin before choice chests. Current hourly production and whole-trip gathering rates remain unconfirmed.
 
 ## Villagers and codes
 

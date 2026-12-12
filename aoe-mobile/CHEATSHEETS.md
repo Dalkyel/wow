@@ -8,7 +8,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |---|---|
 |Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the paid TC 17 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
-|Choice-resource chests|One shared stock; allocate once to the remaining bottleneck after fixed packs.|
+|Choice-resource chests|71M displayed shared stock; allocate once to the remaining bottleneck after fixed packs. Verify conversion before use.|
 |Building speedups|Use after available help to finish a funded TC 18 prerequisite or another useful construction.|
 |Research speedups|Use for permanent speed research or a usable archer unlock after help; do not accelerate toward an unaffordable tier.|
 |Training speedups|Release for a useful eligible combat batch at a real deadline; avoid troops trained only for power.|
@@ -25,8 +25,8 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Talent currency|Buy reachable named nodes serving the job. Do not infer node names from icons or assume a reset refunds other materials.|
 |Compatible gear and blueprints|Fill useful empty slots on the active trio; inspect stats and requirements before forging or enhancing.|
 |Empire Coins|Preserve 6,000; save toward a fully priced useful VIP milestone after confirmed VIP 6. Avoid resources and routine timer purchases.|
-|Natural stamina|Use regularly below the cap on efficient reward-producing fights. Current saved reading is 100/100.|
-|Stamina items|Save for worthwhile events and objectives; do not spend into repeated losses.|
+|Natural stamina|Use regularly below the cap on efficient reward-producing fights. Current natural amount is 71, inferred from 141 total less 70 in items.|
+|Stamina items|70 stamina in items; save for worthwhile events and objectives, not repeated losses.|
 |Alliance and event currencies|Use their own balances for protection/relocation needs and a defined useful material gap; read expiry and exchange limits.|
 |Free recruitment opportunities|Claim eligible free attempts; ownership or a preview does not justify spending to build another formation.|
 |Protection and relocation items|Keep enough for actual alliance/map needs; check eligibility and destination before use.|

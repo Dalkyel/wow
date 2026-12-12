@@ -6,6 +6,17 @@ let plannerMarketState={source:'saved',snapshot:typeof auctionPriceSnapshot==='u
 let selectedRecipe=plannerRecipes.find(recipe=>recipe.name==='Light Leather Pants')?.recipeId ?? plannerRecipes[0]?.recipeId;
 let selectedMaterial='Light Hide';
 let gatheredMaterialMode='buy-others';
+let gatheredInventory={};
+let inventoryAllowPurchases=false;
+try {
+  const saved=JSON.parse(localStorage.getItem('wow-gathered-inventory-v1')??'{}');
+  for (const [name,quantity] of Object.entries(saved.inventory??{}))
+    if(Number.isSafeInteger(quantity)&&quantity>0) gatheredInventory[name]=quantity;
+  inventoryAllowPurchases=saved.allowPurchases===true;
+} catch {} // Storage can be unavailable in private browsing or file previews.
+function saveGatheredInventory() {
+  try {localStorage.setItem('wow-gathered-inventory-v1',JSON.stringify({inventory:gatheredInventory,allowPurchases:inventoryAllowPurchases}));} catch {}
+}
 let saleDestination='vendor';
 let purchaseRoute=null;
 let selectedKeepMaterial=null;
@@ -318,6 +329,7 @@ function renderMaterialDetail() {
   const ah=metric('AH purchase quote',quote?.status==='available' ? money(quote.auctionCopper ?? null) : 'No quote');
   metrics.append(ah,metric('Vendor purchase price',quote?.vendorCopper!=null?money(quote.vendorCopper):'No known vendor source'));
   detail.append(metrics);
+  renderInventoryGuide(detail,name);
   renderGatheredMaterialComparison(detail,name);
   const supplier=plannerRecipes.find(recipe=>recipe.name===name);
   if (supplier) {
@@ -353,7 +365,82 @@ function renderMaterialDetail() {
   }
   if (!uses.length) detail.append(node('p','No further known recipe uses this material.','empty-state'));
 }
+function renderInventoryGuide(detail,name) {
+  const section=node('section',undefined,'inventory-guide');
+  section.append(node('h3','What should I craft with my gathered materials?'));
+  section.append(node('p',`Plan uses of ${name}, sharing your inventory across whole crafts. Quantities are saved on this browser and shared between material pages.`,'quiet'));
+  const fields=node('div',undefined,'inventory-fields');
+  const results=node('div');results.setAttribute('aria-live','polite');
+  for(const material of [...new Set([name,...Object.keys(gatheredInventory).sort()])]) {
+    const label=node('label',material),input=node('input');
+    input.type='number';input.min='0';input.step='1';input.value=String(gatheredInventory[material]??0);
+    input.setAttribute('aria-label',`Owned ${material}`);
+    input.addEventListener('input',()=>{
+      const quantity=Number(input.value);
+      const valid=Number.isSafeInteger(quantity)&&quantity>=0;
+      input.setAttribute('aria-invalid',String(!valid));if(!valid) return;
+      if(quantity) gatheredInventory[material]=quantity;else delete gatheredInventory[material];
+      saveGatheredInventory();update();
+    });label.append(input);fields.append(label);
+  }
+  section.append(fields);
+  const addLabel=node('label','Add another owned material'),add=node('select');
+  add.setAttribute('aria-label','Add owned material');add.append(node('option','Choose a material…'));
+  for(const material of [...new Set(plannerRecipes.flatMap(r=>r.materials.map(([n])=>n)))].sort()) {
+    if(material===name||Object.hasOwn(gatheredInventory,material)) continue;
+    const option=node('option',material);option.value=material;add.append(option);
+  }
+  add.value='';add.addEventListener('change',()=>{if(!add.value)return;gatheredInventory[add.value]=0;renderMaterialDetail();});
+  addLabel.append(add);section.append(addLabel);
+  const modeLabel=node('label','Ingredient purchases'),mode=node('select');
+  for(const [value,title] of [['owned','Use only owned materials'],['buy','Allow extra purchases']]) {const option=node('option',title);option.value=value;mode.append(option);}
+  mode.value=inventoryAllowPurchases?'buy':'owned';mode.setAttribute('aria-label','Inventory purchase mode');
+  mode.addEventListener('change',()=>{inventoryAllowPurchases=mode.value==='buy';saveGatheredInventory();update();});
+  modeLabel.append(mode);section.append(modeLabel);
+  const clear=node('button','Clear inventory');clear.type='button';clear.addEventListener('click',()=>{gatheredInventory={};saveGatheredInventory();renderMaterialDetail();});section.append(clear,results);
+  function update() {
+    results.replaceChildren();
+    if(!(gatheredInventory[name]>0)) {results.append(node('p',`Enter how many ${name} you own to compare craft combinations.`,'quiet'));return;}
+    const guide=plannerInventoryGuide(name,gatheredInventory,plannerRecipes,auctionQuotes,{allowPurchases:inventoryAllowPurchases,isActive:recipeIsActive});
+    const allAuction=guide.sales.every(sale=>sale.destination==='Auction House');
+    const sellAction=allAuction?'Auction your materials':'Sell your materials directly';
+    const craftTitle=plan=>Object.entries(plan.crafts).map(([recipe,q])=>`${q} × ${recipe}`).join(' + ');
+    results.append(metric(allAuction?'Auction materials · gold after 5% fee':'Sell materials · gold after fees',money(guide.baseline)));
+    for(const sale of guide.sales) results.append(node('p',`${sale.quantity} × ${sale.name} → ${sale.destination??'Resale price unknown'}: ${money(sale.proceeds)}${sale.destination==='Auction House'?' after fee':''}`,'quiet'));
+    results.append(node('p','Final crafts are sold to a vendor. Leftovers and the direct-sale alternative use the better of known vendor sell value or AH proceeds after the 5% fee. Vendor purchase prices are never treated as resale values. AH sales assume a buyer; failed-listing deposits are excluded.','quiet'));
+    if(guide.missingValues.length) results.append(node('p',`Comparison incomplete: no resale value for ${guide.missingValues.join(', ')}. Cash proceeds alone cannot establish profit.`,'profit-warning'));
+    if(!guide.rows.length) results.append(node('p',inventoryAllowPurchases?'No craft fits this inventory and the available purchase quotes.':'No craft fits your inventory. Add the missing ingredients or choose “Allow extra purchases”.','material-target'));
+    else if(guide.baseline!==null&&guide.best.depth===0) {
+      const alternative=guide.rows.find(plan=>plan.total!==null);
+      results.append(node('p',`${sellAction}: keep ${money(guide.baseline)}.${alternative?` That is ${money(guide.baseline-alternative.total)} more than ${craftTitle(alternative)}, after purchases and selling leftovers.`:''}`,'material-target'));
+      results.append(node('p','Crafting can give you gold while still earning less than selling the ingredients. Gathered materials have resale value, even though you did not buy them.','quiet'));
+    } else results.append(node('p',guide.baseline===null?'Craft options below — profit comparison needs the missing resale values.':`Craft ${craftTitle(guide.best)} and vendor the output: keep ${money(guide.best.total)} including leftovers. This earns ${money(guide.best.total-guide.baseline)} more than selling your materials directly.`,'material-target'));
+    const more=node('details');more.append(node('summary','More full-batch craft options'));
+    for(const [index,plan] of guide.rows.entries()) {
+      const card=node('details',undefined,'inventory-plan');
+      const title=craftTitle(plan);
+      const gain=guide.baseline===null||plan.total===null?null:plan.total-guide.baseline;
+      const comparison=gain===null?'Comparison unknown':gain<0?`Selling materials earns ${money(-gain)} more`:gain>0?`Crafting earns ${money(gain)} more`:'Same gold as selling materials';
+      card.append(node('summary',`${title} · ${comparison}`));
+      if(index===0) card.open=true;
+      card.append(node('p',`Option 1 — sell the materials: keep ${money(guide.baseline)} after fees.`));
+      card.append(node('p',`Option 2 — craft and vendor: keep ${money(plan.payout-plan.cost)} after purchases${plan.leftoverValue?`, plus ${money(plan.leftoverValue)} from selling leftovers`:''}. Total: ${money(plan.total)}.`));
+      card.append(node('p',`Vendor payout ${money(plan.payout)} · Extra purchases ${money(plan.cost)} · Gold after purchases ${money(plan.payout-plan.cost)}`));
+      card.append(node('p',`Leftovers resale ${money(plan.leftoverValue)} · Total including leftovers ${money(plan.total)}`));
+      card.append(node('p',`Buy: ${Object.entries(plan.purchases).map(([n,q])=>`${q} × ${n} (${money(q*plannerPurchaseQuote(n,auctionQuotes).price)})`).join(', ')||'Nothing'}`));
+      card.append(node('p',`Left over: ${Object.entries(plan.stock).filter(([,q])=>q>0).map(([n,q])=>`${q} × ${n}`).join(', ')||'Nothing'}`));
+      card.append(node('p',`Craft in order: ${plan.steps.join(' → ')}`,'quiet'));
+      if(index<8) results.append(card);else more.append(card);
+    }
+    if(guide.rows.length>8) results.append(more);
+    results.append(node('p','Compares known active vendor recipes using this material, with other owned ingredients shared. Checks buying missing inputs and crafting missing intermediates; deactivated recipes are excluded as final crafts. The selected material is never purchased.','quiet'));
+    if(guide.truncated) results.append(node('p','Search limit reached for this inventory. These are the best evaluated combinations; a better combination may exist. Try smaller batches.','quiet'));
+  }
+  update();detail.append(section);
+}
 function renderGatheredMaterialComparison(detail,name) {
+  const reference=node('details');
+  reference.append(node('summary','Per-craft reference (without inventory quantities)'));
   const section=node('section',undefined,'gathered-material-comparison');
   section.append(node('h3','Found in game: auction or craft for vendor?'));
   const label=node('label','Ingredients available');
@@ -389,7 +476,7 @@ function renderGatheredMaterialComparison(detail,name) {
     section.append(card);
   }
   section.append(node('p','Uses the loaded AH snapshot and assumes a successful sale. Fee rounded per ingredient stack; deposits lost on failed listings are excluded. Intermediate leftovers receive no sale credit. Compare the listed baskets; inventory quantities are not tracked.','quiet'));
-  detail.append(section);
+  reference.append(section);detail.append(reference);
 }
 function renderPlanner() {renderRecipes();renderMaterials();if(typeof renderPriceCalculator==='function') renderPriceCalculator();}
 $('#recipe-search').addEventListener('input',renderRecipes);

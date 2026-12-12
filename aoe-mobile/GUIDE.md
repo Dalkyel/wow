@@ -9,7 +9,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Last shown 07:49:45. Then finish the early economy speed research described below before the longer archer branch.
 4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. No further economy hero leveling is needed for this transition.
 5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani pair are configured. Keep Darius/Narses and Cleopatra/Nino; leave their third slots empty rather than funding unnecessary heroes.
-6. **Fund the next purchase and healing before accelerating more queues.** Banked resources are low after the TC purchase; unopened items are a separate budget. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
+6. **Fund the next purchase and healing before accelerating more queues.** Fixed resources including items cover the TC 18 building’s roughly 3M each base cost; include prerequisite upgrades and recovery before starting. Gold has the smallest fixed-resource margin. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
 **Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
 
@@ -30,7 +30,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 2. **Use the three gathering teams continuously.** Cleopatra/Nino show 60% gathering bonus, Darius/Narses 55%, Derrick/Rani 40%. Use the stronger gathering teams on the largest current deficits; these bonuses apply to all resource types and do not fix a team permanently to wood or stone.
 3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Derrick/Rani archers are selected with zero troops; assign units, save and dispatch. Keep the established gatherers at 25.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
-5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Recheck remaining items before planning TC 18; the bank does not measure the entire treasury.
+5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Fixed totals are 4.54M wood, 6.45M food, 4.27M stone and 3.48M gold, plus a separate 71M shared choice pool. Gold is the first gathering priority while pricing the next route; switch to the actual largest deficit after prerequisite costs.
 6. **Keep villagers productive.** No idle villagers are recorded. Reassign from a less urgent job when a new useful production slot opens. Market staffing raises exchange capacity; trade only when the actual rate solves a shortage better than gathering.
 7. **Use available codes around useful queues.** Task Mobilization belongs on running construction; Excess Gathering concerns city production. Check readiness and reward preview rather than assuming old cooldowns have expired.
 
@@ -135,7 +135,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
-|Before the next large city purchase|TC 18 requirement panel if it differs from Walls 17/Stable 17, plus current resource items.|Exact prerequisite budget and whether to start or gather longer.|
+|Before the next large city purchase|TC 18 requirement panel if it differs from Walls 17/Stable 17, plus any new purchase costs.|Exact prerequisite budget and whether to start or gather longer.|
 |Before the next troop-tier push|Advanced Archers and any blocking University requirement, including the unlock/promotion quote.|Earliest affordable next tier; no guessed building gate.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a VIP purchase|Labeled coin balance, current VIP XP and VIP 8 reward/cost.|Affordable milestone while preserving 6,000.|

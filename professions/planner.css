@@ -182,3 +182,13 @@
 .recipe-route-details .route-control { padding:14px 0; }
 #recipe-detail .calculator-link { margin:18px 0 0; }
 @media(max-width:640px) { #recipe-detail .current-quote-panel { padding:16px 12px; } .quote-cost-summary .metric { padding:10px 8px; } .quote-cost-summary .metric strong { font-size:17px; } }
+
+.inventory-guide { margin:24px 0; padding:20px; border:1px solid #75613d; border-radius:8px; background:#151d28; }
+.inventory-guide h3 { margin-top:0; }
+.inventory-guide label { display:block; margin:12px 0; font:14px/1.5 system-ui,sans-serif; }
+.inventory-guide input,.inventory-guide select { display:block; width:100%; box-sizing:border-box; margin-top:6px; padding:10px; border:1px solid #394354; border-radius:5px; background:#0d131e; color:#ede9df; color-scheme:dark; }
+.inventory-guide input[aria-invalid=true] { border-color:#f16c65; }
+.inventory-fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:0 16px; }
+.inventory-plan { margin:14px 0; padding:12px; border:1px solid #394354; border-radius:5px; }
+.inventory-plan summary { cursor:pointer; line-height:1.6; color:#dbc494; }
+.inventory-plan p { overflow-wrap:anywhere; font:14px/1.7 system-ui,sans-serif; }

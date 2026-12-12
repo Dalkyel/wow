@@ -7,7 +7,7 @@ Practical habits that keep the Governor plan productive without adding new spend
 1. Request alliance help as soon as a useful building or research starts.
 2. Use available help before speedups on each new construction or research.
 3. Have the next purchase funded before accelerating a queue, unless the unlock itself provides an immediate useful benefit.
-4. Spend category-specific items first. Old stock totals are not current balances; use the item bag before buying more.
+4. Spend category-specific items first. Current specialized stocks include 20d 17h 23m building and 17d 20h 58m research. Use these before buying more; preserve the shared 18d 15h 11m universal stock for a justified gap.
 5. Before leaving, choose useful funded queues that will not sit idle through most of the absence.
 
 ## Gather for the next purchase

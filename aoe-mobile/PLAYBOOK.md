@@ -8,7 +8,7 @@ Use this order for the current four-march account. Keep construction, research a
 2. Assign troops to Derrick 25 → Rani 25 in march 4. It currently has 0/21,400 archers, load 0 and gathering bonus 40%; save and dispatch it to a suitable node.
 3. Keep Darius/Narses and Cleopatra/Nino gathering; their capacities are now 21,400 each, with 11,061 units assigned to each.
 4. Collect paid Archers’ Health 1 rank 4 when complete; other queue results remain unconfirmed.
-5. Fund the next city/research purchase and recovery, collect free rewards and use natural stamina on affordable objectives.
+5. Price the next city/research purchase and recovery before opening packs. Fixed totals cover TC 18 alone; prioritize gold gathering while adding prerequisite costs. Collect free rewards and use natural stamina on affordable objectives.
 
 ## Current formation configurations
 

@@ -683,3 +683,45 @@ test('no-paid-plan recipes are absent from both lists and cannot remain selected
   document.querySelector('#calculator-recipe-search').listeners.input();
   assert.match(text(picker),/No recipes match/);
 });
+
+test('Materials inventory shares quantities across selections and exposes purchases and leftovers',()=>{
+  const {document,context}=page();
+  vm.runInContext(`selectedMaterial='Light Leather';renderMaterials()`,context);
+  const panel=()=>find(document.querySelector('#material-detail'),e=>e.className==='inventory-guide');
+  const qty=find(panel(),e=>e.attributes['aria-label']==='Owned Light Leather');
+  qty.value='20';qty.listeners.input();
+  const add=find(panel(),e=>e.attributes['aria-label']==='Add owned material');add.value='Cured Light Hide';add.listeners.change();
+  const hides=find(panel(),e=>e.attributes['aria-label']==='Owned Cured Light Hide');hides.value='2';hides.listeners.input();
+  assert.match(text(panel()),/No craft fits your inventory/);
+  const mode=find(panel(),e=>e.attributes['aria-label']==='Inventory purchase mode');mode.value='buy';mode.listeners.change();
+  assert.match(text(panel()),/2 × Light Leather Pants.*Extra purchases 2s.*Buy: 2 × Fine Thread \(2s\).*Left over: Nothing/);
+  vm.runInContext(`selectedMaterial='Cured Light Hide';renderMaterials()`,context);
+  assert.equal(find(panel(),e=>e.attributes['aria-label']==='Owned Light Leather').value,'20');
+  assert.equal(find(panel(),e=>e.attributes['aria-label']==='Owned Cured Light Hide').value,'2');
+  const invalid=find(panel(),e=>e.attributes['aria-label']==='Owned Light Leather');invalid.value='1.5';invalid.listeners.input();
+  assert.equal(invalid.attributes['aria-invalid'],'true');
+  find(panel(),e=>e.tag==='button'&&e.textContent==='Clear inventory').listeners.click();
+  assert.match(text(panel()),/Enter how many Cured Light Hide you own/);
+});
+
+test('inventory explains auction proceeds versus three pants after salt and thread purchases',()=>{
+  const {document,context}=page();
+  vm.runInContext(`
+    selectedMaterial='Light Hide';
+    gatheredInventory={'Light Hide':3,'Light Leather':30};inventoryAllowPurchases=true;
+    auctionQuotes['Light Hide'].auctionCopper=88;
+    auctionQuotes['Light Leather'].auctionCopper=60;
+    auctionQuotes['Cured Light Hide'].auctionCopper=133;
+    renderMaterials();`,context);
+  const panel=find(document.querySelector('#material-detail'),e=>e.className==='inventory-guide');
+  assert.match(text(panel),/Auction materials · gold after 5% fee 19s 61c/);
+  assert.match(text(panel),/30 × Light Leather → Auction House: 17s 10c after fee/);
+  assert.match(text(panel),/Auction your materials: keep 19s 61c/);
+  assert.match(text(panel),/Gathered materials have resale value/);
+  const pants=find(panel,e=>e.className==='inventory-plan'&&text(e).includes('3 × Light Leather Pants'));
+  assert.ok(pants);
+  assert.match(text(pants),/Selling materials earns 6s 14c more/);
+  assert.match(text(pants),/Option 1 — sell the materials: keep 19s 61c after fees/);
+  assert.match(text(pants),/Option 2 — craft and vendor: keep 13s 47c after purchases/);
+  assert.match(text(pants),/Buy: 3 × Salt \(1s 50c\), 3 × Fine Thread \(3s\)/);
+});

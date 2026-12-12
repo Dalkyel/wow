@@ -362,3 +362,84 @@ function plannerPriceCalculation(view, prices=new Map(), {minimumProfit=1,salePr
   return {...result,status:unpriced.length===1 ? 'one-unpriced' : 'shared-budget',
     maximum:unpriced.length===1 ? allocated[0].price : null,example,total,profit:net-total};
 }
+
+// Search whole crafts sharing one stock. The selected material is never bought,
+// so enabling purchases cannot create an unbounded buy/craft loop.
+function plannerInventoryGuide(target, inventory, recipes, quotes, {allowPurchases=false,isActive=()=>true,maxStates=2000}={}) {
+  const stock=Object.fromEntries(Object.entries(inventory).filter(([,q])=>Number.isSafeInteger(q)&&q>0));
+  const suppliers=new Map(recipes.map(r=>[r.name,r]));
+  const candidates=recipes.filter(r=>isActive(r)&&r.vendorCopper>0&&plannerUsesMaterial(r,target,recipes));
+  function saleOption(name,q) {
+    const quote=quotes[name];
+    const auction=quote?.status==='available'&&quote.quantity>0&&Number.isSafeInteger(quote.auctionCopper)
+      ? q*quote.auctionCopper-Math.floor(q*quote.auctionCopper*.05) : null;
+    const vendor=suppliers.get(name)?.vendorCopper;
+    const vendorTotal=vendor>0?vendor*q:null;
+    const useAuction=auction!==null&&(vendorTotal===null||auction>=vendorTotal);
+    return {name,quantity:q,proceeds:useAuction?auction:vendorTotal,destination:useAuction?'Auction House':vendorTotal!==null?'Vendor':null};
+  }
+  function resale(name,q) {return q?saleOption(name,q).proceeds:0;}
+  const value=items=>Object.entries(items).reduce((sum,[name,q])=>{const price=resale(name,q);return sum===null||price===null?null:sum+price;},0);
+  const baseline=value(stock);
+  function advance(state,recipe,craftMissing) {
+    const next={stock:{...state.stock},purchases:{...state.purchases},crafts:{...state.crafts},steps:[...state.steps],cost:state.cost,payout:state.payout,depth:state.depth+1};
+    function take(name,q,chain) {
+      const owned=Math.min(next.stock[name]??0,q);next.stock[name]=(next.stock[name]??0)-owned;q-=owned;
+      if (!q) return true;
+      const supplier=suppliers.get(name);
+      if (craftMissing&&supplier&&!chain.has(name)&&name!==target) {
+        const count=Math.ceil(q/supplier.unitsPerCraft);
+        for (const [input,amount] of supplier.materials) if(!take(input,amount*count,new Set([...chain,name]))) return false;
+        next.stock[name]=(next.stock[name]??0)+count*supplier.unitsPerCraft-q;
+        next.steps.push(`${count} × ${name}`);return true;
+      }
+      if(!allowPurchases||name===target) return false;
+      const purchase=plannerPurchaseQuote(name,quotes);
+      if(purchase.price===null) return false;
+      const total=(next.purchases[name]??0)+q;
+      if(purchase.source==='AH quote'&&total>quotes[name].quantity) return false;
+      next.purchases[name]=total;next.cost+=q*purchase.price;return true;
+    }
+    for(const [name,q] of recipe.materials) if(!take(name,q,new Set([recipe.name]))) return null;
+    if((next.stock[target]??0)>=(state.stock[target]??0)) return null;
+    next.crafts[recipe.name]=(next.crafts[recipe.name]??0)+1;
+    next.steps.push(`1 × ${recipe.name}`);next.payout+=recipe.vendorCopper*recipe.unitsPerCraft;
+    next.leftoverValue=value(next.stock);next.total=next.leftoverValue===null?null:next.payout-next.cost+next.leftoverValue;
+    return next;
+  }
+  const initial={stock,purchases:{},crafts:{},steps:[],cost:0,payout:0,depth:0,leftoverValue:baseline,total:baseline};
+  const queue=[initial],seen=new Map(),alternatives=new Map();let best=initial,cursor=0,truncated=false;
+  const score=s=>s.total??s.payout-s.cost;
+  // Evaluate full batches of every recipe before the combination search, so a
+  // search cap never hides the user's straightforward 'craft two pants' option.
+  const fullBatches=[];
+  for(const recipe of candidates) {
+    let batch=null;
+    for(const craftMissing of [false,true]) {
+      let current=initial,next;
+      while(current.depth<100&&(next=advance(current,recipe,craftMissing))) current=next;
+      if(current.depth===100) truncated=true;
+      if(current.depth&&(!batch||score(current)>score(batch))) batch=current;
+    }
+    if(batch) {fullBatches.push(batch);if(score(batch)>score(best)) best=batch;}
+  }
+  while(cursor<queue.length&&cursor<maxStates) {
+    const state=queue[cursor++];
+    if(state.depth>=100) {truncated=true;continue;}
+    for(const recipe of candidates) for(const craftMissing of [false,true]) {
+      const next=advance(state,recipe,craftMissing);if(!next) continue;
+      const key=JSON.stringify([Object.entries(next.stock).filter(([,q])=>q>0).sort(),Object.entries(next.purchases).sort()]);
+      if((seen.get(key)??-Infinity)>=next.payout-next.cost) continue;
+      seen.set(key,next.payout-next.cost);
+      if(queue.length<maxStates) queue.push(next);else truncated=true;
+      if(score(next)>score(best)) best=next;
+      const names=JSON.stringify(Object.entries(next.crafts).sort());
+      if(!alternatives.has(names)||score(next)>score(alternatives.get(names))) alternatives.set(names,next);
+    }
+  }
+  const ranked=[...alternatives.values()].sort((a,b)=>score(b)-score(a)).slice(0,8);
+  const rows=[...ranked];
+  for(const batch of fullBatches) if(!rows.some(row=>JSON.stringify(row.crafts)===JSON.stringify(batch.crafts))) rows.push(batch);
+  rows.sort((a,b)=>score(b)-score(a));
+  return {baseline,sales:Object.entries(stock).map(([name,q])=>saleOption(name,q)),best,rows,truncated,missingValues:Object.keys(stock).filter(name=>resale(name,stock[name])===null),candidates:candidates.length};
+}
