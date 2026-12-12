@@ -50,7 +50,7 @@
         "selected": [
           {
             "hero": "Hua Mulan",
-            "level": 38
+            "level": 40
           },
           {
             "hero": "Josephine",
@@ -67,8 +67,16 @@
             "level": 25
           },
           {
+            "hero": "King Derrick",
+            "level": 25
+          },
+          {
             "hero": "Axel",
             "level": 15
+          },
+          {
+            "hero": "Leonidas I",
+            "level": 1
           }
         ]
       },

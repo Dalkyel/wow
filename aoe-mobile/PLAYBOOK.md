@@ -32,7 +32,7 @@ These are current announced plans, not completed attacks, captured territory or 
 2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
 3. Send idle Darius/Narses cavalry and Cleopatra/Nino swords to useful safe nodes; their current jobs are unconfirmed.
 4. Check the paid Stable upgrade and Archers’ Health 1 rank 4; collect only when complete. The new aggregate bonuses do not establish individual research ranks.
-5. Price the next city/research purchase and recovery before opening packs. TC 18 requires 3M each plus prerequisites; fixed totals cover that TC cost alone, with wood the smallest margin. Fund the remaining route and healing before acceleration.
+5. Price the next city/research purchase and recovery before opening packs. TC 18 requires 3M each plus prerequisites; check remaining packs before declaring the route funded. Fund the remaining route and recovery before acceleration.
 
 ## Formation allocation
 

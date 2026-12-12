@@ -9,7 +9,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Then finish the early economy speed research described below before the longer archer branch.
 4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; hold both gatherers at 25.
 5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Keep Darius/Narses and Cleopatra/Nino; no further hero leveling is needed to dispatch march 4.
-6. **Fund the next purchase and healing before accelerating more queues.** TC 18 requires 3M each resource plus remaining prerequisite purchases and recovery. Fixed totals cover the TC building alone, with wood the smallest margin. Price the remaining prerequisite upgrades and recovery before accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
+6. **Fund the next purchase and healing before accelerating more queues.** TC 18 requires 3M each resource plus remaining prerequisite purchases and recovery. Price the remaining packs, prerequisite upgrades and recovery before declaring the route funded or accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
 **Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
 
@@ -30,7 +30,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 2. **Use the three gathering teams continuously.** Use Cleopatra/Nino, Darius/Narses and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone.
 3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Keep the established gatherers at 25.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
-5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Prioritize wood while budgeting the city route; direct gatherers to the actual deficit after pricing the remaining Stable/Walls route and recovery. Open only that shortage.
+5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct gatherers to the actual deficit after pricing the remaining Stable/Walls route, recovery and remaining packs. Open only that shortage.
 6. **Keep villagers productive.** Keep productive villagers working. Reassign only when the next purchase’s resource shortage or recovery need justifies lost production. Add Market workers only for needed exchange capacity; Warehouse workers add protection when that benefit justifies lost production.
 7. **Use available codes around useful queues.** Task Mobilization reduces all current building queues by 2h; use it when ready with useful long queues active. Excess Gathering gives 12h of city production. Medical Security is published: free six eligible workers for a worthwhile running healing queue to reduce it by 5h, then restore production when permitted. Check availability rather than assuming timers have expired.
 
@@ -91,7 +91,7 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 1. Read the rally target, requested troop class, minimum tier and join rules. Send eligible healthy troops; do not assume a larger personal march overrides the rally’s requirements.
 2. Use the developed archer formation when archers are requested. Join a suitable allied rally before attempting to lead a harder one yourself. Read the resulting report before repeating a costly target.
 3. Spend natural stamina below its cap on affordable reward-producing tribes and eligible alliance objectives. Use stamina items for a worthwhile event or deadline rather than routine failures.
-4. Check wounded count, hospital space and healing price before another fight. Use available help on healing; choose manageable batches while allies are active. For a useful long queue, consider published Medical Security’s 5h reduction after making six eligible villagers available. Keep dedicated healing speedups for a useful return to battle.
+4. Check wounded count, hospital space and healing price before another fight. Use available help on healing; choose manageable batches while allies are active. Use Medical Security only when a useful healing queue exists; do not move productive villagers merely to use it. Keep dedicated healing speedups for a useful return to battle.
 5. Use troop counters for target selection: archers against swords, swords against pikes, pikes against cavalry, cavalry against archers. Avoid comparable cavalry with the main archers unless allied support changes the trade.
 6. For a second requested contribution, use Joan/Wu Wei pikes when appropriate. If another class is required, assemble an eligible owned pair and account for displaced gathering. Do not permanently develop a second army from a single request.
 7. Follow alliance protection and relocation instructions. Check item eligibility, destination and actual requirements before consuming a relocation or exposing gatherers. Stop discretionary PvP when recovery delays the city/research plan.
@@ -142,7 +142,7 @@ Keep building trust through useful work. Contributions are separate from Merits 
 
 ## PvE — retry Bloodnight Assault 6
 
-1. Keep Bloodnight’s eligible defense grid separate from world marches. The current selected defenders are Mulan, Josephine and Joan; a third world hero slot does not change this mode’s rules.
+1. Use Mulan, Josephine and Joan as the starting Bloodnight defense grid. Keep this separate from both world marches and Walls Garrison; an available hero in one mode does not prove eligibility in another.
 2. Retry Bloodnight 6 with a purposeful change to placement or timing based on the first failure point. Use eligible developed heroes before buying a new hero project.
 3. For Island Tactics, work on the reported wall around the City Size 40 objective. Read the actual stage and editor limits; 40/50 is not proof of stage 40 or 41 access.
 4. If Island offers three two-hero teams, start with Mulan/Attila archers, Josephine/Gao Meng swords and Joan/Wu Wei pikes. Gao Meng’s low signature makes this a starting lineup, not an established clear. Reposition to match threats and use the actual skill cards at the dangerous moment.
@@ -154,7 +154,7 @@ Keep building trust through useful work. Contributions are separate from Merits 
 ## Coins, events and shops — protect the next milestone
 
 1. Preserve 6,000 Empire Coins. VIP 6 is complete; save toward a useful VIP 8 purchase after checking its current reward and full remaining XP cost. Do not buy partial VIP levels automatically.
-2. Avoid coins for basic resources, routine timers, generic XP or extra PvE attempts. Claim earned free recruitment and daily VIP rewards; do not chase a hero preview that is unavailable or requires payment.
+2. Claim the free daily VIP chest when available; a login streak does not require keeping the app open. Skip paid exclusive chests. Avoid coins for basic resources, routine timers, generic XP or extra PvE attempts. Claim earned free recruitment and daily VIP rewards; do not chase a hero preview that is unavailable or requires payment.
 3. Choose an attainable event reward before spending. Align wanted construction, research, training or hero upgrades with the current scoring rules; do not buy unnecessary work for ranking.
 4. Use each shop’s own currency. Prioritize a needed protection/relocation item and a defined main-formation material gap. Buy speedups only for a real category-specific shortage, not while equivalent items sit unused.
 5. Save universal speedups for a justified remainder after specialized items and available help. Save non-expiring stamina items for a productive target or event. Use natural regeneration regularly.
@@ -180,7 +180,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Before the next large city purchase|Remaining Stable levels to 17 and Walls 16 → 17 purchase costs.|Exact prerequisite budget and whether to start or gather longer.|
 |Before the next troop-tier push|Advanced Archers and any blocking University requirement, including the unlock/promotion quote.|Earliest affordable next tier; no guessed building gate.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
-|Before a VIP purchase|Labeled coin balance, current VIP XP and VIP 8 reward/cost.|Affordable milestone while preserving 6,000.|
+|Before a VIP purchase|Labeled coin balance, XP purchase quote and VIP 8 reward/threshold.|Affordable milestone while preserving 6,000.|
 |When a mode remains blocked|Actual stage, allowed lineup, cards and first failure point.|Placement or skill solution before more spending.|
 
 ## Gathering supports — fill slots for a useful bonus

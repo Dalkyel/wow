@@ -12,15 +12,15 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Alliance size / land|92/110 members; Land Power 3,380; English language|
 |Town Center|17 complete; third hero slot available; TC 18 prerequisites: Walls 17 and Stable 17|
 |Power|1,162,944|
-|VIP / XP|6 confirmed by user; current VIP XP not reopened|
-|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 21,185 without its label; identity unconfirmed.|
+|VIP / XP|6 confirmed; displayed XP 55.5K/90K, rounded; about 34.5K to displayed threshold|
+|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 21,195 without its label; identity unconfirmed.|
 |Marches / heroes|4 formation slots; 55,928 units deployed; current hero assignments and gathering jobs unconfirmed|
 |Stamina / merits|59 natural calculated from 129 total minus 70 in items; cap last confirmed 100. Merits 31|
-|Banked wood / food / stone / gold|129K / 948K / 229K / 372K, rounded; combined fixed totals 3.85M / 6.66M / 4.44M / 3.92M|
+|Banked wood / food / stone / gold|1.81K / 238K / 3.01K / 27.3K, rounded; current combined totals with unopened items unknown|
 |Shared skill points|About 54.1K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Open bank, fixed-resource items, shared choice pool, stamina and speedup stocks are refreshed. Combined fixed-resource totals already include their unopened packs; the 85.1M Custom Resource Chest is a separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
+Open bank is refreshed. Unopened resource items, shared choice pool, stamina and speedup stocks retain their last recorded values. Current combined fixed totals are unknown; do not combine the fresh bank with older pack counts. The 85.1M Custom Resource Chest remains the last recorded separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
 
 ## Construction and research queues
 
@@ -50,10 +50,10 @@ Building speed is 9% and research speed 19%. Requote new purchases; do not apply
 
 |Resource|Open bank, rounded|In items|Combined fixed total, rounded|
 |---|---:|---:|---:|
-|Wood|129K|3.72M|3.85M|
-|Food|948K|5.71M|6.66M|
-|Stone|229K|4.21M|4.44M|
-|Gold|372K|3.55M|3.92M|
+|Wood|1.81K|3.72M last recorded|Unknown|
+|Food|238K|5.71M last recorded|Unknown|
+|Stone|3.01K|4.21M last recorded|Unknown|
+|Gold|27.3K|3.55M last recorded|Unknown|
 |Custom Resource Chest|Separate shared pool|85.1M|85.1M shared displayed value|
 |Stamina|59 natural, calculated|70|129|
 
@@ -81,7 +81,7 @@ These are aggregate account modifiers, not new individual research ranks or curr
 
 Repeated rows across the two panels count once. Universal is one shared flexible stock, not a full extra allocation to each category. Use specialized items first, after available help; resources and useful next work must be ready before acceleration. No queue completion or material spending is inferred from these inventories.
 
-TC 18 itself requires 3M each resource. Budget remaining prerequisite purchases, research, troops and healing separately. Fixed totals cover TC 18 itself, with wood the smallest margin at about 850K before other purchases. Remaining prerequisite costs and recovery are additional; choose gathering priorities from that full budget. Whole-city hourly production and whole-trip gathering rates remain unconfirmed.
+TC 18 itself requires 3M each resource. Budget remaining prerequisite purchases, research, troops and healing separately. Current combined totals are unknown after the new open-bank balances. Budget remaining prerequisite costs, recovery and the actual remaining packs before declaring TC 18 affordable; direct gathering to the full route’s actual deficit. Whole-city hourly production and whole-trip gathering rates remain unconfirmed.
 
 ## Villagers and codes
 
@@ -144,7 +144,7 @@ Unreopened ranks retain last recorded values: Resource Protection 1, Mills 1, Vi
 
 ## Troops and formations
 
-Total units **108,098**: **52,170 in Citadel** and **55,928 deployed**. Current hero-to-troop assignments, jobs, wounded count and deaths are unconfirmed.
+Total units **108,098**: **52,170 in Citadel** and **55,928 deployed**. Current hero-to-troop assignments, jobs and deaths are unconfirmed. Hospital currently shows no wounded units; this does not refresh the army inventory or establish zero prior casualties.
 
 |Class|In Citadel|Deployed|Total|Total T3 / T2|
 |---|---:|---:|---:|---|
@@ -154,7 +154,7 @@ Total units **108,098**: **52,170 in Citadel** and **55,928 deployed**. Current 
 |Cavalry|23,384: 14,478 T3 + 8,906 T2|0 by reconciled total|23,384|14,478 / 8,906|
 |All classes|52,170|55,928|108,098|83,798 / 24,300|
 
-Deployment locations and hero assignments cannot be inferred from class totals. In-Citadel count does not establish hospital occupancy or free healing space.
+Deployment locations and hero assignments cannot be inferred from class totals. Hospital is separately confirmed empty; In-Citadel inventory is not a new hospital or casualty total.
 
 |Recommended march / ordered heroes|Last configured capacity|Gathering bonus|Matching / compatibility|
 |---|---:|---:|---|
@@ -172,7 +172,7 @@ Current units per march, targets, cargo, load and power are not refreshed. Check
 |Cavalry|15%|11.6%|3%|0%|32.5%|820|
 |Archers|13%|11.6%|3%|0%|32.5%|870|
 
-Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity increase is 11,000, separate from whole-march capacity. Hospital capacity is **135,000**, healing speed increase **25%**, Hero XP bonus **0%**. Hospital building level remains last confirmed 15; capacity does not prove a building upgrade or free beds. Aggregate bonuses do not establish completion of the paid archer Health rank or economy-speed research.
+Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity increase is 11,000, separate from whole-march capacity. Hospital capacity is **135,000**, healing speed increase **25%**, Hero XP bonus **0%**. Hospital level 15 is confirmed, with no wounded units, selected 0 and unselected 0. Auto Healing is checked; no healing queue or paid healing bill is shown. All 135,000 hospital places are unoccupied at this observation; this is not an army troop count. Aggregate bonuses do not establish completion of the paid archer Health rank or economy-speed research.
 
 ## Power and city-size goals
 
@@ -194,7 +194,9 @@ Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capac
 |Wall durability recovery per minute|1,000|
 |Guard Tower attack increase|0%|
 
-Wall durability is a stat, not confirmation of remaining wall health. Reinforcement limit is 490,000.
+Current Walls Garrison shows full durability 435,000/435,000. Reinforcement limit is 490,000.
+
+Walls Garrison configuration: Mulan 40 → Josephine 30 → Attila 38; Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Wall level remains last confirmed 16; full durability does not prove the level-17 upgrade.
 
 City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/5,400, Town Center 10/10, Military 0/4,000, Technology 1/1, Island Tactics 40/50. These are objective counters, not current population 28, TC 10, army 0 or total production 5,400. Island counter 40/50 supports progress toward 50, but is not a stage 41 clear or a new defeat diagnosis. Governor Imperial Age and City Size EmpireII are separate labels.
 
@@ -267,7 +269,7 @@ Mulan leads the recommended Josephine/Attila archer formation, with last configu
 
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
-|Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Three defense heroes selected: Mulan 40, Josephine 30, Joan of Arc 25. Darius 25 and Axel 15 also selectable. Additional portraits are locked; identities and unlock rules unconfirmed. This is a separate defense grid, not the normal march’s third hero slot.|
+|Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Three defense heroes selected: Mulan 40, Josephine 30, Joan of Arc 25. Darius 25, King Derrick 25, Axel 15 and Leonidas I 1 are also visibly offered without lock overlays. These are offered options, not newly acquired heroes. This is a separate defense grid, not the normal march’s third hero slot.|
 |Island Tactics|City Size Island progress 40/50; defeat around 40 previously reported|Exact failed stage, enemy lineup, cards, deployment, imported stats and defeat condition remain unknown. Do not infer stage 39 cleared.|
 
 Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island formation and cards remain unrecorded.
@@ -336,9 +338,9 @@ Cleopatra and Darius each have a quoted Efficient Harvest Advance costing 20 of 
 
 ## VIP policy
 
-VIP 6 is confirmed by the user. Last confirmed Empire Coins are 12,060: preserve 6,000 and treat the remaining 6,060 as available only for a defined useful milestone. Current VIP XP and the actual transaction cost are not reopened; do not infer them from the old quote or balance change. Claim eligible free daily VIP rewards and save toward later milestones without buying partial VIP 7 XP automatically.
+VIP 6 is confirmed by its current panel. VIP XP is 55.5K/90K, rounded, leaving about 34.5K to the displayed threshold; this is not the total route to VIP 8 or a coin purchase quote. Nine-day login streak; daily reward chest is Claimed. Saved streak-area countdown 03:13:53; its reset meaning and server offset are unconfirmed. Last confirmed Empire Coins are 12,060: preserve 6,000 and treat the remaining 6,060 as available only for a defined useful milestone. The actual XP purchase cost and VIP 8 threshold/rewards are not reopened; do not infer coin affordability from unlabeled currency or the XP bar. Claim eligible free daily VIP rewards and save toward later milestones without buying partial VIP 7 XP automatically.
 
-VIP 6 contributions are building speed 3%, gathering speed 8%, each resource production 8%, training capacity +320 and healing speed 8%. These are not refreshed total account bonuses. No VIP research-speed bonus at level 6; no paid exclusive chest recommended.
+VIP 6 contributions are building speed 3%, gathering speed 8%, each resource production 8%, training capacity +320 and healing speed 8%. These are VIP contributions, not total account bonuses; do not add them again to aggregate statistics. No VIP research-speed bonus is shown in these rows. The VIP 6 exclusive chest is a paid offer, not an owned or free daily reward; do not purchase it under the free-to-play policy.
 
 ## Four-march development policy
 
