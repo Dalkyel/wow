@@ -100,3 +100,15 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 3. Send three gathering teams to suitable safe nodes; keep the combat formation ready if an alliance call is planned.
 4. Leave recovery and the next purchase protected; keep unopened packs closed until needed.
 5. On return, check actual completions and battle results before spending again. Text updates are enough unless a new requirement changes the route.
+
+## Use the available army before ordering more
+
+1. Check which formation holds the 35,854 deployed archers before training replacements; only 2,610 are currently in the Citadel. Recall or reassign troops only when their current job can stop.
+2. Match an archer production batch to the actual shortfall, up to the current 870-unit batch capacity. A higher capacity does not require filling every batch or spending speedups.
+3. Check wounds against the hospital’s 135,000 total capacity before another costly fight. Its 25% healing-speed increase does not establish free beds or an affordable recovery bill.
+
+## Make published villager codes useful
+
+1. Check Task Mobilization at your next login; its saved cooldown is 00:07:55. When ready, have useful building queues running before the 2h reduction rather than spending it on a nearly finished queue.
+2. Use Medical Security for a running healing queue with enough time left to benefit from its 5h reduction. It needs six eligible villagers; there are no idle villagers, and the workers in cooling assignments are not free. Temporarily reassign productive workers only when the recovery benefit is worthwhile, then restore their jobs when permitted.
+3. Keep the current production staffing unless a specific shortage or protection need justifies a move. Market and Warehouse have no workers; staffing them adds exchange capacity or protection while giving up production elsewhere.

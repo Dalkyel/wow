@@ -28,27 +28,27 @@ These are current announced plans, not completed attacks, captured territory or 
 
 ## Next session
 
-1. Save the selected Mulan 40 → Josephine 30 → Attila 38 archer trio when ready; it shows 31,504/33,200 units, power 370,359 and 90% matching bonus. No current rally deployment is confirmed.
-2. Assign troops to Derrick 25 → Rani 25 → Kaso 25 in march 4. It currently has 0/26,600 archers, load 0 and gathering bonus 50%; save and dispatch it to a suitable node.
-3. Keep Darius/Narses and Cleopatra/Nino gathering; their capacities are now 21,400 each, with 11,061 units assigned to each.
-4. Collect paid Archers’ Health 1 rank 4 when complete; other queue results remain unconfirmed.
-5. Price the next city/research purchase and recovery before opening packs. Fixed totals cover TC 18 alone; prioritize gold gathering while adding prerequisite costs. Collect free rewards and use natural stamina on affordable objectives.
+1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment: 35,854 T3 archers are deployed across the army and 2,610 remain in the Citadel.
+2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
+3. Send idle Darius/Narses cavalry and Cleopatra/Nino swords to useful safe nodes; their current jobs are unconfirmed.
+4. Check the paid Stable upgrade and Archers’ Health 1 rank 4; collect only when complete. The new aggregate bonuses do not establish individual research ranks.
+5. Price the next city/research purchase and recovery before opening packs. TC 18 requires 3M each plus prerequisites; fixed totals cover that TC cost alone, with wood the smallest margin. Fund the remaining route and healing before acceleration.
 
-## Current formation configurations
+## Formation allocation
 
-|March|Heroes and troops|Next action|
+|March|Recommended heroes / configured capacity|Next action|
 |---|---|---|
-|Combat|Mulan 40 → Josephine 30 → Attila 38; 31,504/33,200 T3 archers.|Save when ready; check healthy stock before adding the remaining 1,696.|
-|Gathering 1|Darius 25/Narses 25; 11,061/21,400 cavalry, 55% gathering bonus.|Continue gathering.|
-|Gathering 2|Cleopatra 25/Nino 25; 11,061/21,400 swords, 60% gathering bonus.|Continue gathering.|
-|Gathering 3|Derrick 25/Rani 25/Kaso 25; 0/26,600 archers, 50% gathering bonus.|Assign enough load for a node, save and dispatch.|
+|Combat|Mulan 40 → Josephine 30 → Attila 38; 33,200 archers, 90% matching.|Check the assigned troops and rally requirements before dispatch.|
+|Gathering 1|Darius 25/Narses 25; 21,400 cavalry, 55% gathering bonus.|Use available cavalry for the required node load.|
+|Gathering 2|Cleopatra 25/Nino 25; 21,400 swords, 60% gathering bonus.|Keep a useful safe gathering assignment.|
+|Gathering 3|Derrick 25/Rani 25/Kaso 25; 26,600 archers, 50% gathering bonus.|Check its current load and job before adding scarce available archers.|
 
-The editable configurations do not confirm saving or deployment. Kaso 25 with Rapid Gathering 10 is now selected as third support for Derrick/Rani archers. Léo remains a later optional gathering candidate; do not level every reserve. Auto Replenish being checked does not supply missing troops or send an empty march gathering.
+The army has 108,098 units: 52,170 in the Citadel and 55,928 deployed. Class totals do not identify hero assignments or prove that four marches are active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Léo remains an optional later candidate.
 
 ## Construction order
 
 1. TC 17 is complete; plan the next useful prerequisite. Market 16 is already complete.
-2. Start the cheapest useful missing step toward Walls 17 and Stable 17, following any extra city prerequisite.
+2. Collect the paid Stable step when complete; current Stable is 11, with 01:22:00 shown and immediate target unconfirmed. Continue its remaining chain to 17 and Walls 16 → 17, pricing each new step separately.
 3. Upgrade University or Archery Range when the selected research or production route needs it. Hospital gets priority if wounds or a city gate make it the blocker.
 4. Fund about 3M of each resource for TC 18 itself, plus its prerequisite upgrades and recovery. Keep queues moving without upgrading every building equally.
 5. Start TC 18 once that route is ready; do not wait for perfect hero gear or all economy research.
@@ -56,8 +56,8 @@ The editable configurations do not confirm saving or deployment. Kaso 25 with Ra
 ## Research order
 
 1. Collect Archers’ Health 1 rank 4 when complete.
-2. Research Speed 1 to 5/5 if still at the last recorded 4/5.
-3. Building Speed 1 to 5/5 if still at 4/5.
+2. Research Speed 1 from confirmed 4/5 to 5/5.
+3. Building Speed 1 from confirmed 4/5 to 5/5.
 4. Archers’ Attack 2 from 1/5 to 3/5, then Advanced Archers when its building gate and useful promotion batch are affordable.
 5. Interrupt that route for archer survivability if actual wounds demand it. Improve the resource gathering branch serving a persistent shortage when it delays development less than waiting for resources.
 
@@ -76,11 +76,13 @@ Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat th
 
 1. Login: collect completed queues, production, eligible idle rewards, free VIP/recruitment rewards and alliance gifts; give helps and make affordable donations.
 2. While online: use natural stamina on affordable objectives, join suitable alliance calls and retry one PvE blocker with a specific change.
-3. On return: heal with available help, collect cargo and redirect gatherers to the next purchase’s deficits.
+3. On return: heal with available help; consider Medical Security for a useful running queue after freeing six eligible villagers. Collect cargo and redirect gatherers to the next purchase’s deficits.
 4. Before leaving: start useful funded construction, research and training; send three gathering teams to suitable safe nodes. Use the combat march for extra gathering only when free of combat duties.
 5. Stop optional fights when healing stalls development; stop event spending at the chosen reachable reward; stop hero spending when the next unlock has no active job.
 
 ## Better ally — your practical routine
+
+You are a Senior Ally (rank II), with 521K Contributions. Keep that contribution score separate from Merits, Honor and spendable alliance currencies.
 
 1. Each login: read mail and markers, clear available Help requests, make affordable resource donations to the marked technology and check the next call time.
 2. Before agreeing to a call: confirm class, minimum tier, target and time. Offer the Warrior Archers — Double Attack & Recovery formation when T3 archers are eligible; otherwise volunteer for an appropriate support task.

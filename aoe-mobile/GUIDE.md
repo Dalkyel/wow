@@ -4,12 +4,12 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 
 ## Start here — your next session
 
-1. **Save and field the selected combat trio when needed.** Mulan 40 → Josephine 30 → Attila 38 is configured with 31,504/33,200 T3 archers, 370,359 power and 90% matching bonus. Saving or deployment is not yet confirmed.
-2. **Put troops into march 4.** Derrick → Rani → Kaso is selected with 0/26,600 archers and a 50% gathering bonus. Assign enough compatible troops for a suitable node, save and dispatch. Darius/Narses and Cleopatra/Nino are already gathering.
-3. **Collect paid Archers’ Health 1 rank 4 when complete.** Last shown 07:49:45. Then finish the early economy speed research described below before the longer archer branch.
+1. **Keep the combat trio ready for alliance calls.** Use Mulan 40 → Josephine 30 → Attila 38 with T3 archers; its configured capacity is 33,200 with 90% matching. Check its actual assignment before recalling or reallocating troops. The army has 35,854 archers deployed and 2,610 in the Citadel; those totals do not identify individual marches.
+2. **Keep three gathering teams working around combat duties.** Use Derrick → Rani → Kaso with archers and 50% gathering bonus, Darius/Narses with cavalry, and Cleopatra/Nino with swords. Check their current assignments; fill only the load needed for a suitable node, save and dispatch idle teams.
+3. **Collect paid Archers’ Health 1 rank 4 when complete.** Saved remaining time 02:19:51. Then finish the early economy speed research described below before the longer archer branch.
 4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; hold both gatherers at 25.
 5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Keep Darius/Narses and Cleopatra/Nino; no further hero leveling is needed to dispatch march 4.
-6. **Fund the next purchase and healing before accelerating more queues.** Fixed resources including items cover the TC 18 building’s roughly 3M each base cost; include prerequisite upgrades and recovery before starting. Gold has the smallest fixed-resource margin. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
+6. **Fund the next purchase and healing before accelerating more queues.** TC 18 requires 3M each resource plus remaining prerequisite purchases and recovery. Fixed totals cover the TC building alone, with wood the smallest margin. Price the remaining prerequisite upgrades and recovery before accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
 **Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
 
@@ -18,7 +18,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 1. **Begin the TC 17 consolidation phase.** The city upgrade is complete; Market 16 remains the last confirmed level. Spend on the next useful gate rather than repeating completed prerequisites.
 2. **Use the unlock immediately.** Add Josephine to the combat formation after returning troops can be edited. Recheck displayed capacity and matching bonuses with three heroes; the TC capacity component is not the full march capacity.
 3. **Keep Egyptians for this phase.** Existing investment and the archer plan are sufficient reasons to stay; a civilization switch is not the current bottleneck. Reconsider only for a clearly available benefit worth the actual switch cost.
-4. **Prepare TC 18 through Walls 17 and Stable 17.** Use this as the planning route; follow any additional requirement shown in your current city. The TC 18 building alone needs about 3M each wood, food, stone and gold, with prerequisite upgrades added separately.
+4. **Prepare TC 18 through Walls 17 and Stable 17.** Walls are 16 and Stable is 11. Collect the paid Stable step when complete, then fund the remaining levels to 17 and Walls 16 → 17. The Stable timer is 01:22:00; its immediate target is unconfirmed. TC 18 itself needs 3M each wood, food, stone and gold; prerequisites cost extra.
 5. **Support the route selectively.** Keep University high enough for the chosen research. Upgrade the Archery Range when it blocks production or the next tier. Upgrade Hospital when expected wounds or the next city gate justify it; avoid filling every building to TC level first.
 6. **Start TC 18 when its complete route and recovery are funded.** Do not remain at 17 simply to perfect every hero or economy building. Do not accelerate into an unfunded next queue either.
 
@@ -28,11 +28,11 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 
 1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 17 is excluded because it is paid.
 2. **Use the three gathering teams continuously.** Cleopatra/Nino show 60% gathering bonus, Darius/Narses 55%, Derrick/Rani/Kaso 50%. Use the stronger gathering teams on the largest current deficits; these bonuses apply to all resource types and do not fix a team permanently to wood or stone.
-3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Derrick/Rani archers are selected with zero troops; assign units, save and dispatch. Keep the established gatherers at 25.
+3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Keep the established gatherers at 25.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
-5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Fixed totals are 4.54M wood, 6.45M food, 4.27M stone and 3.48M gold, plus a separate 71M shared choice pool. Gold is the first gathering priority while pricing the next route; switch to the actual largest deficit after prerequisite costs.
-6. **Keep villagers productive.** No idle villagers are recorded. Reassign from a less urgent job when a new useful production slot opens. Market staffing raises exchange capacity; trade only when the actual rate solves a shortage better than gathering.
-7. **Use available codes around useful queues.** Task Mobilization belongs on running construction; Excess Gathering concerns city production. Check readiness and reward preview rather than assuming old cooldowns have expired.
+5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Fixed totals including bank are about 3.85M wood, 6.66M food, 4.44M stone and 3.92M gold, plus one shared 85.1M choice pool. Wood has the smallest margin above TC 18’s own cost; direct gatherers to the actual deficit after pricing the remaining Stable/Walls route and recovery. Open only that shortage.
+6. **Keep villagers productive.** All 60 regular villagers are producing: Farm 18, Mill 12, Lumber 13, Quarry 9 and Gold 8. Keep them productive; two Lumber and two Quarry slots are available only through reassignment. Market and Warehouse are unstaffed. Add Market workers only for needed exchange capacity; Warehouse workers add protection when that benefit justifies lost production.
+7. **Use available codes around useful queues.** Task Mobilization reduces all current building queues by 2h and is cooling down with 00:07:55 saved; use it when ready with useful long queues active. Excess Gathering has 16:03:18 saved cooldown and gives 12h of city production. Medical Security is published: free six eligible workers for a worthwhile running healing queue to reduce it by 5h, then restore production when permitted. Check availability rather than assuming timers have expired.
 
 **Move on when:** three economy marches can work while the combat march is busy, the next two purchases are funded, and packs and coins remain protected from routine upkeep.
 
@@ -41,10 +41,10 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 T3 archers and the fourth march are already unlocked. The next phase is **consolidation and a focused path toward Advanced Archers**, rather than repeating unlock research or building four combat armies.
 
 1. **Collect the running health research.** Archers’ Health 1 has 3/5 complete and rank 4 paid; Archers’ Attack 2 is 1/5 complete. Deployable Troops 1 is complete.
-2. **Finish Research Speed 1 from its last recorded 4/5 to 5/5**, if still unfinished. Follow with Building Speed 1 from 4/5 to 5/5. These early permanent improvements support the long city and research queues ahead. The saved University level already exceeds their early gate.
+2. **Finish Research Speed 1 from 4/5 to 5/5.** Follow with Building Speed 1 from 4/5 to 5/5; both are confirmed unfinished. These early permanent improvements support the long city and research queues ahead. The saved University level already exceeds their early gate.
 3. **Continue Archers’ Attack 2 to 3/5.** This is the researched prerequisite route to Advanced Archers. Check its building gate and full unlock quote before accelerating; buy only the University upgrades that the route actually needs.
 4. **Unlock Advanced Archers when its whole route and a useful promotion batch are affordable.** Until then, T3 archers remain the working force. Do not spend the entire resource reserve unlocking a tier you cannot field or heal.
-5. **Train or promote enough healthy archers for the active combat march.** The selected combat trio has 31,504/33,200 archers, a gap of 1,696. Check healthy stock and march 4’s gathering needs before ordering more; editor counts are not the whole inventory.
+5. **Train or promote enough healthy archers for the active combat march.** There are 38,464 T3 archers in total, including 2,610 in the Citadel and 35,854 deployed. Check actual march assignments before ordering more. Archer training batches can hold 870 with 32.5% training-speed increase; use the actual batch quote and preserve gathering loads.
 6. **Improve archer defense or health further when wounds justify it.** A specific damaging matchup can move survivability ahead of the next attack purchase. Do not equalize every class’s Attack 2 for appearance.
 7. **Keep backup pikes inexpensive.** Joan 25/Wu Wei 25 is the developed cavalry-counter option. Add production only for repeated alliance demand or a specific task; keep the main funding route on archers.
 
@@ -54,9 +54,9 @@ T3 archers and the fourth march are already unlocked. The next phase is **consol
 
 **Recommended default with the third slot available: Mulan 40 → Josephine 30 → Attila 38, with archers.** All three support the same unit/style plan. Attila supplies all-hero double attacks; both Mulan’s follow-ups and Josephine’s damage/recovery benefit from normal attacks. Josephine’s three completed stars and Warcry 10 are substantial current investment.
 
-Mulan leads because her level-40 commander milestone is reached and fits the offensive plan. Josephine and Attila are now selected as supports. The editor shows 370,359 power, 90% Troop Bonuses and Epic compatibility; these support the intended matching formation, but do not guarantee a particular damage result.
+Mulan leads because her level-40 commander milestone is reached and fits the offensive plan. Josephine and Attila are now selected as supports. The configured formation has 90% Troop Bonuses and Epic compatibility; these support the intended matching formation, but do not guarantee a particular damage result.
 
-1. Keep the selected trio and save it when ready; deployment is not confirmed. Derrick/Rani is selected separately and needs troops before it can gather.
+1. Keep the selected trio ready and check its current troop assignment. Use Derrick/Rani/Kaso separately for archer gathering without displacing the combat force needed for the next call.
 2. Move Josephine into the trio without resetting her useful combat talents. Only the first hero uses its commander skill; supports still contribute their signature, equipped skills and applicable talents.
 3. Keep Sunder on Josephine and Armor Piercer/Infuriation on Mulan and Attila. Check overlapping debuffs before claiming that duplicate effects stack; do not purchase replacements merely to copy an advanced build.
 4. Use a comparable battle report to resolve a specific costly matchup or leader choice. Match troop count, tier and target; compare damage, recovery, wounds and reward. An exhaustive partner trial is unnecessary before adopting the compatible trio.
@@ -91,7 +91,7 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 1. Read the rally target, requested troop class, minimum tier and join rules. Send eligible healthy troops; do not assume a larger personal march overrides the rally’s requirements.
 2. Use the developed archer formation when archers are requested. Join a suitable allied rally before attempting to lead a harder one yourself. Read the resulting report before repeating a costly target.
 3. Spend natural stamina below its cap on affordable reward-producing tribes and eligible alliance objectives. Use stamina items for a worthwhile event or deadline rather than routine failures.
-4. Check wounded count, hospital space and healing price before another fight. Use available help on healing; choose manageable batches while allies are active. Keep dedicated healing speedups for a useful return to battle.
+4. Check wounded count, hospital space and healing price before another fight. Total hospital capacity is 135,000 with 25% healing-speed increase; capacity is not the number of free beds. Use available help on healing; choose manageable batches while allies are active. For a useful long queue, consider published Medical Security’s 5h reduction after making six eligible villagers available. Keep dedicated healing speedups for a useful return to battle.
 5. Use troop counters for target selection: archers against swords, swords against pikes, pikes against cavalry, cavalry against archers. Avoid comparable cavalry with the main archers unless allied support changes the trade.
 6. For a second requested contribution, use Joan/Wu Wei pikes when appropriate. If another class is required, assemble an eligible owned pair and account for displaced gathering. Do not permanently develop a second army from a single request.
 7. Follow alliance protection and relocation instructions. Check item eligibility, destination and actual requirements before consuming a relocation or exposing gatherers. Stop discretionary PvP when recovery delays the city/research plan.
@@ -123,13 +123,13 @@ The alliance reports its initial level-1 research pass complete and all four res
 
 ## Alliance contribution — become a dependable MajorLeague member
 
-Your best role at TC 17 is a dependable contributor: quick assists, regular resource donations, achievable alliance quests, and an eligible archer march at the agreed time. Promotion and trust come from the officers’ judgment; no single points total guarantees them.
+As a **Senior Ally (rank II), with 521K Contributions**, keep building trust through useful work. Contributions are separate from Merits and Honor; no automatic promotion threshold is established. Your best role at TC 17 is a dependable contributor: quick assists, regular resource donations, achievable alliance quests, and an eligible archer march at the agreed time. Promotion and trust come from the officers’ judgment; no single points total guarantees them.
 
 1. **Every login: Help/Assist first.** Clear available ally requests, return to them while online, and request help on your own useful queues. Keep assisting even when a personal coin reward cap is reached if the game still allows useful helps.
 2. **Donate to Purification Mission, the current alliance priority.** Open the alliance’s technology menu, follow the recommended/leadership target and use affordable resource donations. Check available donations and their refill/reset display before leaving. This is separate from your University research; do not choose an archer-only alliance project merely because your own army uses archers.
 3. **Reserve participation time.** Read mail, markers and the event calendar; know the target, time and requested troop tier before recalling gatherers. If you commit to an event, arrive with time for travel. Tell the organizer early if you cannot attend.
 4. **Complete useful alliance-event work.** Join eligible Trojan Turmoil, Giant’s Roar or other scheduled boss rallies when available. In Alliance Glory, accept only a task you can finish with planned work; read whether donations, helps, gathering or completion must occur after acceptance. Avoid coin/purchase tasks and unnecessary building upgrades.
-5. **Use the Warrior Archers — Double Attack & Recovery march.** Mulan → Josephine → Attila, with healthy T3 archers, is your main contribution when eligible archers are requested. Use the latest saved 31,504/33,200 troop count as a readiness check, not a live troop promise. Follow the rally leader’s composition and send the requested useful amount.
+5. **Use the Warrior Archers — Double Attack & Recovery march.** Mulan → Josephine → Attila, with healthy T3 archers, is your main contribution when eligible archers are requested. Check the actual formation allocation against its configured 33,200 capacity; the army’s deployed archer total does not identify this march. Follow the rally leader’s composition and send the requested useful amount.
 6. **Earn merits through coordinated eligible PvP.** Fight approved targets with the group, help focus the called enemy and withdraw when targeted or badly depleted. PvE tribe farming, research donations and assists are not interchangeable with normal PvP merits. Do not attack peaceful gatherers or allies merely to inflate a number.
 7. **Take a support job when your troops are below the requirement.** Offer assists, event tasks, approved territory construction, information or a scheduled replacement. Ask the organizer for a suitable job instead of joining with the wrong tier or sending an unsupported solo attack.
 8. **Recover and return.** Check battle rewards, wounds, hospital room and healing cost. Request healing help where available; use healing speedups for the agreed return deadline. Stop discretionary fighting before the next city/research budget or recovery becomes unsustainable.
@@ -177,7 +177,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
-|Before the next large city purchase|TC 18 requirement panel if it differs from Walls 17/Stable 17, plus any new purchase costs.|Exact prerequisite budget and whether to start or gather longer.|
+|Before the next large city purchase|Remaining Stable levels to 17 and Walls 16 → 17 purchase costs.|Exact prerequisite budget and whether to start or gather longer.|
 |Before the next troop-tier push|Advanced Archers and any blocking University requirement, including the unlock/promotion quote.|Earliest affordable next tier; no guessed building gate.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a VIP purchase|Labeled coin balance, current VIP XP and VIP 8 reward/cost.|Affordable milestone while preserving 6,000.|

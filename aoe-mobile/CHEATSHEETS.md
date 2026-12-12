@@ -8,7 +8,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |---|---|
 |Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the paid TC 17 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
-|Choice-resource chests|71M displayed shared stock; allocate once to the remaining bottleneck after fixed packs. Verify conversion before use.|
+|Choice-resource chests|85.1M displayed shared stock; allocate once to the remaining bottleneck after fixed packs. Verify conversion before use.|
 |Building speedups|Use after available help to finish a funded TC 18 prerequisite or another useful construction.|
 |Research speedups|Use for permanent speed research or a usable archer unlock after help; do not accelerate toward an unaffordable tier.|
 |Training speedups|Release for a useful eligible combat batch at a real deadline; avoid troops trained only for power.|
@@ -25,7 +25,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Talent currency|Buy reachable named nodes serving the job. Do not infer node names from icons or assume a reset refunds other materials.|
 |Compatible gear and blueprints|Fill useful empty slots on the active trio; inspect stats and requirements before forging or enhancing.|
 |Empire Coins|Preserve 6,000; save toward a fully priced useful VIP milestone after confirmed VIP 6. Avoid resources and routine timer purchases.|
-|Natural stamina|Use regularly below the cap on efficient reward-producing fights. Current natural amount is 71, inferred from 141 total less 70 in items.|
+|Natural stamina|Use regularly below the cap on efficient reward-producing fights. Natural amount is 59, calculated from 129 total less 70 in items.|
 |Stamina items|70 stamina in items; save for worthwhile events and objectives, not repeated losses.|
 |Alliance and event currencies|Use their own balances for protection/relocation needs and a defined useful material gap; read expiry and exchange limits.|
 |Free recruitment opportunities|Claim eligible free attempts; ownership or a preview does not justify spending to build another formation.|
@@ -62,13 +62,15 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|TC 17 complete; Walls/Stable 17 planning route → TC 18.|
+|Construction|TC 17 complete; collect paid Stable step, then remaining Stable 11 → 17 and Walls 16 → 17 → TC 18; 3M each for TC itself.|
 |Research|Paid archer health rank 4 → collect; Research Speed 1 rank 5 → Building Speed 1 rank 5 → archer Attack 2 rank 3.|
 |Next troop tier|Advanced Archers after its full gate and useful promotion batch are affordable.|
+|Archer training|870 units per batch; 32.5% speed increase. Check current assignment and batch price before using speedups.|
+|City speed bonuses|Building 9%, research 19%; do not apply them twice to displayed timers or infer individual research ranks.|
 |Fourth march|Already unlocked; Derrick 25 is ready with Efficient Harvest 10.|
 |Third hero per formation|Available with completed TC 17; fund one combat trio first.|
 |Fifth-march research|Needs all four Advanced troop unlocks; hold the broad route.|
-|Hospital|Check occupancy and healing before another costly fight; level when capacity or a city gate requires it.|
+|Hospital|135,000 total capacity; 25% healing-speed increase. Check occupancy and price before another fight; upgrade only for an actual blocker.|
 |University/Archery Range|Raise for the actual research/production gate; no automatic all-buildings-to-17 rule.|
 
 ## Villager codes
@@ -78,7 +80,9 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Task Mobilization|When ready, 6 workers remove up to 2h from each running construction queue; 3-day cooldown. No research reduction.|
 |Excess Gathering|When ready, 3 workers give the displayed 12h city-production reward; 2-day cooldown. World gathering is separate.|
 |Collective Project|Instant first construction per building type; not every level or copy.|
-|Trading Team|Market exchange-capacity benefit; not a better exchange rate.|
+|Trading Team|Market exchange-capacity benefit; currently 0/4 staffed. Add workers only for a useful exchange.|
+|Warehouse Keeper|Published; currently 0/4 staffed. Adds resource protection; weigh the benefit against lost production.|
+|Medical Security|Published; free 6 eligible villagers to reduce a useful current healing queue by 5h; 2-day cooldown. Restore production when permitted.|
 
 ## What not to do
 
@@ -114,7 +118,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Territory support|Respond to the officers’ marked building/defense target; use their requested troop amount and withdrawal instruction.|Gathering ordinary resources is not automatically the same as donating them to alliance funds. Do not relocate or build off-plan.|
 |Information|Share the relevant map pin, target, troop type and observation time in the correct channel.|Do not spam guesses or publish private alliance plans in world chat.|
 |Trust and promotion|Keep commitments, communicate availability and help newer members with accurate information.|Points do not guarantee rank; ask which contribution the alliance actually needs.|
-|Recovery|Use available healing help and suitable speedups for an agreed deadline; stop when the recovery budget fails.|Do not turn 71M in choice chests into an excuse to burn troops for a scoreboard.|
+|Recovery|Use available healing help and suitable speedups for an agreed deadline; stop when the recovery budget fails.|Do not turn 85.1M in choice chests into an excuse to burn troops for a scoreboard.|
 
 ## Alliance mistakes — useful alternatives
 

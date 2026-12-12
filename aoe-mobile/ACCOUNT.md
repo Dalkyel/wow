@@ -7,30 +7,33 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Field|Value|
 |---|---|
 |Governor / civilization / age|Dalkyel / Egyptians / Imperial Age|
-|Alliance / region|[FLG] MajorLeague / Kyuno|
-|Town Center|17 complete; third hero slot available; next construction queue not reopened|
-|Power|1,104,343|
+|Alliance / region|[FLG] MajorLeague / Kyuno; leader Ponylover69|
+|Alliance membership / contributions|Senior Ally, rank II; 521K contributions, rounded|
+|Alliance size / land|92/110 members; Land Power 3,380; English language|
+|Town Center|17 complete; third hero slot available; TC 18 prerequisites: Walls 17 and Stable 17|
+|Power|1,162,944|
 |VIP / XP|6 confirmed by user; current VIP XP not reopened|
-|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 15,860 without its label; identity unconfirmed.|
-|Marches / heroes|4 formation slots; marches 2–3 gathering, march 1 trio selected in editor, march 4 Derrick/Rani selected with 0 troops; third slot available|
-|Stamina / merits|71 natural inferred from 141 total minus 70 in items; cap last confirmed 100. Merits 31|
-|Banked wood / food / stone / gold|Exact open-bank balances not reopened; total including fixed items 4.54M / 6.45M / 4.27M / 3.48M, rounded|
+|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 21,185 without its label; identity unconfirmed.|
+|Marches / heroes|4 formation slots; 55,928 units deployed; current hero assignments and gathering jobs unconfirmed|
+|Stamina / merits|59 natural calculated from 129 total minus 70 in items; cap last confirmed 100. Merits 31|
+|Banked wood / food / stone / gold|129K / 948K / 229K / 372K, rounded; combined fixed totals 3.85M / 6.66M / 4.44M / 3.92M|
 |Shared skill points|About 54.1K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource totals and speedup stocks are refreshed. Open-bank amounts are not separately displayed and cannot be recovered exactly by subtracting rounded totals. Resource totals already include fixed packs; the Custom Resource Chest is a separate 71M shared displayed pool, not 71M per resource. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after Derrick’s development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
+Open bank, fixed-resource items, shared choice pool, stamina and speedup stocks are refreshed. Combined fixed-resource totals already include their unopened packs; the 85.1M Custom Resource Chest is a separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|One House 12 → 13|Running; paid|00:10:52|12/12|
+|Stable, current level 11|Upgrade running; paid; immediate target unconfirmed, TC gate is 17|01:22:00|Not shown|
+|One House 12 → 13|Last observed running; paid; not reopened|00:10:52|12/12|
 |Town Center 17|Complete; no active TC upgrade confirmed|Not applicable|Not applicable|
-|Archers’ Health 1|3/5 complete; researching rank 4, paid|07:49:45|Not shown|
+|Archers’ Health 1|3/5 complete with rank 4 researching, paid|02:19:51|Not shown|
 |Archer production|Current queue not reopened; completed stock is recorded below|Unknown|Not shown|
-|Forge, unnamed hood item|Running; item level/stats not shown|00:35:56|Not shown|
+|Forge, unnamed hood item|Last observed running; not reopened; item level/stats not shown|00:35:56|Not shown|
 
-TC 17 and Hospital 15 are complete. Market 16 is complete; Walls are at least 16 from the completed TC 17 prerequisite chain, exact Walls panel unshown. TC 17 no longer occupies a construction queue; no replacement construction is confirmed. Archers’ Health 1 remains last observed researching rank 4. The House and hood forge rows retain their last observed state; no completion is inferred from elapsed time. Archery Range at least 12, University/Tavern at least 14 and Embassy last confirmed 13. Miyamoto’s gear slots are accessible and empty; no new gear assignment inferred.
+TC 17 and Hospital 15 are complete. Market 16 is complete; Walls are 16 and Stable is 11. The Stable upgrade is paid, but its immediate target is unconfirmed; the requirement of 17 is the final TC 18 gate. Do not budget the running step again. Archers’ Health 1 rank 4 is still researching. The House and hood forge retain their last observed states; no completion is inferred from elapsed time or aggregate bonuses. Warehouse is at least 14, established by its published code’s fulfilled requirement. Archery Range at least 12, University/Tavern at least 14 and Embassy last confirmed 13. Miyamoto’s gear slots are accessible and empty; no new gear assignment inferred.
 
 ## Next construction requirements
 
@@ -38,66 +41,82 @@ TC 17 and Hospital 15 are complete. Market 16 is complete; Walls are at least 16
 |---|---|---|---|
 |TC 15|Complete|Already paid|Collected|
 |TC 16|Complete|Already paid|Collected|
-|TC 17|Complete; Market 16 and Walls at least 16 prerequisites satisfied|Already paid|Complete|
+|TC 17|Complete; Market 16 and Walls 16 prerequisites satisfied|Already paid|Complete|
+|TC 18|Walls 16 → 17; Stable 11 → 17, including remaining intermediate levels|3M each wood, food, stone and gold; prerequisites and recovery extra|Preview only; not started|
 
-Last recorded building/research-speed bonuses are 8% and 18%; not refreshed. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. TC 17 unlocks the previously previewed 11,000 city capacity component, third hero slot and fourth Lumber Camp allowance. Updated march capacities and construction of an extra Lumber Camp are not confirmed. Reinforcement limit 490,000 is not personal rally capacity. Forge collection is unconfirmed; inspect the item and recipient requirements after collection. Equipment ownership/equipping is not established by empty slots.
+Building speed is 9% and research speed 19%. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. Current city capacity component is 11,000; TC 18 previews 12,500 and Mill limit 3 → 4. Its displayed building-power contribution previews +74,811 → +98,773; this is not total Governor power. Extra Lumber Camp construction is unconfirmed. Reinforcement limit 490,000 is not personal rally capacity. Forge collection is unconfirmed; inspect the item and recipient requirements after collection.
 
 ## Production and resource stock
 
-|Resource|In items|Total including open bank|
-|---|---:|---:|
-|Wood|4.52M|4.54M|
-|Food|6.43M|6.45M|
-|Stone|4.25M|4.27M|
-|Gold|3.47M|3.48M|
-|Custom Resource Chest|71M shared displayed value|71M shared displayed value|
-|Stamina|70|141|
+|Resource|Open bank, rounded|In items|Combined fixed total, rounded|
+|---|---:|---:|---:|
+|Wood|129K|3.72M|3.85M|
+|Food|948K|5.71M|6.66M|
+|Stone|229K|4.21M|4.44M|
+|Gold|372K|3.55M|3.92M|
+|Custom Resource Chest|Separate shared pool|85.1M|85.1M shared displayed value|
+|Stamina|59 natural, calculated|70|129|
 
-Totals are rounded. Fixed resource packs are already included in their resource totals; do not add them twice. Custom chests are a separate shared choice pool; inspect the selected-resource conversion before using them. Do not add 71M to every resource. Gathering cargo is excluded. Natural stamina is calculated as 71 from total 141 less 70 in items; the current cap is not reopened.
+Combined fixed totals include unopened fixed packs; do not add those packs again. Keep gathering cargo separate. Count the choice pool once and check the selected-resource conversion before opening it. Rounding prevents recovering exact bank balances from total minus items. Natural stamina is 129 less 70; the cap remains last confirmed 100.
+
+|Production / speed modifier|Current increase|
+|---|---:|
+|Mills|28%|
+|Lumber Camps|23%|
+|Quarries|15%|
+|Gold Mines|15%|
+|Building speed|9%|
+|Research speed|19%|
+
+These are aggregate account modifiers, not new individual research ranks or current hourly outputs.
 
 |Speedup category|Saved stock|Minutes|
 |---|---|---:|
-|Universal|18d 15h 11m|26,831|
-|Building|20d 17h 23m|29,843|
-|Research|17d 20h 58m|25,738|
-|Training|4d 23h 11m|7,151|
-|Healing|2d 07h 18m|3,318|
-|Forging|09h 55m|595|
+|Universal|19d 01h 26m|27,446|
+|Building|21d 18h 12m|31,332|
+|Research|18d 00h 16m|25,936|
+|Training|3d 22h 57m|5,697|
+|Healing|2d 07h 26m|3,326|
+|Forging|16h 50m|1,010|
 
 Repeated rows across the two panels count once. Universal is one shared flexible stock, not a full extra allocation to each category. Use specialized items first, after available help; resources and useful next work must be ready before acceleration. No queue completion or material spending is inferred from these inventories.
 
-TC 17 is complete and current Health research remains last observed paid and running. The displayed fixed-resource totals cover about 3M each for TC 18 itself; prerequisite upgrades, research, troop costs and healing must be budgeted separately. Gold has the smallest margin before choice chests. Current hourly production and whole-trip gathering rates remain unconfirmed.
+TC 18 itself requires 3M each resource. Budget remaining prerequisite purchases, research, troops and healing separately. Fixed totals cover TC 18 itself, with wood the smallest margin at about 850K before other purchases. Remaining prerequisite costs and recovery are additional; choose gathering priorities from that full budget. Whole-city hourly production and whole-trip gathering rates remain unconfirmed.
 
 ## Villagers and codes
 
-64 total:55 regular,9 limited-time; 0 idle. Four of 14 codes published. Farm 14, Mill 12, Lumber 12, Quarry 8, Gold 4, Market 4 and regular Gather Wood 1 sum to 55.
+69 total: 60 regular and 9 limited-time; 0 idle. Six of 14 codes published. The regular production assignments sum to all 60 regular villagers.
 
-|Assignment|Workers / slots|Displayed effect|
+|Assignment|Workers / slots|Displayed contribution|
 |---|---|---|
-|Farm|14/18|5,320 food/hour|
+|Farm|18/18|6,840 food/hour|
 |Mill|12/12|4,560 food/hour|
-|Lumber Camp|12/12|4,560 wood/hour|
-|Quarry|8/8|3,040 stone/hour|
-|Gold Mine|4/4|1,520 gold/hour|
-|Market|4/4|24% extra daily exchange capacity|
-|Regular Gather Wood|1/3|Gathering; saved 03:37:04 remaining|
-|Regular Gather Stone / Berries|0/3 each|Available assignments, no workers|
-|Regular Gather Gold|No worker count shown|Respawning; saved 08:21:23|
-|Task Mobilization|6 limited-time|Cooling down; saved 04:21:12|
-|Excess Gathering|3 limited-time|Cooling down; saved 1d 20:16:58|
+|Lumber Camp|13/15|4,940 wood/hour|
+|Quarry|9/11|3,420 stone/hour|
+|Gold Mine|8/8|3,040 gold/hour|
+|Market|0/4|0 added daily exchange capacity|
+|Warehouse|0/4|0 added protected-resource capacity; base protection unknown|
+|Regular Gather Wood / Stone / Berries / Gold|0/3 each|To be gathered; no workers assigned|
+|Task Mobilization|6 limited-time|Cooling down; saved 00:07:55|
+|Excess Gathering|3 limited-time|Cooling down; saved 16:03:18|
+|Medical Security|6 required; none assigned|Assign option available; required worker count red while idle count is 0|
 
-|Published code|Effect / gate|
+Displayed production contributions are from these assignments, not whole-city production totals. Food assignments together contribute 11,400/hour. Two Lumber and two Quarry slots are open, but no idle workers are available.
+
+|Published code|Effect / fulfilled gate|
 |---|---|
-|Collective Project|Instant first construction of a building type; TC 5 gate met.|
-|Trading Team|Market assignments expand daily exchange limit, not exchange rate; 40 villagers/Market 8 conditions met.|
-|Excess Gathering|Three villagers; 2-day cooldown; resources equivalent to 12h citadel resource production; 30M gathering condition met. Payout already claimed is not shown.|
-|Task Mobilization|Six villagers; 3-day cooldown; up to 2h off each current construction queue; 720m building-speedup condition met.|
+|Collective Project|Instant first construction of a building type; TC 5 requirement met.|
+|Warehouse Keeper|Assign villagers to raise protected-resource capacity; 65 villagers and Warehouse 14 requirements met. More staffing slots become available with building levels.|
+|Trading Team|Market assignments expand daily exchange limit, not exchange rate; 40 villagers/Market 8 requirements met. More staffing slots become available with building levels.|
+|Excess Gathering|3 villagers; 2-day cooldown; obtains resources equal to 12h citadel production; 30M gathering requirement met.|
+|Task Mobilization|6 villagers; 3-day cooldown; reduces all current building queues by 2h; 720m building-speedup requirement met.|
+|Medical Security|6 villagers; 2-day cooldown; reduces the current healing queue by 5h; 720m training-speedup requirement met.|
 
-Medical Assistance and Sword Sparring remain locked. Nine limited-time workers are accounted for by the two cooling assignments; do not assume they are free to reassign during cooldown. Market workers can move only if the intended assignment has space and its actual benefit is useful; four free Farm slots would add 1,520 food/hour at 380 per worker, but the current food bank is low; compare the next food requirement and available items before reallocating productive workers. Village assignments are not freshly reopened.
+Medical Security is published and available to assign, not already activated. Free six eligible villagers before using it for a useful running healing queue, then restore productive staffing when permitted. Do not count the nine workers in cooling assignments as currently idle or infer that a cooldown has expired. Other codes are not refreshed. Warehouse staffing’s extra capacity of 0 does not mean base resource protection is 0. Keep Market unstaffed unless additional exchange capacity is actually needed.
 
 ## Military research
 
-Military 24/71. All four Skilled unlocks and Deployable Troops 1 are complete. Archers’ Attack 2 is complete at 1/5. Archers’ Health 1 is 3/5 with rank 4 paid and researching, 07:49:45 last shown; the other three Health 1 nodes remain 3/5. No research completion inferred from elapsed time.
+Military 24/71. All four Skilled unlocks and Deployable Troops 1 are complete. Archers’ Attack 2 is complete at 1/5. Archers’ Health 1 is 3/5 with rank 4 paid and researching, 02:19:51 saved remaining; the other three Health 1 nodes remain 3/5. No research completion inferred from elapsed time.
 
 |Technology|Current rank|
 |---|---|
@@ -115,32 +134,67 @@ Military 24/71. All four Skilled unlocks and Deployable Troops 1 are complete. A
 |Archers’ Attack 2|1/5 complete|
 |Swordsmen’s / Pikemen’s / Cavalry’s Attack 2|0/5 each|
 
-Fourth-march research and dispatch are confirmed; march 1 is in rally battle and marches 2–4 are gathering as detailed below. No further Health rank or Deployable Troops 1 purchase remains. The technology panel also displays an unidentified item balance of 0; its identity and use are unconfirmed.
+Fourth-march research is complete; deployed inventory does not identify current hero assignments, targets or gathering jobs. The current Health rank is paid and Deployable Troops 1 is complete; do not purchase either again. The technology panel also displays an unidentified item balance of 0; its identity and use are unconfirmed.
 
 ## Economy research
 
-Exact node ranks not refreshed: economy 13/41 last recorded; Resource Protection 1, Mills 1, Villagers 1, Lumber Camps 1, Troop Load and Food Gathering 1 at 5/5; Wood Gathering 1, Building Speed 1 and Research Speed 1 at 4/5; Quarries 1, Gold Mines 1, Stone Gathering 1 and Gold Gathering 1 at 1/5. Later gathering-combat and Production 2 chains remain unconfirmed/previously locked. Global speed or production modifiers do not establish a new individual research rank.
+Economy 13/41. Confirmed current ranks: Food Gathering 1 at 5/5; Wood Gathering 1, Building Speed 1 and Research Speed 1 at 4/5; Production of Quarries 1, Production of Gold Mines 1, Stone Gathering 1 and Gold Gathering 1 at 1/5. Research Speed 1 and Building Speed 1 are still unfinished.
+
+Unreopened ranks retain last recorded values: Resource Protection 1, Mills 1, Villagers 1, Lumber Camps 1 and Troop Load at 5/5. Later gathering-combat and Production 2 chains remain unconfirmed/previously locked. Global speed or production modifiers do not establish a new individual research rank.
 
 ## Troops and formations
 
-Latest editors show the combat trio selected and Derrick/Rani selected in march 4. Marches 2 and 3 are deployed gathering; marches 1 and 4 are editable, with no current target/status shown. An editor configuration is not confirmation of saving or deployment. Full troop inventory, healthy citadel stock, wounds and deaths remain unrefreshed.
+Total units **108,098**: **52,170 in Citadel** and **55,928 deployed**. Current hero-to-troop assignments, jobs, wounded count and deaths are unconfirmed.
 
-|March / ordered heroes|Units / capacity|Troops shown|Gathering bonus|Load|Power|Target / status|
-|---|---|---|---|---|---|---|
-|1: Mulan 40 → Josephine 30 → Attila 38|31,504 / 33,200|Skilled Archers, III|13%|2,717,220|370,359|Editable configuration; save/deployment not confirmed|
-|2: Darius 25 → Narses 25|11,061 / 21,400|Skilled Cavalry; III/II selectors, exact mix unshown|55%|912,008|107,929|Resource Point (1349,211), gathering|
-|3: Cleopatra 25 → Nino 25|11,061 / 21,400|Skilled Swordsmen; III/II selectors, exact mix unshown|60%|912,008|86,580|Resource Point (1363,192), gathering|
-|4: Derrick 25 → Rani 25 → Kaso 25|0 / 26,600|Skilled Archers selected; no units assigned|50%|0|79,747|Editable configuration; save disabled, not deployed|
+|Class|In Citadel|Deployed|Total|Total T3 / T2|
+|---|---:|---:|---:|---|
+|Archers|2,610 T3|35,854 T3|38,464|38,464 / 0|
+|Swordsmen|2,926 T3|20,074: 11,552 T3 + 8,522 T2|23,000|14,478 / 8,522|
+|Pikemen|23,250: 16,378 T3 + 6,872 T2|0 by reconciled total|23,250|16,378 / 6,872|
+|Cavalry|23,384: 14,478 T3 + 8,906 T2|0 by reconciled total|23,384|14,478 / 8,906|
+|All classes|52,170|55,928|108,098|83,798 / 24,300|
 
-March 1 shows 90% Troop Bonuses and Epic compatibility. Marches 2–3 show 40% and Excellent compatibility; march 4 shows 75% and Excellent. Third slots are open: filled in marches 1 and 4 and empty in marches 2–3. Only the leader’s commander skill is active; support commander labels are greyed. Load is carrying capacity, not cargo. March 1 siege is 135; march 2 is 71, march 3 is 60, and march 4 is 0 with zero troops. Auto Activate is checked on all four. Auto Replenish is checked in editable marches 1 and 4 and greyed in deployed marches 2–3; this does not guarantee available troops or automatic dispatch.
+Deployment locations and hero assignments cannot be inferred from class totals. In-Citadel count does not establish hospital occupancy or free healing space.
 
-March 1’s remaining editor capacity is 1,696 archers. Check available healthy stock and the gathering allocation before training or topping up; do not reduce the ready combat force merely to fill march 4 to capacity. March 4 needs enough compatible troops for the chosen node, then saving and dispatch; its 50% gathering bonus is not evidence of an active gathering trip. Do not treat all 53,626 units displayed across the editors as deployed or as the full army inventory. Resource types, remaining node quantities and cargo are unshown.
+|Recommended march / ordered heroes|Last configured capacity|Gathering bonus|Matching / compatibility|
+|---|---:|---:|---|
+|1: Mulan 40 → Josephine 30 → Attila 38, archers|33,200|13%|90% / Epic|
+|2: Darius 25 → Narses 25, cavalry|21,400|55%|40% / Excellent|
+|3: Cleopatra 25 → Nino 25, swords|21,400|60%|40% / Excellent|
+|4: Derrick 25 → Rani 25 → Kaso 25, archers|26,600|50%|75% / Excellent|
 
-Last recorded training speed 31.5%, batch capacities swords 730/pikes 830/cavalry 730/archers 780, hospital capacity 120,000 and healing speed 12% are not refreshed after city progression. Do not size the current production or free hospital space from them. Previous combat bonuses are superseded by new Health research; final bonuses need a current detail panel.
+Current units per march, targets, cargo, load and power are not refreshed. Check actual assignments before moving deployed troops or training a replacement batch. Preserve the ready combat force while filling useful gathering loads. Third slots are filled in the recommended marches 1 and 4; the other supports can wait. Only the leader’s commander skill is active. Auto Activate/Auto Replenish settings do not prove dispatch or supply units.
+
+|Class|Attack increase|Defense increase|Health increase|Siege damage increase|Training speed increase|Batch capacity|
+|---|---:|---:|---:|---:|---:|---:|
+|Swordsmen|15%|11.6%|3%|0%|32.5%|770|
+|Pikemen|10%|16.6%|3%|0%|32.5%|870|
+|Cavalry|15%|11.6%|3%|0%|32.5%|820|
+|Archers|13%|11.6%|3%|0%|32.5%|870|
+
+Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity increase is 11,000, separate from whole-march capacity. Hospital capacity is **135,000**, healing speed increase **25%**, Hero XP bonus **0%**. Hospital building level remains last confirmed 15; capacity does not prove a building upgrade or free beds. Aggregate bonuses do not establish completion of the paid archer Health rank or economy-speed research.
 
 ## Power and city-size goals
 
-Current power 1,104,343; component breakdown not reopened. TC 17 contributes the previously previewed 11,000 city capacity component, not whole-march capacity. Reinforcement and wall stats not refreshed.
+|Power component|Current value|
+|---|---:|
+|Total|1,162,944|
+|Troops|178,097|
+|Buildings|263,279|
+|Technology|23,384|
+|Heroes|642,184|
+|Castle facilities|0|
+|Theme|56,000|
+
+|City defense statistic|Current value|
+|---|---:|
+|Attack / defense increase when attacking player citadels|0% / 0%|
+|Attack / defense increase when own citadel is attacked|0% / 0%|
+|Wall durability|435,000|
+|Wall durability recovery per minute|1,000|
+|Guard Tower attack increase|0%|
+
+Wall durability is a stat, not confirmation of remaining wall health. Reinforcement limit is 490,000.
 
 City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/5,400, Town Center 10/10, Military 0/4,000, Technology 1/1, Island Tactics 40/50. These are objective counters, not current population 28, TC 10, army 0 or total production 5,400. Island counter 40/50 supports progress toward 50, but is not a stage 41 clear or a new defeat diagnosis. Governor Imperial Age and City Size EmpireII are separate labels.
 
@@ -207,7 +261,7 @@ Attila’s next advance preview shows +2 Might and 0/3 Attila Medals for the nex
 
 Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1. Mastery upper-right small node is 1/2 and immediately-right is 0/2; four adjacent Intrepid branch nodes show 0/2. Their exact names, effects and costs are unshown and are not identified from icons. His displayed blue-star balance is 2, separate from Mulan’s displayed 0 and the shared 54.1K skill points. Read the currency and node tooltip before prescribing exact spending; no reset is recommended.
 
-Mulan leads Josephine then Attila in the editable combat formation, 31,504/33,200 T3 archers, load 2,717,220, gathering bonus 13%, power 370,359 and matching bonus 90%. Save/deployment unconfirmed. Current shared XP-tome inventory is unconfirmed after Derrick’s development.
+Mulan leads the recommended Josephine/Attila archer formation, with last configured capacity 33,200 and matching bonus 90%. Current troop allocation and deployment role are unconfirmed. Current shared XP-tome inventory is unconfirmed after Derrick’s development.
 
 ## PvE progression and defense selection
 
@@ -288,7 +342,7 @@ VIP 6 contributions are building speed 3%, gathering speed 8%, each resource pro
 
 ## Four-march development policy
 
-King Derrick 25 → Rani 25 → Kaso 25 is selected in march 4 with Skilled Archers, 0/26,600 units, 50% gathering bonus, 75% Troop Bonuses, Excellent compatibility and 79,747 power. Derrick’s Efficient Harvest 10 is equipped. Assign troops for the intended node, save and dispatch; the empty editor is not a productive gathering march. Mulan 40 → Josephine 30 → Attila 38 is selected in march 1, 31,504/33,200 T3 archers, 90% bonus and Epic compatibility; save/deployment remain unconfirmed. Keep the two established gathering pairs at 25 and retain Kaso 25 with Rapid Gathering 10 in Derrick/Rani as the completed gathering support; other economy third slots can wait. Hold Derrick at 25.
+King Derrick 25 → Rani 25 → Kaso 25 is the recommended march 4 archer gathering trio, capacity 26,600, gathering bonus 50%, matching 75% and Excellent compatibility. Derrick’s Efficient Harvest 10 and Kaso’s Rapid Gathering 10 are equipped. Check its actual troop assignment and gathering job before dispatch; current inventory does not identify this march. Preserve Mulan/Josephine/Attila combat readiness and hold economy heroes at 25.
 
 ## King Derrick’s current setup
 
@@ -298,7 +352,7 @@ Military Tactics Mastery 1/1. Immediately-left small node 2/2, immediately-right
 
 ## Additional gathering candidates
 
-Kaso is 25/70, XP 8,500/86,500, capacity 5,200, skills 15/1/10/locked. Rapid Gathering 10 is equipped in slot 1 with 100% activation; exact standalone speed percentage and next upgrade/Advance quote unshown. Double Strike/slot 2, Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. Zero completed stars with partial Rank I progress; next step +1 Might, medals 0/3, Rank I Tempered Blade activation +2.5% remains locked. Four gear slots empty. Talents accessible but no allocation, node names or blue-star balance shown. XP to 26 is 78,000; shared tome inventory unrefreshed. Current shared skill points about 54.1K. Kaso’s portrait has march 4 marker; editor confirms him selected third in Derrick/Rani/Kaso, zero troops and no dispatch confirmed. Hold 25 and current gathering skill; no combat leveling or medal spending required.
+Kaso is 25/70, XP 8,500/86,500, capacity 5,200, skills 15/1/10/locked. Rapid Gathering 10 is equipped in slot 1 with 100% activation; exact standalone speed percentage and next upgrade/Advance quote unshown. Double Strike/slot 2, Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. Zero completed stars with partial Rank I progress; next step +1 Might, medals 0/3, Rank I Tempered Blade activation +2.5% remains locked. Four gear slots empty. Talents accessible but no allocation, node names or blue-star balance shown. XP to 26 is 78,000; shared tome inventory unrefreshed. Current shared skill points about 54.1K. Kaso’s portrait has march 4 marker; his configured role is third in Derrick/Rani/Kaso; current units and dispatch are unconfirmed. Hold 25 and current gathering skill; no combat leveling or medal spending required.
 
 Léo remains last confirmed 1/70, XP 0/500, capacity 400, skills 1/1/locked/locked, talents locked until 20 and empty gear. He remains an optional later gathering candidate; no new leveling or spending is inferred.
 
@@ -309,3 +363,9 @@ Leadership announced Trojan Horse on December 13, 2026 at 13:00 server time; ser
 ## Current alliance technology priority
 
 Alliance chat reports the initial level-1 research pass complete and all four resource types unlocked. Current funding target is Purification Mission, still being unlocked; a return to Military afterward is tentative. The shared member panel shows the skill’s conditional attack/defense bonus preview and 30-minute duration discussed in chat, not an active permanent account buff. Personal donation attempts, refill time, rewards and current alliance progress are not refreshed from Dalkyel’s own panel. Use resource donations; no premium spending, research completion or activation inferred.
+
+## Alliance standing and overview
+
+Dalkyel is listed under Senior Allies, rank II, with 1.16M rounded power and 521K rounded Contributions. These contributions are not an Empire Coin balance, Alliance Coin balance, Merits or a verified Honor score. No promotion time or automatic promotion threshold is established.
+
+MajorLeague has 92/110 members, leader Ponylover69, English language, Kyuno region and Land Power 3,380. The roster shows 7/92 online; this is a momentary count. The alliance War menu shows one rally/battle; Dalkyel’s participation and target are unconfirmed. Honor is a separate menu with no score or earning formula opened. Alliance rules are only partly visible; their full policy is unconfirmed.
