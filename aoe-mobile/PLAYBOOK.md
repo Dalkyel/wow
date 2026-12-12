@@ -28,7 +28,7 @@ These are current announced plans, not completed attacks, captured territory or 
 
 ## Next session
 
-1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment: 35,854 T3 archers are deployed across the army and 2,610 remain in the Citadel.
+1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
 2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
 3. Send idle Darius/Narses cavalry and Cleopatra/Nino swords to useful safe nodes; their current jobs are unconfirmed.
 4. Check the paid Stable upgrade and Archers’ Health 1 rank 4; collect only when complete. The new aggregate bonuses do not establish individual research ranks.
@@ -36,19 +36,19 @@ These are current announced plans, not completed attacks, captured territory or 
 
 ## Formation allocation
 
-|March|Recommended heroes / configured capacity|Next action|
+|March|Recommended formation|Next action|
 |---|---|---|
-|Combat|Mulan 40 → Josephine 30 → Attila 38; 33,200 archers, 90% matching.|Check the assigned troops and rally requirements before dispatch.|
-|Gathering 1|Darius 25/Narses 25; 21,400 cavalry, 55% gathering bonus.|Use available cavalry for the required node load.|
-|Gathering 2|Cleopatra 25/Nino 25; 21,400 swords, 60% gathering bonus.|Keep a useful safe gathering assignment.|
-|Gathering 3|Derrick 25/Rani 25/Kaso 25; 26,600 archers, 50% gathering bonus.|Check its current load and job before adding scarce available archers.|
+|Combat|Mulan → Josephine → Attila, archers.|Check the assigned troops and rally requirements before dispatch.|
+|Gathering 1|Darius/Narses, cavalry.|Use available cavalry for the required node load.|
+|Gathering 2|Cleopatra/Nino, swords.|Keep a useful safe gathering assignment.|
+|Gathering 3|Derrick/Rani/Kaso, archers.|Check its current load and job before adding scarce available archers.|
 
-The army has 108,098 units: 52,170 in the Citadel and 55,928 deployed. Class totals do not identify hero assignments or prove that four marches are active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Léo remains an optional later candidate.
+Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Léo remains an optional later candidate.
 
 ## Construction order
 
 1. TC 17 is complete; plan the next useful prerequisite. Market 16 is already complete.
-2. Collect the paid Stable step when complete; current Stable is 11, with 01:22:00 shown and immediate target unconfirmed. Continue its remaining chain to 17 and Walls 16 → 17, pricing each new step separately.
+2. Collect the paid Stable step when complete; continue the remaining Stable chain to 17 and Walls to 17, pricing each new step separately.
 3. Upgrade University or Archery Range when the selected research or production route needs it. Hospital gets priority if wounds or a city gate make it the blocker.
 4. Fund about 3M of each resource for TC 18 itself, plus its prerequisite upgrades and recovery. Keep queues moving without upgrading every building equally.
 5. Start TC 18 once that route is ready; do not wait for perfect hero gear or all economy research.
@@ -82,7 +82,7 @@ Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat th
 
 ## Better ally — your practical routine
 
-You are a Senior Ally (rank II), with 521K Contributions. Keep that contribution score separate from Merits, Honor and spendable alliance currencies.
+Build trust through reliable attendance, assists and useful donations. Keep Contributions separate from Merits, Honor and spendable alliance currencies.
 
 1. Each login: read mail and markers, clear available Help requests, make affordable resource donations to the marked technology and check the next call time.
 2. Before agreeing to a call: confirm class, minimum tier, target and time. Offer the Warrior Archers — Double Attack & Recovery formation when T3 archers are eligible; otherwise volunteer for an appropriate support task.

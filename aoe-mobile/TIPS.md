@@ -2,12 +2,25 @@
 
 Practical habits that keep the Governor plan productive without adding new spending projects.
 
+## Login routine — return when there is a useful decision
+
+You do not need to keep the app open for construction and research to progress. Use short check-ins around useful work, and reserve longer sessions for combat, alliance events and a chain of short prerequisite upgrades.
+
+1. Start with three or four convenient check-ins across your waking day, not a mandatory attendance quota. Use one longer session for stamina, daily rewards or an agreed alliance event when needed.
+2. Each login: read mail and markers, give helps, collect completed work, start funded construction/research/training, make affordable marked-tech donations and redispatch returning gatherers.
+3. Stay for a useful short chain: if an important prerequisite finishes within about 5–10 minutes and you can immediately fund its next step, use that time for helps and routine tasks, then restart the queue. These times are a practical suggestion, not a game rule.
+4. For longer waits, start useful work and leave. Return when a meaningful queue completes, gathering teams need reassignment, or a scheduled alliance call requires you. The smallest timer is not automatically the most important one.
+5. Before sleep or a long absence, prefer useful funded long queues and safe resource nodes with enough remaining resources and troop load. Request available help and keep recovery resources protected. Do not wake up just to prevent a little queue idle time.
+6. Keep the game open while actively fighting, controlling exposed troops or carrying out a live alliance task. Follow alliance protection instructions before leaving; being logged in is not a substitute for them.
+
+Aim to prevent long avoidable idle periods, not every idle minute. Do not spend coins or speedups merely to make a timer fit a check-in.
+
 ## Finish timers into useful work
 
 1. Request alliance help as soon as a useful building or research starts.
 2. Use available help before speedups on each new construction or research.
 3. Have the next purchase funded before accelerating a queue, unless the unlock itself provides an immediate useful benefit.
-4. Spend category-specific items first. Current specialized stocks include 20d 17h 23m building and 17d 20h 58m research. Use these before buying more; preserve the shared 18d 15h 11m universal stock for a justified gap.
+4. Spend category-specific items first. Use existing specialized stock before buying more; preserve universal speedups for a justified gap.
 5. Before leaving, choose useful funded queues that will not sit idle through most of the absence.
 
 ## Gather for the next purchase
@@ -103,12 +116,12 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 
 ## Use the available army before ordering more
 
-1. Check which formation holds the 35,854 deployed archers before training replacements; only 2,610 are currently in the Citadel. Recall or reassign troops only when their current job can stop.
-2. Match an archer production batch to the actual shortfall, up to the current 870-unit batch capacity. A higher capacity does not require filling every batch or spending speedups.
-3. Check wounds against the hospital’s 135,000 total capacity before another costly fight. Its 25% healing-speed increase does not establish free beds or an affordable recovery bill.
+1. Check current deployed assignments and available archers before training replacements. Recall or reassign troops only when their current job can stop.
+2. Match an archer production batch to the actual shortfall, within the current batch capacity. A higher capacity does not require filling every batch or spending speedups.
+3. Check hospital occupancy and the actual healing price before another costly fight. Total capacity does not establish free beds or an affordable recovery bill.
 
 ## Make published villager codes useful
 
-1. Check Task Mobilization at your next login; its saved cooldown is 00:07:55. When ready, have useful building queues running before the 2h reduction rather than spending it on a nearly finished queue.
+1. Check whether Task Mobilization is ready at your next login. When ready, have useful building queues running before the 2h reduction rather than spending it on a nearly finished queue.
 2. Use Medical Security for a running healing queue with enough time left to benefit from its 5h reduction. It needs six eligible villagers; there are no idle villagers, and the workers in cooling assignments are not free. Temporarily reassign productive workers only when the recovery benefit is worthwhile, then restore their jobs when permitted.
 3. Keep the current production staffing unless a specific shortage or protection need justifies a move. Market and Warehouse have no workers; staffing them adds exchange capacity or protection while giving up production elsewhere.
