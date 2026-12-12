@@ -100,11 +100,11 @@ The separate HERO_COMPARISON.md compares all 131 catalog entries by compatibilit
 4. Treat seasonal availability separately from ownership. The account roster establishes ownership; a directory listing does not.
 5. Keep preview heroes unfunded and use automatic rankings only as questions to investigate, not a purchase order.
 
-For the fourth economy march, King Derrick 25 for Efficient Harvest is the next named economy XP target. Use Josephine 30 + Derrick 25 with archers, reusing one developed partner; at collected TC 17 Josephine joins Mulan/Attila and Derrick/Rani keep march 4 working. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
+For the fourth economy march, King Derrick 25 with Efficient Harvest 10 equipped is complete. TC 17 is complete: move Josephine into Mulan/Attila and keep Derrick/Rani working in march 4 with archers. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
 
 ## Spend skill points where they work
 
-Dalkyel's priority is the planned Mulan/Josephine/Attila formation and useful economy skills on working marches; Derrick 25 is the next economy XP unlock. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
+Dalkyel's priority is the planned Mulan/Josephine/Attila formation and useful economy skills on working marches; Derrick 25 is complete with Efficient Harvest 10 equipped; hold further economy XP. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
 
 ### Step 1 — identify the skill system
 
@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, retain both current developed pairs until the transition is ready: Mulan 40/Attila 38 and Josephine 30/Rani 25. Neither pair is established as stronger from power alone. At collected TC 17 recommend Mulan 40 → Josephine 30 → Attila 38, archers, with Derrick 25/Rani 25 preserving march 4 gathering. Mulan leads Attila in deployed march 1, currently in rally battle; Josephine leads Rani in gathering march 4. The trio is a recommendation, not a recorded deployment.
+Dalkyel’s selected combat formation is Mulan 40 → Josephine 30 → Attila 38, archers: 31,504/33,200 units, power 370,359, 90% Troop Bonuses and Epic compatibility. March 4 selects Derrick 25 → Rani 25 with 0/21,400 archers and 40% gathering bonus. The trio and pair are now visible editor configurations, not confirmed saved deployments. Darius/Narses and Cleopatra/Nino remain gathering. Fund useful active skills rather than adding third heroes to every economy march.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -210,7 +210,7 @@ Battle comparisons are optional targeted verification for a poor outcome, a spec
 
 ## Current cap and reserve planning
 
-The refreshed hero panels show level cap 65. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. Miyamoto Musashi, King Derrick and Leonidas I are owned at 1, and Tokugawa 1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+Derrick’s refreshed panel shows cap 70; other heroes retain their last recorded caps. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. Miyamoto Musashi and Leonidas I are owned at 1; Derrick is now 25/70, and Tokugawa 1 has one full star. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
 
 ## Dalkyel’s Mulan setup
 
@@ -249,3 +249,7 @@ Josephine is 30/65, XP 17,800/112,500, capacity 6,200, three completed stars and
 ## Dalkyel’s Rani setup
 
 Rani is 25/65, XP 57,900/86,500, capacity 5,200, zero full stars and skills 15/4/4/locked. Warrior Queen 4 and Sunder 4 are retained; Sunder is confirmed equipped with 20% activation and after-normal-attack Might/rout damage over 3s. Armor Piercer/slot 2 is locked. Mastery 1/1; upper-right/right and two lower branch nodes 0/2 have unconfirmed names. Other lit nodes do not establish exact ranks. Blue-star balance 0; four gear slots empty. Next hero step +1 Might, medals 0/3; first-star Warrior Queen Might enhancement +30 points locked. Hold 25 while gathering and for future Derrick pairing; hero 38/Armor Piercer only for a defined combat need. Level 40’s commander upgrade is lower priority in support. No reset, gear purchase or universal medal spending for gathering.
+
+## Dalkyel’s King Derrick setup
+
+King Derrick is 25/70, XP 0/86,500, capacity 5,200, with zero completed stars and partial Rank I progress. Skills are 15/1/10/locked: Efficient Harvest 10 equipped, Sunder/slot 2 locked; Windfall and the other advanced pool choices locked. Gathering activation is 100%, not a +100% speed bonus; exact speed percentage and Advance quote are unshown. Mastery 1/1, immediately-left node 2/2 with unconfirmed name, immediately-right and two lower branch nodes 0/2; blue-star balance 0. Four gear slots empty. Next medal step gives +1 Might, medals 2/3; Rank I’s Grace and Blessings activation +3% remains locked. Hold 25 and pair with Rani 25 using archers for gathering. The editor shows Derrick leading Rani, 0/21,400 archers, load 0, gathering bonus 40% and an empty third slot; save/deployment not confirmed. No reset or medal spending is needed for this job.

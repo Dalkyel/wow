@@ -9,15 +9,15 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the paid TC 17 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|One shared stock; allocate once to the remaining bottleneck after fixed packs.|
-|Building speedups|Use after available help to collect TC 17 for immediate use or finish a funded prerequisite.|
+|Building speedups|Use after available help to finish a funded TC 18 prerequisite or another useful construction.|
 |Research speedups|Use for permanent speed research or a usable archer unlock after help; do not accelerate toward an unaffordable tier.|
 |Training speedups|Release for a useful eligible combat batch at a real deadline; avoid troops trained only for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Derrick 25 next; Josephine 38 conditional on active support use. Hold other further leveling. Shared visible stock is 7,697,500 XP.|
-|Skill points|About 54.4K shared. Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
-|Epic Skill Scrolls|31 shared; secure Derrick’s economy skill first. Afterward, one optional current 20-scroll Efficient Harvest Advance fits if stock is unchanged, leaving 11. Default Cleopatra, or Darius for greater workload.|
+|XP tomes|Derrick 25 complete; hold his further XP. Josephine 38 conditional on active support use. Current shared tome stock not refreshed.|
+|Skill points|About 54.6K shared. Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
+|Epic Skill Scrolls|31 last recorded, not refreshed after Derrick’s development. One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
 |Rare Skill Scrolls|0; Nino/Narses Rapid Gathering Advances each need 20 and remain pending.|
 |Legendary Skill Scrolls|Stock unconfirmed. Save for a selected active skill’s actual unlock/Advance bill.|
 |Hero-specific medals|Use when the active hero’s next step and completed-rank effect justify it; partial progress is not a completed star.|
@@ -38,7 +38,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |TC 17 combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
 |Economy cavalry|Darius/Narses.|25 each; Efficient Harvest/Rapid Gathering.|
 |Economy swords|Cleopatra/Nino.|25 each; Efficient Harvest/Rapid Gathering.|
-|Economy archers after transition|Derrick/Rani.|Derrick 25 and Efficient Harvest; Rani stays 25.|
+|Economy archers after transition|Derrick/Rani.|Derrick 25 with Efficient Harvest 10 equipped; Rani stays 25.|
 |Cavalry counter|Joan/Wu Wei pikes.|Occasional task; no automatic new hero project.|
 
 Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
@@ -62,11 +62,11 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Paid TC 17 → collect; Walls/Stable 17 planning route → TC 18.|
+|Construction|TC 17 complete; Walls/Stable 17 planning route → TC 18.|
 |Research|Paid archer health rank 4 → collect; Research Speed 1 rank 5 → Building Speed 1 rank 5 → archer Attack 2 rank 3.|
 |Next troop tier|Advanced Archers after its full gate and useful promotion batch are affordable.|
-|Fourth march|Already unlocked; improve its gathering job with Derrick 25.|
-|Third hero per formation|Unlocks on collecting TC 17; fund one combat trio first.|
+|Fourth march|Already unlocked; Derrick 25 is ready with Efficient Harvest 10.|
+|Third hero per formation|Available with completed TC 17; fund one combat trio first.|
 |Fifth-march research|Needs all four Advanced troop unlocks; hold the broad route.|
 |Hospital|Check occupancy and healing before another costly fight; level when capacity or a city gate requires it.|
 |University/Archery Range|Raise for the actual research/production gate; no automatic all-buildings-to-17 rule.|
@@ -84,10 +84,10 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
-|Treat low bank as an unpaid TC 17 deficit.|Collect the already-paid upgrade; budget only new purchases.|
+|Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from 291,038 versus 131,842 power.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
-|Move Josephine away and leave the fourth march idle.|Prepare Derrick 25 first or keep the existing pair until ready.|
+|Move Josephine away and leave the fourth march idle.|Derrick is ready; use Derrick/Rani when moving Josephine to the trio.|
 |Level twelve heroes to fill all third slots.|Fund one useful trio and three working gathering teams.|
 |Rush every hero to 40 or 56.|Buy the next specific active skill, talent or capacity benefit.|
 |Spend both gatherers’ 20-scroll Advances from 31 scrolls.|Choose one; Rare and Epic stocks are separate.|

@@ -5,8 +5,8 @@ Practical habits that keep the Governor plan productive without adding new spend
 ## Finish timers into useful work
 
 1. Request alliance help as soon as a useful building or research starts.
-2. Use available help before speedups; TC 17 already shows 12/12 construction help.
-3. Have the next purchase funded before accelerating a queue, unless the unlock itself is the immediate benefit, as with the third hero slot.
+2. Use available help before speedups on each new construction or research.
+3. Have the next purchase funded before accelerating a queue, unless the unlock itself provides an immediate useful benefit.
 4. Spend category-specific items first. Old stock totals are not current balances; use the item bag before buying more.
 5. Before leaving, choose useful funded queues that will not sit idle through most of the absence.
 
@@ -22,7 +22,7 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 
 ## Improve one hero effect at a time
 
-1. Spend XP for a useful unlock: Derrick 25 now, Josephine 38 later if the active trio can use Infuriation.
+1. Spend XP for a useful unlock: Derrick 25 is complete; hold further economy XP. Consider Josephine 38 if the active trio can use Infuriation.
 2. Read the next ordinary skill rank’s actual gain; a lower skill level is not automatically the best purchase.
 3. Keep signature, commander, customizable slots, medals and scroll Advances separate.
 4. Preserve useful learned talents. Josephine’s recovery scales with Might; choose stats from the actual effect rather than the recovery label.

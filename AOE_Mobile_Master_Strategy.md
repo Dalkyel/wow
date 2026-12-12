@@ -1,21 +1,21 @@
 # Dalkyel’s Governor strategy
 
-Build a sustainable **four-march Governor**: one coordinated archer combat formation, three productive gathering teams, useful city and research queues, and affordable alliance participation. Finish **Town Center 17**, use its third hero slot, then advance toward **Town Center 18** without starving recovery. Stay free-to-play and preserve **6,000 Empire Coins**.
+Build a sustainable **four-march Governor**: one coordinated archer combat formation, three productive gathering teams, useful city and research queues, and affordable alliance participation. **Town Center 17 is complete**: use its third hero slot, then advance toward **Town Center 18** without starving recovery. Stay free-to-play and preserve **6,000 Empire Coins**.
 
 ## Start here — your next session
 
-1. **Finish and collect the paid TC 17 upgrade.** Last shown 1d 07:38:26, with 12/12 help. Building speedups can release the third hero slot when you are ready to use it. The displayed 2.3M of each resource has already been paid.
-2. **Keep the current four marches working until they return.** Mulan/Attila are in rally battle; Darius/Narses, Cleopatra/Nino and Josephine/Rani are gathering. Do not interrupt useful cargo merely to rearrange presets.
+1. **Save and field the selected combat trio when needed.** Mulan 40 → Josephine 30 → Attila 38 is configured with 31,504/33,200 T3 archers, 370,359 power and 90% matching bonus. Saving or deployment is not yet confirmed.
+2. **Put troops into march 4.** Derrick/Rani is selected with 0/21,400 archers and a 40% gathering bonus. Assign enough compatible troops for a suitable node, save and dispatch. Darius/Narses and Cleopatra/Nino are already gathering.
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Last shown 07:49:45. Then finish the early economy speed research described below before the longer archer branch.
-4. **Develop King Derrick from 1 to 25 for Efficient Harvest.** This is the one new economy hero project. Equip the economy skill before moving Josephine out of march 4; hold Derrick at 25 afterward.
-5. **At collected TC 17, form Mulan → Josephine → Attila with T3 archers.** Keep Darius/Narses and Cleopatra/Nino; change march 4 to Derrick/Rani. Use the existing two-hero pairs until the replacement gatherer is ready.
+4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. No further economy hero leveling is needed for this transition.
+5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani pair are configured. Keep Darius/Narses and Cleopatra/Nino; leave their third slots empty rather than funding unnecessary heroes.
 6. **Fund the next purchase and healing before accelerating more queues.** Banked resources are low after the TC purchase; unopened items are a separate budget. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
-**Move on when:** TC 17 is collected, the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
+**Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
 
-## Civilization — reach Town Center 17
+## Civilization — advance from Town Center 17
 
-1. **Complete the current milestone.** Market 16 is complete and the TC 17 prerequisite chain is satisfied. Do not rebuild the old TC 15–16 checklist.
+1. **Begin the TC 17 consolidation phase.** The city upgrade is complete; Market 16 remains the last confirmed level. Spend on the next useful gate rather than repeating completed prerequisites.
 2. **Use the unlock immediately.** Add Josephine to the combat formation after returning troops can be edited. Recheck displayed capacity and matching bonuses with three heroes; the TC capacity component is not the full march capacity.
 3. **Keep Egyptians for this phase.** Existing investment and the archer plan are sufficient reasons to stay; a civilization switch is not the current bottleneck. Reconsider only for a clearly available benefit worth the actual switch cost.
 4. **Prepare TC 18 through Walls 17 and Stable 17.** Use this as the planning route; follow any additional requirement shown in your current city. The TC 18 building alone needs about 3M each wood, food, stone and gold, with prerequisite upgrades added separately.
@@ -27,8 +27,8 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 ## Economy — fund your next unlock
 
 1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 17 is excluded because it is paid.
-2. **Use the three gathering teams continuously.** Cleopatra/Nino show 60% gathering bonus, Darius/Narses 55%, Josephine/Rani 13%. Use the stronger gathering teams on the largest current deficits; these bonuses apply to all resource types and do not fix a team permanently to wood or stone.
-3. **Upgrade march 4 economically.** Raise Derrick to 25, equip Efficient Harvest, and use Josephine/Derrick archers if TC 17 is still running. After Josephine joins the combat trio, use Derrick/Rani archers. Keep the established gatherers at 25.
+2. **Use the three gathering teams continuously.** Cleopatra/Nino show 60% gathering bonus, Darius/Narses 55%, Derrick/Rani 40%. Use the stronger gathering teams on the largest current deficits; these bonuses apply to all resource types and do not fix a team permanently to wood or stone.
+3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Derrick/Rani archers are selected with zero troops; assign units, save and dispatch. Keep the established gatherers at 25.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
 5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Recheck remaining items before planning TC 18; the bank does not measure the entire treasury.
 6. **Keep villagers productive.** No idle villagers are recorded. Reassign from a less urgent job when a new useful production slot opens. Market staffing raises exchange capacity; trade only when the actual rate solves a shortage better than gathering.
@@ -44,7 +44,7 @@ T3 archers and the fourth march are already unlocked. The next phase is **consol
 2. **Finish Research Speed 1 from its last recorded 4/5 to 5/5**, if still unfinished. Follow with Building Speed 1 from 4/5 to 5/5. These early permanent improvements support the long city and research queues ahead. The saved University level already exceeds their early gate.
 3. **Continue Archers’ Attack 2 to 3/5.** This is the researched prerequisite route to Advanced Archers. Check its building gate and full unlock quote before accelerating; buy only the University upgrades that the route actually needs.
 4. **Unlock Advanced Archers when its whole route and a useful promotion batch are affordable.** Until then, T3 archers remain the working force. Do not spend the entire resource reserve unlocking a tier you cannot field or heal.
-5. **Train or promote enough healthy archers for the active combat march.** The current Mulan/Attila deployment is 20,930/25,500, a gap of 4,570 before the third hero changes capacity. Check healthy stock on return before ordering more; deployed totals are not the whole inventory.
+5. **Train or promote enough healthy archers for the active combat march.** The selected combat trio has 31,504/33,200 archers, a gap of 1,696. Check healthy stock and march 4’s gathering needs before ordering more; editor counts are not the whole inventory.
 6. **Improve archer defense or health further when wounds justify it.** A specific damaging matchup can move survivability ahead of the next attack purchase. Do not equalize every class’s Attack 2 for appearance.
 7. **Keep backup pikes inexpensive.** Joan 25/Wu Wei 25 is the developed cavalry-counter option. Add production only for repeated alliance demand or a specific task; keep the main funding route on archers.
 
@@ -52,11 +52,11 @@ T3 archers and the fourth march are already unlocked. The next phase is **consol
 
 ## Heroes — combine your investment at TC 17
 
-**Recommended default after the unlock: Mulan 40 → Josephine 30 → Attila 38, with archers.** All three support the same unit/style plan. Attila supplies all-hero double attacks; both Mulan’s follow-ups and Josephine’s damage/recovery benefit from normal attacks. Josephine’s three completed stars and Warcry 10 are substantial current investment.
+**Recommended default with the third slot available: Mulan 40 → Josephine 30 → Attila 38, with archers.** All three support the same unit/style plan. Attila supplies all-hero double attacks; both Mulan’s follow-ups and Josephine’s damage/recovery benefit from normal attacks. Josephine’s three completed stars and Warcry 10 are substantial current investment.
 
-Mulan leads because her level-40 commander milestone is already reached and fits the offensive plan. This is a practical default using owned development, not proof that today’s Mulan/Attila pair beats Josephine/Rani. Josephine/Rani show 291,038 power with 10,574 T3 archers; Mulan/Attila show 131,842 with 20,930. Treat the difference seriously, but do not turn displayed power into a damage multiplier or add pair powers to predict the trio.
+Mulan leads because her level-40 commander milestone is reached and fits the offensive plan. Josephine and Attila are now selected as supports. The editor shows 370,359 power, 90% Troop Bonuses and Epic compatibility; these support the intended matching formation, but do not guarantee a particular damage result.
 
-1. Keep both current pairs until the slot and Derrick are ready; Josephine/Rani remain a valid developed combat option before the transition.
+1. Keep the selected trio and save it when ready; deployment is not confirmed. Derrick/Rani is selected separately and needs troops before it can gather.
 2. Move Josephine into the trio without resetting her useful combat talents. Only the first hero uses its commander skill; supports still contribute their signature, equipped skills and applicable talents.
 3. Keep Sunder on Josephine and Armor Piercer/Infuriation on Mulan and Attila. Check overlapping debuffs before claiming that duplicate effects stack; do not purchase replacements merely to copy an advanced build.
 4. Use a comparable battle report to resolve a specific costly matchup or leader choice. Match troop count, tier and target; compare damage, recovery, wounds and reward. An exhaustive partner trial is unnecessary before adopting the compatible trio.
@@ -66,13 +66,13 @@ Mulan leads because her level-40 commander milestone is already reached and fits
 
 ## Hero spending — the next useful upgrades
 
-1. **XP first goes to Derrick 25 for the economy transition.** Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund twelve heroes because four third slots become available.
+1. **Hold Derrick at 25; his economy unlock is complete.** Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund twelve heroes because four third slots become available.
 2. **After the trio is working, Josephine 38 is the next combat XP candidate** for Infuriation and the second customizable slot. Fund it when you can equip and improve the skill; do not automatically push her to 40 for a commander skill that is inactive in support.
 3. **Use shared skill points on active effects.** First consider useful ordinary gathering ranks on the two established teams; then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and equipped follow-ups remain offensive candidates. Buy one useful rank, read the improvement, and reassess.
-4. **Secure Derrick’s economy skill before optional scroll Advances.** Cleopatra’s Efficient Harvest Advance gives 15.40% → 17.20%; Darius’s gives 15.75% → 17.55%. Each costs 20 Epic Scrolls; the shared 31 funds one. Keep any material needed to equip Derrick first. Once that skill is secured, default to Cleopatra for an optional Advance while her team handles the largest ongoing deficit; choose Darius instead when his gathering workload is greater. The gain is modest, so this does not outrank the new gathering skill or an important combat unlock.
+4. **Keep scroll Advances optional.** Cleopatra’s Efficient Harvest Advance gives 15.40% → 17.20%; Darius’s gives 15.75% → 17.55%. Each costs 20 Epic Scrolls; the last recorded 31 would fund one, but scroll stock has not been refreshed. Derrick’s Efficient Harvest 10 is already equipped. With enough current stock, default to Cleopatra for an optional Advance while her team handles the largest ongoing deficit; choose Darius instead when his gathering workload is greater. The gain is modest, so this does not outrank an important combat unlock.
 5. **Leave Rapid Gathering Advance pending.** Nino and Narses each offer 8.20% → 9.70% for 20 Rare Scrolls, but shared Rare stock is 0. Ordinary skill-point levels are separate purchases.
 6. **Save medals for the formation you field.** Josephine has 22/25 for the next step, three short; that is not the whole fourth-star cost, and its damage-reduction effect remains locked. Do not spend universal medals merely because one step is close.
-7. **Keep later pools on hold.** Level 56 choices are possible under the shown cap 65, but they require a complete XP and skill plan. No blanket level 56 rush, gatherer awakening, new legendary project or talent reset is part of this phase.
+7. **Keep later pools on hold.** Derrick’s shown cap is 70; other heroes retain their last recorded caps. Level 56 choices still require a complete XP and skill plan. No blanket level 56 rush, gatherer awakening, new legendary project or talent reset is part of this phase.
 
 **Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the purchase delays the economy transition or recovery. No universal skill level 5, 10 or 15 target applies.
 
@@ -121,8 +121,8 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 
 |Phase|Default work|Completion condition|
 |---|---|---|
-|Finish the paid unlock|Collect TC 17 and health rank 4; keep three gatherers working.|Third hero slot available and research free for the next useful purchase.|
-|Consolidate at TC 17|Derrick 25, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
+|Use the completed city unlock|Assign the developed third hero; collect health rank 4 when complete.|One combat trio and research free for the next useful purchase.|
+|Consolidate at TC 17|Derrick/Rani gathering, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
 |Advance the city and archers|Walls/Stable 17 → TC 18; Attack 2 rank 3 → Advanced Archers when gates and promotion are funded.|New capacity or tier can be used immediately.|
 |Extend the proven formation|Josephine 38, useful skills and compatible gear; survivability where wounds demand it.|The next improvement pays for the content being played.|
 |Expand later|Further TC gates, wider tier research or a second combat army.|Repeated demand and surplus economy justify the full route.|
