@@ -11,7 +11,7 @@ Use 16d 03h 28m building and 9d 06h 27m research stock for useful funded transit
 3. Fund the next useful purchase before finishing the timer.
 4. Use construction items for buildings, research items for research and universal items for a justified remainder.
 
-A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC 16 and Hospital 15 are complete; Walls and Market are 15. Accelerate only a useful funded prerequisite or needed promotion; keep the next purchase funded.
+A timer finished into an idle queue gives less value than a timer finished into the next important prerequisite. TC 16 and Market 16 are complete; TC 17 is paid and upgrading with 12/12 help. Accelerate only a useful funded prerequisite or needed promotion; keep the next purchase funded.
 
 ## Get more from gathering
 

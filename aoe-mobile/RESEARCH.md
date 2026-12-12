@@ -1001,3 +1001,19 @@ Five user-identified Rani Durgavati images inspected; account facts replaced in 
 - IMG_7873:Sunder4equippedslot1,activation20%,after-normal-attackMightdamageandrouteffectMightdamageeachsecond3s,numericdamage/nextleveleffectunshown. ArmorPiercermarkedNO.2butlocked,notactive. Bloodthirst,SpiritedPursuit,King’sBlade,Warrior’sHymnlocked. Advancebuttonnotopened;noquote/refund/transfer/complete skillstarstateinferred.
 
 KeepRani25withJosephineforcurrentgathering,thenDerrickasplannedTC17transition. Sunder/WarriorQueenarecombat effects,notgatheringspeed. Hero38forArmorPiercerconditionalonactualcombatneed;noautomatic40target, universalmedal purchase or gear spend for economy. Exact new namedtalentrouteunshown; no screenshots requested for routine standardcosts. Sharedstock54.4Kpointsand7,697,500XPunchanged; no gains duplicated. Other accountfieldsunchanged.
+
+## December 12 current city, military and deployment replacement
+
+Seven user images inspected directly; no new outside mechanics needed. Replaces current snapshots and dependent instructions, without a progress log in account/action files.
+
+IMG_7874:power1,085,623,stamina100/100,merits31,TC16,ImperialAge,Egyptians,FLGunchanged. IMG_7875:TC16→17paidandupgrading,remaining1d07:38:26,help12/12;Market16/16green. Walls>=16 follows from startedTC17prerequisites,exactpanelunshown.2.3Meachdisplayedrequirementalready paid; no new deficit. Hero-slot and capacity previews not active until collection. Bank23.6Kwood25.6Kfood19.2Kstone22.4Kgold;silvercurrency15,860unlabelled,retaincurrencyidentitylimitratherthanassertEmpireCoinstock. Items/speedups/VIPXPunrefreshed.
+
+IMG_7880:Military24/71;Attack2archer1/5complete;ArcherHealth1still3/5withrank4running07:49:45. OtherHealth1nodes3/5,Deploy1complete1/1,otherAttack2nodes0/5. Researchpaid,helpunshown. Do not inferHealth4completefromelapsedtime or rebuyAttack1.
+
+IMG_7876:march1Mulan40→Attila38,T3archers20,930/25,500,power131,842,load1,805,213,siege59,gatherbonus13%,40%matching,Excellent. TargetAllianceLegion(1254,168),explicitInRallyBattle. No result,wounds,PvE/PvPclassification,rallyleaderrole or healing inferred. Gap4,570toselectedcapacity,availabilityunknown.
+IMG_7877:march2Darius25→Narses25,11,061/19,900cavalry,power107,929,load912,008,gather55%,siege71,target(1349,211),gathering. III/IIselectorsnotexactmix.
+IMG_7878:march3Cleopatra25→Nino25,11,061/19,900swords,power86,580,load912,008,gather60%,siege60,target(1363,192),gathering. III/IIselectorsnotexactmix.
+IMG_7879:march4Josephine30→Rani25,T3archers10,574/20,900,power291,038,load912,008,gather13%,siege103,target(1342,201),explicitgathering despite unrelatedredicononmarch1sidebar. Allthirdslotsstilllocked17. Loadnotcargo/resourcetype.
+Sumdeployed53,626=20,930+11,061+11,061+10,574;archers31,504. No fullinventory/remainingcitadel/casualtyinference.
+
+Combatguidancecorrectionfromuserchallenge:Josephine/Rani’shigherdisplayedpowerisarealaccountsignal;Mulan/Attilapublishedsynergyanddevelopmentplanarenotproofthatthiscurrentpairwins. Nowunitcountsalsodiffer;do notconvertpowerintodamageorattributechange to a specific skill. Preservetwoarcherpairs,stopautomaticMulan-firstskillallocationandrequestonlyarelevantbattlecomparisonforanactualcostlychoice,notexhaustivepartnerrotation. KeepDerrick25planconditionaloneconomyuseandpreserveJosephine/Raniaslegitimatecombatoption;TC17trioisfuturecompatiblerecommendation,notmandatorydismantling. Nopurchasesorherochangesinferred.

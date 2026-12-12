@@ -6,9 +6,9 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 
 |Priority|Action|Next milestone|
 |---|---|---|
-|Construction|TC 16 complete; Walls and Market are 15. Price their 15 → 16 requirements.|Town Center 17 prerequisites|
-|Army|Mulan/Attila have 6,261/25,500 T3 archers; replenish from current stock before combat.|Useful T3 main formation|
-|Research|Archers’ Attack 2 rank 1 paid and running; all four Health 1 nodes 3/5 and Deployable Troops 1 complete.|Collect archer improvement; use fourth march|
+|Construction|TC 17 paid and upgrading, 1d 07:38:26 last shown, help 12/12.|Collect TC 17; use third slot|
+|Army|Mulan/Attila have 20,930/25,500 T3 archers; replenish from current stock before combat.|Useful T3 main formation|
+|Research|Archers’ Attack 2 rank 1 complete; Archers’ Health 1 rank 4 paid and running; other three Health 1 nodes 3/5 and Deployable Troops 1 complete.|Collect archer improvement; use fourth march|
 |Economy|Gather wood/stone for the next quoted purchase; keep full productive assignments and use Market capacity only when needed.|Funded requirements and recovery|
 |Heroes|Mulan 40 + Attila 38 for damage, Josephine for recovery. Use 54.4K shared skill points selectively; shown cap 65 permits planning later skills.|One strong pair; no mass reserve leveling|
 
@@ -24,40 +24,33 @@ Follow the Progression guide for the full sequence. Use these decisions when two
 |Blocker|Do this next|
 |---|---|
 |Town Center needs another building|Follow that building’s prerequisite chain using a free construction queue|
-|T3 force is too small|Check current available T3 stock and wounded; replenish the main 6,261/25,500 formation before buying more troops.|
+|T3 force is too small|Check current available T3 stock and wounded; replenish the main 20,930/25,500 formation before buying more troops.|
 |One resource is short|Gather that resource and open enough matching or shared chests to cover the ready purchase|
 |An upgrade would consume recovery resources|Wait, gather or choose a cheaper useful step|
 |A hero plan needs level 56|Shown cap 65 permits planning it; inspect the actual selected hero’s lock, XP stock and useful skill before spending.|
 |No useful funded follow-up is ready|Let the current timer run; save speedups|
-|Construction queue is free, but immediate TC requirements cannot advance|Price Walls 16 or Market 16 and their prerequisites, then an actual archer/research lock. Preserve TC 17 and recovery funds; leave it idle if optional spending would delay them.|
+|Construction queue is free, but immediate TC requirements cannot advance|TC 17 is already running. Price only a useful new building or archer/research requirement; preserve recovery funds and avoid optional spending merely to occupy a queue.|
 |Training queues are idle|Train or promote only troops needed for a useful formation|
 
 ## Next city session
 
-1. TC 16 is complete. Walls and Market are 15; price and fund one 15 → 16 prerequisite for TC 17.
-2. Hospital 15 is complete. Price Walls 16 and Market 16 after checking their current requirements and the city cap.
-3. Reserve 2.3M of each resource for TC 17 itself, plus prerequisite costs and recovery.
-4. Inspect the hood forge result and House when collected; their old timers do not establish completion.
-5. Check Task Mobilization readiness and useful remaining timers before activation.
+1. TC 17 is paid and upgrading, last shown 1d 07:38:26 with 12/12 help. Accelerate only for a useful completion; do not fund the same cost again.
+2. Market 16 is complete and the started TC satisfies its prerequisite chain. Walls are at least 16; no repeated prerequisite purchase.
+3. Bank is 23.6K wood, 25.6K food, 19.2K stone and 22.4K gold. Keep recovery funded; items/chests and speedups are not refreshed.
+4. Collect TC 17 before assigning a third hero. Preserve both developed archer pairs until the chosen formation and economy replacement are ready.
+5. House and hood forge states remain unrefreshed; do not infer their completion from time elapsed.
 
-**Move on when:** a useful TC 17 prerequisite is funded.
-
-## Use the stored development reserve
-
-1. Price Walls 16 or Market 16. Current bank is 540K wood, 122K food, 143K stone and 35K gold; item/chest inventories are not refreshed, so combined totals are unknown. TC 16 and current archer research are already paid.
-2. Building and research speedups are 19d 06h 21m and 15d 09h 31m. Stocks are last recorded; use only for funded new steps after available help.
-3. Keep universal and healing items available for justified needs. Do not buy more troop resources merely to repeat completed archer promotions.
-4. TC 16 is complete; inspect the hood forge result; Hospital 15 is confirmed complete. No other timer completion is inferred.
+**Move on when:** TC 17 is collected and the third slot is used for the intended job.
 
 ## Next research session
 
-1. Keep paid Archers’ Attack 2 rank 1 running; last shown 08:10:08, current completed rank 0/5. Obtain available help before research speedups, then collect when complete.
+1. Keep paid Archers’ Health 1 rank 4 running; last shown 07:49:45, current completed rank 3/5; Attack 2 is complete at 1/5. Obtain available help before research speedups, then collect when complete.
 2. Leave all four Health 1 nodes at 3/5 and Deployable Troops 1 at completed 1/1; no purchase remains for the fourth-march unlock.
 3. Keep Josephine 30 + Rani 25 gathering in the fourth slot, alongside the main archers and two dedicated gathering pairs. No reserve leveling is needed to fill this already working slot.
 4. Use current available T3 archers; full troop inventory is not refreshed. Check the actual formation and hospital before further combat spending.
 5. Keep TC 17 prerequisites and recovery funded; choose the next research only after the active result is collected.
 
-**Move on when:** all four marches stay productive and paid archer research is collected.
+**Move on when:** the three gathering marches stay productive and the rally march has sustainable recovery and paid Archers’ Health 1 rank 4 research is collected.
 
 ## Next hero session
 
