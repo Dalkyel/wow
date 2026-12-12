@@ -15,8 +15,8 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Derrick 25 complete; hold his further XP. Josephine 38 conditional on active support use. Current shared tome stock not refreshed.|
-|Skill points|About 54.6K shared. Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
+|XP tomes|Derrick 25 complete; hold his further XP. Kaso 25/Rapid Gathering 10 complete for march 4; Léo later. Josephine 38 conditional on active support use. Current shared tome stock not refreshed.|
+|Skill points|About 54.1K shared. Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
 |Epic Skill Scrolls|31 last recorded, not refreshed after Derrick’s development. One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
 |Rare Skill Scrolls|0; Nino/Narses Rapid Gathering Advances each need 20 and remain pending.|
 |Legendary Skill Scrolls|Stock unconfirmed. Save for a selected active skill’s actual unlock/Advance bill.|
@@ -38,7 +38,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |TC 17 combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
 |Economy cavalry|Darius/Narses.|25 each; Efficient Harvest/Rapid Gathering.|
 |Economy swords|Cleopatra/Nino.|25 each; Efficient Harvest/Rapid Gathering.|
-|Economy archers after transition|Derrick/Rani.|Derrick 25 with Efficient Harvest 10 equipped; Rani stays 25.|
+|Economy archers|Derrick/Rani/Kaso.|All 25; Efficient Harvest 10 and Rapid Gathering 10 equipped. Assign troops before dispatch.|
 |Cavalry counter|Joan/Wu Wei pikes.|Occasional task; no automatic new hero project.|
 
 Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
@@ -88,7 +88,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from 291,038 versus 131,842 power.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
 |Move Josephine away and leave the fourth march idle.|Derrick is ready; use Derrick/Rani when moving Josephine to the trio.|
-|Level twelve heroes to fill all third slots.|Fund one useful trio and three working gathering teams.|
+|Level twelve heroes to fill all third slots.|Fund the combat trio and working gathering teams; add Kaso 25 for a real gathering skill, not merely to fill a slot.|
 |Rush every hero to 40 or 56.|Buy the next specific active skill, talent or capacity benefit.|
 |Spend both gatherers’ 20-scroll Advances from 31 scrolls.|Choose one; Rare and Epic stocks are separate.|
 |Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|

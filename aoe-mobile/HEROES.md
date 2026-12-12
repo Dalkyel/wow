@@ -2,7 +2,7 @@
 
 Choose a useful formation first. Then spend XP, talent points and skill points on the heroes who make that formation work. The hero library covers 93 seasonal entries and 38 previews; inclusion does not mean a hero is available on your server or belongs in your account.
 
-The current 23-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
+The current known roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
 
 ## Start here — choose who gets resources
 
@@ -104,7 +104,7 @@ For the fourth economy march, King Derrick 25 with Efficient Harvest 10 equipped
 
 ## Spend skill points where they work
 
-Dalkyel's priority is the planned Mulan/Josephine/Attila formation and useful economy skills on working marches; Derrick 25 is complete with Efficient Harvest 10 equipped; hold further economy XP. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
+Dalkyel's priority is the planned Mulan/Josephine/Attila formation and useful economy skills on working marches; Derrick 25 is complete with Efficient Harvest 10 equipped; hold Derrick’s further XP; Kaso 25/Rapid Gathering 10 is complete; hold his further gathering XP. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
 
 ### Step 1 — identify the skill system
 
@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Dalkyel’s selected combat formation is Mulan 40 → Josephine 30 → Attila 38, archers: 31,504/33,200 units, power 370,359, 90% Troop Bonuses and Epic compatibility. March 4 selects Derrick 25 → Rani 25 with 0/21,400 archers and 40% gathering bonus. The trio and pair are now visible editor configurations, not confirmed saved deployments. Darius/Narses and Cleopatra/Nino remain gathering. Fund useful active skills rather than adding third heroes to every economy march.
+Dalkyel’s selected combat formation is Mulan 40 → Josephine 30 → Attila 38, archers: 31,504/33,200 units, power 370,359, 90% Troop Bonuses and Epic compatibility. March 4 selects Derrick 25 → Rani 25 → Kaso 25 with 0/26,600 archers and 50% gathering bonus. The trio and pair are now visible editor configurations, not confirmed saved deployments. Darius/Narses and Cleopatra/Nino remain gathering. Fund useful active skills rather than adding third heroes to every economy march.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -252,4 +252,8 @@ Rani is 25/65, XP 57,900/86,500, capacity 5,200, zero full stars and skills 15/4
 
 ## Dalkyel’s King Derrick setup
 
-King Derrick is 25/70, XP 0/86,500, capacity 5,200, with zero completed stars and partial Rank I progress. Skills are 15/1/10/locked: Efficient Harvest 10 equipped, Sunder/slot 2 locked; Windfall and the other advanced pool choices locked. Gathering activation is 100%, not a +100% speed bonus; exact speed percentage and Advance quote are unshown. Mastery 1/1, immediately-left node 2/2 with unconfirmed name, immediately-right and two lower branch nodes 0/2; blue-star balance 0. Four gear slots empty. Next medal step gives +1 Might, medals 2/3; Rank I’s Grace and Blessings activation +3% remains locked. Hold 25 and pair with Rani 25 using archers for gathering. The editor shows Derrick leading Rani, 0/21,400 archers, load 0, gathering bonus 40% and an empty third slot; save/deployment not confirmed. No reset or medal spending is needed for this job.
+King Derrick is 25/70, XP 0/86,500, capacity 5,200, with zero completed stars and partial Rank I progress. Skills are 15/1/10/locked: Efficient Harvest 10 equipped, Sunder/slot 2 locked; Windfall and the other advanced pool choices locked. Gathering activation is 100%, not a +100% speed bonus; exact speed percentage and Advance quote are unshown. Mastery 1/1, immediately-left node 2/2 with unconfirmed name, immediately-right and two lower branch nodes 0/2; blue-star balance 0. Four gear slots empty. Next medal step gives +1 Might, medals 2/3; Rank I’s Grace and Blessings activation +3% remains locked. Hold 25 and pair with Rani 25 using archers for gathering. The editor shows Derrick leading Rani then Kaso, 0/26,600 archers, load 0, gathering bonus 50% and all hero slots filled; save/deployment not confirmed. No reset or medal spending is needed for this job.
+
+## Kaso and Léo — additional gathering support
+
+Kaso is 25/70, XP 8,500/86,500, capacity 5,200, skills 15/1/10/locked. Rapid Gathering 10 is equipped with 100% activation; exact individual speed percentage unshown. Other customizable skills remain locked. Zero completed stars, partial Rank I; next step +1 Might, medals 0/3, first-rank Tempered Blade activation +2.5% locked. Gear empty; talent allocation not reopened. Shared skill points 54.1K. Selected third in Derrick/Rani/Kaso archers, 0/26,600 units, gathering bonus 50%, matching bonus 75%, Excellent compatibility, power 79,747. Assign troops and dispatch; hold Kaso at 25. Léo remains 1/70 with gathering slot locked and is an optional later economy candidate.

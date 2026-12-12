@@ -15,7 +15,7 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Marches / heroes|4 formation slots; marches 2–3 gathering, march 1 trio selected in editor, march 4 Derrick/Rani selected with 0 troops; third slot available|
 |Stamina / merits|71 natural inferred from 141 total minus 70 in items; cap last confirmed 100. Merits 31|
 |Banked wood / food / stone / gold|Exact open-bank balances not reopened; total including fixed items 4.54M / 6.45M / 4.27M / 3.48M, rounded|
-|Shared skill points|About 54.6K|
+|Shared skill points|About 54.1K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
 Resource totals and speedup stocks are refreshed. Open-bank amounts are not separately displayed and cannot be recovered exactly by subtracting rounded totals. Resource totals already include fixed packs; the Custom Resource Chest is a separate 71M shared displayed pool, not 71M per resource. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after Derrick’s development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
@@ -130,11 +130,11 @@ Latest editors show the combat trio selected and Derrick/Rani selected in march 
 |1: Mulan 40 → Josephine 30 → Attila 38|31,504 / 33,200|Skilled Archers, III|13%|2,717,220|370,359|Editable configuration; save/deployment not confirmed|
 |2: Darius 25 → Narses 25|11,061 / 21,400|Skilled Cavalry; III/II selectors, exact mix unshown|55%|912,008|107,929|Resource Point (1349,211), gathering|
 |3: Cleopatra 25 → Nino 25|11,061 / 21,400|Skilled Swordsmen; III/II selectors, exact mix unshown|60%|912,008|86,580|Resource Point (1363,192), gathering|
-|4: Derrick 25 → Rani 25|0 / 21,400|Skilled Archers selected; no units assigned|40%|0|70,641|Editable configuration; save disabled, not deployed|
+|4: Derrick 25 → Rani 25 → Kaso 25|0 / 26,600|Skilled Archers selected; no units assigned|50%|0|79,747|Editable configuration; save disabled, not deployed|
 
-March 1 shows 90% Troop Bonuses and Epic compatibility. Marches 2–4 show 40% and Excellent compatibility. Third slots are open: filled in march 1 and empty in marches 2–4. Only the leader’s commander skill is active; support commander labels are greyed. Load is carrying capacity, not cargo. March 1 siege is 135; march 2 is 71, march 3 is 60, and march 4 is 0 with zero troops. Auto Activate is checked on all four. Auto Replenish is checked in editable marches 1 and 4 and greyed in deployed marches 2–3; this does not guarantee available troops or automatic dispatch.
+March 1 shows 90% Troop Bonuses and Epic compatibility. Marches 2–3 show 40% and Excellent compatibility; march 4 shows 75% and Excellent. Third slots are open: filled in marches 1 and 4 and empty in marches 2–3. Only the leader’s commander skill is active; support commander labels are greyed. Load is carrying capacity, not cargo. March 1 siege is 135; march 2 is 71, march 3 is 60, and march 4 is 0 with zero troops. Auto Activate is checked on all four. Auto Replenish is checked in editable marches 1 and 4 and greyed in deployed marches 2–3; this does not guarantee available troops or automatic dispatch.
 
-March 1’s remaining editor capacity is 1,696 archers. Check available healthy stock and the gathering allocation before training or topping up; do not reduce the ready combat force merely to fill march 4 to capacity. March 4 needs enough compatible troops for the chosen node, then saving and dispatch; its 40% gathering bonus is not evidence of an active gathering trip. Do not treat all 53,626 units displayed across the editors as deployed or as the full army inventory. Resource types, remaining node quantities and cargo are unshown.
+March 1’s remaining editor capacity is 1,696 archers. Check available healthy stock and the gathering allocation before training or topping up; do not reduce the ready combat force merely to fill march 4 to capacity. March 4 needs enough compatible troops for the chosen node, then saving and dispatch; its 50% gathering bonus is not evidence of an active gathering trip. Do not treat all 53,626 units displayed across the editors as deployed or as the full army inventory. Resource types, remaining node quantities and cargo are unshown.
 
 Last recorded training speed 31.5%, batch capacities swords 730/pikes 830/cavalry 730/archers 780, hospital capacity 120,000 and healing speed 12% are not refreshed after city progression. Do not size the current production or free hospital space from them. Previous combat bonuses are superseded by new Health research; final bonuses need a current detail panel.
 
@@ -146,7 +146,7 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 
 ## Hero roster
 
-23 owned heroes, including Miyamoto Musashi at level 1. His panel shows cap **65**; check the selected main hero before committing to a level 56 route. Skill points: **about 54.6K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
+24 confirmed owned heroes, including Miyamoto Musashi at level 1. His panel shows cap **65**; check the selected main hero before committing to a level 56 route. Skill points: **about 54.1K**, shared across heroes. Other hero levels and skills retain their last saved values where not reopened. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. “Locked” is not an unequipped learned skill. Stars count complete gold stars only; partial rank progress is not quantified.
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
@@ -168,7 +168,8 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 |Yi Sun-shin|Legendary|1|0|1 / 1 / locked / locked|Archer Tactician|
 |Sejong the Great|Legendary|1|0|1 / 1 / locked / locked|Cavalry Marshal|
 |Cui Ruyi|Epic|1|0|1 / 1 / locked / locked|Archer Warrior|
-|Léo|Epic|1|0|1 / 1 / locked / locked|Pike Marshal|
+|Kaso|Epic|25|0; partial Rank I|15 / 1 / 10 / locked|Cavalry/Archer Warrior|
+|Léo|Epic|1|0; partial Rank I|1 / 1 / locked / locked|Pike Marshal|
 |King Derrick|Legendary|25|0; partial Rank I|15 / 1 / 10 / locked|Sword/Archer Warrior|
 |Leonidas I|Legendary|1|0|1 / 1 / locked / locked|Pike Warrior|
 |Hammurabi|Legendary|1|0|1 / 1 / locked / locked|Sword Warrior|
@@ -204,7 +205,7 @@ Attila is 38/65, XP 500/160,500, capacity 7,800 and zero completed stars. Comman
 
 Attila’s next advance preview shows +2 Might and 0/3 Attila Medals for the next step. His first completed-star Annihilator evolution remains locked: when Annihilator activates, increase the commander’s Might by 50 (Might bonus) for 3s. Do not count that effect as active, assume a three-medal whole-star price or infer universal medal stock. His hero level 40 automatically upgrades commander skill 15 → 20, but that commander skill does not apply while Mulan leads. Mulan 40 is complete; Attila holds at 38 in the support role unless a distinct benefit justifies further levels. Remaining XP to Attila 39 is 160,000; the next step to 40 is unshown.
 
-Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1. Mastery upper-right small node is 1/2 and immediately-right is 0/2; four adjacent Intrepid branch nodes show 0/2. Their exact names, effects and costs are unshown and are not identified from icons. His displayed blue-star balance is 2, separate from Mulan’s displayed 0 and the shared 54.6K skill points. Read the currency and node tooltip before prescribing exact spending; no reset is recommended.
+Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1. Mastery upper-right small node is 1/2 and immediately-right is 0/2; four adjacent Intrepid branch nodes show 0/2. Their exact names, effects and costs are unshown and are not identified from icons. His displayed blue-star balance is 2, separate from Mulan’s displayed 0 and the shared 54.1K skill points. Read the currency and node tooltip before prescribing exact spending; no reset is recommended.
 
 Mulan leads Josephine then Attila in the editable combat formation, 31,504/33,200 T3 archers, load 2,717,220, gathering bonus 13%, power 370,359 and matching bonus 90%. Save/deployment unconfirmed. Current shared XP-tome inventory is unconfirmed after Derrick’s development.
 
@@ -225,13 +226,13 @@ Military Tactics Mastery is 1/1. Upper-right and immediately-right small nodes a
 
 All four gear slots are empty. Next hero advancement step shows +1 Might and Rani Durgavati Medals 0/3; three short for this step, not a complete first-star bill. First-star Warrior Queen Might-increase enhancement of 30 points remains locked. Universal legendary medal stock is unshown. XP to level 26 is 28,600. Hero 40 automatically upgrades commander skill 15 → 20; no gathering benefit is established and the commander skill does not apply in a support position.
 
-Keep Rani at 25 with Derrick for march 4 gathering; both portraits show march 4 markers. Consider hero 38 for Armor Piercer only for a defined active combat role, not for gathering. Shared skill points are about 54.6K. Current shared XP-tome inventory is unconfirmed after Derrick’s development. No troop-editor counts, combat trio assignment or exact material spend inferred.
+Keep Rani at 25 with Derrick for march 4 gathering; both portraits show march 4 markers. Consider hero 38 for Armor Piercer only for a defined active combat role, not for gathering. Shared skill points are about 54.1K. Current shared XP-tome inventory is unconfirmed after Derrick’s development. No troop-editor counts, combat trio assignment or exact material spend inferred.
 
 ## Josephine’s current setup
 
 Josephine is 30/65, XP 17,800/112,500, individual capacity 6,200, three completed stars with partial Rank IV progress unquantified. Commander/signature/customizable levels are 15/10/2/locked. Sunder 2 is confirmed equipped in slot 1: 20% activation, after a normal attack deals Might damage and inflicts rout that deals Might damage each second for 3s. Exact numeric damage and next-level effects are unshown. Infuriation is marked for locked slot 2, not active; Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack are also locked. Warcry remains 10; ordinary Sunder leveling and skill Advance are separate purchases.
 
-Military Tactics Mastery is 1/1. The top adjacent small node shows 1/2, immediately-right 0/2, and two lower branch nodes 0/2; small-node names/effects are unshown. The lower central node is partially visible and active but its name/rank is not established by this view. Displayed blue-star balance is 1, separate from the shared 54.6K skill points. Do not infer all talent ranks from lit icons, total points or a new named route; keep her combat allocation without a reset.
+Military Tactics Mastery is 1/1. The top adjacent small node shows 1/2, immediately-right 0/2, and two lower branch nodes 0/2; small-node names/effects are unshown. The lower central node is partially visible and active but its name/rank is not established by this view. Displayed blue-star balance is 1, separate from the shared 54.1K skill points. Do not infer all talent ranks from lit icons, total points or a new named route; keep her combat allocation without a reset.
 
 All four gear slots are empty. Next hero advancement step shows +2 Might and Josephine Medals 22/25, three short for that step, not the entire fourth-star bill. Rank IV’s 2.5% troop damage reduction remains locked. Universal legendary medal stock is unshown. XP to level 31 is 94,700. Level 40 automatically upgrades commander skill 15 → 20; that leader-only milestone is not required for her future support role under Mulan.
 
@@ -287,10 +288,16 @@ VIP 6 contributions are building speed 3%, gathering speed 8%, each resource pro
 
 ## Four-march development policy
 
-King Derrick 25 → Rani 25 is selected in march 4 with Skilled Archers, 0/21,400 units, 40% gathering bonus and 70,641 power. Derrick’s Efficient Harvest 10 is equipped. Assign troops for the intended node, save and dispatch; the empty editor is not a productive gathering march. Mulan 40 → Josephine 30 → Attila 38 is selected in march 1, 31,504/33,200 T3 archers, 90% bonus and Epic compatibility; save/deployment remain unconfirmed. Keep the two established gathering pairs at 25 and leave their third slots empty until a useful funded partner justifies the cost. Hold Derrick at 25.
+King Derrick 25 → Rani 25 → Kaso 25 is selected in march 4 with Skilled Archers, 0/26,600 units, 50% gathering bonus, 75% Troop Bonuses, Excellent compatibility and 79,747 power. Derrick’s Efficient Harvest 10 is equipped. Assign troops for the intended node, save and dispatch; the empty editor is not a productive gathering march. Mulan 40 → Josephine 30 → Attila 38 is selected in march 1, 31,504/33,200 T3 archers, 90% bonus and Epic compatibility; save/deployment remain unconfirmed. Keep the two established gathering pairs at 25 and retain Kaso 25 with Rapid Gathering 10 in Derrick/Rani as the completed gathering support; other economy third slots can wait. Hold Derrick at 25.
 
 ## King Derrick’s current setup
 
 Level 25/70; XP 0/86,500; individual capacity 5,200. Zero completed stars, with partial Rank I progress. Commander/signature/customizable skills 15/1/10/locked. Efficient Harvest 10 is equipped in slot 1, 100% activation, increases resource gathering speed; exact percentage is unshown. Sunder is marked for locked slot 2; Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement are locked. No scroll Advance cost or completed Advance is established.
 
-Military Tactics Mastery 1/1. Immediately-left small node 2/2, immediately-right 0/2 and two lower branch nodes 0/2; names are not established from icons. Upper-left node lit, other ranks unshown; lower central node locked. Blue-star balance 0. Four gear slots empty. Next hero Advance step +1 Might, King Derrick Medals 2/3; one short for the step, not a completed-rank price. Rank I’s Grace and Blessings activation-chance increase of 3% remains locked. Current shared skill points about 54.6K; XP-tome and scroll inventories not refreshed after development. Hold level 25 for gathering with Rani; no combat-signature, medal, gear or reset purchase required.
+Military Tactics Mastery 1/1. Immediately-left small node 2/2, immediately-right 0/2 and two lower branch nodes 0/2; names are not established from icons. Upper-left node lit, other ranks unshown; lower central node locked. Blue-star balance 0. Four gear slots empty. Next hero Advance step +1 Might, King Derrick Medals 2/3; one short for the step, not a completed-rank price. Rank I’s Grace and Blessings activation-chance increase of 3% remains locked. Current shared skill points about 54.1K; XP-tome and scroll inventories not refreshed after development. Hold level 25 for gathering with Rani; no combat-signature, medal, gear or reset purchase required.
+
+## Additional gathering candidates
+
+Kaso is 25/70, XP 8,500/86,500, capacity 5,200, skills 15/1/10/locked. Rapid Gathering 10 is equipped in slot 1 with 100% activation; exact standalone speed percentage and next upgrade/Advance quote unshown. Double Strike/slot 2, Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. Zero completed stars with partial Rank I progress; next step +1 Might, medals 0/3, Rank I Tempered Blade activation +2.5% remains locked. Four gear slots empty. Talents accessible but no allocation, node names or blue-star balance shown. XP to 26 is 78,000; shared tome inventory unrefreshed. Current shared skill points about 54.1K. Kaso’s portrait has march 4 marker; editor confirms him selected third in Derrick/Rani/Kaso, zero troops and no dispatch confirmed. Hold 25 and current gathering skill; no combat leveling or medal spending required.
+
+Léo remains last confirmed 1/70, XP 0/500, capacity 400, skills 1/1/locked/locked, talents locked until 20 and empty gear. He remains an optional later gathering candidate; no new leveling or spending is inferred.

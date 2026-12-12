@@ -5,10 +5,10 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 ## Start here — your next session
 
 1. **Save and field the selected combat trio when needed.** Mulan 40 → Josephine 30 → Attila 38 is configured with 31,504/33,200 T3 archers, 370,359 power and 90% matching bonus. Saving or deployment is not yet confirmed.
-2. **Put troops into march 4.** Derrick/Rani is selected with 0/21,400 archers and a 40% gathering bonus. Assign enough compatible troops for a suitable node, save and dispatch. Darius/Narses and Cleopatra/Nino are already gathering.
+2. **Put troops into march 4.** Derrick → Rani → Kaso is selected with 0/26,600 archers and a 50% gathering bonus. Assign enough compatible troops for a suitable node, save and dispatch. Darius/Narses and Cleopatra/Nino are already gathering.
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Last shown 07:49:45. Then finish the early economy speed research described below before the longer archer branch.
-4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. No further economy hero leveling is needed for this transition.
-5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani pair are configured. Keep Darius/Narses and Cleopatra/Nino; leave their third slots empty rather than funding unnecessary heroes.
+4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; hold both gatherers at 25.
+5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Keep Darius/Narses and Cleopatra/Nino; no further hero leveling is needed to dispatch march 4.
 6. **Fund the next purchase and healing before accelerating more queues.** Fixed resources including items cover the TC 18 building’s roughly 3M each base cost; include prerequisite upgrades and recovery before starting. Gold has the smallest fixed-resource margin. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
 **Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
@@ -27,7 +27,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 ## Economy — fund your next unlock
 
 1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 17 is excluded because it is paid.
-2. **Use the three gathering teams continuously.** Cleopatra/Nino show 60% gathering bonus, Darius/Narses 55%, Derrick/Rani 40%. Use the stronger gathering teams on the largest current deficits; these bonuses apply to all resource types and do not fix a team permanently to wood or stone.
+2. **Use the three gathering teams continuously.** Cleopatra/Nino show 60% gathering bonus, Darius/Narses 55%, Derrick/Rani/Kaso 50%. Use the stronger gathering teams on the largest current deficits; these bonuses apply to all resource types and do not fix a team permanently to wood or stone.
 3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Derrick/Rani archers are selected with zero troops; assign units, save and dispatch. Keep the established gatherers at 25.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
 5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Fixed totals are 4.54M wood, 6.45M food, 4.27M stone and 3.48M gold, plus a separate 71M shared choice pool. Gold is the first gathering priority while pricing the next route; switch to the actual largest deficit after prerequisite costs.
@@ -66,7 +66,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 ## Hero spending — the next useful upgrades
 
-1. **Hold Derrick at 25; his economy unlock is complete.** Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund twelve heroes because four third slots become available.
+1. **Hold Derrick and Kaso at 25; both economy unlocks are complete.** Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund every reserve; Kaso’s equipped gathering skill already serves the economy job.
 2. **After the trio is working, Josephine 38 is the next combat XP candidate** for Infuriation and the second customizable slot. Fund it when you can equip and improve the skill; do not automatically push her to 40 for a commander skill that is inactive in support.
 3. **Use shared skill points on active effects.** First consider useful ordinary gathering ranks on the two established teams; then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and equipped follow-ups remain offensive candidates. Buy one useful rank, read the improvement, and reassess.
 4. **Keep scroll Advances optional.** Cleopatra’s Efficient Harvest Advance gives 15.40% → 17.20%; Darius’s gives 15.75% → 17.55%. Each costs 20 Epic Scrolls; the last recorded 31 would fund one, but scroll stock has not been refreshed. Derrick’s Efficient Harvest 10 is already equipped. With enough current stock, default to Cleopatra for an optional Advance while her team handles the largest ongoing deficit; choose Darius instead when his gathering workload is greater. The gain is modest, so this does not outrank an important combat unlock.
@@ -140,3 +140,12 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a VIP purchase|Labeled coin balance, current VIP XP and VIP 8 reward/cost.|Affordable milestone while preserving 6,000.|
 |When a mode remains blocked|Actual stage, allowed lineup, cards and first failure point.|Placement or skill solution before more spending.|
+
+## Gathering supports — fill slots for a useful bonus
+
+Kaso is 25 with Rapid Gathering 10 equipped; Léo remains 1 with his gathering slot locked. An empty slot is not a reason to reject a genuine gatherer.
+
+1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. The editor shows 50% gathering bonus, 75% Troop Bonuses and Excellent compatibility. His Archer/Warrior compatibility fits both existing partners. Hold him at 25; do not spend on combat skills or level 56 options for this job.
+2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
+3. Léo also gains Rapid Gathering at 25, but is a Pikeman/Marshal and does not match the existing march classes/styles. Keep him as the next optional economy candidate after Kaso; assess the gathering gain and any matching-bonus change in the editor before investing. No pike army or new troop production is required just to fill his slot.
+4. Keep Cleopatra/Nino and Darius/Narses unchanged for now. A third hero should earn its cost through useful gathering effects; a fully matched combat trio is not required merely to gather safely.
