@@ -2,7 +2,7 @@
 
 Choose a useful formation first. Then spend XP, talent points and skill points on the heroes who make that formation work. The hero library covers 93 seasonal entries and 38 previews; inclusion does not mean a hero is available on your server or belongs in your account.
 
-The current 22-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
+The current 23-hero roster is maintained in ACCOUNT.md. The personal progression guide and cheat sheets select next actions from that roster. This file and HERO_LIBRARY.md retain the general research for every hero; they are not included in the index page. Exact tree clicks and purchase quantities still require connected talent paths, available points and current prices.
 
 ## Start here — choose who gets resources
 
@@ -55,7 +55,7 @@ Hero level can open a skill choice without paying its acquisition or upgrade cos
 4. Compare path cost and marginal useful gain. Relevant flat attributes can improve scaling skills; percentages are not universally better regardless of scope and connecting cost.
 5. Inspect the actual current level/spent-point gate. Generic milestone tables are planning aids, not a confirmed connected route for this account.
 
-For Dalkyel, retain Mulan's known allocation, review Attila's reachable combat tree, match Josephine to her actual recovery scaling, and preserve dedicated gathering routes. No unobserved talent allocation or reset is recorded.
+For Dalkyel, retain Mulan's known allocation, review Attila's reachable combat tree, match Josephine’s Warcry damage and recovery to Might scaling, and preserve dedicated gathering routes. No unobserved talent allocation or reset is recorded.
 
 ### Talent directions used in the hero library
 
@@ -100,11 +100,11 @@ The separate HERO_COMPARISON.md compares all 131 catalog entries by compatibilit
 4. Treat seasonal availability separately from ownership. The account roster establishes ownership; a directory listing does not.
 5. Keep preview heroes unfunded and use automatic rankings only as questions to investigate, not a purchase order.
 
-For the fourth economy march, King Derrick 25 for Efficient Harvest is the next named economy XP target. Use Josephine 30 + Derrick 25 with archers, reusing one developed partner; at TC 17 Josephine joins Mulan/Attila and Derrick/Rani keep march 4 working. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
+For the fourth economy march, King Derrick 25 for Efficient Harvest is the next named economy XP target. Use Josephine 30 + Derrick 25 with archers, reusing one developed partner; at collected TC 17 Josephine joins Mulan/Attila and Derrick/Rani keep march 4 working. This does not replace the established gathering teams or authorize a level 56 push for Windfall. Leonidas remains a future pike candidate; his leader-only area attack is separate from his signature counterattack, and his level 1 ownership does not displace developed Joan/Wu Wei.
 
 ## Spend skill points where they work
 
-Dalkyel's priority is the active Mulan/Attila formation and useful economy skills on working marches. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
+Dalkyel's priority is the planned Mulan/Josephine/Attila formation and useful economy skills on working marches; Derrick 25 is the next economy XP unlock. Compare the next rank's effect and cost; no universal skill 5, 10 or 15 stopping level is established. A cheaper early rank can still be a poor purchase on an unused skill, and a star-rank evolution is separate from an ordinary skill level.
 
 ### Step 1 — identify the skill system
 
@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, Mulan 40 + Attila 38 is the recommended normal-march archer damage pair; Mulan + Josephine 30 is the recovery alternative; Rani 25 is a compatible next-hero support fallback. Plan Mulan + Attila + Josephine at TC 17. Mulan leads Attila in deployed march 1; Josephine leads Rani in deployed march 4, both gathering.
+Use established compatible combinations as the default, then tailor the active pair to its job and current investment. For Dalkyel, retain both current developed pairs until the transition is ready: Mulan 40/Attila 38 and Josephine 30/Rani 25. Neither pair is established as stronger from power alone. At collected TC 17 recommend Mulan 40 → Josephine 30 → Attila 38, archers, with Derrick 25/Rani 25 preserving march 4 gathering. Mulan leads Attila in deployed march 1, currently in rally battle; Josephine leads Rani in gathering march 4. The trio is a recommendation, not a recorded deployment.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 

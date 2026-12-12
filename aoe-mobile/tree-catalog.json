@@ -60,7 +60,7 @@
       "scope": "personal",
       "currency": "Resources; later Torch of Enlightenment",
       "coverage": "Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.",
-      "policy": "Now: T3 archers, then fourth march.",
+      "policy": "Fourth march and Skilled units complete; collect health rank 4, improve early speed research, then archer Attack 2 rank 3 toward Advanced Archers.",
       "source": "university"
     },
     {
@@ -69,7 +69,7 @@
       "scope": "personal",
       "currency": "Resources",
       "coverage": "First and second production/speed chains; selected rank quotes.",
-      "policy": "Support the current shortage; rank5 speed nodes wait for University13.",
+      "policy": "Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.",
       "source": "university"
     },
     {

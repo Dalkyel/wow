@@ -8,8 +8,8 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 |System|Owner / currency|Coverage|Account policy|
 |---|---|---|---|
-|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|Now: T3 archers, then fourth march.|
-|University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Support the current shortage; rank5 speed nodes wait for University13.|
+|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|Fourth march and Skilled units complete; collect health rank 4, improve early speed research, then archer Attack 2 rank 3 toward Advanced Archers.|
+|University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.|
 |University — Imperial Strategy|personal; Check current panel|Branch presence confirmed; individual dependencies not imported.|Hold until its current unlock panel and account branch are supplied.|
 |Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies only. Terminology/unlock needs client confirmation.|Later: compare economy/recovery with the active troop class after unlock.|
 |Mercenary Camp research|personal; Resources; Mercenary Knowledge Points by stage|StageI archer node names; later stage registry only. Full costs/edges not imported.|Later: inspect eligibility; retain archer focus; no knowledge exchange now.|
@@ -21,7 +21,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 ## University — Military
 
-Now: T3 archers, then fourth march.
+Fourth march and Skilled units complete; collect health rank 4, improve early speed research, then archer Attack 2 rank 3 toward Advanced Archers.
 
 Reference: [University — Military](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 
@@ -87,7 +87,7 @@ These are individual rank costs, not whole-node totals or current game quotes. B
 
 ## University — Economy
 
-Support the current shortage; rank5 speed nodes wait for University13.
+Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.
 
 Reference: [University — Economy](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 
