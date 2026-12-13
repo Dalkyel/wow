@@ -149,3 +149,11 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 2. Read the active event’s scoring table before accelerating promotions, training or research. Check whether starting, finishing, collecting, item consumption or promotion itself scores; an older guide’s event rule may differ.
 3. If gathering points are credited on return, arrange a suitable trip to return during the scoring window. If scoring is credited while gathering or requires designated nodes, follow that rule instead. Avoid leaving exposed troops waiting solely for a reset.
 4. Combine useful work with a compatible accepted alliance task and event stage when the displayed rules allow it. Keep recovery and the next prerequisite funded; do not spend coins on a wheel or train unwanted units just to reach a ranking reward.
+
+## Get useful equipment value before more rarity
+
+1. Compare the active bonus before and after the proposed change. A locked health, capacity or damage line is not a benefit you receive merely by owning the item.
+2. Before consuming a duplicate, check whether another combat support could use it and whether it is needed for the planned advance. Preserve both working coverage and future ingredients.
+3. Unlock a socket only when you can use it; read its family and the gem's wearer/troop scope. Do not spend kits to create an empty socket while a more useful purchase waits.
+4. Before changing rings, read the downside as carefully as the benefit. A whole-formation normal-attack penalty can undermine the combat plan even on a support hero.
+5. Price recovery separately: Reset and Dismantle do different jobs. Keep the old item until the replacement and the exact refund are confirmed.

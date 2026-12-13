@@ -155,3 +155,22 @@ No local-time conversion, task completion or personal commitment is implied by t
 |Does it cover Trojan Horse or Wyvern automatically?|Do not assume so; those targets are outside the stated structure-rally description.|
 |Who times it?|Responsible alliance leadership; join the assigned qualifying rally at the called time.|
 |What does donating reward?|Alliance Funds and Alliance Coins are shown; no Merit or exact Honor award is established.|
+
+## Equipment — your Archer progression plan
+
+|Decision|Recommended action|
+|---|---|
+|Head candidate|Eagle Eye Forehead Protector; use Buckskin Hat as an interim option; Fiery Sun later when worthwhile.|
+|Hands candidate|Skyshatter Gauntlets; Hunter Gauntlets interim; Embrace of Effulgence later.|
+|Chest candidate|Falcon Armor; Grizzly Chest Armor interim; Eternal Flare later.|
+|Boots candidate|Night Owl Boots; Hare Boots interim; Dawnbreak Boots later.|
+|First allocation|Keep Mulan’s working Archer coverage; prioritize useful Josephine pieces while retaining Attila’s usable gear.|
+|Next level|For Mulan offense, compare Hunter Gauntlets/Hare Boots. Consider level 10 only with a useful compatible owned gem; compare actual costs.|
+|Next star|Pay for a relevant unlocked effect, not the star icon; retain the required duplicate.|
+|Rarity|Accessible Epic is the working route; compare a Legendary's active benefit rather than assuming every locked line is available.|
+|Materials|Blueprint and Iron Meteorite for the quoted forge; leveling kits and advancement materials serve different operations.|
+|Reset versus dismantle|Read the exact refund or destruction result. Keep useful duplicates and lock pieces before batch disposal.|
+|Rings|Daisy for Mulan offense or Clover for support mitigation if owned; inspect penalties and scope before any replacement.|
+|Gatherers and later systems|Spare economy effects only; defer Mythical and expensive advanced gem projects until their gates and useful budget.|
+
+Named items are alternatives to pursue when available, not a shopping list to buy in full. Read the active lines and actual recipe before investing.

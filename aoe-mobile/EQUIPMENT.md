@@ -1,0 +1,120 @@
+# Hero equipment reference
+
+Research scope: ordinary equipment acquisition, compatibility, leveling, advancement, gems, rings, recovery operations and the later Mythical system. Account inventory belongs in ACCOUNT.md. Supporting sources, versions, conflicts and verification limits belong in RESEARCH.md. This file is a private reference, not a page section or a tested best-in-slot simulator result.
+
+## How to choose an investment
+
+Evaluate the actual effect gained, the formation that uses it, its complete cost and the useful work it displaces. A cheap compatible piece filling an empty slot can beat a more expensive upgrade to an already useful item. A future locked bonus has no current value until its unlock can be funded. Equipment power is not a damage multiplier.
+
+|Decision|Default for this account|When to change it|
+|---|---|---|
+|Formation to equip|Mulan/Josephine/Attila archers|A sustained alliance role changes the main force|
+|Troop specialization|Archer equipment on all three|The actual formation changes troop type|
+|Coverage or concentration|Fill useful empty slots across the trio first|One affordable specific upgrade has a clearly larger relevant benefit|
+|Working rarity|Use owned matching Rare; build accessible Epic replacements|A usable Legendary has a better unlocked effect at an acceptable total cost|
+|First development goal|A useful level-10 socket when an owned compatible gem can fill it|The next primary-stat rank or advancement offers better value|
+|Further ascension|Buy a relevant unlocked line, one step at a time|Do not advance just to increase the star display|
+|Gatherers|Use spare economy effects after combat essentials|A cheap acquisition demonstrably improves recurring gathering|
+|Coins|Preserve the 6,000 reserve; prioritize earned materials|Only a fully priced useful milestone justifies a later exception|
+
+## Core systems and materials
+
+Ordinary equipment has head, hands, chest and boots slots. Its unit icon matters: a dual-compatible hero using archers needs the archer bonuses for that job, even if the hero can also lead cavalry or swords. Support heroes remain worth equipping; the leader-only restriction on commander skills is not an instruction to ignore support equipment. Read whether an effect benefits the troop, wearer or commander; no universal stacking multiplier is established here.
+
+|Operation|What to inspect before committing|
+|---|---|
+|Forge|Blueprint constraints, possible output, Iron Meteorite requirement, duration and available queue|
+|Level up|Targeted Forge / Forging Kit requirement and actual primary-stat increment|
+|Advance / star up|Required duplicate or allowed substitute, crystals/essence if quoted, and newly active effect|
+|Inlay gem|Unlocked socket family, effect scope and compatible owned gem|
+|Fuse / smelt|Inputs consumed, result type and material opportunity cost|
+|Reset|Development removed and exact materials returned|
+|Dismantle|Item destroyed, resulting kits/materials, and whether it is needed as a duplicate|
+
+A blueprint may restrict quality, troop type or slot; random recipes have different output control. Do not assume a picture guarantees that exact item. Smithy improvements can reduce forging time or open queues, but neither maximum queues nor a fixed Smithy-25 waiting rule is part of this account's current plan. Upgrade it when the actual bottleneck and quote justify the detour.
+
+Island Tactics is a recurring earned source for equipment-related purchases. Use its shop for the next defined missing piece or development material; avoid buying everything or replacing a city prerequisite with unnecessary spending. Keep Iron Meteorite used for forging distinct from leveling kits, ordinary advancement materials, gems and later Crimson Meteorite. Ordinary resource packs and specialized forging speedups do not substitute for missing equipment materials.
+
+## Named Archer candidates
+
+These are compatible candidates, not items confirmed owned. The three rarity columns are alternatives for a slot, not a guaranteed conversion recipe or a four-piece set bonus. Inspect the current active and locked lines on the item before choosing it.
+
+|Slot / role|Rare working piece|Epic candidate|Legendary later candidate|
+|---|---|---|---|
+|Head / durability|Buckskin Hat|Eagle Eye Forehead Protector|Fiery Sun|
+|Hands / offense|Hunter Gauntlets|Skyshatter Gauntlets|Embrace of Effulgence|
+|Chest / durability|Grizzly Chest Armor|Falcon Armor|Eternal Flare|
+|Boots / offense|Hare Boots|Night Owl Boots|Dawnbreak Boots|
+
+Head/chest are defensive lines; hands/boots are offensive lines. Advancement can add health, capacity, damage, counter-related or skill effects according to the specific piece. A catalog's complete stat list is not a fresh item's active stat list. Siege elimination is a different objective from efficient tribe farming or open-field survival. Skill-damage wording does not itself increase secondary-strike activation frequency.
+
+Ordinary reference caps are Rare 40, Epic 60 and Legendary 80; these are ceilings, not targets to fund today. Socket gates differ with rarity. The first level-10 socket is a reasonable conditional stop; inspect later socket locks on the actual item instead of assuming all rarities use the same levels.
+
+## Personal allocation and upgrade order
+
+1. Open the vault and identify names, unit icons, current levels, active bonuses and locked lines. Read the forged hood after collection; do not infer its identity from art. Move or equip useful owned pieces before spending on replacements. Edit when the client allows; return the relevant hero/march if equipment changes are blocked.
+2. Keep Mulan's compatible coverage and fill Josephine's working slots. Keep Attila's usable pieces equipped. Do not move an item merely to raise a single hero's power while removing a more useful effect elsewhere.
+3. For Mulan, compare Hunter Gauntlets and Hare Boots by the next price and usable socket; neither is proven better from its current primary effect. Keep head/chest improvements for the actual durability need. If forging is needed, aim for Archer Epic candidates from the table when the recipe and total cost are sensible. Use compatible Rare pieces as interim coverage. Default offensive purchases are Josephine's hands/boots; prioritize head/chest coverage instead when the current issue is survival. This is an editorial priority, not a universal mathematically optimal slot order.
+4. Once coverage is useful, compare the next upgrades. Take a selected piece toward level 10 if its first socket can accept an owned useful gem. Otherwise compare the immediate stat gain against the next needed unlock; no automatic leveling of all twelve slots.
+5. Advance an affordable piece when the next line serves the current problem. Offensive damage lines help a damage shortage; defensive health/capacity lines may serve repeated wounds. Capacity helps only when additional eligible troops can actually be fielded and healed. Keep duplicate pieces needed for that planned advance.
+6. Build a useful Epic foundation, then replace individual slots with worthwhile Legendary items as earned. A fresh Legendary can be equipped if its active benefit is better, but do not promise the full displayed catalog bonus or fund a maxed gold set.
+7. Recheck battle performance only for a meaningful comparison: similar troops, target and conditions. Inspect damage, recovery, wounds and repeatability. Change one gear decision rather than rebuilding every hero at once.
+
+|Hero|What the allocation should support|Avoid|
+|---|---|---|
+|Mulan|Archer offense and survivability; Might and applicable after-normal-attack effects|Cavalry pieces, generic Strategy investment, or a ring assumed to multiply Attila's double attacks|
+|Josephine|Archer bonuses and Might for both Warcry damage and recovery; appropriate healing effects when actually applicable|Choosing Armor only because she heals; assuming every skill-damage bonus also increases healing|
+|Attila|Archer troop contribution and durability; relevant Might damage from his equipped follow-ups|Assuming Might automatically increases the fixed chance of Annihilator's support effect|
+|Diao Chan and established gatherers|Useful spare gathering speed/load/yield effects with an actual job|New combat sets, legendary rarity chasing or diverting the combat trio's essential materials|
+|Joan/Wu Wei and reserves|Only the equipment needed for a repeated assigned role|A second full equipment project from one occasional counter request|
+
+## Gems without wasting an early budget
+
+Separate troop-stat gems, hero-attribute gems and skill-channel gems. Match the socket family first; a desirable gem cannot be put into an incompatible slot. Hero Might is a relevant starting choice for the Might-scaling effects of this combat trio. Troop attack, health or defense choices depend on whether the problem is damage or recovery. Capacity requires enough ready troops; it does not create them.
+
+For skill gems, use the actual skill classification: normal attack, secondary strike, active, passive, turn-based and recovery are not interchangeable. Prefer applicable secondary-strike or normal-attack effects for the corresponding damage plan; healing effects are a separate consideration for Josephine. Do not pay for an assumed squad-wide multiplier from a wearer-only line. Keep ordinary socket upgrades ahead of expensive fusion, smelting or resonance chases. Fill useful sockets before sacrificing several usable gems to one upgrade unless the preview clearly makes that worthwhile.
+
+A spare gathering-speed gem can be useful on an economy assignment. Do not remove combat effects merely to improve an occasional gathering trip. No exact gem inventory, guaranteed fusion outcome, transfer fee or per-hero optimized gem array has been established for this account.
+
+## Signet rings: choose the effect before the color
+
+Rings add a separate effect and use their own progression. They are not interchangeable with ordinary four-slot gear. These are conditional candidates to evaluate if owned or cheaply earned, not a purchase list.
+
+|Candidate|Useful direction|Allocation decision|
+|---|---|---|
+|Ring of Daisy|Normal-attack-triggered Might damage|Mulan is the first candidate; avoid duplicate assignment plans|
+|Ring of Clover|Troop damage mitigation|A support such as Josephine can carry it while Mulan uses offense|
+|Radiant Guardian|Wearer's secondary-strike activation and double attacks|Later Mulan candidate; check interaction with Attila rather than adding the chances|
+|Ring of Violet / Ring of Sunflower|Gathering speed / successful-gathering yield|An active gatherer, from spare owned economy options|
+|Ring of Bear / Ring of Night Wolf|Offensive benefit with defensive penalties|Not default upgrades; account for every affected hero and actual wounds|
+|Sacred Sage|Turns off active skills while benefiting another channel|Not a generic healer upgrade; inspect the whole formation's affected skills|
+|Messenger of Destruction|Passive benefit with a normal-attack damage penalty|Not a default choice for the current normal-attack plan|
+
+If only one suitable ring is available, use it where the actual effect is useful rather than fill every slot with a harmful effect. Treat rings as individually allocated; no duplicate copy is assumed. Ring resets can have their own event conditions; ordinary gear reset guidance is not a ring-refund promise. No ring is confirmed owned or acquired by this research.
+
+## Reset, dismantle and replacement procedure
+
+1. Keep the useful item until its replacement is actually available and equipable.
+2. Inspect Reset independently from Dismantle. Historical guides support returning leveling investment, but do not establish a universal full refund of duplicates, blueprints, crystals, gems or advanced refinement materials.
+3. If the preview is satisfactory, remove the relevant gems/equipment as required and confirm the recipient and recovered materials. The client decides any fee or restriction.
+4. Compare keeping the old item on another active hero against destroying it for kits. Reserve exact duplicates needed for a planned advance; lock useful pieces and inspect automatic/batch dismantling filters.
+5. Do not follow unverified tricks about opening boxes in small batches or advancing equipment solely to dismantle it for supposedly free materials. No positive expected return has been demonstrated for this account.
+
+## Later systems to keep separate
+
+Publisher rules introduce Mythical refinement from level-80 Legendary gear, with a Town Center 30 requirement, preserving existing progression. Mythical development can reach level 140/rank 8 through staged caps; its level-100 fourth socket accepts Composite Gems. Crimson Meteorite is a separate advancement input with season-dependent sources. This is a future route, not a reason to rush TC 30 or buy advanced materials now.
+
+Composite Gem smelting consumes compatible gems and points; it is separate from ordinary fusion and socketing. Mounts/adornments and seasonal Storm Weapons have separate gates, effects and resources. No account ownership, unlock, exact cost or refund for these systems is inferred. Database demo rankings, max-stat comparisons and automated builds are excluded from this plan.
+
+## Information needed only before a consequential purchase
+
+|Needed detail|Decision it resolves|
+|---|---|
+|Vault item names and active/locked lines|Which owned pieces can fill the main trio and whether a replacement is useful|
+|Selected forge recipe and possible outputs|Exact purchase target and probability/control of obtaining it|
+|Next level/advance quote and available duplicate/materials|Smallest affordable useful milestone|
+|Socket/gem inventory and tooltip|Whether level 10 immediately unlocks a usable benefit|
+|Reset or dismantle preview|Whether a proposed replacement can recover the required materials|
+|Owned ring tooltip and current rank|Effect scope, harmful restrictions and wearer allocation|
+
+These details refine item-by-item spending; their absence does not block the default policy of compatible coverage, modest useful upgrades and preservation of the city/recovery budget. No in-game operation is performed by this reference.

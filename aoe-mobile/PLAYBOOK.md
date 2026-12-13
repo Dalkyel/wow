@@ -69,7 +69,7 @@ Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat th
 2. Next combat XP candidate: Josephine 38 for Infuriation, when the slot and skill can be used. Hold Mulan 40, Attila 38, Rani 25 and the four established gatherers 25.
 3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; compare Starchaser and equipped follow-ups by their next actual effect. No automatic round-number skill targets.
 4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default, or Darius if his gathering workload is greater. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
-5. Gear: use owned compatible pieces, inspect the forged hood and fill useful empty slots on Mulan/Josephine before indiscriminate enhancements.
+5. Gear: inspect the vault/forged hood, then keep Mulan’s working Archer equipment and prioritize useful Josephine coverage without stripping Attila. Prefer affordable Epic upgrades; first compare a level-10 socket with an owned usable gem against the next relevant advancement line. Check exact refund before any replacement; do not buy a full new set or divert city/healing funds.
 6. Medals and talents: improve active effects along confirmed paths. Save universal medals and avoid a reset merely to imitate an advanced build.
 
 ## Daily routine and stopping rules

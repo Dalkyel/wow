@@ -214,7 +214,7 @@ Derrick’s refreshed panel shows cap 70; other heroes retain their last recorde
 
 ## Dalkyel’s Mulan setup
 
-Mulan is 40, with cap 65 last recorded. Commander 20 follows the displayed milestone; signature/customizable skills remain last confirmed 8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. The level-40 milestone is reached; hold further XP before a specific new unlock; Attila is already hero 38. Keep the current talents. The blue-star balance is 0, and exact new node requirements remain to inspect. Her equipped head, gloves and boots are blue level 1; chest is empty. Next star step shows 0/8 Mulan Medals, not enough to advance. Price ordinary skill upgrades separately from the skill Advance action.
+Mulan is 40, with cap 65 last recorded. Commander 20 follows the displayed milestone; signature/customizable skills remain last confirmed 8/8/1. Equipped slots are Armor Piercer 8 and Infuriation 1. The level-40 milestone is reached; hold further XP before a specific new unlock; Attila is already hero 38. Keep the current talents. The blue-star balance is 0, and exact new node requirements remain to inspect. Her four Archer gear slots are filled: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Hare Boots, each Rare level 1/40 with no completed equipment stars. Head/chest each have +1.0% Archer defense; hands/boots each have +1.0% Archer attack. Secondary advancement lines remain locked. Keep this coverage; compare one useful offensive upgrade rather than craft another chest. Next star step shows 0/8 Mulan Medals, not enough to advance. Price ordinary skill upgrades separately from the skill Advance action.
 
 ## Dalkyel’s Attila setup
 
@@ -265,3 +265,9 @@ Diao Chan is owned at 38/75 with Rapid Gathering 10 and Efficient Harvest 10 equ
 Unit Charge is her gathering signature, separate from the leader-only Graceful Steps. Community descriptions support a gathering-speed effect plus limited bonus daily yield. Current signature numbers, daily allowance and server reset must come from her own tooltip; a published max-rank value is not her current effect. Neither a gathering signature nor legendary rarity makes her a replacement for the Warrior combat trio.
 
 Her early gathering skill unlocks are complete. Hold level 38 and the current equipped skills while using her in Darius/Narses cavalry. Favor useful gathering speed/load/yield effects along the actual connected talent tree; no exact node names or point allocation inferred from the unopened allocation. Do not spend more XP, scrolls or medals merely to reach another round number. Level 56, combat gear and resets wait for a defined need. Josephine’s combat route remains conditional on alliance needs and the unlock budget.
+
+## Equipment reference and personal allocation
+
+Use EQUIPMENT.md for the researched system reference: forging, rarity and named Archer candidates, leveling versus advancement, gems, rings, replacement procedures and later Mythical gates. ACCOUNT.md remains the source for owned equipment; this research does not establish any new acquisition or purchase.
+
+Default allocation is useful Archer coverage across Mulan/Josephine/Attila, followed by a priced relevant upgrade. Mulan and Josephine use Might-scaling effects; Attila's fixed support chance does not become a Might-scaling chance. Preserve economy and city/recovery funding instead of gearing every reserve. Current item tooltips govern active lines, socket compatibility and refunds.

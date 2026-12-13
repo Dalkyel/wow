@@ -76,13 +76,18 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 **Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the purchase delays the economy transition or recovery. No universal skill level 5, 10 or 15 target applies.
 
-## Equipment and talents — fill useful gaps first
+## Equipment and talents — build one useful Archer set across the trio
 
-1. Collect the forged hood when ready and read its name, unit compatibility and stats before assigning it.
-2. Check owned compatible equipment before forging. Mulan’s chest and Josephine’s four slots are empty; Attila already has four blue level-1 pieces. Filling a useful empty combat slot can be a better first purchase than upgrading an existing piece.
-3. Favor stats and effects used by the equipped skills. Josephine’s Warcry damage and recovery scale with Might; do not select an Armor route simply because she recovers troops.
-4. Preserve learned Military Tactics Mastery and useful combat nodes. Spend available points along connected, named routes; read the node before buying.
-5. Do not forge full sets for every gatherer or assume an item power increase proves more combat damage. Keep high-rarity forging, mounts and later systems behind accessible, useful upgrades to the active formation.
+1. **Use owned Archer equipment before forging.** Return the relevant march if editing is blocked. Inspect names, unit icons and active bonuses in the vault; read the forged hood after collection. Keep Mulan's working Archer coverage and prioritize useful pieces for Josephine while keeping Attila's usable equipment. Do not assume a pictured blueprint guarantees its exact output.
+2. **Use accessible Epic Archer pieces as the working upgrade path.** Keep compatible Rare pieces useful in the meantime; equip a worthwhile earned Legendary when its active benefit and cost justify it. Build coverage across the trio before heavily developing one hero, and keep the next city prerequisite and recovery funded.
+3. **Choose offense or survival deliberately.** For a damage shortage, compare Josephine's hand/boot upgrades and applicable offensive lines. For repeated wounds, bring head/chest coverage and relevant health/defense effects forward. Match Might to Mulan's follow-ups and Josephine's Warcry; do not choose Armor merely because she recovers units or assume Might increases Attila's support activation chance.
+4. **Buy one useful equipment milestone.** For Mulan offense, compare Hunter Gauntlets and Hare Boots by the next cost and usable socket; no replacement chest is needed for basic coverage. First consider level 10 on a chosen piece when its socket can accept an owned useful gem. Inspect later socket locks and the next rank's actual price; do not automatically max every item. Advance only for a relevant newly unlocked line, preserving the required duplicate and materials. Extra capacity is useful only when you can field and heal the additional troops.
+5. **Match gems and rings to the actual effect.** Use the socket's allowed family and applicable Might, troop or skill-channel bonus. If owned, consider Ring of Daisy on Mulan and Ring of Clover on a support; Radiant Guardian is a later candidate, not a purchase goal. Read every formation-wide penalty before using a ring. Do not add double-attack chances or treat skill damage as activation chance.
+6. **Protect replacements and scarce materials.** Check Reset's exact refund separately from Dismantle's destruction reward; never assume all duplicates, crystals, gems or forging costs return. Lock useful pieces and keep planned advancement duplicates out of batch/auto dismantling. Do not buy routine forging materials with reserved Empire Coins or hold all useful crafting for an arbitrary Smithy level.
+7. **Keep the equipment project focused.** Give gatherers only useful spare economy effects after combat essentials. Leave Mythical refinement and advanced gem systems until their actual gates and budget are met; do not rush the city solely for them.
+8. **Keep useful talents.** Preserve Military Tactics Mastery and working combat nodes. Buy along connected, named routes for the active role; no talent reset is required merely to adopt this equipment plan.
+
+**Move on when:** each active combat hero has useful compatible coverage, the next equipment purchase unlocks a usable benefit, and city progression plus healing remain affordable.
 
 ## Alliance and combat — contribute without exhausting recovery
 
@@ -180,6 +185,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Before the next large city purchase|Remaining Stable levels to 17 and Walls 16 → 17 purchase costs.|Exact prerequisite budget and whether to start or gather longer.|
 |Before the next troop-tier push|Advanced Archers and any blocking University requirement, including the unlock/promotion quote.|Earliest affordable next tier; no guessed building gate.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
+|Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|
 |Before a VIP purchase|Labeled coin balance, XP purchase quote and VIP 8 reward/threshold.|Affordable milestone while preserving 6,000.|
 |When a mode remains blocked|Actual stage, allowed lineup, cards and first failure point.|Placement or skill solution before more spending.|
 
