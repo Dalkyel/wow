@@ -125,3 +125,27 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 1. Check whether Task Mobilization is ready at your next login. When ready, have useful building queues running before the 2h reduction rather than spending it on a nearly finished queue.
 2. Use Medical Security for a running healing queue with enough time left to benefit from its 5h reduction. It needs six eligible villagers; there are no idle villagers, and the workers in cooling assignments are not free. Temporarily reassign productive workers only when the recovery benefit is worthwhile, then restore their jobs when permitted.
 3. Keep the current production staffing unless a specific shortage or protection need justifies a move. Market and Warehouse have no workers; staffing them adds exchange capacity or protection while giving up production elsewhere.
+
+## Farm tribe XP with coordinated marches
+
+1. When available teams are idle, select a manageable tribe and use Multi Select. Enable Same Speed/Synchronized Pace and choose the developed combat march as Spearhead; keep weaker economy teams out of the lead.
+2. Check the total stamina preview before launch. Use the coordinated method only when its displayed cost is worthwhile; do not assume five stamina for every target, event or repeat mode. This is a multi-march direct attack, not an instruction to create an alliance rally.
+3. Use the marches already unlocked and heroes who will benefit from XP. Do not rush the fifth march, level filler heroes or interrupt valuable gathering solely to copy a five-march example. Keep sufficient compatible troops in each participating team.
+4. Run one manageable fight first; inspect participating heroes’ XP and wounds before repeating. Choose the tribe level giving useful XP with affordable healing, rather than the largest target that can barely be defeated. For archer-led farming, prefer a favorable swordsman target over comparable cavalry when available.
+5. If using auto-battle, set a limited number of attempts, a conservative minimum troop strength and a hospital stop threshold with room left for another fight’s wounds. Watch the first cycle; stop conditions are not a guarantee against every loss.
+6. After the short XP session, restore gathering assignments and keep tomes for a specific active unlock. Do not replace useful combat or gathering talents merely to chase an XP bonus; read any accessible Field Battle XP node’s scope and cost first.
+
+## Break an Island wall before buying power
+
+1. Put the strongest damage formation behind an affordable developed frontline. Use mode-eligible pikes or swords to intercept the actual enemy route; do not spend XP on random reserve heroes just to create tanks.
+2. Start with auto for stages the setup handles. At a failure, watch which team dies first and whether the stage ends from defeat or timeout. A collapsing frontline needs positioning/control; a surviving force that times out needs more effective damage or a different target sequence.
+3. If the available imprisonment card targets the highest remaining enemy troop count, use it to control that dangerous formation according to its tooltip. Do not assume highest troop count means highest damage, that the card is owned, or that it works on every enemy. Try manual card timing at a wall rather than repeating the same auto sequence.
+4. Change one placement or card at a time. Keep archers behind the intercepting frontline, account for enemy counters and observe whether attackers bypass the blockers.
+5. Push a few reachable stages before a long absence to improve the mode’s passive income, then collect within its displayed storage cap. Spend its currency on the next usable skill or equipment improvement; avoid buying readily farmable XP merely because currency is available.
+
+## Promote useful troops and score planned work
+
+1. After a desired higher tier is unlocked, compare promoting existing lower-tier troops with training fresh ones in the matching military building. Promotions improve existing units; they do not create extra bodies. Use the live resource and time quote.
+2. Read the active event’s scoring table before accelerating promotions, training or research. Check whether starting, finishing, collecting, item consumption or promotion itself scores; an older guide’s event rule may differ.
+3. If gathering points are credited on return, arrange a suitable trip to return during the scoring window. If scoring is credited while gathering or requires designated nodes, follow that rule instead. Avoid leaving exposed troops waiting solely for a reset.
+4. Combine useful work with a compatible accepted alliance task and event stage when the displayed rules allow it. Keep recovery and the next prerequisite funded; do not spend coins on a wheel or train unwanted units just to reach a ranking reward.
