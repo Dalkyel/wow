@@ -31,7 +31,7 @@
       <p class="fine">Your December 7 records show Leatherworking 168, Skinning 164, Cooking 225, Fishing 150 and First Aid 161. These are dated records. The 165g 33s 61c balance also dates to December 7; later purchases and earnings make today’s balance unknown. Nothing here records an actual trade or changes your character history.</p>
     </section>
     <nav class="section-nav" aria-label="Guide sections">
-      <a href="#start">Start here</a><a href="#mechanics">Rules &amp; fees</a><a href="#buy">How to buy</a><a href="#sell">How to sell</a><a href="#pricing">Set a price</a><a href="#math">Profit math</a><a href="#professions">Orken’s markets</a><a href="#bargains">Find bargains</a><a href="#tools">Tools</a><a href="#routine">Daily routine</a><a href="#mistakes">Troubleshooting</a><a href="#sources">Sources</a>
+      <a href="#start">Start here</a><a href="#mechanics">Rules &amp; fees</a><a href="#buy">How to buy</a><a href="#sell">How to sell</a><a href="#pricing">Set a price</a><a href="#math">Profit math</a><a href="#professions">Orken’s markets</a><a href="#bargains">Find bargains</a><a href="#tools">Tools</a><a href="#auction-assistant">Auction Assistant</a><a href="#routine">Daily routine</a><a href="#mistakes">Troubleshooting</a><a href="#sources">Sources</a>
     </nav>
 
     <section id="start" class="section">
@@ -168,8 +168,21 @@
       <div class="cards">
         <article><h3>Your Crafting Profit page</h3><p><a href="index.html">Recipes and Materials</a> compare vendor and AH routes. Price Calculator tests your own purchase assumptions. Inspect quote age and missing values. “Unknown” is not zero cost, and an advertised margin is not a completed sale.</p></article>
         <article><h3>The market reference</h3><p><a href="https://auctionhouse.tk.gg/">Auction House</a> supplies the planner’s US Normal Horde reference. The provider documents hourly snapshots and minimum unit asks. Its inferred sales and volume estimates can help assess activity, but are not guaranteed completed-sale totals, especially for equipment. Check scan time and the correct market; an external scan cannot reserve stock for you. <a href="#source-market">[Market]</a></p></article>
-        <article><h3>Addon selection</h3><p><strong>Auctionator is the recommended beginner option:</strong> its own CurseForge page lists a Forever build, release 359, dated December 7 at this research check. Select the Forever game version; do not install a Retail or Classic build by name alone. Test one purchase and one posting before bulk use. Other addons need their own compatibility check. <a href="#source-addon">[Addon]</a></p></article>
-        <article><h3>Useful capabilities</h3><p>Start with Auctionator’s shopping lists, price tooltips and scans. Check the version’s actual controls for unit prices, full-order confirmation and posting protection. Keep a separate record if it does not provide the accounting you need. Inspect auto-filled prices every time. Historic listing averages are not sale histories, and a scan is not proof of liquidity.</p></article>
+        <article><h3>Choose your addon</h3><p><a href="#auction-assistant">Auction Assistant has a practical workflow below</a>. Auctionator remains an alternative with a verified Forever release. Choose the Forever build for either addon, and test one purchase and posting before bulk use. <a href="#source-addon">[Auctionator]</a><a href="#source-assistant">[Auction Assistant]</a></p></article>
+        <article><h3>Inspect the assumptions</h3><p>Check full-order costs, deposit previews and suggested prices before confirming. Historical listing averages are not sale histories, and a scan is not proof of liquidity. Keep a separate record when the addon does not account for a cost you need.</p></article>
+      </div>
+      <div id="auction-assistant" class="section">
+        <p class="eyebrow">AUCTION ASSISTANT · MIRUZ0</p><h3>Your first visits with Auction Assistant</h3>
+        <p>Open with <code>/aa</code>; <code>/aa help</code> lists commands. The <a href="https://www.curseforge.com/wow/addons/auction-assistant">developer’s guide</a> explains the tabs. Click <strong>?</strong> at the top of a tab for an in-game tour. <a href="#source-assistant-tour">[Tour]</a></p>
+        <ol class="steps">
+          <li><strong>Protect the reserve.</strong> Configure <strong>Gold safety</strong> before buying. For Orken, protect the existing 100g riding and 20g essentials plan, adjusting to your actual balance; also leave cash for deposits.</li>
+          <li><strong>Build history.</strong> Full scans have a 15-minute cooldown. Trends require at least three days and five scans per item in the last seven days. Scan during normal visits; do not trust a fresh installation’s history as a mature price baseline.</li>
+          <li><strong>Sell deliberately.</strong> In Sell, clicking a live offer undercuts it; <strong>Shift-click matches</strong>. Compare net proceeds before accepting a suggested price.</li>
+          <li><strong>Limit purchases.</strong> Hunt’s <strong>Buy if</strong> ceilings constrain planned inputs; prepared buys still need your click. Use recipe-specific limits from the planner for familiar leather, hides or cooking materials.</li>
+          <li><strong>Check outcomes.</strong> Review Report, My stock and Unsold under <strong>My sales</strong>. Compare completed results with your initial margin, then reduce exposure to slow sellers. <a href="#source-assistant">[Developer guide]</a></li>
+        </ol>
+        <aside class="callout"><strong>Crafting profit needs a second check.</strong><p>Auction Assistant treats owned or gathered reagents as free. In Crafting, use <strong>Hide what I own</strong> to inspect the full material cost, then compare with selling your raw materials. This setting does not by itself establish their opportunity value. <a href="#source-assistant">[Accounting]</a><a href="#source-assistant-tour">[Setting]</a></p></aside>
+        <p>For Orken, start with scanning, selling surplus and reviewing results. Keep market resets and bulk speculative buying for later: buying competing stock commits gold without guaranteeing a buyer. A tool’s suggested deal still needs your own price ceiling and an affordable exit.</p>
       </div>
       <p>Keep a simple ledger: date, item, quantity, total input cost, listing price, deposit, outcome, actual sale revenue, cut and lost deposits. Track cash spent separately from the value of gathered stock. After a week, compare profit and time for each market; stop stocking slow sellers.</p>
     </section>
@@ -214,6 +227,8 @@
         <li id="source-rates"><a href="https://foreverdb.net/guide/making-money">ForeverDB — making money and economy reference</a> [Rates]. Community client-data reference for 5% faction / 15% neutral cuts, deposit treatment and higher neutral deposit base.</li>
         <li id="source-ui"><a href="https://conquestcapped.com/guides/wow-forever/wow-forever-auction-house/">ConquestCapped — Forever auction interface guide</a> [Interface]. Community live-testing reference for commodity quantity buying, linked faction capitals and equal-price ordering. Commercial game-services site; use the cited mechanics with the limitations above, not its services or older timing advice.</li>
         <li id="source-addon"><a href="https://www.curseforge.com/wow/addons/auctionator">Auctionator — official addon project page on CurseForge</a> [Addon]. Forever release availability and developer-described shopping, scanning and posting features; release selection checked December 13.</li>
+        <li id="source-assistant"><a href="https://www.curseforge.com/wow/addons/auction-assistant">Auction Assistant — Miruz0’s official project guide</a>. Getting started, tabs, commands, scan-history requirements, selling controls, buying safeguards and owned-reagent accounting. Checked December 13; player use or installation is not confirmed.</li>
+        <li id="source-assistant-tour"><a href="https://www.curseforge.com/wow/addons/auction-assistant/files/10141550">Auction Assistant — developer’s 1.5.0 changelog</a>. In-game tab tours and Crafting’s Hide what I own setting.</li>
       </ol>
     </section>
     <footer>Keep the reserves. Test the demand. Spend the rest of the day on the adventure.</footer>

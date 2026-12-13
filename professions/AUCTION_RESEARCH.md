@@ -24,6 +24,15 @@ The existing 100g riding / 20g essentials reserves are planning recommendations,
 - [Hearthproof](https://hearthproof.com/economy/auction-house/) distinguishes its evidence sources, but its 12/24/48-hour duration entry is old beta evidence. Current 2/8/24-hour reporting supersedes it.
 - Do not teach Classic fixed material-stack buying or recipe-sized stack selling as Forever’s normal commodity workflow. Buyers select quantities; depth determines the full order cost.
 - Buying delivery descriptions differ between immediate and mailbox. Check actual delivery and collect purchases before rebuying; do not promise a purchase delay.
-- No primary TSM or Auctioneer compatibility check was established. Auctionator has a developer-published Forever build and is the beginner recommendation.
+- No primary TSM or Auctioneer compatibility check was established. Auctionator has a developer-published Forever build and remains an alternative to Auction Assistant.
 - Fee rounding, cancellation surcharges on auctions with bids and future changes need in-game confirmation. Examples use approximate percentages and explicit hypothetical prices.
 - No guaranteed gold-per-hour, farm profit, best posting hour, current inventory or completed sale is inferred. Gathered-input opportunity value and failed deposits must count in comparisons.
+
+## Auction Assistant follow-up
+
+Added a focused workflow on December 13 after the player asked about the addon. Installation and use by Orken are not established.
+
+- [Miruz0’s official CurseForge guide](https://www.curseforge.com/wow/addons/auction-assistant) documents commands, scan cooldown and trend thresholds, Gold safety, Sell click/Shift-click behavior, Hunt ceilings and My sales views. The page lists Forever support. These controls remain version-dependent.
+- [Developer’s 1.5.0 changelog](https://www.curseforge.com/wow/addons/auction-assistant/files/10141550) documents tab tours via ? and Crafting’s Hide what I own setting.
+- Critical accounting distinction: the addon treats owned/farmed reagents as free. Inspect full material cost, then independently compare the consumed materials’ resale value; the toggle is not a guarantee of opportunity-cost profit.
+- Recommendations to protect reserves, use the planner’s conditional input ceilings, test surplus first and defer market resets are our advice, not addon guarantees.
