@@ -658,6 +658,8 @@ The last column is the source level160, 25-rank preview (five full stars), not y
 
 These are text features of the base skill description, not a complete trigger, stacking or current-level effect model. Commander skill requires position1.
 
+**Watch:** Unit Charge has a daily bonus-yield allowance; verify current rank, remaining allowance and reset. For this account, use as third support to Darius/Narses cavalry and hold level 38 with both early gathering skills equipped. Preserve other gathering teams; no immediate 56 or combat investment.
+
 ## El Cid
 
 **Legendary · Cavalry · Marshal · Season 1**

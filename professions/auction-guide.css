@@ -1,0 +1,12 @@
+.auction-guide .steps{max-width:920px;padding-left:25px;margin:22px 0}
+.auction-guide .steps li{padding-left:7px;margin-bottom:17px;color:#c9c7bd}
+.auction-guide .steps strong{color:#e0d5bb}
+.auction-guide .section>h2{margin-bottom:22px}
+.auction-guide .section>h3{margin-top:28px}
+.auction-guide .section>p{margin-top:16px}
+.auction-guide .formula{padding:20px 24px;border:1px solid #c9933a55;background:#c9933a0d;color:var(--gold-lt);font-variant-numeric:tabular-nums}
+.auction-guide td:nth-child(2){width:33%}
+.auction-guide .section-nav{position:relative}
+.auction-guide h1{max-width:900px}
+.auction-guide .callout p{margin-top:10px}
+@media print{.auction-guide .formula{background:none;color:#222}.auction-guide .steps strong{color:#222}.auction-guide .steps li{color:#222}}

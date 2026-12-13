@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Orken’s practical WoW Forever auction house guide: buying, selling, fees, pricing, professions and a repeatable trading routine.">
+  <title>Auction House Guide — Orken Stonewalker</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../leveling/leveling.css">
+  <link rel="stylesheet" href="auction-guide.css">
+</head>
+<body class="leveling-page auction-guide">
+  <header>
+    <span class="header-title">Auction House Guide</span>
+    <details class="site-menu">
+      <summary aria-label="More options"><span class="menu-icon" aria-hidden="true">☰</span><span>More</span></summary>
+      <nav class="site-menu-links" aria-label="Project pages">
+        <a href="../index.html">Home</a><a href="../index.html#journal">My Journal</a><a href="../index.html#quests">My Quest Log</a><a href="../index.html#roleplay">Roleplaying</a>
+        <a href="../leveling/index.html">Character &amp; Leveling</a><a href="index.html">Crafting Profit</a><a href="auction-house.html" aria-current="page">Auction House Guide</a>
+        <a href="../bestiary/index.html">Creature Journal</a><a href="../index.html#map">Map</a><a href="../index.html#figures">Figures &amp; Factions</a><a href="../index.html#connections">Explore Connections</a><a href="../index.html#notable">★ Notable</a><a href="../aoe-mobile/index.html">Age of Empires Mobile</a>
+      </nav>
+    </details>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">ORKEN’S TRADING DESK · WOW FOREVER</p>
+      <h1 id="page-title">Buy with a purpose.<br>Sell with a margin.</h1>
+      <p class="intro">Turn the spoils of your travels into useful gold. Start with leather, hides, cloth, meat and fish; learn what actually sells before buying stock to resell.</p>
+      <div class="context"><span>Horde · US Normal market reference</span><span>Level 28 · confirmed December 10</span><span>Guide researched December 13, 2026</span></div>
+      <aside class="callout"><strong>Your next auction visit</strong><p>Reserve materials for your next planned crafts, price the surplus, post one small test batch, and record the result. Compare vendor proceeds before paying a deposit. Open <a href="index.html">Crafting Profit</a> for recipe costs and <a href="index.html">Price Calculator</a> for buying limits.</p></aside>
+      <p class="fine">Your December 7 records show Leatherworking 168, Skinning 164, Cooking 225, Fishing 150 and First Aid 161. These are dated records. The 165g 33s 61c balance also dates to December 7; later purchases and earnings make today’s balance unknown. Nothing here records an actual trade or changes your character history.</p>
+    </section>
+    <nav class="section-nav" aria-label="Guide sections">
+      <a href="#start">Start here</a><a href="#mechanics">Rules &amp; fees</a><a href="#buy">How to buy</a><a href="#sell">How to sell</a><a href="#pricing">Set a price</a><a href="#math">Profit math</a><a href="#professions">Orken’s markets</a><a href="#bargains">Find bargains</a><a href="#tools">Tools</a><a href="#routine">Daily routine</a><a href="#mistakes">Troubleshooting</a><a href="#sources">Sources</a>
+    </nav>
+
+    <section id="start" class="section">
+      <p class="eyebrow">01 · YOUR FIRST PRIORITIES</p><h2>Keep your freedom to travel.</h2>
+      <p>Continue the existing plan of protecting <strong>100g for riding and 20g for ordinary essentials</strong> until you check current trainer prices and your actual balance. These are planning reserves, not verified costs of everything you will need. Budget auction deposits as well as purchases. If your liquid gold is below the reserves, sell surplus rather than adding speculative stock. <a href="../leveling/index.html#gold">See your gold plan.</a></p>
+      <div class="cards">
+        <article><h3>Start by selling what you gather</h3><p>Trade excess leather, hides, usable meat, fish and cloth. Keep enough for a specific near-term craft, pet food or bandages. An item that has sat in your bank for weeks has a storage cost even if its price never changes.</p></article>
+        <article><h3>Keep experiments small</h3><p>After reserves, use a suggested maximum of 1–2g for your first purchased-stock experiment, or less if losing it would affect play. Buy enough for one or two crafts. Expand only after completed sales show a worthwhile margin.</p></article>
+        <article><h3>Buy improvements you will use</h3><p>Harpyclaw Short Bow was purchased for 2g 28s on December 10; equipping is not confirmed. Check it before shopping for another ranged weapon. Compare real stats, level requirements, weapon skill and ammunition compatibility. Item color alone does not establish an upgrade.</p></article>
+        <article><h3>Measure completed sales</h3><p>The lowest buyout is an offer. It does not prove that an item sells at that price. Your best starting evidence is a small sale you actually completed, with fees and failed listings included.</p></article>
+      </div>
+    </section>
+
+    <section id="mechanics" class="section">
+      <p class="eyebrow">02 · BEFORE SPENDING GOLD</p><h2>Know which auction you are using.</h2>
+      <p>Ask a capital-city guard for the Auction House; Orgrimmar is a convenient Horde starting point. Keep an auctioneer, mailbox, vendor and bank close together in your route. The external market used by your planner is <strong>US Normal Horde</strong>. Match that label before comparing prices. The provider documents this market as <code>us-2-114</code>. Current in-game listings and confirmation windows decide what you can actually buy. <a href="#source-market">[Market]</a></p>
+      <p><strong>Money notation:</strong> 1 gold (g) = 100 silver (s); 1 silver = 100 copper (c). Keep the full copper total when comparing small margins.</p>
+      <div id="verified-mechanics" class="cards">
+        <article><h3>Materials: quantity and unit price</h3><p>Forever’s commodity interface lets you choose a quantity and draws from the cheapest available offers. A large purchase can cross into higher price tiers. Inspect the total and average price for your entire order. Equipment, bags and most recipes use individual listings. <a href="#source-ui">[Interface]</a></p></article>
+        <article><h3>Horde capitals share a market</h3><p>Orgrimmar, Thunder Bluff and Undercity show the same Horde market. Travelling between them is for convenience, not a new set of cheaper offers. Blackwater’s neutral auctions are a separate venue with different costs. <a href="#source-ui">[Interface]</a><a href="#source-rates">[Rates]</a></p></article>
+        <article><h3>Current reported durations</h3><p>Current Forever reporting gives <strong>2, 8 and 24 hours</strong>, with faction deposits of <strong>5%, 20% and 60%</strong> of the posted goods’ vendor value. The minimum deposit is <strong>1 copper</strong>, not a flat 1c for every listing. Verify the Deposit field. Older beta guides listing 12/24/48 hours are superseded. <a href="#source-deposit">[Deposits]</a></p></article>
+        <article><h3>Allow time for your proceeds</h3><p>Blizzard’s hotfixes set an intended <strong>60-minute seller-mail delay</strong>. That is not a rule that all purchased items must wait an hour. Collect purchases from the mailbox and inspect any delivery timer before buying a replacement. <a href="#source-hotfix">[Hotfixes]</a></p></article>
+      </div>
+      <div class="table-scroll"><table>
+        <caption>The costs your decision needs to include</caption>
+        <thead><tr><th scope="col">Cost or action</th><th scope="col">What it means</th><th scope="col">What Orken should do</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Buyout</th><td>Purchase at the displayed buyout price.</td><td>Check quantity, price per item and full amount before confirming. Retrieve purchased items through the client’s delivery flow.</td></tr>
+          <tr><th scope="row">Bid</th><td>An offer that can be beaten; winning requires waiting for the auction to end.</td><td>Use only for nonurgent purchases. Treat committed bid gold as unavailable and allow for outbid refunds.</td></tr>
+          <tr><th scope="row">Selling cut</th><td>Forever’s faction AH takes 5%; the neutral Blackwater venue takes 15%. <a href="#source-rates">[Rates]</a></td><td>Use the correct venue’s actual cut. A 1g sale leaves about 95s before purchase costs or lost deposits.</td></tr>
+          <tr><th scope="row">Deposit</th><td>Gold committed when posting, refunded on a successful sale and forfeited on expiry or cancellation. <a href="#source-rates">[Rates]</a></td><td>Read the quoted deposit for that quantity and duration. Keep posting cash available. Repeated failures are expenses.</td></tr>
+          <tr><th scope="row">Cancellation</th><td>Forfeits the deposit; any further charge for a listing with bids must be checked in the client warning.</td><td>Read the warning. Do not cancel repeatedly just because another seller undercuts you.</td></tr>
+          <tr><th scope="row">Mail &amp; settlement</th><td>Buying, refunds and sale proceeds may arrive at different times.</td><td>Read the delivery timer. Collect items and gold; watch mail expiry. Do not spend expected proceeds before receiving them.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="fine">The economic examples use the planner’s 5% faction-AH assumption. Neutral examples must instead allow for the reported 15% cut and higher deposit base; use that venue only with a reason. Check the displayed deposit for any further changes. Exact copper rounding may differ from the illustrative percentages.</p>
+    </section>
+
+    <section id="buy" class="section">
+      <p class="eyebrow">03 · THE BUYER’S WALKTHROUGH</p><h2>Find the item, then verify the deal.</h2>
+      <ol class="steps">
+        <li><strong>Choose your limit first.</strong> Decide what you need and how much you can spend. For a craft, choose the recipe, quantity and sale destination in <a href="index.html">Crafting Profit</a>. Use Price Calculator for a proposed purchase limit; its trial values are not live offers.</li>
+        <li><strong>Search precisely.</strong> Open the auctioneer’s browse/search view, enter the item name and inspect the item tooltip. For a recipe, check “already known,” profession, skill and level requirements. For equipment, inspect binding and the exact suffix: two greens with similar names can have different stats.</li>
+        <li><strong>Compare price per item.</strong> Use commodity unit prices; for individually priced listings or grouped goods, divide the full buyout by quantity. A stack of 20 for 2g costs 10s each; five for 60s cost 12s each. The cheaper total is not necessarily the cheaper unit.</li>
+        <li><strong>Check how much you must buy.</strong> For commodities, enter only the quantity you need. The first advertised unit price may cover only a few units; check the full order quote after choosing your amount. For individually listed goods, inspect the selected listing’s quantity and total. Buying 20 when you need three ties up gold and leaves a resale problem.</li>
+        <li><strong>Check vendor and crafting alternatives.</strong> Thread, dyes, salt and other supplies may be cheaper from a vendor. Include travel, discounts, limited stock and any required intermediate crafts. A database “buy price” alone does not prove a reachable vendor sells the item.</li>
+        <li><strong>Confirm the full payment.</strong> Check gold/silver/copper, quantity, bid versus buyout and the selected row. If a cheap listing disappeared, search again; do not accept an expensive replacement automatically. Quote enough quantity to finish the whole craft.</li>
+        <li><strong>Collect and reconcile.</strong> Retrieve the purchase, verify quantity and record the actual amount. An addon or website estimate becomes an actual cost only when you buy. Keep spare gold for trainers, repairs and the deposit on the finished item.</li>
+      </ol>
+      <aside class="callout"><strong>A maximum buy price is conditional.</strong><p>If the calculator allows 35c per Light Leather only while the other inputs meet a particular plan, paying more for Cured Light Hide reduces that allowance. Never combine every ingredient’s independent maximum into a supposed profitable basket.</p></aside>
+    </section>
+
+    <section id="sell" class="section">
+      <p class="eyebrow">04 · THE SELLER’S WALKTHROUGH</p><h2>Post a test batch you can afford to wait on.</h2>
+      <ol class="steps">
+        <li><strong>Sort your bags.</strong> Keep quest items, near-term crafting supplies, suitable pet food and personal consumables. Soulbound items cannot be auctioned. Vendor ordinary junk; inspect unfamiliar items before selling because some low-quality materials have uses.</li>
+        <li><strong>Get a vendor baseline.</strong> Read the sell value, then compare it with expected AH proceeds after fees and likely failed deposits. A large auction price on a nearly unsellable item is not better than a dependable vendor sale.</li>
+        <li><strong>Search your own item.</strong> Compare identical items, unit prices, quantities and realistic alternatives. Ignore one absurdly expensive listing. A market with one listing is uncertain, not automatically valuable.</li>
+        <li><strong>Choose a useful quantity.</strong> For commodities, buyers choose their own quantity, so post a modest total supply rather than splitting materials into recipe-sized auctions. For individually listed goods, inspect the listing’s unit or bundle controls. Start with only as much stock as you are prepared to wait on.</li>
+        <li><strong>Set a deliberate buyout.</strong> Check whether the form asks for a unit price or stack price. For an individual listing with bidding, set a starting bid you would accept if someone won at that amount. Commodity selling uses a unit buyout rather than a bidding strategy. An attractive buyout gives buyers an immediate option.</li>
+        <li><strong>Read the deposit and duration.</strong> Shorter listings suit uncertain prices when you can return to manage them. Longer ones suit stable goods when you will be away, if the extra deposit risk is reasonable. Use the durations actually offered by Forever.</li>
+        <li><strong>Inspect before posting.</strong> Recheck total quantity, unit and total buyout, any starting bid, deposit and remaining gold. Post a small quantity of an untested material or one or two untested crafted items. Keep the rest uncrafted or unlisted until demand is demonstrated.</li>
+        <li><strong>Learn from the result.</strong> Record sold quantity, gross revenue, cut and lost deposits. If it expires, reassess price, size and demand. After two failed test listings, pause and compare vendor sale, a smaller test quantity or keeping it for a planned use.</li>
+      </ol>
+      <p>Leave legitimate listings alone unless the expected extra proceeds justify losing the old deposit and paying for another posting. Your time also matters: protecting a 2s margin with repeated trips can be a poor trade.</p>
+    </section>
+
+    <section id="pricing" class="section">
+      <p class="eyebrow">05 · PRICE &amp; DEMAND</p><h2>Price for a buyer who actually exists.</h2>
+      <div class="cards">
+        <article><h3>Match or undercut deliberately</h3><p>You do not need to slash the price to sell. If matching does not move your items, reassess demand and supply before undercutting. Current community testing reports that the newest equal-priced commodity offers sell first in Forever; treat this as reported behavior, not a reason to keep cancelling. <a href="#source-ui">[Interface]</a> Preserve your minimum acceptable proceeds.</p></article>
+        <article><h3>Do not chase a bait listing</h3><p>A single very cheap unit may be accidental, temporary or bait. Check available quantity and the next realistic offers. Avoid repricing a whole bag to one suspicious listing, and never buy the entire market just to defend a price.</p></article>
+        <article><h3>Test timing on your market</h3><p>Evenings, weekends and common group-play times are hypotheses to test. More buyers can also mean more competing supply. Compare your own results at different times over several days rather than assuming a universal best posting hour. Read patch notes before stocking consumables: Blizzard’s December 11 changes affected raid consumable inputs and supply. <a href="#source-hotfix">[Hotfixes]</a></p></article>
+        <article><h3>Separate scarcity from demand</h3><p>A rare recipe with no competitors can still have no buyers. White recipes sold by vendors may attract a convenience premium, but travel, limited restocks and unsold deposits consume it. Do not fund this experiment with riding money.</p></article>
+      </div>
+      <p>For ordinary materials, start near the competitive unit price with a modest quantity. For unusual gear or recipes, use several observations and a small test. Lower your exposure when pricing evidence is thin. An item that sells quickly at a modest margin can be more useful than a huge theoretical profit that never turns into gold.</p>
+    </section>
+
+    <section id="math" class="section">
+      <p class="eyebrow">06 · THE MATH THAT SAVES GOLD</p><h2>Count what you keep.</h2>
+      <p class="formula">AH profit ≈ sale total × (1 − selling cut) − purchase/crafting cost − lost deposits − other costs</p>
+      <p>A refunded deposit is not a permanent expense, although you need the cash to post it. A forfeited deposit is an expense. Include intermediate materials, vendor reagents and output quantity. Add travel or other incremental costs when material. The examples below are invented arithmetic, not current prices.</p>
+      <div class="table-scroll"><table>
+        <caption>Worked examples with a 5% successful-sale cut</caption>
+        <thead><tr><th scope="col">Situation</th><th scope="col">Calculation</th><th scope="col">Decision</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Craft costs 80s; sells for 1g</th><td>100s − 5s − 80s = 15s profit.</td><td>One failed 10s deposit reduces profit to 5s. Two reduce it to a 5s loss.</td></tr>
+          <tr><th scope="row">Buy at 90s; resell at 1g</th><td>100s − 5s − 90s = 5s before lost deposits.</td><td>A 10% price increase leaves only a 5s margin. A small price drop or failed posting can erase it.</td></tr>
+          <tr><th scope="row">AH sale at 1g versus vendor at 96s</th><td>AH keeps about 95s; vendor pays 96s.</td><td>Vendor wins even before allowing for unsold deposits and waiting.</td></tr>
+          <tr><th scope="row">Maximum purchase price</th><td>Expected net sale − desired profit − lost-deposit allowance − other costs.</td><td>At 1g resale, 10s target profit and 5s deposit allowance: pay at most 80s.</td></tr>
+          <tr><th scope="row">Minimum listing price</th><td>(Cost + desired profit + lost-deposit allowance) ÷ 0.95.</td><td>80s cost + 10s profit + 5s allowance needs about 1g gross. Round up and check the actual fee.</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Gathered materials have a value</h3>
+      <p>If your gathered leather could net 50s at auction, using it in a craft gives up that alternative. A craft that nets 60s after using that leather and 15s of thread is worse than selling the leather: 60s − 15s = 45s. Compare complete ingredient baskets and the realistic value of what is consumed.</p>
+      <h3>Allow for goods that do not sell</h3>
+      <p>For a single posting, estimate: <strong>sale chance × net sale proceeds + failure chance × fallback value − input cost − failure chance × lost deposit</strong>. Use fallback value only if you really would vendor or otherwise recover it after failure. Sale chance is an estimate, not a guarantee; record your own results before using precise percentages. Repeat listings require accounting for each extra lost deposit.</p>
+      <p>The planner’s AH profit assumes a successful sale at the quoted output price and excludes failed deposits. Its minimum listings do not guarantee enough stock at that price. Use it to check the arithmetic, then validate the purchase basket and actual demand in game. <a href="index.html">Open your crafting planner.</a></p>
+    </section>
+
+    <section id="professions" class="section">
+      <p class="eyebrow">07 · ORKEN’S OWN SUPPLY</p><h2>Trade what your adventures already produce.</h2>
+      <div class="table-scroll"><table>
+        <caption>Watchlist candidates, not claims about today’s profitability or your current inventory</caption>
+        <thead><tr><th scope="col">Market</th><th scope="col">What to compare</th><th scope="col">Practical rule</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Skinning</th><td>Ruined Leather Scraps, Light/Medium/Heavy Leather where gathered; hides and their cured versions.</td><td>Sell excess after reserving a specific craft. Compare conversion inputs and vendor supplies against the output. Do not assume higher-tier leather is always worth more.</td></tr>
+          <tr><th scope="row">Leatherworking</th><td>Raw ingredients versus known armor, kits and intermediate materials in the planner.</td><td>Test one or two outputs. Include leather’s resale value, thread, dyes, salt, fees and deposits. Do not mass-craft purely for skill points and expect buyers to reimburse you.</td></tr>
+          <tr><th scope="row">Cooking</th><td>Raw meat or fish versus cooked output from recipes you actually know.</td><td>Check output count and demand for the actual effect. Basic food competes with vendors. Keep suitable pet food and your own supplies; do not assume a Classic buff recipe has identical Forever demand.</td></tr>
+          <tr><th scope="row">Fishing</th><td>Raw fish used in known recipes, other useful catches and any saleable extras.</td><td>Compare raw and cooked value before processing. Check location, skill and availability before planning a farm; an attractive price alone does not establish a viable route.</td></tr>
+          <tr><th scope="row">First Aid &amp; cloth</th><td>Linen/Wool/Silk as applicable versus bandages you need and any profitable vendor conversion.</td><td>Keep enough for healing. Compare surplus cloth sale with the complete conversion proceeds in your planner. Buying cloth for bandages is a separate decision from using gathered cloth.</td></tr>
+          <tr><th scope="row">Random drops</th><td>Tradable greens, recipes, useful trade goods and unusual items.</td><td>Check binding, requirements and exact item identity. Vendor low-demand gear when repeated deposits would absorb its premium. A hunter cannot disenchant merely by owning an item; count a service only if actually available.</td></tr>
+        </tbody>
+      </table></div>
+      <aside class="callout"><strong>Your leather conversion check</strong><p>Use the actual known recipe quantities. For a recipe converting three scraps to one leather, compare the price of three scraps against one ready-made leather, then fees and your intended sale destination. Cheap scraps do not establish a profit unless the finished product or vendor route covers the entire basket.</p></aside>
+      <p>Keep a short watchlist: Light Leather, Medium Leather, hides you regularly gather, one cloth type, one useful meat or fish, and one tested craft. Learn normal prices and turnover for these before adding unfamiliar rare items.</p>
+    </section>
+
+    <section id="bargains" class="section">
+      <p class="eyebrow">08 · BETTER DEALS, CONTROLLED EXPOSURE</p><h2>Buy stock only when you can explain the exit.</h2>
+      <ul class="steps">
+        <li><strong>Use vendor floors carefully.</strong> An AH item below its confirmed vendor sell value can have a direct exit. Include the full purchase quantity, travel and time; verify the tooltip’s sell value. A theoretical 1c gain is rarely worth a special trip.</li>
+        <li><strong>Use recipe limits.</strong> For crafting-to-vendor, the output payout is more predictable, but the entire input basket must fit the limit. Recheck vendor reagent prices and recipe output counts before scaling.</li>
+        <li><strong>Bid patiently.</strong> A low opening bid can be useful on a nonurgent item, but another player may outbid you and your gold may remain committed. Decide your highest bid first. Never raise it merely to win.</li>
+        <li><strong>Require a margin of safety.</strong> A resale needs room for the fee, price movements, failed deposits and slow demand. Buy one small batch with a credible fallback; an unusually high historical price is not an exit plan.</li>
+        <li><strong>Protect against concentration.</strong> Do not put all spare gold into one recipe, rare item or market reset. Cheap-looking listings can be replenished faster than you can sell them.</li>
+        <li><strong>Account for leftovers.</strong> If an individually bundled listing requires buying more than you need, count all cash spent. Give the remainder resale credit only when you have a realistic plan; do not treat it as already sold.</li>
+        <li><strong>Use a bank character if it helps.</strong> Once trading is regular, a character near a mailbox and auctioneer can reduce travel. Check account mail timing, restrictions and any postage before relying on it. You do not need this setup to start.</li>
+      </ul>
+    </section>
+
+    <section id="tools" class="section">
+      <p class="eyebrow">09 · QUOTES, ADDONS &amp; RECORDS</p><h2>Use tools to check decisions.</h2>
+      <div class="cards">
+        <article><h3>Your Crafting Profit page</h3><p><a href="index.html">Recipes and Materials</a> compare vendor and AH routes. Price Calculator tests your own purchase assumptions. Inspect quote age and missing values. “Unknown” is not zero cost, and an advertised margin is not a completed sale.</p></article>
+        <article><h3>The market reference</h3><p><a href="https://auctionhouse.tk.gg/">Auction House</a> supplies the planner’s US Normal Horde reference. The provider documents hourly snapshots and minimum unit asks. Its inferred sales and volume estimates can help assess activity, but are not guaranteed completed-sale totals, especially for equipment. Check scan time and the correct market; an external scan cannot reserve stock for you. <a href="#source-market">[Market]</a></p></article>
+        <article><h3>Addon selection</h3><p><strong>Auctionator is the recommended beginner option:</strong> its own CurseForge page lists a Forever build, release 359, dated December 7 at this research check. Select the Forever game version; do not install a Retail or Classic build by name alone. Test one purchase and one posting before bulk use. Other addons need their own compatibility check. <a href="#source-addon">[Addon]</a></p></article>
+        <article><h3>Useful capabilities</h3><p>Start with Auctionator’s shopping lists, price tooltips and scans. Check the version’s actual controls for unit prices, full-order confirmation and posting protection. Keep a separate record if it does not provide the accounting you need. Inspect auto-filled prices every time. Historic listing averages are not sale histories, and a scan is not proof of liquidity.</p></article>
+      </div>
+      <p>Keep a simple ledger: date, item, quantity, total input cost, listing price, deposit, outcome, actual sale revenue, cut and lost deposits. Track cash spent separately from the value of gathered stock. After a week, compare profit and time for each market; stop stocking slow sellers.</p>
+    </section>
+
+    <section id="routine" class="section">
+      <p class="eyebrow">10 · A REPEATABLE HABIT</p><h2>A short visit, then back to exploring.</h2>
+      <ol class="steps">
+        <li><strong>Collect:</strong> retrieve purchases, sales and returns; check mail expiry and actual liquid gold.</li>
+        <li><strong>Reserve:</strong> protect riding, essentials, planned crafting supplies and posting deposits.</li>
+        <li><strong>Check:</strong> inspect your short watchlist and the ingredients for any planned craft. Compare vendor options and current quote quantities.</li>
+        <li><strong>Sell:</strong> list excess materials and one small tested product batch. Choose a duration matching when you will return.</li>
+        <li><strong>Buy:</strong> purchase only planned supplies or a small experiment below a written ceiling. No bargain is mandatory.</li>
+        <li><strong>Record:</strong> note actual results. Expired twice? Pause, reassess or vendor. Sold quickly? Test another modest batch before expanding.</li>
+      </ol>
+      <p><strong>First-week progression:</strong> start with gathered surplus; observe unit prices and completed sales for several days; test one known craft; then consider a small resale experiment only if spare gold and sale evidence justify it. You can stay profitable as a seller without becoming a full-time trader.</p>
+    </section>
+
+    <section id="mistakes" class="section">
+      <p class="eyebrow">11 · WHEN A DEAL DOESN’T WORK</p><h2>Check the assumption that failed.</h2>
+      <div class="table-scroll"><table>
+        <thead><tr><th scope="col">What happened</th><th scope="col">Likely check</th><th scope="col">Next action</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">“I’m cheapest, but nothing sells.”</th><td>Demand, posted quantity, item requirements, too little observation time.</td><td>Wait through a normal listing cycle, reduce the quantity exposed, then compare a vendor exit.</td></tr>
+          <tr><th scope="row">“The website said it was cheaper.”</th><td>Old scan, wrong market, low-price quantity already gone.</td><td>Refresh the in-game search and recalculate the complete basket. Skip if it exceeds your limit.</td></tr>
+          <tr><th scope="row">“I sold it and lost money.”</th><td>Fees, full-stack cost, vendor reagents, output count or lost deposits omitted.</td><td>Reconcile actual mail receipts with every input and failed posting.</td></tr>
+          <tr><th scope="row">“Another seller keeps undercutting.”</th><td>Margin and turnover, rather than the number of relists.</td><td>Keep a viable price, reduce stock, or leave that market. Avoid a costly cancel cycle.</td></tr>
+          <tr><th scope="row">“The recipe was cheap but unusable.”</th><td>Wrong profession, insufficient skill, already known or unsuitable product.</td><td>Inspect requirements and your known-recipe list before the next purchase.</td></tr>
+          <tr><th scope="row">“My gold or item hasn’t arrived.”</th><td>Active bid, settlement timer, wrong character, uncollected or expired mail.</td><td>Inspect the auction and mail status before buying a replacement or assuming a loss.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="sources" class="section sources">
+      <p class="eyebrow">12 · RESEARCH &amp; LIMITS</p><h2>Sources and version checks.</h2>
+      <p>Character context comes from your saved records, with each observation’s date retained. Recommendations and invented arithmetic are planning advice. Primary hotfixes and the provider’s own documentation support the strongest claims. Deposit schedules and rate tables use current community references; UI ordering uses reported live testing and remains qualified. Posting windows always take precedence if rules change.</p>
+      <ol id="research-sources">
+        <li id="source-character"><a href="../leveling/index.html">Orken’s character and leveling guide</a> — December 7 observations, December 10 level and bow purchase; current balance unknown.</li>
+        <li id="source-planner"><a href="index.html">Crafting Profit</a> — US Normal Horde market selection, 5% model, quote limits and excluded lost deposits. <a href="https://auctionhouse.tk.gg/">Market provider</a>.</li>
+        <li id="source-market"><a href="https://auctionhouse.tk.gg/data/">Auction House — data documentation</a> [Market]. Provider’s own market-ID mapping, hourly snapshots, unit prices, quantities and limitations of inferred sales.</li>
+        <li id="source-deposit"><a href="https://www.wowhead.com/forever/news/auction-house-minimum-deposit-reduced-to-1-copper-in-wow-forever-383917">Wowhead — Forever deposit changes</a> [Deposits]. Current reporting of 1c minimum and 2/8/24-hour deposit schedule; read the in-game quote for your item.</li>
+        <li id="source-hotfix"><a href="https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026">Blizzard — Forever hotfixes through December 11</a> [Hotfixes]. Rolling primary source. The <a href="https://news.blizzard.com/fr-fr/article/24315281/correctifs-dans-world-of-warcraft-forever-13-novembre-2026">French edition’s November 10 section</a> includes the 1c minimum and intended 60-minute auction-mail delay.</li>
+        <li id="source-rates"><a href="https://foreverdb.net/guide/making-money">ForeverDB — making money and economy reference</a> [Rates]. Community client-data reference for 5% faction / 15% neutral cuts, deposit treatment and higher neutral deposit base.</li>
+        <li id="source-ui"><a href="https://conquestcapped.com/guides/wow-forever/wow-forever-auction-house/">ConquestCapped — Forever auction interface guide</a> [Interface]. Community live-testing reference for commodity quantity buying, linked faction capitals and equal-price ordering. Commercial game-services site; use the cited mechanics with the limitations above, not its services or older timing advice.</li>
+        <li id="source-addon"><a href="https://www.curseforge.com/wow/addons/auctionator">Auctionator — official addon project page on CurseForge</a> [Addon]. Forever release availability and developer-described shopping, scanning and posting features; release selection checked December 13.</li>
+      </ol>
+    </section>
+    <footer>Keep the reserves. Test the demand. Spend the rest of the day on the adventure.</footer>
+  </main>
+  <script src="../navigation.js"></script>
+</body>
+</html>

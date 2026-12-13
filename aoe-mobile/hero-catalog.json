@@ -1321,7 +1321,7 @@
       "source": "https://aoemdb.com/en/heroes/diao-chan/",
       "route": "Gathering",
       "role": "Dedicated gathering yield and speed; prioritize actual economic use.",
-      "note": "",
+      "note": "Unit Charge has a daily bonus-yield allowance; verify current rank, remaining allowance and reset. For this account, use as third support to Darius/Narses cavalry and hold level 38 with both early gathering skills equipped. Preserve other gathering teams; no immediate 56 or combat investment.",
       "aliases": [],
       "attributes": {
         "force": {
@@ -1372,7 +1372,7 @@
         }
       },
       "profileReview": {
-        "date": "2026-12-09",
+        "date": "2026-12-12",
         "retrieval": "direct-page",
         "fieldsCompared": [
           "rarity",
@@ -1382,7 +1382,7 @@
           "commander",
           "pool"
         ],
-        "result": "matches saved catalog"
+        "result": "Core identity and pool match; daily-limited gathering signature corroborated by an independent community skill description. Automated build rankings excluded."
       }
     },
     {

@@ -30,7 +30,7 @@ These are current announced plans, not completed attacks, captured territory or 
 
 1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
 2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
-3. Send idle Darius/Narses cavalry and Cleopatra/Nino swords to useful safe nodes; their current jobs are unconfirmed.
+3. Send idle Darius/Narses/Diao Chan cavalry and Cleopatra/Nino swords to useful safe nodes; their current jobs are unconfirmed.
 4. Check the paid Stable upgrade and Archers’ Health 1 rank 4; collect only when complete. The new aggregate bonuses do not establish individual research ranks.
 5. Price the next city/research purchase and recovery before opening packs. TC 18 requires 3M each plus prerequisites; check remaining packs before declaring the route funded. Fund the remaining route and recovery before acceleration.
 
@@ -39,11 +39,11 @@ These are current announced plans, not completed attacks, captured territory or 
 |March|Recommended formation|Next action|
 |---|---|---|
 |Combat|Mulan → Josephine → Attila, archers.|Check the assigned troops and rally requirements before dispatch.|
-|Gathering 1|Darius/Narses, cavalry.|Use available cavalry for the required node load.|
+|Gathering 1|Darius/Narses/Diao Chan, cavalry.|Use available cavalry for the required node load.|
 |Gathering 2|Cleopatra/Nino, swords.|Keep a useful safe gathering assignment.|
 |Gathering 3|Derrick/Rani/Kaso, archers.|Check its current load and job before adding scarce available archers.|
 
-Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Léo remains an optional later candidate.
+Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Hold Diao Chan at 38 and use both equipped gathering skills; no new Léo project is needed.
 
 ## Construction order
 
@@ -65,7 +65,7 @@ Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat th
 
 ## Hero and equipment order
 
-1. XP: Derrick’s level-25 economy unlock is complete. Kaso 25/Rapid Gathering 10 is complete; hold further economy XP. Josephine 38 remains the next conditional combat unlock.
+1. XP: Derrick’s level-25 economy unlock is complete. Kaso 25/Rapid Gathering 10 is complete; hold their further XP. Add Diao Chan to Darius/Narses cavalry; hold her at 38 with both gathering skills equipped. Josephine 38 remains the next conditional combat unlock.
 2. Next combat XP candidate: Josephine 38 for Infuriation, when the slot and skill can be used. Hold Mulan 40, Attila 38, Rani 25 and the four established gatherers 25.
 3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; compare Starchaser and equipped follow-ups by their next actual effect. No automatic round-number skill targets.
 4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default, or Darius if his gathering workload is greater. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.

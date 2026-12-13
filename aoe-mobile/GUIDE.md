@@ -8,7 +8,7 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 2. **Keep three gathering teams working around combat duties.** Use Derrick → Rani → Kaso with archers, Darius/Narses with cavalry, and Cleopatra/Nino with swords. Check their current assignments; fill only the load needed for a suitable node, save and dispatch idle teams.
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Then finish the early economy speed research described below before the longer archer branch.
 4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; hold both gatherers at 25.
-5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Keep Darius/Narses and Cleopatra/Nino; no further hero leveling is needed to dispatch march 4.
+5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Keep Cleopatra/Nino and the working Derrick/Rani/Kaso trio. Add Diao Chan as Darius/Narses’s third cavalry support; hold her at 38 and use her equipped gathering skills.
 6. **Fund the next purchase and healing before accelerating more queues.** TC 18 requires 3M each resource plus remaining prerequisite purchases and recovery. Price the remaining packs, prerequisite upgrades and recovery before declaring the route funded or accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
 **Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
@@ -68,7 +68,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 1. **Hold Derrick and Kaso at 25; both economy unlocks are complete.** Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund every reserve; Kaso’s equipped gathering skill already serves the economy job.
 2. **After the trio is working, Josephine 38 is the next combat XP candidate** for Infuriation and the second customizable slot. Fund it when you can equip and improve the skill; do not automatically push her to 40 for a commander skill that is inactive in support.
-3. **Use shared skill points on active effects.** First consider useful ordinary gathering ranks on the two established teams; then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and equipped follow-ups remain offensive candidates. Buy one useful rank, read the improvement, and reassess.
+3. **Use shared skill points on active effects.** Hold Diao Chan’s current gathering investment; consider useful ordinary gathering ranks on the established teams, then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and equipped follow-ups remain offensive candidates. Buy one useful rank, read the improvement, and reassess.
 4. **Keep scroll Advances optional.** Cleopatra’s Efficient Harvest Advance gives 15.40% → 17.20%; Darius’s gives 15.75% → 17.55%. Each costs 20 Epic Scrolls; check the shared stock before choosing one. Derrick’s Efficient Harvest 10 is already equipped. With enough current stock, default to Cleopatra for an optional Advance while her team handles the largest ongoing deficit; choose Darius instead when his gathering workload is greater. The gain is modest, so this does not outrank an important combat unlock.
 5. **Leave Rapid Gathering Advance pending.** Nino and Narses each offer 8.20% → 9.70% for 20 Rare Scrolls, so wait until the required stock is available. Ordinary skill-point levels are separate purchases.
 6. **Save medals for the formation you field.** Budget the full desired rank effect rather than just the next medal step. Do not spend universal medals merely because one step is close.
@@ -185,9 +185,10 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 ## Gathering supports — fill slots for a useful bonus
 
-Kaso is 25 with Rapid Gathering 10 equipped; Léo remains 1 with his gathering slot locked. An empty slot is not a reason to reject a genuine gatherer.
+Keep gathering teams productive and add a support with a useful economy effect before funding another reserve.
 
 1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. Hold him at 25; do not spend on combat skills or level 56 options for this job.
 2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
-3. Léo also gains Rapid Gathering at 25, but is a Pikeman/Marshal and does not match the existing march classes/styles. Keep him as the next optional economy candidate after Kaso; assess the gathering gain and any matching-bonus change in the editor before investing. No pike army or new troop production is required just to fill his slot.
-4. Keep Cleopatra/Nino and Darius/Narses unchanged for now. A third hero should earn its cost through useful gathering effects; a fully matched combat trio is not required merely to gather safely.
+3. Add **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Preserve Cleopatra/Nino and Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
+4. **Hold Diao Chan at 38; her early gathering unlocks are complete.** Use the equipped gathering skills instead of funding another level milestone. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
+5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56, medals, gear and combat development for a specific later need.

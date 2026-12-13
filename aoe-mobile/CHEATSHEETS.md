@@ -15,7 +15,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Derrick 25 complete; hold his further XP. Kaso 25/Rapid Gathering 10 complete for march 4; Léo later. Josephine 38 conditional on active support use. Current shared tome stock not refreshed.|
+|XP tomes|Derrick 25 complete; hold his further XP. Kaso 25/Rapid Gathering 10 complete for march 4; Diao Chan’s early gathering unlocks are complete; hold her at 38. Josephine 38 conditional on active support use. Current shared tome stock not refreshed.|
 |Skill points|Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
 |Epic Skill Scrolls|One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
 |Rare Skill Scrolls|Nino/Narses Rapid Gathering Advances each need 20 and remain pending.|
@@ -36,7 +36,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Job|Default|Investment limit now|
 |---|---|---|
 |TC 17 combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
-|Economy cavalry|Darius/Narses.|25 each; Efficient Harvest/Rapid Gathering.|
+|Economy cavalry|Darius/Narses/Diao Chan.|Hold the established pair; Hold Diao Chan at 38 with both gathering skills equipped. Keep Darius leading.|
 |Economy swords|Cleopatra/Nino.|25 each; Efficient Harvest/Rapid Gathering.|
 |Economy archers|Derrick/Rani/Kaso.|All 25; Efficient Harvest 10 and Rapid Gathering 10 equipped. Assign troops before dispatch.|
 |Cavalry counter|Joan/Wu Wei pikes.|Occasional task; no automatic new hero project.|

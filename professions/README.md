@@ -2,6 +2,8 @@
 
 Open [Crafting Profit](index.html) to compare current purchase quotes with a complete buying plan that leaves at least 1 copper profit.
 
+Read [Orken’s Auction House Guide](auction-house.html) for practical buying, selling, fees, deposits and market habits. [Research notes](AUCTION_RESEARCH.md) preserve source details and version limits.
+
 ## Recipes
 
 Recipes shows one final **Profit per craft** or **Loss per craft**, using the currently loaded AH purchase quotes for the selected ingredient route. Sale proceeds, ingredient cost and selling fee explain that result; an ingredient table shows quantities, unit quotes and costs. A missing quote produces **Unknown**, never an assumed profit. The recipe list shows both vendor and AH profits, including the 5% AH fee, and sorts by the higher profit per craft. The profitable-only filter includes recipes profitable at either destination. Missing profits sort last; ties sort by name. Selecting a recipe opens its more profitable sale destination (vendor on a tie). AH profit assumes a sale at the output quote and excludes lost deposits and relisting costs.

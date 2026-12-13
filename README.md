@@ -40,6 +40,12 @@ Open **Character & Leveling** from the **More ☰** navigation menu on any page 
 
 The guide includes a suggested allocation of 100g for riding, 20g for essentials and 45g 33s 61c for selective spending, hunter cheat sheets, profession habits, and research checked December 7, 2026. Orgrimmar Honored and 44 free bag slots inform the recommendations. It has no transaction log or quest route. Revise dated observations when new evidence arrives. Unconfirmed guild-bank pricing and conflicting epic-mount reports remain marked. Photo text and guidance work offline; Armory refresh, portrait, external sources and web fonts need a connection. Print styling is included.
 
+## Auction House Guide
+
+Open **More → Auction House Guide**, or follow the link on Character & Leveling or Crafting Profit, for [Orken’s buying and selling guide](professions/auction-house.html). It covers Forever commodity purchasing, individual listings, faction and neutral costs, deposits, seller mail, vendor alternatives, pricing, crafting margins, Auctionator, and a short trading routine. Advice follows Orken’s dated character records and protects the existing riding and essentials reserves. All example prices are hypothetical.
+
+The static HTML is the guide’s source of truth and works offline without JavaScript; it reuses the character guide styling plus `professions/auction-guide.css`. [Research notes](professions/AUCTION_RESEARCH.md) record the December 13, 2026 source check, conflicts and evidence limits. No live prices or completed trades are implied.
+
 ## Tests
 
 Pure data/logic modules (the `*-core.js` files) are covered by Node's built-in test runner:
