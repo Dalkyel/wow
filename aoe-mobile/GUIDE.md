@@ -7,11 +7,11 @@
 Complete these four conditions to finish this phase:
 
 1. **Town Center 20 is complete.** Build the full TC 19 route first, then the House/University and Tavern/Walls branches for TC 20. Skip completed and already-paid steps; do not equalize unrelated buildings.
-2. **Mulan/Josephine/Attila can field a full healthy Advanced Archer march.** Collect the paid research when complete, then promote in affordable batches toward the march’s current displayed capacity. Keep the other teams’ gathering loads and a real healing reserve funded. An unlocked tier alone does not complete this goal.
+2. **Mulan/Josephine/Attila can field a full healthy Advanced Archer march.** Use the unlocked Advanced Archers already available; check the main march’s assigned tier and capacity before training or promoting only a real shortfall. Keep the other teams’ gathering loads and a real healing reserve funded. An unlocked tier alone does not complete this goal.
 3. **The economy supports the army.** The other three permanent marches keep gathering, useful construction/research can continue, and an ordinary combat/healing cycle does not repeatedly force the city queues idle. Do not spend the recovery reserve merely to fill the troop bar sooner.
 4. **Hero development has a clear next checkpoint.** Use earned XP toward Mulan 50, then review connected talents and the next useful skill option; continue Josephine/Attila and targeted secondary-team growth alongside her. Level 50 is a planning checkpoint, not a new skill-unlock claim or a stopping cap. Keep the three complete Island teams progressing without changing their gathering loadouts.
 
-**First finish line:** collect Advanced Archers and field the first useful promotion batch. **Phase finish line:** TC 20 plus a full healthy Advanced Archer main march and an economy that can maintain it. Review the next city/research expansion then; do not automatically start every troop class or a fifth march.
+**Immediate army check:** assign existing Advanced Archers to the main march at a normal editing opportunity; preserve the other teams’ gathering loads. **Phase finish line:** TC 20 plus a full healthy Advanced Archer main march and an economy that can maintain it. Review the next city/research expansion then; do not automatically start every troop class or a fifth march.
 
 ## Start here — your next session
 
@@ -22,7 +22,7 @@ Keep gathering and useful funded queues active while following it. Earned hero X
 ## Civilization — advance from Town Center 18
 
 1. **Work toward TC 20 through TC 19.** The TC 18 milestone is finished; skip its Quarry/Stable prerequisite work. Keep the third-hero teams intact and productive.
-2. **Collect the paid Embassy step when complete.** Check its actual target; the TC requirement of 18 is the final gate, not a direct multi-level upgrade. Do not buy the running step again.
+2. **Finish the paid Embassy 13 → 14 step.** All available help is received; use building speedups when the next Embassy purchase is funded. Do not buy the running step again.
 3. **Continue Embassy through every missing level to 18.** Follow the detailed sequence below. In parallel, finish Tavern 18 before Walls 18 where construction queues and funding allow.
 4. **Fund TC 19 as a complete route.** Include missing Embassy, Tavern and Walls levels plus 3.8M each resource for TC itself and recovery. Recheck packs before claiming affordability.
 5. **Keep Egyptians and support useful research/production.** Upgrade Archery Range or Hospital when a relevant production, recovery or city gate requires it; avoid equalizing every building first.
@@ -34,9 +34,9 @@ Keep gathering and useful funded queues active while following it. Earned hero X
 
 #### TC 19 — your active construction route
 
-1. **Collect the paid Embassy upgrade when complete.** Identify the resulting level and skip it in the new-purchase budget.
-2. **Finish Embassy 14, then 15, 16, 17 and 18, skipping completed steps.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
-3. **Finish Tavern through every missing level to 18, then Walls 18.** Tavern 18 needs TC 18; Walls 18 needs both TC 18 and Tavern 18. Keep this separate branch moving alongside Embassy where queues and resources permit.
+1. **Finish the paid Embassy 13 → 14 job.** Then fund 14 → 15; do not budget the running job again.
+2. **After Embassy 14 completes, finish 15, then 16, 17 and 18.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
+3. **Finish the paid Tavern 17 → 18 job, then fund Walls 17 → 18.** Tavern 18 needs TC 18; Walls 18 needs both TC 18 and Tavern 18. Keep this separate branch moving alongside Embassy where queues and resources permit.
 4. **Start TC 19 after Embassy 18 and Walls 18 complete.** Its own resource requirement is 3.8M each wood, food, stone and gold; all unfinished prerequisite purchases and recovery are additional.
 
 |Build first|Then unlock|Target|
@@ -49,7 +49,7 @@ Use the available queues on different branches. The longest unfinished branch co
 #### TC 20 — after TC 19 completes
 
 1. Finish Tavern 19, then Walls 19.
-2. Bring one House through every missing level to 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
+2. Keep the paid House 14 → 15 job, then finish 16 → 17 → 18 → 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
 3. Start TC 20 after Walls 19 and University 19 complete. Keep House, University, Tavern and Walls costs in the route budget; the TC bill alone does not fund the milestone.
 
 #### Market branches — include their own prerequisites
@@ -75,8 +75,8 @@ For a Market target, bring Warehouse to that same level first; Warehouse’s rev
 
 ### Use the resource and speedup reserves now
 
-1. Finish the already-paid Advanced Archers research with research items after available help; collect it and start Research Speed 1’s final rank. Continue the ordered research plan, with useful promotions running separately.
-2. Fund the remaining Embassy/Tavern/Walls route from fixed items and shared choice chests, preserving the first useful Archer promotion batch and a healing reserve. Check each building’s target and current quote; do not wait solely for the open bank to refill.
+1. Finish the already-paid Archers’ Health 1 research; its help is full. Check its resulting rank, then start Research Speed 1’s missing final rank. Continue the ordered research plan, with useful promotions running separately.
+2. Fund the remaining Embassy/Tavern/Walls route from fixed items and shared choice chests, preserving any real Archer shortfall and a healing reserve. Check each building’s target and current quote; do not wait solely for the open bank to refill.
 3. Use building speedups on the prerequisite branch delaying TC 19, after help and useful villager reductions. Queue the next funded step when it completes; then work toward TC 20 through the full House/University and Tavern/Walls chain. Do not assume this update completed any construction.
 4. Keep fixed packs and choice chests closed until the immediate purchase needs them. Allocate choice resources once across the route; use category-specific speedups before universal items. Keep healing items for recovery and training items for useful promotions/production.
 
@@ -90,19 +90,19 @@ For a Market target, bring Warehouse to that same level first; Warehouse’s rev
 
 ## Army — finish and field Advanced Archers
 
-Advanced Archers research is paid and running. Keep T3 Archers as the working force until collection actually unlocks the next tier; a research timer does not mean T4 troops exist yet.
+Advanced Archers are unlocked and available in Citadel and deployed. Move from unlocking the tier to using existing troops effectively; do not repeat the unlock or buy a blanket first promotion batch.
 
-1. **Collect Advanced Archers when complete.** Archers’ Attack 2 rank 3 and Health 1 rank 4 are finished; do not repeat those purchases or restart the paid unlock.
-2. **Prepare a useful first promotion batch.** Check current healthy T3 assignments and the live promotion resource/time quote after the unlock. Promote enough for the active combat march while preserving the gathering marches' required loads and recovery budget; do not replace every troop indiscriminately.
-3. **Resume early permanent speed research next.** Finish Research Speed 1 to 5, then Building Speed 1 to 5 after the paid military research frees the queue. Follow the ordered economy/military plan below and check each live purchase quote.
-4. **Follow Research development for the next University queue.** Finish the early speed foundation, improve stone/gold gathering and consolidate Archer Health 1, Defense 1 and Attack 2. Other class Attack 2 routes remain later projects, not a reason to repeat Archer prerequisites.
-5. **Keep world readiness distinct from Island tactics.** Use intact established teams in Island while gathering continues. Do not infer which named march holds the troops from the class inventory.
+1. **Check Mulan/Josephine/Attila’s assigned tier and current capacity.** Fill a real shortfall from available Advanced Archers at a normal editing opportunity, retaining productive gathering loads and recovery. The class inventory does not identify which named march carries the deployed Archers.
+2. **Train or promote only what is needed.** Compare the live quote for an actual remaining troop shortfall; do not promote other classes or interrupt gathering merely to inflate power.
+3. **Finish the running Archers’ Health 1 job.** All helps are received; use research speedups if useful, collect it and check the completed rank. Resume Research Speed 1 to 5 → Building Speed 1 to 5 afterward.
+4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Keep the paid House upgrade; continue its later University route when funding permits.
+5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
 
-**Move on when:** the tier is collected, a useful affordable promotion batch can field it, and construction/recovery remain funded. The fifth-march route still needs broader troop unlocks and waits for a justified expansion.
+**Move on when:** the main march can use its available Advanced troops at its actual capacity, and construction plus recovery stay funded. Broader troop unlocks and a fifth march wait for a justified expansion.
 
 ## Research development — economy and military
 
-Use one ordered University queue. Finish the already-paid Advanced Archers research first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, promotion batch and recovery affordable.
+Use one ordered University queue. Finish the already-paid Archers’ Health 1 research first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, promotion batch and recovery affordable.
 
 ### Economy — finish the foundation, then improve gathering
 
@@ -114,18 +114,18 @@ Use one ordered University queue. Finish the already-paid Advanced Archers resea
 
 ### Military — field Advanced Archers, then strengthen that army
 
-1. **Collect Advanced Archers and promote an affordable first batch.** Promotion uses the training building, so it need not occupy the University queue while economy research runs. Keep gathering loads and healing funded.
-2. **Finish Archers’ Health 1 to 5.** Then finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
+1. **Use existing Advanced Archers before commissioning more.** Verify main-march assignment and price only a real shortfall in the training building while economy research runs. Keep gathering loads and healing funded.
+2. **Collect the running Archers’ Health 1 job and check its rank.** Complete any remaining rank to 5 without repeating a finished purchase. Then finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
 3. **Finish Archers’ Attack 2 to 5** after that, checking each price. Its rank-3 tier prerequisite is already satisfied; ranks 4 and 5 improve attack rather than unlock Advanced Archers again.
 4. **Checkpoint:** Advanced Archers usable, the three named Archer technologies complete, and healing sustainable. Keep the other classes’ existing useful tiers and three-hero formations; broaden research only for a defined demand.
 5. **Longer military route:** other classes’ Attack 2 to 3 → their Advanced unlocks → all four Advanced unlocks → Deployable Troops 2 → Archer Defense 2 to 3 → Archer Health 2 to 3 → Veteran Archers. This is the broader future tier route, not part of the immediate TC 20 bill. Price every prerequisite and building gate before adopting it; a fifth march alone does not supply a useful fifth team or its troops.
 
 ### Default queue — what to research next
 
-1. Finish the paid Advanced Archers research with research speedups after available help, then collect; retain universal items for later.
+1. Finish the paid Archers’ Health 1 job; helps are full. Collect and check its rank, using research speedups if useful; retain universal items for later.
 2. Research Speed 1 to 5 → Building Speed 1 to 5.
 3. Stone Gathering 1 to 2 → Gold Gathering 1 to 2.
-4. Archers’ Health 1 to 5.
+4. Skip Archers’ Health 1 if already 5; buy only a genuinely missing rank.
 5. Stone Gathering 1 to 3 → Gold Gathering 1 to 3.
 6. Archers’ Defense 1 to 5 → Archers’ Attack 2 to 5; insert Wood Gathering 1 to 5 first when wood is the recurring funding blocker.
 7. Review TC 20, field readiness and the next complete research route before committing to Speed 2 or broader Advanced tiers. Skip any step already finished; a real alliance deadline may move one relevant military purchase forward.
@@ -542,9 +542,9 @@ No local-time conversion, task completion or personal commitment is implied by t
 
 |Phase|Default work|Completion condition|
 |---|---|---|
-|Use the completed city unlock|Keep permanent trios working; collect Advanced Archers when complete.|A usable next troop tier and productive gathering.|
+|Use the completed city unlock|Keep permanent trios working; use existing Advanced Archers at the main march’s actual capacity.|A usable next troop tier and productive gathering.|
 |Consolidate at TC 18|Derrick/Rani gathering, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
-|Advance the city and archers|Embassy 18 and Tavern 18 → Walls 18 → TC 19; collect paid Advanced Archers and promote a useful batch.|New capacity or tier can be used immediately.|
+|Advance the city and archers|Embassy 18 and Tavern 18 → Walls 18 → TC 19; assign existing Advanced Archers and fund only a real shortfall.|New capacity or tier can be used immediately.|
 |Extend the proven formation|Useful Infuriation/Warcry gains and compatible equipment enhancements; survivability where wounds demand it.|The next improvement pays for the content being played.|
 |Support recurring Island progression now|Three complete compatible trios; useful signatures, combat skills and spare gear on the selected secondary teams.|A relevant secondary-team weakness is improved without draining city/recovery funding.|
 |Expand world armies later|Further TC gates, wider tier research or another full PvP army.|Repeated demand and surplus economy justify the full route.|
@@ -558,7 +558,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
 |Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
-|Before the next large city purchase|Current Tavern level, paid Embassy target and remaining Embassy/Tavern/Walls quotes.|Skip finished steps, price both complete branches and identify the next build.|
+|Before the next large city purchase|Remaining Embassy 14 → 18 and Walls 17 → 18 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
 |Before the next troop-tier push|Advanced Archers completion and the first useful promotion batch quote.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|

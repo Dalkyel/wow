@@ -9,7 +9,7 @@ Maintain the local page at `aoe-mobile/index.html` and its Markdown sources. Thi
 
 ## Reader-facing format — user preference
 
-The user wants a human-readable progression guide, not an evidence audit. Put step-by-step civilization (TC14–17), economy and army paths first, with next actions and completion conditions. Start every guide section collapsed by default. Search and an explicit deep link may open the matching section; normal loads must not expand sections. Include practical hero and fourth-march sequences. Use exact in-game talent names where confirmed; label desired effects as effects, not clickable node names. Never identify an unnamed talent by icon alone. Use tables for reference data and spending policies, not as a substitute for ordered instructions.
+The user wants a human-readable progression guide, not an evidence audit. Start with the current phase goal and a link to the central spending priorities, then maintain step-by-step civilization, economy and army paths with next actions and completion conditions. Derive the active Town Center milestones from current progress; do not restore completed early-TC targets. Start every guide section collapsed by default. Search and an explicit deep link may open the matching section; normal loads must not expand sections. Include practical hero and fourth-march sequences. Use exact in-game talent names where confirmed; label desired effects as effects, not clickable node names. Never identify an unnamed talent by icon alone. Use tables for reference data and spending policies, not as a substitute for ordered instructions.
 
 Maintain a visible “Missing information” section in the progression guide, with prioritized requests for specific game screens and the advancement decision each request helps resolve. Keep it current as gaps are filled; screenshot requests are allowed in this section. Do not put screenshot filenames, image references, provenance, citations, source disagreements, audit/math-verification sections or capture commentary in the master guide, playbook, cheat sheets, tips, account reference or generated page. Keep research notes and citations privately in `aoe-mobile/RESEARCH.md`; do not render it in the reading page. Preserve honest limits with short instructions such as “check the current cost” instead of evidence narration. Do not infer completion from elapsed timers. Apply this format to every future account update.
 
@@ -19,7 +19,7 @@ The index page is an **action-only playbook for this account**. Render only the 
 
 - `../../../AOE_Mobile_Master_Strategy.md`: authoritative current saved account guide. Edit it directly when new evidence changes the account. The user explicitly requests current data only; remove superseded values rather than preserving prior-guide data.
 - `aoe-mobile/GUIDE.md`: generated page-facing copy of the canonical file; `npm run aoe:sync` refreshes it. Do not edit the two copies independently.
-- `aoe-mobile/PLAYBOOK.md`: next session, milestone roadmap, ordered priorities and blocker decisions derived from the guide and research. Keep recommendations aligned with the current bottleneck and free-to-play goals.
+- `aoe-mobile/PLAYBOOK.md`: owns the single cross-system section “Priorities — what to advance next”, replacing the former “Next session” list. Maintain the current phase, ordered spending steps, parallel work, deadline exceptions and blocker decisions. Local construction/research lists explain execution, not competing global spending orders.
 - `aoe-mobile/CHEATSHEETS.md`: quick item/policy reference, speedups, hero investment, research, formations, shops and event decisions. Keep spend/save/release rules synchronized with recommendations. Maintain a dedicated “What not to do” table with the alternative action for each mistake, tailored to the current progression goals.
 - `aoe-mobile/EQUIPMENT.md`: Markdown-only researched equipment reference and personal allocation. Keep item mechanics, named alternatives, advancement/gem/ring scope and refund limits separate from owned inventory. Never render this reference; translate recommendations into the action sources. Claim-level citations stay in RESEARCH.md.
 - `aoe-mobile/HEROES.md`: Markdown-only general reference for leveling, talent and skill-point procedures, practical early options, gathering choices and hero-specific spending mistakes.
@@ -33,6 +33,30 @@ The index page is an **action-only playbook for this account**. Render only the 
 - `scripts/sync-aoe-mobile.cjs`: deterministic Markdown-to-static-page generator. `guide.css` and `guide.js` provide styling, search, disclosure and print. Edit the Markdown first; regenerate HTML with `npm run aoe:sync`.
 
 Read the relevant maintained sources before updating. The page hero/cards currently live in the generator template: update these when account observations change and keep account snapshot dates distinct from research dates.
+
+## Consolidated page layout
+
+Preserve the user’s consolidated topic sections rather than adding a new top-level section for each screenshot, hero or activity:
+
+- **Heroes development:** nest individual active heroes, reserves, formations, talents, equipment, forging, gems and hero-specific investment here. Keep the full generic roster/library private.
+- **Alliance:** nest alliance research/donations, helps, calls, readiness, territory, events and alliance-specific advice together.
+- **PvE:** nest Island Tactics, Bloodnight Assault, tribes, Survivor and other PvE activities together; preserve their different rules and established teams.
+- **Economy development:** include gathering, resource allocation, coins, events and shops, protecting the selected next milestone.
+- **Civilization:** nest the recursive Town Center building chains and prerequisites inside the civilization advancement section.
+- **Research development:** keep economy and military research paths together, with one ordered University queue.
+- **Season transition:** maintain preparation and conditional content plans; do not assume a season/date or system availability without the local notice.
+
+Keep the phase goal, start link, roadmap and Missing information useful. These are organizational roles, not a permanently fixed section count or frozen milestone. Preserve subordinate headings when updating existing topics. Keep hero, Alliance and PvE content within their consolidated guide sections; separate cheat-sheet policies and practical tips may remain in their designated tabs without creating competing advancement plans.
+
+## One central order for competing resources
+
+“Priorities — what to advance next” in PLAYBOOK.md is the authority for cross-system spending. Link the canonical Start here section, cheat-sheet introduction and page’s primary action to its current generated anchor. Do not duplicate a second numbered next-session spending plan elsewhere. Development sections explain how to carry out the selected priority.
+
+For each priority, name the concrete next action, budget it consumes, higher work it must leave funded and completion condition. Start with productive gathering and sustainable recovery, then useful paid work and the current city/army bottleneck; derive the exact order from current progress instead of preserving completed tasks. Update the central order whenever a milestone is completed, a new job is paid or a real blocker changes. Move from tier unlock to using existing troops once the unlock and troop stock are confirmed; inventory alone does not establish named formation allocation or full-capacity readiness.
+
+List independent work alongside the order: earned XP, forging, gems, hero currencies, free rewards and useful funded queues can progress concurrently. Compare purchases only where their resources or queue time actually compete. Any shared wood/food/stone/gold cost must still leave the selected higher purchase and recovery funded. Earmark fixed packs and choice chests once; exclude already-paid jobs and refresh invalidated stock/derived budgets before claiming affordability. Do not freeze hero XP for city costs or leave another useful funded queue idle solely because a higher step is waiting on its timer.
+
+For a confirmed event or alliance deadline, state the attainable reward/objective, deadline, extra cost and ordinary advancement it delays. Apply a temporary exception only when justified; preserve recovery and the coin reserve, stop at the selected reward and resume the first unfinished normal step. Unknown seasonal content is not an automatic exception. When blocked, identify the missing resource, prerequisite or queue and continue independent work; do not spend on unrelated upgrades simply to stay busy.
 
 ## Ingest evidence
 
@@ -64,7 +88,7 @@ Recalculate resource budgets, shared chest totals, troop loads, remaining resear
 
 ## Reconcile and derive actions
 
-The user explicitly prefers actionable decision tables like the attached inventory/spending reference. Keep **Cheat sheets**, **Recommendations** and **Tips & tricks** separately accessible. The main inventory table uses two columns: item and recommended policy. Cover resource types/packs, each speedup category, scrolls, medals, XP, skill points, earned coins, stamina and other relevant inventory. State what to spend/save and what useful milestone releases it. Do not replace the reference with prose summaries, historical deficit calculations or generic requests for screenshots.
+The user explicitly prefers actionable decision tables like the attached inventory/spending reference. Keep **Progression guide**, **Cheat sheets**, **Priorities** and **Tips & tricks** separately accessible; the former Recommendations tab is now Priorities. The main inventory table uses two columns: item and recommended policy. Cover resource types/packs, each speedup category, scrolls, medals, XP, skill points, earned coins, stamina and other relevant inventory. State what to spend/save and what useful milestone releases it. Do not replace the reference with prose summaries, historical deficit calculations or generic requests for screenshots.
 
 Recommendations name who/what receives priority for this roster and stage, why, what waits and when priorities change. Tips give an action and benefit, rather than rephrasing the master guide. Research their mechanics while distinguishing strategy judgment from sourced facts. Mark untested timing, eligibility or item behavior as conditional. A reference image of a guide establishes requested format/content, not current game-state evidence.
 
@@ -88,9 +112,9 @@ Plan three complete combat-capable formations with three useful heroes each when
 
 ## Regenerate and verify
 
-Run `npm run aoe:sync`, then `node --test tests/aoe-mobile.test.cjs`. The generator supports headings, paragraphs, flat lists, tables, inline bold/code and links; raw HTML is escaped. Extend it deliberately if new syntax is needed. No network dependency is needed to read the page, and updates must remain readable without JavaScript.
+For page/source changes, run `npm run aoe:sync`, then `node --test tests/aoe-mobile.test.cjs tests/aoe-trees.test.cjs` and `git diff --check`. A skill-only wording update needs a focused instruction/diff review; regenerate the page only if its maintained sources or generator also change. The generator supports headings, paragraphs, flat lists, tables, inline bold/code and links; raw HTML is escaped. Extend it deliberately if new syntax is needed. No network dependency is needed to read the page, and updates must remain readable without JavaScript.
 
-Check that the guide, priorities, cheat sheets, tips, private account tables and generated hero/cards agree. Verify the render allowlist excludes generic hero research and the full account reference. Check in-page anchors after removing reference navigation. Confirm the main civilization, economy and army paths contain ordered actions and completion conditions. Verify that no image references, citations or audit prose appear in the generated page, and that RESEARCH.md is excluded. For substantial layout or interaction changes, preview desktop and narrow screens, search, disclosure, deep links and print. For ordinary data updates, deterministic generation and targeted checks suffice. Finish with what changed, unresolved mechanics and the local page link; ask only for missing evidence that would change the next recommendation.
+Check that the guide, priorities, cheat sheets, tips, private account tables and generated hero/cards agree. Verify the render allowlist excludes generic hero research and the full account reference. Check in-page anchors after navigation changes, including the primary action and Start here links to central Priorities. Verify the consolidated Heroes development, Alliance, PvE, Economy, Civilization, Research and Season sections remain coherent, and that completed work is removed from the central spending order. Confirm the main civilization, economy and army paths contain ordered actions and completion conditions. Verify that no image references, citations or audit prose appear in the generated page, and that RESEARCH.md is excluded. For substantial layout or interaction changes, preview desktop and narrow screens, search, disclosure, deep links and print. For ordinary data updates, deterministic generation and targeted checks suffice. Finish with what changed, unresolved mechanics and the local page link; ask only for missing evidence that would change the next recommendation.
 
 ## Partner recommendation preference
 

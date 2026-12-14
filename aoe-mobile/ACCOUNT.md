@@ -13,27 +13,28 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Town Center|18 complete; TC 19 requires Walls 18 and Embassy 18|
 |Power|1,423,566; component breakdown not refreshed|
 |VIP / XP|6 confirmed; displayed XP 55.5K/90K, rounded; about 34.5K to displayed threshold|
-|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 37,740 without its label; identity unconfirmed.|
-|Marches / heroes|4 formation slots last confirmed; 38,548 units deployed; all four hero assignments and gathering jobs confirmed; inventory and march-count observations are separate|
+|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 38,340 without its label; identity unconfirmed.|
+|Marches / heroes|4 formation slots last confirmed; 32,047 units deployed; all four hero assignments and gathering jobs confirmed; inventory and march-count observations are separate|
 |Stamina / merits|100 natural inferred from resource summary, 120 in items, total 220; Merits 47 last recorded|
-|Banked wood / food / stone / gold|932K / 1.31M / 15K / 584K, rounded from the latest resource header; combined resource summary below is refreshed|
+|Banked wood / food / stone / gold|408K / 232K / 723K / 782K, rounded; fixed-item/choice-chest totals not reopened after current work|
 |Shared skill points|68.1K, rounded|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource items, combined totals, shared choice chests, stamina and all six speedup categories are refreshed. Open-bank amounts retain the latest header observation; the rounded resource summary does not yield exact bank values by subtraction. Combined fixed totals already include fixed items; the Custom Resource Chest is a separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books, medals and other material inventories are not refreshed. TC 18 is complete and excluded from new spending.
+Resource items, combined totals, shared choice chests, stamina and speedups retain their last inventory observations; quantities are not refreshed after the new work. Open-bank amounts retain the latest header observation; the rounded resource summary does not yield exact bank values by subtraction. Combined fixed totals already include fixed items; the Custom Resource Chest is a separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books, medals and other material inventories are not refreshed. TC 18 is complete and excluded from new spending.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Embassy, current level 13|Upgrade running; paid; immediate target unconfirmed, final TC 19 gate is 18|06:24:31|Not shown|
-|One House 12 → 13|Last observed running; paid; not reopened|00:10:52|12/12|
-|Town Center 18|Complete; TC 19 preview only, not started|Not applicable|Not applicable|
-|Advanced Archers|0/1; research running, paid; not yet unlocked|1d 07:19:10|Not shown|
-|Archer production|Current queue not reopened; completed stock is recorded below|Unknown|Not shown|
-|Forge, unnamed Rare Swordsmen chest item|Running and paid; exact name not opened|01:38:49|Not shown|
+|Embassy 13 → 14|Running; paid|00:14:43|12/12|
+|Tavern 17 → 18|Running; paid|08:58:51|12/12|
+|One House 14 → 15|Running; paid|00:25:50|12/12|
+|Town Center 18|Complete; TC 19 not confirmed started|Not applicable|Not applicable|
+|Archers’ Health 1|Running; paid; last completed rank 4/5, current target not labelled|11:07:26|12/12|
+|Archer production|Not reopened; Advanced troops present in inventory|Unknown|Not shown|
+|Forge, unnamed Rare Swordsmen chest item|Running; paid; exact name unopened|00:53:07|Not shown|
 
-TC 18 is complete. Walls are 17 and Embassy 13; the Embassy upgrade is running and paid, but its immediate target is unconfirmed. The displayed18 is the final TC19 requirement, not proof of a direct13→18 job. Market16 and Hospital15 retain their last observations. Stable is at least17 by the completedTC18 gate; its prior level11 timer is superseded. Advanced Archers research is running; Archers’ Health1 rank4 and Attack2 rank3 are complete. One Quarry17 and Tavern17 are researched prerequisites implied by completed gates, not directly refreshed level panels. University and Archery Range exact levels remain unrefreshed; do not assign a specific gate from the research start alone. House is not reopened. Forge now shows an unnamed Rare Swordsmen chest job; exact name remains unknown.
+Construction 3/3, research 1/1 and forge 1/1 occupied. TC 18 complete, Walls last confirmed 17, Embassy 13 upgrading to 14, Tavern 17 upgrading to 18, one House 14 upgrading to 15. All three construction jobs and the running Health research have 12/12 alliance helps; do not wait for additional help or budget their paid bills again. Market 16 and Hospital 15 retain their last observations. Stable at least 17 and one Quarry at least 17 follow completed gates; University and Archery Range exact levels remain unrefreshed. Advanced Archers is unlocked at 1/1 and tier IV troops are present; no promotion method or spending amount inferred. Health target likely 5 from last completed rank 4, but current queue omits the rank. No timer completion inferred.
 
 ## Next construction requirements
 
@@ -52,14 +53,14 @@ Building speed9% and research speed19% are last recorded, not refreshed. TC18 ca
 
 |Resource|Latest header bank, rounded|In items, rounded|Combined fixed total, rounded|
 |---|---:|---:|---:|
-|Wood|932K|8.34M|9.28M|
-|Food|1.31M|10.3M|11.6M|
-|Stone|15K|9.02M|9.04M|
-|Gold|584K|6.88M|7.47M|
+|Wood|408K|8.34M|9.28M|
+|Food|232K|10.3M|11.6M|
+|Stone|723K|9.02M|9.04M|
+|Gold|782K|6.88M|7.47M|
 |Custom Resource Chest|Separate shared pool|120M|120M shared displayed value|
 |Stamina|100 natural, calculated from summary|120|220|
 
-Combined fixed totals already include unopened fixed items; do not add those items again. The 120M choice pool is separate and must be allocated across resources once, checking the use preview. Gathering cargo is excluded. Rounded summary values cannot recover exact open balances. Stamina 220 total minus 120 in items implies 100 natural; use natural regeneration before consuming items at the cap. No resource opening, consumption or cause of inventory changes inferred.
+Combined fixed totals and item stocks are last observed before the new work, not recalculated current spendable totals. Do not combine refreshed bank amounts with those older totals as a new exact budget. Combined fixed totals already included unopened fixed items; do not add those items again. The 120M choice pool is separate and must be allocated across resources once, checking the use preview. Gathering cargo is excluded. Rounded summary values cannot recover exact open balances. Stamina 220 total minus 120 in items implies 100 natural; use natural regeneration before consuming items at the cap. No resource opening, consumption or cause of inventory changes inferred.
 
 
 |Production / speed modifier|Current increase|
@@ -82,9 +83,9 @@ These are aggregate account modifiers, not new individual research ranks or curr
 |Healing|2d 22h 29m|4,229|
 |Forging|1d 22h 20m|2,780|
 
-Repeated speedup rows count once. Universal is one shared flexible stock, not an extra full allocation to every category. Use specialized items after available help. The saved Advanced Archer remainder can be covered by research items alone; no universal items are needed for that remainder. The recommendation is to finish it, collect, then begin the economy research sequence and a funded useful promotion batch. No acceleration or completion is recorded as executed.
+Repeated speedup rows count once. Stocks are last observed, not refreshed after the completed unlock and new jobs; research and building speedups may have changed by unknown amounts. Universal is one shared flexible pool. Use category-specific items before universals; all current building and Health jobs already have full helps. Finish the paid Health job, then resume Research Speed 1 to 5 and Building Speed 1 to 5. No exact remaining stock or consumption is inferred.
 
-TC 19 and TC 20 standalone bills together are 8.7M each resource, excluding prerequisite buildings and recovery. Fixed totals cover wood, food and stone for those standalone bills; gold needs about 1.23M from the shared choice pool if those totals were assigned entirely to the two TC bills. This is a conditional comparison, not a preallocation or full-route affordability claim. Price unfinished Embassy/Tavern/Walls and later House/University steps, reserve promotions/recovery, then use only each immediate shortage. Resource inventory supports actively preparing the route rather than waiting solely on open-bank stone. Whole-city hourly production and gathering round-trip rates remain unconfirmed.
+TC 19 and TC 20 standalone bills together are 8.7M each resource, excluding prerequisite buildings and recovery. Recheck fixed packs and shared choice stock before assigning a full-route budget; older totals no longer prove the current deficit. Exclude running Tavern, Embassy, House and Health bills already paid. Price Embassy 14→15→16→17→18, Walls 17→18 after Tavern collection, and later House 15→16→17→18→19 and University prerequisites. No need to fund another blanket first Archer batch: existing tier IV stock is confirmed; allocation and current main-march capacity decide any shortfall.
 
 ## Villagers and codes
 
@@ -119,7 +120,8 @@ Medical Security is published and available to assign, not already activated. Fr
 
 ## Military research
 
-Military24/71 displayed. All four Skilled unlocks and Deployable Troops1 are complete. Archers’ Health1 is4/5; Archers’ Attack2 is3/5. Advanced Archers is0/1 with paid research running, saved remaining 1d 07:19:10; do not infer a T4 unlock or T4 units. Other three Health1 and all four Defense1 nodes are3/5.
+Military 25/71 displayed. Advanced Archers 1/1 complete; other Advanced unlocks remain 0/1 and locked. All Skilled unlocks and Deployable Troops 1 remain complete. Health 1 last completed 4/5 and another paid Health job is running, rank target unlabelled; Attack 2 remains 3/5. Other Health 1 and all Defense 1 ranks retain their previous observations.
+
 |Technology|Current rank|
 |---|---|
 |All Unit Types’ Training Speed 1|5/5|
@@ -128,19 +130,19 @@ Military24/71 displayed. All four Skilled unlocks and Deployable Troops1 are com
 |Hospital Capacity 1|5/5|
 |All four Defense 1 nodes|3/5 each|
 |Skilled Swordsmen / Pikemen / Cavalry / Archers|1/1 each|
-|Archers’ Health 1|4/5 complete|
+|Archers’ Health 1|4/5 last completed; paid next job running, target not labelled|
 |Swordsmen’s Health 1|3/5|
 |Pikemen’s Health 1|3/5|
 |Cavalry’s Health 1|3/5|
 |Deployable Troops 1|1/1 complete|
 |Archers’ Attack 2|3/5 complete|
-|Advanced Archers|0/1; paid research running|
+|Advanced Archers|1/1 complete|
 |Advanced Swordsmen / Pikemen / Cavalry|0/1 each, locked|
 |Swordsmen’s / Pikemen’s / Cavalry’s Attack 2|0/5 each|
 |Deployable Troops 2|0/1, locked|
 |Four Defense 2 branches|0/5 and locked in the visible continuation; full later tree not opened|
 
-Fourth-march research is complete; deployed inventory does not identify current hero assignments, targets or gathering jobs. The Advanced Archers unlock is paid; Health1 rank4, Attack2 rank3 and Deployable Troops1 are complete. Do not purchase those again. The technology panel also displays an unidentified item balance of 0; its identity and use are unconfirmed. The visible tree covers the opening military branches through Advanced tiers and the deployment/Defense 2 continuation; later nodes among the displayed 71 remain outside these views. The 24/71 counter is not a sum of purchased research ranks. Open stone is low but fixed stone items are available; use the refreshed inventory rather than treating the bank alone as a shortage. Exact next purchase deficit depends on its quote and assigned reserves. Advanced Archers is already paid, so do not budget its unlock cost again.
+Fourth-march research and Advanced Archers are complete; do not budget them again. The displayed 25/71 counts nodes, not purchased ranks. Inventory does not identify hero assignments or gathering jobs. Unidentified technology item balance remains 0. Finish the paid Health job, inspect the resulting rank, then resume missing speed ranks and the gathering/Archer consolidation route. Current bank alone does not establish pack affordability; refresh inventory for precise budgets.
 
 ## Economy research
 
@@ -150,17 +152,17 @@ Resource Protection 1, Production of Mills 1, Production of Villagers 1, Product
 
 ## Troops and formations
 
-Total units **129,290**: **90,742 in Citadel** and **38,548 deployed**. Named march assignments are recorded separately below. Hospital was last recorded empty; it is not reopened here.
+Total units **130,210**: **98,163 in Citadel**, **32,047 deployed**. Hospital and individual march assignments are not reopened.
 
 |Class|In Citadel|Deployed|Total|Visible tier|
 |---|---:|---:|---:|---|
-|Archers|26,392|21,148|47,540|III|
-|Swordsmen|19,174|6,826|26,000|III|
-|Pikemen|26,250|0 by complete deployed breakdown|26,250|III|
+|Archers|37,561|10,899|48,460|IV|
+|Swordsmen|15,426|10,574|26,000|III|
+|Pikemen|26,250|0 by complete displayed breakdown|26,250|III|
 |Cavalry|18,926|10,574|29,500|III|
-|All classes|90,742|38,548|129,290|All displayed rows III|
+|All classes|98,163|32,047|130,210|Archers IV; other classes III|
 
-In-Citadel rows sum90,742; deployed rows sum38,548; class totals sum129,290. All presented rows carry tierIII; no remaining tierII row is shown. Do not infer promotion spending, casualties, named march allocation or mode-specific troop strength from the inventory.
+Class and location sums agree. Existing Advanced Archer stock and deployed tier IV Archers are confirmed; exact promotion/training transactions, named recipients, full main-march capacity, casualties and current wounded are not shown. Check permanent formation allocation before commissioning more troops; no recall of productive gathering teams solely for this check.
 
 |Observed march / ordered heroes|Units / capacity|Tier / unit|Power|Gathering bonus|Matching / compatibility|
 |---|---:|---|---:|---:|---|
@@ -176,7 +178,7 @@ In-Citadel rows sum90,742; deployed rows sum38,548; class totals sum129,290. All
 |3|588,743|101|Resource Point (1319,176)|Gathering|
 |4|538,287|153|Resource Point (1333,156)|Gathering|
 
-All four trios are now confirmed gathering with their listed third heroes. Auto Activate is checked; Auto Replenish controls are grey and do not establish current replenishment behavior. Load is capacity, not gathered cargo. Resource type, node remaining amount and trip duration are unshown. These four march counts sum34,215 (Archers16,815, Swords6,826, Cavalry10,574); the separately recorded troop inventory's deployed38,548 is a different observation, not a simultaneous reconciliation. No casualties, returns or training inferred from the difference. Only the first hero's commander skill is active; grey support commander icons do not mean all support effects are inactive. No Island clear or combat result is shown.
+All four trios are now confirmed gathering with their listed third heroes. Auto Activate is checked; Auto Replenish controls are grey and do not establish current replenishment behavior. Load is capacity, not gathered cargo. Resource type, node remaining amount and trip duration are unshown. These four march counts sum34,215 (Archers16,815, Swords6,826, Cavalry10,574); the separately recorded troop inventory’s deployed 32,047 is a different observation, not a simultaneous reconciliation. No casualties, returns or training inferred from the difference. Only the first hero's commander skill is active; grey support commander icons do not mean all support effects are inactive. No Island clear or combat result is shown.
 
 |Class|Attack increase|Defense increase|Health increase|Siege damage increase|Training speed increase|Batch capacity|
 |---|---:|---:|---:|---:|---:|---:|
@@ -513,7 +515,7 @@ Recommendation: keep the working set; prioritize useful compatible coverage on J
 
 ## Building-chain planning gaps
 
-TC19 direct requirements Walls18 and Embassy18 are confirmed. Walls17/Embassy13 are current observed levels. Tavern18 is the researched nested gate for Walls18, but exact current Tavern level is not refreshed. Embassy running step is paid; immediate target unknown. TC18/Stable17 prerequisite work no longer belongs in the remaining budget. Current complete remaining resource total needs actual missing Tavern levels, Embassy target and quotes; staffing limits are not building levels.
+TC19 direct requirements Walls18 and Embassy18 are confirmed. Walls17/Embassy13 are current observed levels. Tavern 17→18 and Embassy 13→14 are directly confirmed running and paid. Walls 18 follows Tavern collection; remaining new Embassy purchases start at 14→15. TC18/Stable17 prerequisite work no longer belongs in the remaining budget. Current complete remaining resource total needs remaining Embassy/Walls quotes; staffing limits are not building levels.
 
 ## Earned hero XP allocation
 
@@ -595,12 +597,12 @@ These are owned unused heroes, separate from the developed reserves Gao/Wu/Axel 
 
 ## Current strategic objective
 
-Recommended phase goal after completed TC 18: TC 20 with a full healthy Advanced Archer Mulan/Josephine/Attila march, three productive permanent gathering teams and sustainable recovery. TC 19 is an intermediate construction step. Paid Advanced Archers remains unconfirmed complete; no troops promoted or city gates newly completed are inferred. Mulan 50 is an editorial XP review checkpoint, not a claimed automatic skill unlock. Preserve all four allocations and separate earned XP from city-resource spending.
+Recommended phase goal after completed TC 18: TC 20 with a full healthy Advanced Archer Mulan/Josephine/Attila march, three productive permanent gathering teams and sustainable recovery. TC 19 is an intermediate construction step. Advanced Archers is complete with tier IV stock in Citadel and deployed. Current main-march capacity and allocation remain unrefreshed; construction jobs are running, not complete. Mulan 50 is an editorial XP review checkpoint, not a claimed automatic skill unlock. Preserve all four allocations and separate earned XP from city-resource spending.
 
 
 ## Season planning status
 
-User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 18 and the displayed age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain permanent TC 20/Archer research growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the new queue is a recommendation, not completed research.
+User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 18 and the displayed age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain permanent TC 20/Archer research growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health research is running.
 
 
 ## Luki — newly owned unlevelled reserve
@@ -624,6 +626,6 @@ Recommended allocation: defense to Mulan’s Eagle Eye Forehead Protector after 
 |Lion Helmet, Epic Cavalry head, 1/60, zero completed stars|Cavalry’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
 |Laurel Crown, Epic Swordsmen head, 1/60, zero completed stars|Swordsmen’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
 
-Shared Iron Meteorite stock 3.63K, counted once across previews. All three consume 1,200, leaving approximately 2.43K before other spending; three sequential new jobs total 15:15:15. Health, unit capacity and counter damage reduction lines are locked on all three. Existing paid queue shows an unnamed Rare Swordsmen chest item with 01:38:49 remaining; no exact item name or completion inferred. Other queue slots show Blacksmith 18/21/24 locks, not a current building-level observation. Auto Dismantle settings are unopened. No forge, collection, enhancement, inlay or equipment replacement confirmed. Current equipped inventory remains unchanged.
+Shared Iron Meteorite stock 3.63K, counted once across previews. All three consume 1,200, leaving approximately 2.43K before other spending; three sequential new jobs total 15:15:15. Health, unit capacity and counter damage reduction lines are locked on all three. Existing paid queue shows an unnamed Rare Swordsmen chest item with 00:53:07 remaining; no exact item name or completion inferred. Other queue slots show Blacksmith 18/21/24 locks, not a current building-level observation. Auto Dismantle settings are unopened. No forge, collection, enhancement, inlay or equipment replacement confirmed. Current equipped inventory remains unchanged.
 
 Recommended order: Eagle Eye to Mulan, freed Buckskin Hat permanently to Attila; Lion Helmet to Darius; Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Finish the paid queue or use specialized forging speedups if useful; no coin/universal spending required.

@@ -62,9 +62,9 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Collect the paid Embassy step; finish Embassy 18 and Tavern 18 → Walls 18 → TC 19. TC itself costs 3.8M each resource, with prerequisites extra.|
-|Research|Collect paid Advanced Archers when complete; Archer Health 1 rank 4 and Attack 2 rank 3 are finished. Check and finish missing early speed rank 5 steps afterward.|
-|Next troop tier|Advanced Archers is researching; prepare and price a useful promotion batch after collection.|
+|Construction|Finish paid Embassy 13 → 14 and Tavern 17 → 18; then Embassy 15 → 16 → 17 → 18 and Walls 18 → TC 19. Keep paid House 14 → 15 for the later University route. TC itself costs 3.8M each resource, with prerequisites extra.|
+|Research|Finish paid Archers’ Health 1 with full help already received; inspect the result, then finish missing Research Speed 1 and Building Speed 1 ranks to 5.|
+|Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
 |Fourth march|Already unlocked; Derrick 25 is ready with Efficient Harvest 10.|
@@ -152,7 +152,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Priority|Target / completion|
 |---|---|
-|Immediate army milestone|Collect Advanced Archers when complete and field an affordable first promotion batch.|
+|Immediate army milestone|Use existing Advanced Archers in the main march; price only a real troop shortfall.|
 |City checkpoint|TC 19 through Embassy/Tavern/Walls, then TC 20 through House/University and Tavern/Walls; include all missing prerequisites.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
 |Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
@@ -163,7 +163,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Advanced Archers → Speed 1 completions → stone/gold gathering foundation interleaved with Archer Health → Archer Defense/Attack consolidation.|
+|University queue|Paid Archers’ Health 1 → Speed 1 completions → stone/gold gathering foundation interleaved with Archer Health → Archer Defense/Attack consolidation.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
 |Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
