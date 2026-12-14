@@ -2410,6 +2410,28 @@
         "Dig Rat": 139
       },
       "craftInputPricesCopper": {}
+    },
+    "leatherworking:dusky-leather-leggings": {
+      "recipeName": "Dusky Leather Leggings",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 165,
+        "Black Dye": 1000,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 189,
+        "Black Dye": 1000,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 79,
+        "Light Leather": null,
+        "Ruined Leather Scraps": 8
+      }
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes."

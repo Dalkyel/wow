@@ -137,6 +137,14 @@ const knownRecipes = [
     sourceUrl: "https://www.foreverdb.app/en/forever/spells/1255110/wisdom-s-leather-pants",
   },
   {
+    recipeId: "leatherworking:dusky-leather-leggings",
+    name: "Dusky Leather Leggings",
+    unitsPerCraft: 1,
+    vendorCopper: 3097,
+    materials: [["Heavy Leather", 10, 204], ["Black Dye", 1, 1000], ["Fine Thread", 2, 100]],
+    sourceUrl: "https://foreverdiff.com/recipes/dusky-leather-leggings-5049/",
+  },
+  {
     recipeId: "leatherworking:dusky-leather-armor",
     name: "Dusky Leather Armor",
     unitsPerCraft: 1,
