@@ -31,8 +31,8 @@ These are current announced plans, not completed attacks, captured territory or 
 1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
 2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
 3. Send idle Darius/Narses/Diao Chan cavalry and Cleopatra/Nino/Joan swords to useful safe nodes; their current jobs are unconfirmed.
-4. Check the paid Stable upgrade and Archers’ Health 1 rank 4; collect only when complete. The new aggregate bonuses do not establish individual research ranks.
-5. Price the next city/research purchase and recovery before opening packs. TC 18 requires 3M each plus prerequisites; check remaining packs before declaring the route funded. Fund the remaining route and recovery before acceleration.
+4. Check the paid Embassy upgrade and Advanced Archers research; collect only when complete. Health rank 4 and Archer Attack 2 rank 3 are finished.
+5. Price the next city/research purchase and recovery before opening packs. TC 19 requires 3.8M each plus remaining Embassy/Tavern/Walls prerequisites; check remaining packs before declaring the route funded. Fund the remaining route and recovery before acceleration.
 
 ## Formation allocation
 
@@ -47,22 +47,20 @@ Check each march’s actual job rather than assuming every formation is active. 
 
 ## Construction order
 
-1. TC 17 and Market 16 are complete. Collect the paid Stable step when complete; check its actual target and skip completed purchases.
-2. Bring one Quarry through missing levels to 17, then bring Stable through missing levels to 17. Each Stable target requires a Quarry at that same level: 12/12, 13/13, 14/14, 15/15, 16/16, 17/17. Completing Quarry 17 first also satisfies all lower Quarry gates.
-3. Bring Tavern through missing levels to 17, then upgrade Walls to 17. Work this branch alongside Quarry/Stable where queues and resources permit.
-4. Price every unfinished Quarry, Stable, Tavern and Walls step plus TC 18 and recovery. TC 18 alone costs 3M of each resource; do not mistake that for the full route.
-5. Start TC 18 when both branches finish. After TC 18: Tavern 18 → Walls 18 and Embassy 18 → TC 19. After TC 19: Tavern 19 → Walls 19 and one House 19 → University 19 → TC 20. Upgrade through missing intermediate levels, not directly from a low level to the target.
-6. Treat any separate research or troop-building project the same way: expand its own building prerequisites before assigning resources. A Market branch includes Warehouse; it is not an additional immediate TC 18 requirement.
+1. Work toward TC 19; the TC 18 route is complete. Collect the paid Embassy step when finished and check its actual target before pricing another upgrade.
+2. Finish each missing Embassy level in order: 14 → 15 → 16 → 17 → 18. Skip completed levels and the already-paid step. Corresponding TC gates are satisfied for these targets.
+3. Finish Tavern through 18, then Walls 18. Work this branch alongside Embassy where queues and resources permit.
+4. Price the whole unfinished Embassy/Tavern/Walls route plus 3.8M each resource for TC 19 itself and recovery. Unopened packs need a fresh check before declaring affordability.
+5. Start TC 19 after Embassy 18 and Walls 18 complete. The next route after that is Tavern 19 → Walls 19 and one House 19 → University 19 → TC 20; include missing intermediate levels.
 
 ## Research order
 
-1. Collect Archers’ Health 1 rank 4 when complete.
-2. Research Speed 1 from confirmed 4/5 to 5/5.
-3. Building Speed 1 from confirmed 4/5 to 5/5.
-4. Archers’ Attack 2 from 1/5 to 3/5, then Advanced Archers when its building gate and useful promotion batch are affordable.
-5. Interrupt that route for archer survivability if actual wounds demand it. Improve the resource gathering branch serving a persistent shortage when it delays development less than waiting for resources.
+1. Collect the paid Advanced Archers research when complete. Archer Health 1 rank 4 and Attack 2 rank 3 are finished; do not buy them again.
+2. After collection, price a useful T3-to-Advanced Archer promotion batch. Keep gathering loads and recovery funded; the tier has not completed just because the timer is running.
+3. Check Research Speed 1 and Building Speed 1; each was last recorded 4/5. Finish missing rank 5 steps after the current research frees the queue.
+4. Choose the next Archer improvement based on usable troops and wounds. The other three class Attack 2 routes remain later investments.
 
-Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat them. Leave the fifth march and equal investment in every Attack 2 branch for later.
+Deployable Troops 1 and all Skilled unlocks are complete. Keep the established teams intact during Island and gathering; class totals do not identify named march assignments.
 
 ## Hero and equipment order
 
@@ -92,4 +90,4 @@ Build trust through reliable attendance, assists and useful donations. Keep Cont
 5. Before leaving: give available helps again, use affordable donation opportunities, collect eligible rewards, resume gathering and communicate if you cannot attend a promised event.
 6. Once per week: compare your participation with MajorLeague’s actual requirements and ask which job needs more support. There is no guaranteed promotion threshold or universal Honor formula.
 
-Suggested message to an officer, for you to send: “TC 17, T3 Warrior archers: Mulan/Josephine/Attila. I can donate and assist regularly. Which tech and events should I prioritize, and what tier do you need for rallies? I’m usually available at [your times, with time zone].”
+Suggested message to an officer, for you to send: “TC 18, T3 Warrior archers with Advanced Archers researching: Mulan/Josephine/Attila. I can donate and assist regularly. Which tech and events should I prioritize, and what tier do you need for rallies? I’m usually available at [your times, with time zone].”

@@ -10,30 +10,30 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Alliance / region|[FLG] MajorLeague / Kyuno; leader Ponylover69|
 |Alliance membership / contributions|Senior Ally, rank II; 521K contributions, rounded|
 |Alliance size / land|92/110 members; Land Power 3,380; English language|
-|Town Center|17 complete; third hero slot available; TC 18 prerequisites: Walls 17 and Stable 17|
-|Power|1,162,944|
+|Town Center|18 complete; TC 19 requires Walls 18 and Embassy 18|
+|Power|1,423,566; component breakdown not refreshed|
 |VIP / XP|6 confirmed; displayed XP 55.5K/90K, rounded; about 34.5K to displayed threshold|
-|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 21,195 without its label; identity unconfirmed.|
-|Marches / heroes|4 formation slots; 55,928 units deployed; current hero assignments and gathering jobs unconfirmed|
-|Stamina / merits|59 natural calculated from 129 total minus 70 in items; cap last confirmed 100. Merits 31|
-|Banked wood / food / stone / gold|1.81K / 238K / 3.01K / 27.3K, rounded; current combined totals with unopened items unknown|
+|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 37,740 without its label; identity unconfirmed.|
+|Marches / heroes|4 formation slots last confirmed; 38,548 units deployed; current hero assignments and gathering jobs unconfirmed|
+|Stamina / merits|83/100 natural displayed; stamina items not refreshed. Merits 47|
+|Banked wood / food / stone / gold|300K / 1.2M / 726K / 509K, rounded; current combined totals with unopened items unknown|
 |Shared skill points|About 65K|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Open bank is refreshed. Unopened resource items, shared choice pool, stamina and speedup stocks retain their last recorded values. Current combined fixed totals are unknown; do not combine the fresh bank with older pack counts. The 85.1M Custom Resource Chest remains the last recorded separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books and other material inventories are not refreshed. TC 17 is complete and excluded from new spending.
+Open bank is refreshed. Unopened resource items, shared choice pool, stamina items and speedup stocks retain their last recorded values. Current combined fixed totals are unknown; do not combine the fresh bank with older pack counts. The 85.1M Custom Resource Chest remains the last recorded separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books and other material inventories are not refreshed. TC 18 is complete and excluded from new spending.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Stable, current level 11|Upgrade running; paid; immediate target unconfirmed, TC gate is 17|01:22:00|Not shown|
+|Embassy, current level 13|Upgrade running; paid; immediate target unconfirmed, final TC 19 gate is 18|06:24:31|Not shown|
 |One House 12 → 13|Last observed running; paid; not reopened|00:10:52|12/12|
-|Town Center 17|Complete; no active TC upgrade confirmed|Not applicable|Not applicable|
-|Archers’ Health 1|3/5 complete with rank 4 researching, paid|02:19:51|Not shown|
+|Town Center 18|Complete; TC 19 preview only, not started|Not applicable|Not applicable|
+|Advanced Archers|0/1; research running, paid; not yet unlocked|1d 11:05:11|Not shown|
 |Archer production|Current queue not reopened; completed stock is recorded below|Unknown|Not shown|
 |Forge, unnamed hood item|Last observed running; not reopened; item level/stats not shown|00:35:56|Not shown|
 
-TC 17 and Hospital 15 are complete. Market 16 is complete; Walls are 16 and Stable is 11. The Stable upgrade is paid, but its immediate target is unconfirmed; the requirement of 17 is the final TC 18 gate. Do not budget the running step again. Archers’ Health 1 rank 4 is still researching. The House and hood forge retain their last observed states; no completion is inferred from elapsed time or aggregate bonuses. Warehouse is at least 14, established by its published code’s fulfilled requirement. Archery Range at least 12, University/Tavern at least 14 and Embassy last confirmed 13. Miyamoto’s gear slots are accessible and empty; no new gear assignment inferred.
+TC 18 is complete. Walls are 17 and Embassy 13; the Embassy upgrade is running and paid, but its immediate target is unconfirmed. The displayed18 is the final TC19 requirement, not proof of a direct13→18 job. Market16 and Hospital15 retain their last observations. Stable is at least17 by the completedTC18 gate; its prior level11 timer is superseded. Advanced Archers research is running; Archers’ Health1 rank4 and Attack2 rank3 are complete. One Quarry17 and Tavern17 are researched prerequisites implied by completed gates, not directly refreshed level panels. University and Archery Range exact levels remain unrefreshed; do not assign a specific gate from the research start alone. House and forge are not reopened.
 
 ## Next construction requirements
 
@@ -42,22 +42,24 @@ TC 17 and Hospital 15 are complete. Market 16 is complete; Walls are 16 and Stab
 |TC 15|Complete|Already paid|Collected|
 |TC 16|Complete|Already paid|Collected|
 |TC 17|Complete; Market 16 and Walls 16 prerequisites satisfied|Already paid|Complete|
-|TC 18|One Quarry through 17 → Stable through 17; Tavern through 17 → Walls 17; skip completed steps and the paid running Stable purchase|3M each wood, food, stone and gold; prerequisites and recovery extra|Preview only; not started|
+|TC 18|Complete|Already paid|Complete|
+|TC 19|Tavern through 18 → Walls 17 → 18; Embassy through 14, 15, 16, 17, 18 after the paid running step is collected|3.8M each wood, food, stone and gold; prerequisite costs and recovery extra|Preview; not started|
+|TC 20|After TC 19: Tavern 19 → Walls 19; one House through 19 → University through 19|Requote when this route becomes active|Later plan|
 
-Building speed is 9% and research speed 19%. Requote new purchases; do not apply these bonuses as another reduction to displayed timers. Current city capacity component is 11,000; TC 18 previews 12,500 and Mill limit 3 → 4. Its displayed building-power contribution previews +74,811 → +98,773; this is not total Governor power. Extra Lumber Camp construction is unconfirmed. Reinforcement limit 490,000 is not personal rally capacity. Forge collection is unconfirmed; inspect the item and recipient requirements after collection.
+Building speed9% and research speed19% are last recorded, not refreshed. TC18 capacity component12,500 is confirmed; TC19 previews14,000. TC building-power contribution98,773→129,445 is prospective, not total Governor power. Reinforcement limit490,000 is last recorded. Unopened packs and current remaining route cost are unrefreshed; do not declareTC19 funded from older totals.
 
 ## Production and resource stock
 
 |Resource|Open bank, rounded|In items|Combined fixed total, rounded|
 |---|---:|---:|---:|
-|Wood|1.81K|3.72M last recorded|Unknown|
-|Food|238K|5.71M last recorded|Unknown|
-|Stone|3.01K|4.21M last recorded|Unknown|
-|Gold|27.3K|3.55M last recorded|Unknown|
+|Wood|300K|3.72M last recorded|Unknown|
+|Food|1.2M|5.71M last recorded|Unknown|
+|Stone|726K|4.21M last recorded|Unknown|
+|Gold|509K|3.55M last recorded|Unknown|
 |Custom Resource Chest|Separate shared pool|85.1M|85.1M shared displayed value|
-|Stamina|59 natural, calculated|70|129|
+|Stamina|83/100 natural displayed|70 last recorded, not refreshed|Unknown|
 
-Combined fixed totals include unopened fixed packs; do not add those packs again. Keep gathering cargo separate. Count the choice pool once and check the selected-resource conversion before opening it. Rounding prevents recovering exact bank balances from total minus items. Natural stamina is 129 less 70; the cap remains last confirmed 100.
+Combined fixed totals include unopened fixed packs; do not add those packs again. Keep gathering cargo separate. Count the choice pool once and check the selected-resource conversion before opening it. Rounding prevents recovering exact bank balances from total minus items. Natural stamina83/100 is refreshed; no combined total with stale item stock is asserted.
 
 |Production / speed modifier|Current increase|
 |---|---:|
@@ -81,7 +83,7 @@ These are aggregate account modifiers, not new individual research ranks or curr
 
 Repeated rows across the two panels count once. Universal is one shared flexible stock, not a full extra allocation to each category. Use specialized items first, after available help; resources and useful next work must be ready before acceleration. No queue completion or material spending is inferred from these inventories.
 
-TC 18 itself requires 3M each resource. Budget remaining prerequisite purchases, research, troops and healing separately. Current combined totals are unknown after the new open-bank balances. Budget remaining prerequisite costs, recovery and the actual remaining packs before declaring TC 18 affordable; direct gathering to the full route’s actual deficit. Whole-city hourly production and whole-trip gathering rates remain unconfirmed.
+TC 19 alone requires3.8M each resource. Price remaining Embassy, Tavern and Walls purchases plus recovery separately; exclude the paid running Embassy step. Current combined totals with packs are unknown. Whole-city hourly production and full gathering round-trip rates remain unconfirmed.
 
 ## Villagers and codes
 
@@ -116,25 +118,26 @@ Medical Security is published and available to assign, not already activated. Fr
 
 ## Military research
 
-Military 24/71. All four Skilled unlocks and Deployable Troops 1 are complete. Archers’ Attack 2 is complete at 1/5. Archers’ Health 1 is 3/5 with rank 4 paid and researching, 02:19:51 saved remaining; the other three Health 1 nodes remain 3/5. No research completion inferred from elapsed time.
-
+Military24/71 displayed. All four Skilled unlocks and Deployable Troops1 are complete. Archers’ Health1 is4/5; Archers’ Attack2 is3/5. Advanced Archers is0/1 with paid research running, saved remaining1d11:05:11; do not infer a T4 unlock or T4 units. Other three Health1 and all four Defense1 nodes are3/5.
 |Technology|Current rank|
 |---|---|
 |All Unit Types’ Training Speed 1|5/5, last recorded|
 |All four Attack 1 technologies|5/5 each, last recorded|
 |All four Trainee unlocks|1/1 each|
 |Hospital Capacity 1|5/5, last recorded|
-|All four Defense 1 nodes|At least 3/5, established by completed Skilled unlocks; current exact ranks not reopened|
+|All four Defense 1 nodes|3/5 each|
 |Skilled Swordsmen / Pikemen / Cavalry / Archers|1/1 each|
-|Archers’ Health 1|3/5; rank 4 researching, paid|
+|Archers’ Health 1|4/5 complete|
 |Swordsmen’s Health 1|3/5|
 |Pikemen’s Health 1|3/5|
 |Cavalry’s Health 1|3/5|
 |Deployable Troops 1|1/1 complete|
-|Archers’ Attack 2|1/5 complete|
+|Archers’ Attack 2|3/5 complete|
+|Advanced Archers|0/1; paid research running|
+|Advanced Swordsmen / Pikemen / Cavalry|0/1 each, locked|
 |Swordsmen’s / Pikemen’s / Cavalry’s Attack 2|0/5 each|
 
-Fourth-march research is complete; deployed inventory does not identify current hero assignments, targets or gathering jobs. The current Health rank is paid and Deployable Troops 1 is complete; do not purchase either again. The technology panel also displays an unidentified item balance of 0; its identity and use are unconfirmed.
+Fourth-march research is complete; deployed inventory does not identify current hero assignments, targets or gathering jobs. The Advanced Archers unlock is paid; Health1 rank4, Attack2 rank3 and Deployable Troops1 are complete. Do not purchase those again. The technology panel also displays an unidentified item balance of 0; its identity and use are unconfirmed.
 
 ## Economy research
 
@@ -144,17 +147,17 @@ Unreopened ranks retain last recorded values: Resource Protection 1, Mills 1, Vi
 
 ## Troops and formations
 
-Total units **108,098**: **52,170 in Citadel** and **55,928 deployed**. Current hero-to-troop assignments, jobs and deaths are unconfirmed. Hospital currently shows no wounded units; this does not refresh the army inventory or establish zero prior casualties.
+Total units **129,290**: **90,742 in Citadel** and **38,548 deployed**. Current hero assignments and world jobs are not identified by this inventory. Hospital was last recorded empty; it is not reopened here.
 
-|Class|In Citadel|Deployed|Total|Total T3 / T2|
+|Class|In Citadel|Deployed|Total|Visible tier|
 |---|---:|---:|---:|---|
-|Archers|2,610 T3|35,854 T3|38,464|38,464 / 0|
-|Swordsmen|2,926 T3|20,074: 11,552 T3 + 8,522 T2|23,000|14,478 / 8,522|
-|Pikemen|23,250: 16,378 T3 + 6,872 T2|0 by reconciled total|23,250|16,378 / 6,872|
-|Cavalry|23,384: 14,478 T3 + 8,906 T2|0 by reconciled total|23,384|14,478 / 8,906|
-|All classes|52,170|55,928|108,098|83,798 / 24,300|
+|Archers|26,392|21,148|47,540|III|
+|Swordsmen|19,174|6,826|26,000|III|
+|Pikemen|26,250|0 by complete deployed breakdown|26,250|III|
+|Cavalry|18,926|10,574|29,500|III|
+|All classes|90,742|38,548|129,290|All displayed rows III|
 
-Deployment locations and hero assignments cannot be inferred from class totals. Hospital is separately confirmed empty; In-Citadel inventory is not a new hospital or casualty total.
+In-Citadel rows sum90,742; deployed rows sum38,548; class totals sum129,290. All presented rows carry tierIII; no remaining tierII row is shown. Do not infer promotion spending, casualties, named march allocation or mode-specific troop strength from the inventory.
 
 |Recommended march / ordered heroes|Last configured capacity|Gathering bonus|Matching / compatibility|
 |---|---:|---:|---|
@@ -172,19 +175,14 @@ Current units per march, targets, cargo, load and power are not refreshed. Check
 |Cavalry|15%|11.6%|3%|0%|32.5%|820|
 |Archers|13%|11.6%|3%|0%|32.5%|870|
 
-Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity increase is 11,000, separate from whole-march capacity. Hospital capacity is **135,000**, healing speed increase **25%**, Hero XP bonus **0%**. Hospital level 15 is confirmed, with no wounded units, selected 0 and unselected 0. Auto Healing is checked; no healing queue or paid healing bill is shown. All 135,000 hospital places are unoccupied at this observation; this is not an army troop count. Aggregate bonuses do not establish completion of the paid archer Health rank or economy-speed research.
+Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity component is 12,500, separate from whole-march capacity. Hospital capacity is **135,000**, healing speed increase **25%**, Hero XP bonus **0%**. Hospital level 15 is confirmed, with no wounded units, selected 0 and unselected 0. Auto Healing is checked; no healing queue or paid healing bill is shown. All 135,000 hospital places are unoccupied at this observation; this is not an army troop count. These class bonuses and Hospital details are last recorded and not refreshed by the new inventory. The new technology panels separately confirm Health rank 4; economy-speed ranks remain unrefreshed.
 
 ## Power and city-size goals
 
-|Power component|Current value|
+|Power field|Current value|
 |---|---:|
-|Total|1,162,944|
-|Troops|178,097|
-|Buildings|263,279|
-|Technology|23,384|
-|Heroes|642,184|
-|Castle facilities|0|
-|Theme|56,000|
+|Total|1,423,566|
+|Component breakdown|Not refreshed|
 
 |City defense statistic|Current value|
 |---|---:|
@@ -398,7 +396,7 @@ Recommendation: keep the working set; prioritize useful compatible coverage on J
 
 ## Building-chain planning gaps
 
-TC 18 direct requirements remain Walls17 and Stable17. The researched nested requirements add Tavern17 and one Quarry17 respectively; exact current Tavern and highest Quarry levels are unrefreshed. Villager staffing limits are not building levels. Do not infer those levels complete from the published chain, or turn the already-paid Stable timer into an unpaid bill. The complete remaining prerequisite resource total is unknown until these current levels, the running Stable target and live quotes are known. TC19/20 roadmap dependencies are planning definitions, not completed account buildings.
+TC19 direct requirements Walls18 and Embassy18 are confirmed. Walls17/Embassy13 are current observed levels. Tavern18 is the researched nested gate for Walls18, but exact current Tavern level is not refreshed. Embassy running step is paid; immediate target unknown. TC18/Stable17 prerequisite work no longer belongs in the remaining budget. Current complete remaining resource total needs actual missing Tavern levels, Embassy target and quotes; staffing limits are not building levels.
 
 ## Earned hero XP allocation
 

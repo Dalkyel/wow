@@ -6,10 +6,10 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 
 |Item|Recommended policy|
 |---|---|
-|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the paid TC 17 is not a new bill.|
+|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 18 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|Use after available help to finish a funded TC 18 prerequisite or another useful construction.|
+|Building speedups|Use after available help to finish a funded TC 19 prerequisite or another useful construction.|
 |Research speedups|Use for permanent speed research or a usable archer unlock after help; do not accelerate toward an unaffordable tier.|
 |Training speedups|Release for a useful eligible combat batch at a real deadline; avoid troops trained only for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
@@ -35,7 +35,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 
 |Job|Default|Investment limit now|
 |---|---|---|
-|TC 17 combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
+|Main combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
 |Economy cavalry|Darius/Narses/Diao Chan.|Keep Darius leading and gathering skills equipped; continue useful leveling across the stable trio.|
 |Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
 |Economy archers|Derrick/Rani/Kaso.|All 25; Efficient Harvest 10 and Rapid Gathering 10 equipped. Assign troops before dispatch.|
@@ -62,9 +62,9 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|TC 17 complete; collect paid Stable step, then remaining Stable 11 → 17 and Walls 16 → 17 → TC 18; 3M each for TC itself.|
-|Research|Paid archer health rank 4 → collect; Research Speed 1 rank 5 → Building Speed 1 rank 5 → archer Attack 2 rank 3.|
-|Next troop tier|Advanced Archers after its full gate and useful promotion batch are affordable.|
+|Construction|Collect the paid Embassy step; finish Embassy 18 and Tavern 18 → Walls 18 → TC 19. TC itself costs 3.8M each resource, with prerequisites extra.|
+|Research|Collect paid Advanced Archers when complete; Archer Health 1 rank 4 and Attack 2 rank 3 are finished. Check and finish missing early speed rank 5 steps afterward.|
+|Next troop tier|Advanced Archers is researching; prepare and price a useful promotion batch after collection.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
 |Fourth march|Already unlocked; Derrick 25 is ready with Efficient Harvest 10.|
@@ -88,7 +88,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
-|Budget only the buildings named on the TC panel.|Trace each required building’s own prerequisites; include Quarry/Stable and Tavern/Walls for TC 18.|
+|Budget only the buildings named on the TC panel.|Trace each required building’s own prerequisites; include Tavern/Walls and every missing Embassy level for TC 19.|
 |Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
@@ -182,7 +182,7 @@ Named items are alternatives to pursue when available, not a shopping list to bu
 
 |Target|Complete building branches before starting|
 |---|---|
-|TC 18|One Quarry 17 → Stable 17; Tavern 17 → Walls 17. TC 17 permits these targets.|
+|TC 18|Complete; exclude its prerequisite purchases from the remaining budget.|
 |TC 19|After TC 18: Tavern 18 → Walls 18; Embassy 18.|
 |TC 20|After TC 19: Tavern 19 → Walls 19; one House 19 → University 19.|
 |Market target|Warehouse at the same target level first; corresponding TC level also required.|

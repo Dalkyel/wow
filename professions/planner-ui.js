@@ -282,7 +282,7 @@ function renderPurchasePriceRecommendation(container,recipe,scenario) {
   else container.append(node('p',selected?.profit===null ? 'More material prices are needed to compare this recipe.'
     : `Don’t craft this at these prices: ${money(selected.profit)} profit is below your ${money(scenario.minimumProfit)} target.`,'recipe-warning'));
   container.append(node('p',`Purchase prices: ${[...scenario.prices].map(([name,price])=>`${name} ${money(price)} each`).join('; ')}. Vendor supplies use their fixed prices.`,'quiet'),
-    node('p',`${comparison.missing} recipes need additional material prices. Comparison uses bought ingredients and whole crafts; it ranks profit per craft, not profit per material or time.`,'quiet'));
+    node('p',`${comparison.missing} other recipes couldn’t be compared using these purchase prices. Comparison uses bought ingredients and whole crafts; it ranks profit per craft, not profit per material or time.`,'quiet'));
   renderOtherPurchaseOptions(container,recipe,scenario);
   return comparison;
 }
