@@ -15,7 +15,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Spend on established teams; Josephine 38 is the next focused unlock, then main Archers and the weakest secondary Island team. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
+|XP tomes|Spend on established teams; Josephine’s milestone is complete; continue main Archers and the weakest secondary Island team, and inspect her second slot. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
 |Skill points|Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
 |Epic Skill Scrolls|One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
 |Rare Skill Scrolls|Nino/Narses Rapid Gathering Advances each need 20 and remain pending.|
@@ -50,7 +50,7 @@ Only position 1 contributes the commander skill. All applicable signatures, equi
 |Cleopatra Efficient Harvest 4 → 5|Allow 260 skill points; useful while gathering.|
 |Darius Efficient Harvest 5 → 6|330 points; useful while gathering.|
 |Nino or Narses Rapid Gathering 1 → 2|110 points each; ordinary level, separate from Rare Scroll Advance.|
-|Current skill 8 → 9|580 points as a planning allowance; prioritize the useful effect.|
+|A skill still at 8 → 9|580 points as a planning allowance; Mulan’s equipped follow-ups have already passed this step. Recheck the actual recipient and quote.|
 |Current skill 10 → 15|About 5,220 points; no recommendation to buy the whole batch.|
 |Cleopatra Efficient Harvest Advance|20 Epic Scrolls, 15.40% → 17.20% gathering speed.|
 |Darius Efficient Harvest Advance|20 Epic Scrolls, 15.75% → 17.55% gathering speed.|
@@ -94,9 +94,9 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
 |Move Josephine away and leave the fourth march idle.|Derrick is ready; use Derrick/Rani when moving Josephine to the trio.|
 |Rebuild marches or remove gathering skills for each Island session.|Select three intact established marches while gathering continues; improve permanent combat contributions within those teams.|
-|Leave gathering teams’ third slots empty when they also fight in Island.|Use three full combat-capable trios; add owned Joan to Cleopatra/Nino now. Spend for relevant weaknesses across the selected nine heroes, without leveling all twelve indiscriminately.|
+|Leave gathering teams’ third slots empty when they also fight in Island.|Use three full combat-capable trios; keep Joan with Cleopatra/Nino. Spend for relevant weaknesses across the selected nine heroes, without leveling all twelve indiscriminately.|
 |Freeze every active hero at a gathering unlock level.|Continue earned-XP development for attributes, capacity, talents and skill unlocks; prioritize rather than halt.|
-|Level every reserve equally.|Focus XP on the established marches, with Josephine 38 next.|
+|Level every reserve equally.|Focus XP on the established marches, with useful growth on the main and secondary Island teams.|
 |Buy both gatherers’ Advances without budgeting shared scroll stock.|Choose one; Rare and Epic stocks are separate.|
 |Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|
 |Buy every class’s Attack 2 for the fifth march immediately.|Focus the archer branch and usable next tier.|

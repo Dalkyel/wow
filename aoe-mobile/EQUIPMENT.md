@@ -118,3 +118,7 @@ Composite Gem smelting consumes compatible gems and points; it is separate from 
 |Owned ring tooltip and current rank|Effect scope, harmful restrictions and wearer allocation|
 
 These details refine item-by-item spending; their absence does not block the default policy of compatible coverage, modest useful upgrades and preservation of the city/recovery budget. No in-game operation is performed by this reference.
+
+## Mulan current coverage
+
+All four named Rare Archer pieces remain equipped at1/40 with zero completed gear stars: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Hare Boots. Head/chest primary defense+1.0% each; hands/boots attack+1.0% each. Health/capacity or damage/elimination secondary lines are locked. No socket/gem, ring, next price or material stock refreshed. Retain the set and the existing allocation policy; a notification is not an upgrade quote. Detailed inventory stays in ACCOUNT.md.

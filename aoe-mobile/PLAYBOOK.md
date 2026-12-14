@@ -28,9 +28,9 @@ These are current announced plans, not completed attacks, captured territory or 
 
 ## Next session
 
-1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
+1. Keep Mulan → Josephine → Attila ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
 2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
-3. Send idle Darius/Narses/Diao Chan cavalry and Cleopatra/Nino/Joan swords to useful safe nodes; their current jobs are unconfirmed.
+3. Keep the current gathering trips productive; redirect returning Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords to the actual next shortage.
 4. Check the paid Embassy upgrade and Advanced Archers research; collect only when complete. Health rank 4 and Archer Attack 2 rank 3 are finished.
 5. Price the next city/research purchase and recovery before opening packs. TC 19 requires 3.8M each plus remaining Embassy/Tavern/Walls prerequisites; check remaining packs before declaring the route funded. Fund the remaining route and recovery before acceleration.
 
@@ -65,8 +65,8 @@ Deployable Troops 1 and all Skilled unlocks are complete. Keep the established t
 ## Hero and equipment order
 
 1. Use earned hero XP on established marches; it does not spend construction resources. No specific replacement hero is the reason to keep all tomes banked. Natural tribe XP should continue on active heroes.
-2. Next focused tome target: Josephine 38 for the second customizable slot/Infuriation option. Then continue the main Archer trio and the weakest secondary Island team for useful attributes, capacity, talents or another reachable unlock. Keep permanent teams intact; no blanket holds at 25, 38 or 40.
-3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; compare Starchaser and equipped follow-ups by their next actual effect. No automatic round-number skill targets.
+2. Josephine’s level milestone is complete; inspect her second customizable slot/Infuriation state before buying it. Continue the main Archer trio and the weakest secondary Island team for useful attributes, capacity, talents or another reachable unlock. Keep permanent teams intact; no blanket holds at 25, 38 or 40.
+3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; Mulan’s developed Starchaser/Armor Piercer/Infuriation setup is retained; compare only a next available effect and cost. No automatic round-number skill targets.
 4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default, or Darius if his gathering workload is greater. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
 5. Gear: inspect the vault/forged hood, then keep Mulan’s working Archer equipment and prioritize useful Josephine coverage without stripping Attila. Prefer affordable Epic upgrades; first compare a level-10 socket with an owned usable gem against the next relevant advancement line. Check exact refund before any replacement; do not buy a full new set or divert city/healing funds.
 6. Medals and talents: improve active effects along confirmed paths. Save universal medals and avoid a reset merely to imitate an advanced build.

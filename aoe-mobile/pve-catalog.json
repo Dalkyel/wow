@@ -121,7 +121,8 @@
         "recommended_heroes_per_formation": 3,
         "saved_lineup_confirmed": false,
         "concurrent_world_gathering_reported": true,
-        "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps."
+        "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps.",
+        "world_marches_confirmed": "All four established trios gathering; main heroes40/40/40, Darius25/Narses25/Diao38, Cleo25/Nino25/Joan25, Derrick25/Rani25/Kaso25. Island selection unrefreshed."
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",

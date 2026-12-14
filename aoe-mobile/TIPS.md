@@ -35,7 +35,7 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 
 ## Improve one hero effect at a time
 
-1. Use earned XP on active heroes: Josephine 38 is the next focused unlock, followed by continued main-trio and secondary Island growth. Gathering unlocks are not permanent level caps; attributes and capacity are useful too.
+1. Use earned XP on active heroes: Josephine’s milestone is complete; continue main-trio and secondary Island growth. Gathering unlocks are not permanent level caps; attributes and capacity are useful too.
 2. Read the next ordinary skill rank’s actual gain; a lower skill level is not automatically the best purchase.
 3. Keep signature, commander, customizable slots, medals and scroll Advances separate.
 4. Preserve useful learned talents. Josephine’s recovery scales with Might; choose stats from the actual effect rather than the recovery label.
