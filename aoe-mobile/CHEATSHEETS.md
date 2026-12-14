@@ -15,10 +15,10 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Spend on established teams; Josephine’s milestone is complete; continue main Archers and the weakest secondary Island team, and inspect her second slot. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
+|XP tomes|Spend on established teams; Josephine’s milestone is complete; continue main Archers and the weakest secondary Island team, and improve her equipped Infuriation by useful ordinary ranks. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
 |Skill points|Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
 |Epic Skill Scrolls|One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
-|Rare Skill Scrolls|Nino/Narses Rapid Gathering Advances each need 20 and remain pending.|
+|Rare Skill Scrolls|Nino’s quoted Rapid Gathering Advance needs 20; refresh Narses’s current quote and shared stock before spending.|
 |Legendary Skill Scrolls|Stock unconfirmed. Save for a selected active skill’s actual unlock/Advance bill.|
 |Hero-specific medals|Use when the active hero’s next step and completed-rank effect justify it; partial progress is not a completed star.|
 |Universal medals|Reserve for a chosen long-term active hero; Josephine’s three-medal next-step gap alone does not settle the choice.|
@@ -48,13 +48,13 @@ Only position 1 contributes the commander skill. All applicable signatures, equi
 |Purchase|Planning budget and release rule|
 |---|---|
 |Cleopatra Efficient Harvest 4 → 5|Allow 260 skill points; useful while gathering.|
-|Darius Efficient Harvest 5 → 6|330 points; useful while gathering.|
-|Nino or Narses Rapid Gathering 1 → 2|110 points each; ordinary level, separate from Rare Scroll Advance.|
+|Darius Efficient Harvest|Keep equipped; compare the next available gain and current quote before further spending.|
+|Nino Rapid Gathering 1 → 2|110 points as a planning estimate; Narses has already passed this step. Ordinary levels are separate from Advance.|
 |A skill still at 8 → 9|580 points as a planning allowance; Mulan’s equipped follow-ups have already passed this step. Recheck the actual recipient and quote.|
 |Current skill 10 → 15|About 5,220 points; no recommendation to buy the whole batch.|
 |Cleopatra Efficient Harvest Advance|20 Epic Scrolls, 15.40% → 17.20% gathering speed.|
-|Darius Efficient Harvest Advance|20 Epic Scrolls, 15.75% → 17.55% gathering speed.|
-|Nino or Narses Rapid Gathering Advance|20 Rare Scrolls, 8.20% → 9.70%; stock blocks it.|
+|Darius Efficient Harvest Advance|Refresh the current effect, scroll quote and shared stock before comparing with Cleopatra.|
+|Rapid Gathering Advance|Nino: quoted 20 Rare Scrolls, 8.20% → 9.70%; recheck stock. Narses: refresh current effect and quote.|
 
 Check the confirmation before spending. An unexpectedly different price or lock merits a review; routine standard upgrades do not require a new screenshot collection. Scroll Advance, ordinary level, hero rank and hero level are different systems.
 
@@ -167,7 +167,7 @@ No local-time conversion, task completion or personal commitment is implied by t
 |Hands candidate|Skyshatter Gauntlets; Hunter Gauntlets interim; Embrace of Effulgence later.|
 |Chest candidate|Falcon Armor; Grizzly Chest Armor interim; Eternal Flare later.|
 |Boots candidate|Night Owl Boots; Hare Boots interim; Dawnbreak Boots later.|
-|First allocation|Keep Mulan’s working Archer coverage; prioritize useful Josephine pieces while retaining Attila’s usable gear.|
+|First allocation|Keep Mulan’s working Archer coverage; prioritize useful Josephine pieces and replace Attila’s Cavalry pieces with owned spare Archer gear.|
 |Next level|For Mulan offense, compare Hunter Gauntlets/Hare Boots. Consider level 10 only with a useful compatible owned gem; compare actual costs.|
 |Next star|Pay for a relevant unlocked effect, not the star icon; retain the required duplicate.|
 |Rarity|Accessible Epic is the working route; compare a Legendary's active benefit rather than assuming every locked line is available.|
@@ -188,3 +188,14 @@ Named items are alternatives to pursue when available, not a shopping list to bu
 |Market target|Warehouse at the same target level first; corresponding TC level also required.|
 
 Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.
+
+## Mulan advancement priorities
+
+|Budget|Next action|Later checkpoint|
+|---|---|---|
+|Earned XP|41 next; continue useful levels.|Review talents at 50, skill pool at 56; neither is a permanent cap.|
+|Talent points|Lower-left Normal Attack Damage above Intrepid, 1/2 → 2/2.|Inspect the next connected offensive milestone; Field Battle XP is the tribe-farming alternative.|
+|Skill points|One available useful Starchaser improvement.|Keep Armor Piercer/Infuriation; reprice actual next steps.|
+|Skill scrolls|Compare the next applicable equipped-skill Advance.|Keep separate from ordinary skill levels and hero medals.|
+|Mulan medals|Progress toward Rank III with earned specific medals.|Price the whole remaining rank before assigning universal Legendary medals.|
+|Forge materials|Hunter Gauntlets toward 10; Hare Boots if better live value.|Other offensive piece next, or head/chest first when survival limits progress.|

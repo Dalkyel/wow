@@ -133,7 +133,7 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 3. Use the marches already unlocked and heroes who will benefit from XP. Do not rush the fifth march, level filler heroes or interrupt valuable gathering solely to copy a five-march example. Keep sufficient compatible troops in each participating team.
 4. Run one manageable fight first; inspect participating heroes’ XP and wounds before repeating. Choose the tribe level giving useful XP with affordable healing, rather than the largest target that can barely be defeated. For archer-led farming, prefer a favorable swordsman target over comparable cavalry when available.
 5. If using auto-battle, set a limited number of attempts, a conservative minimum troop strength and a hospital stop threshold with room left for another fight’s wounds. Watch the first cycle; stop conditions are not a guarantee against every loss.
-6. After the short XP session, restore gathering assignments and keep tomes for a specific active unlock. Do not replace useful combat or gathering talents merely to chase an XP bonus; read any accessible Field Battle XP node’s scope and cost first.
+6. After the short XP session, restore gathering assignments and keep tomes for a specific active unlock. Do not replace useful combat or gathering talents merely to chase an XP bonus; Mulan’s right-side Field Battle XP is a tribe-only XP option; choose its next rank only when that benefit outranks the next combat talent. It does not improve Island damage.
 
 ## Break an Island wall with three complete teams
 

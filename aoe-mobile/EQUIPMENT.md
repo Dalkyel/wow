@@ -53,7 +53,7 @@ Ordinary reference caps are Rare 40, Epic 60 and Legendary 80; these are ceiling
 ## Personal allocation and upgrade order
 
 1. Open the vault and identify names, unit icons, current levels, active bonuses and locked lines. Read the forged hood after collection; do not infer its identity from art. Move or equip useful owned pieces before spending on replacements. Edit when the client allows; return the relevant hero/march if equipment changes are blocked.
-2. Keep Mulan's compatible coverage and fill Josephine's working slots. Keep Attila's usable pieces equipped. Do not move an item merely to raise a single hero's power while removing a more useful effect elsewhere.
+2. Keep Mulan's and Josephine's complete compatible sets; Josephine no longer needs empty-slot coverage. Replace Attila's Cavalry pieces with compatible owned spare Archer gear at a normal editing opportunity; do not develop Cavalry lines for his Archer role or strip another march. Do not move an item merely to raise a single hero's power while removing a more useful effect elsewhere.
 3. For Mulan, compare Hunter Gauntlets and Hare Boots by the next price and usable socket; neither is proven better from its current primary effect. Keep head/chest improvements for the actual durability need. If forging is needed, aim for Archer Epic candidates from the table when the recipe and total cost are sensible. Use compatible Rare pieces as interim coverage. Default offensive purchases are Josephine's hands/boots; prioritize head/chest coverage instead when the current issue is survival. This is an editorial priority, not a universal mathematically optimal slot order.
 4. Once coverage is useful, compare the next upgrades. Take a selected piece toward level 10 if its first socket can accept an owned useful gem. Otherwise compare the immediate stat gain against the next needed unlock; no automatic leveling of all twelve slots.
 5. Advance an affordable piece when the next line serves the current problem. Offensive damage lines help a damage shortage; defensive health/capacity lines may serve repeated wounds. Capacity helps only when additional eligible troops can actually be fielded and healed. Keep duplicate pieces needed for that planned advance.
@@ -122,3 +122,27 @@ These details refine item-by-item spending; their absence does not block the def
 ## Mulan current coverage
 
 All four named Rare Archer pieces remain equipped at1/40 with zero completed gear stars: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Hare Boots. Head/chest primary defense+1.0% each; hands/boots attack+1.0% each. Health/capacity or damage/elimination secondary lines are locked. No socket/gem, ring, next price or material stock refreshed. Retain the set and the existing allocation policy; a notification is not an upgrade quote. Detailed inventory stays in ACCOUNT.md.
+
+## Josephine current coverage
+
+Josephine has allfourRareArcherpieces equipped1/40,zeroequipmentstars: BuckskinHat(defense+1.0%),HunterGauntlets(attack+1.0%),GrizzlyChestArmor(defense+1.0%),HareBoots(attack+1.0%). Secondarylineslocked;no sockets/gems/ring/costrevealed. Coveragecomplete,soimproveoneusefulpieceorreplacementratherthanforgefiller. MightremainsrelevanttoWarcrydamage/recovery andequippedMightskills;thisupdateintroducesnonewscalingformula.
+
+
+## Attila current coverage
+
+Attila wears Rare Cavalry Woolen Hood, Northland Gauntlets, Chamois Shirt and Furry Boots at 1/40, zero completed stars. Head/chest give Cavalry defense +1.0% each; hands/boots give Cavalry attack +1.0% each. Secondary lines remain locked. These primary effects do not benefit the established Archer troops. Correct unit compatibility before deepening equipment investment: use owned spare Archer pieces at normal editing opportunities, then price a matching replacement if needed. Preserve other teams and removed Cavalry items. No refund, socket, gem, ring, upgrade price or material stock is refreshed.
+
+
+## Darius current coverage
+
+All slots filled with Rare 1/40, zero completed stars. Simple Straw Hat and Cotton Top each give Pikemen defense +1.0%; Linen Gloves give Pikemen attack +1.0%. Their secondary health/capacity or damage/siege-elimination lines are locked. Furry Boots give Cavalry attack +1.0%, with damage/elimination locked. Boots match the established Cavalry march; replace the three Pikemen pieces with useful owned spare Cavalry gear at normal editing opportunities. No borrowing, forced Island recalls or full-set purchase solely for gathering. Prices, sockets, gems, rings and refunds unknown.
+
+
+## Narses current coverage
+
+Rare Cavalry Woolen Hood equipped at 1/40, zero completed stars, Cavalry defense +1.0%; health and capacity lines locked. Hands/chest/boots empty. Keep the compatible hood and use useful owned spare Cavalry pieces for recurring Island support at normal editing opportunities. Preserve all established formations, gear assignments and gathering trips; no full-set purchase solely for gathering. Prices, sockets, gems, ring and refund unknown.
+
+
+## Diao Chan current coverage
+
+All four Rare pieces 1/40, zero completed stars. Buckskin Hat Archer defense+1.0%, Northland Gauntlets Cavalry attack+1.0%, Chamois Shirt Cavalry defense+1.0%, Hare Boots Archer attack+1.0%; secondary lines locked. Keep Cavalry hands/chest in established team; spare Cavalry head/boots replacements at normal editing opportunity, preserving other teams and gathering trips. No socket, gem, ring, price or refund established. Do not upgrade mismatched Archer lines for the Cavalry job.

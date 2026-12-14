@@ -65,11 +65,40 @@ Deployable Troops 1 and all Skilled unlocks are complete. Keep the established t
 ## Hero and equipment order
 
 1. Use earned hero XP on established marches; it does not spend construction resources. No specific replacement hero is the reason to keep all tomes banked. Natural tribe XP should continue on active heroes.
-2. Josephine’s level milestone is complete; inspect her second customizable slot/Infuriation state before buying it. Continue the main Archer trio and the weakest secondary Island team for useful attributes, capacity, talents or another reachable unlock. Keep permanent teams intact; no blanket holds at 25, 38 or 40.
+2. Josephine’s two combat skills are equipped; price one ordinary Infuriation rank next, then compare its next gain with Warcry. Continue the main Archer trio and the weakest secondary Island team for useful attributes, capacity, talents or another reachable unlock. Keep permanent teams intact; no blanket holds at 25, 38 or 40.
 3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; Mulan’s developed Starchaser/Armor Piercer/Infuriation setup is retained; compare only a next available effect and cost. No automatic round-number skill targets.
-4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default, or Darius if his gathering workload is greater. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
-5. Gear: inspect the vault/forged hood, then keep Mulan’s working Archer equipment and prioritize useful Josephine coverage without stripping Attila. Prefer affordable Epic upgrades; first compare a level-10 socket with an owned usable gem against the next relevant advancement line. Check exact refund before any replacement; do not buy a full new set or divert city/healing funds.
-6. Medals and talents: improve active effects along confirmed paths. Save universal medals and avoid a reset merely to imitate an advanced build.
+4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default; refresh Darius’s level-10 effect and Advance quote before comparing him. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
+5. Gear: inspect the vault/forged hood, then keep Mulan’s working Archer equipment and retain Josephine’s complete Archer set and use compatible owned spare Archer pieces for Attila, without stripping another march. Prefer affordable Epic upgrades; first compare a level-10 socket with an owned usable gem against the next relevant advancement line. Check exact refund before any replacement; do not buy a full new set or divert city/healing funds.
+6. Talents: retain Mulan’s Mastery/Intrepid route. For her next available point, compare the lower-left Normal Attack Damage completion above Intrepid with the next reachable milestone; Field Battle XP is the tribe-farming alternative. For Josephine’s next available point, complete top Mastery-ring Commander’s Damage from 1/2 to 2/2 after checking its gain; it benefits Mulan from support. Keep Intrepid and Damage Reduction, and leave completed Field Battle XP alone. Inspect the continuation before further allocation. For Attila, keep the route and inspect the connected branch tooltips before his next purchase; Commander’s Damage and Field Battle XP are already complete. Save universal medals separately and avoid activity-by-activity resets.
+
+## Mulan — next advancement sequence
+
+1. Use earned XP toward 41, then continue toward 50 as a review checkpoint; no city-resource hold or waiting for a replacement hero.
+2. With the next available point, complete lower-left Normal Attack Damage above Intrepid from 1/2 to 2/2. Keep Mastery/Intrepid and the permanent march unchanged.
+3. Inspect one available Starchaser improvement; compare skill Advances separately by actual scroll quote. Keep Armor Piercer/Infuriation until a defined replacement is better for the active role.
+4. Price Hunter Gauntlets toward 10 with owned forge materials; use Hare Boots first if their live value is better. Then improve the other offensive slot; prioritize head/chest instead when survival is the blocker.
+5. Accumulate Mulan-specific medals toward Rank III independently. Reaching 50 prompts a connected-talent review; continue toward 56 for Furious Charge/Weak Spot Attack options without assuming ownership, acquisition price or a pre-approved replacement.
+
+## Darius — next steps
+
+1. Retain Efficient Harvest and the Darius/Narses/Diao Cavalry team; continue useful earned XP.
+2. Complete Gathering Speed 1/2 → 2/2 with his next available point after checking the offered gain; no reset.
+3. Keep Furry Boots and use spare Cavalry head/hands/chest replacements for his Pikemen pieces when normal editing permits. Preserve other teams and productive trips.
+4. Compare a useful signature improvement for an Island blocker; price skill Advance and full medal milestones separately.
+
+## Narses — next steps
+
+1. Retain Rapid Gathering and the established Cavalry trio; continue useful earned XP.
+2. Keep completed Gathering Speed and Mastery. Inspect connected tooltips before the next talent point; no reset.
+3. Keep Woolen Hood and use spare Cavalry gear for empty hands/chest/boots at normal editing opportunities, without borrowing from another team.
+4. Compare a useful signature improvement for an Island blocker. Refresh the current Rapid Gathering Advance quote before any scroll spending.
+
+## Diao Chan — next steps
+
+1. Keep both gathering skills and the permanent Cavalry trio; continue useful earned XP.
+2. Keep Cavalry gloves/chest; use spare Cavalry head/boots at normal editing opportunities without borrowing from another team.
+3. Compare the next Skill Damage Reduction completion with a reachable gathering benefit when a talent point becomes available. Use the reduction for a skill-damage survival problem; gathering-only defense does not solve Island survival by itself.
+4. Price the complete load rank before medal spending and inspect current skill Advance quotes separately; no reset or economy-skill replacement.
 
 ## Daily routine and stopping rules
 
