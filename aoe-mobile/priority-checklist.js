@@ -21,6 +21,8 @@
     for (const item of [...list.children]) {
       // Content identity survives reordering but never applies an old check to a revised task.
       const identity = item.textContent.replace(/\s+/g, ' ').trim();
+      // Recurring conditions stay in priority order but cannot be completed once.
+      if (/\bOngoing:/.test(identity)) continue;
       const key = `aoe-mobile:priorities:v1:${identity}`;
       const title = item.querySelector('strong')?.textContent || identity;
       const label = doc.createElement('label');

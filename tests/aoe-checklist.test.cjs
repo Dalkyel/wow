@@ -24,7 +24,7 @@ function fixture(texts) {
   const list = element();
   texts.forEach(text => { const item = element(text); item.append(element(text)); list.append(item); });
   const doc = { querySelector: () => list, createElement: () => element() };
-  const inputs = () => list.children.map(item => item.children[0].children[0]);
+  const inputs = () => list.children.map(item => item.children[0]?.children[0]).filter(input => input?.type === 'checkbox');
   return { doc, list, inputs };
 }
 function cache() {
@@ -71,4 +71,14 @@ test('blocked storage leaves checkboxes usable with honest persistence feedback'
   quota.inputs()[0].checked = true; quota.inputs()[0].change();
   assert.match(quota.list.note.textContent, /storage is unavailable/);
   initPriorityChecklist({ querySelector: () => null }, () => { throw new Error('Should not run'); });
+});
+
+
+test('ongoing responsibilities have no checkbox and do not count toward completion', () => {
+  const page = fixture(['Protect gathering. Ongoing: preserve recovery.', 'Finish research.']);
+  initPriorityChecklist(page.doc, cache);
+  assert.equal(page.inputs().length, 1);
+  assert.equal(page.list.children[0].children[0].textContent, 'Protect gathering. Ongoing: preserve recovery.');
+  page.inputs()[0].checked = true; page.inputs()[0].change();
+  assert.match(page.list.note.textContent, /1 of 1 checked/);
 });
