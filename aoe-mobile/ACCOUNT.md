@@ -212,14 +212,14 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
 |Hua Mulan|Legendary|40|2|20 / 15 / 10 / 10|Archer Warrior|
-|Rani Durgavati|Legendary|25|0|15 / 4 / 4 / locked|Archer/Cavalry Warrior|
+|Rani Durgavati|Legendary|25|0|15 / 10 / 4 / locked|Archer/Cavalry Warrior|
 |Attila the Hun|Legendary|40|0|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
 |Josephine|Legendary|40|3; partial Rank IV|20 / 10 / 10 / 1|Sword/Archer Warrior|
-|Joan of Arc|Legendary|25|2|15 / 8 / 8 / locked|Pike Warrior|
+|Joan of Arc|Legendary|25|1; partial II|15 / 10 / 8 / locked|Pike Warrior|
 |Darius the Great|Legendary|25|1; partial II|15 / 10 / 10 / locked|Pike/Cavalry Warrior|
-|Cleopatra VII|Legendary|25|1|15 / 4 / 4 / locked|Cavalry/Sword Tactician|
+|Cleopatra VII|Legendary|25|0; partial I|15 / 10 / 10 / locked|Cavalry/Sword Tactician|
 |Narses|Epic|25|1; partial II|15 / 10 / 10 / locked|Cavalry Warrior|
-|Nino|Epic|25|1|15 / 6 / 1 / locked|Sword Tactician|
+|Nino|Epic|25|1|15 / 10 / 10 / locked|Sword Tactician|
 |Wu Wei|Epic|25|0|15 / 4 / 4 / locked|Pike Warrior|
 |Gao Meng|Epic|25|0|15 / 1 / 2 / locked|Sword Warrior|
 |Axel|Epic|15|1|10 / 8 / locked / locked|Cavalry/Sword Marshal|
@@ -229,10 +229,10 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 |Yi Sun-shin|Legendary|1|0|1 / 1 / locked / locked|Archer Tactician|
 |Sejong the Great|Legendary|1|0|1 / 1 / locked / locked|Cavalry Marshal|
 |Cui Ruyi|Epic|1|0|1 / 1 / locked / locked|Archer Warrior|
-|Kaso|Epic|25|1|15 / 1 / 10 / locked|Cavalry/Archer Warrior|
+|Kaso|Epic|25|0; partial Rank I|15 / 10 / 10 / locked|Cavalry/Archer Warrior|
 |Léo|Epic|1|0; partial Rank I|1 / 1 / locked / locked|Pike Marshal|
 |Diao Chan|Legendary|38|0; partial progress unquantified|15 / 10 / 10 / 10|Cavalry/Archer Tactician|
-|King Derrick|Legendary|25|1|15 / 1 / 10 / locked|Sword/Archer Warrior|
+|King Derrick|Legendary|25|0; partial Rank I|15 / 10 / 10 / locked|Sword/Archer Warrior|
 |Leonidas I|Legendary|1|0|1 / 1 / locked / locked|Pike Warrior|
 |Hammurabi|Legendary|1|0|1 / 1 / locked / locked|Sword Warrior|
 |Miyamoto Musashi|Legendary|1|0|1 / 1 / locked / locked|Sword Warrior|
@@ -243,7 +243,7 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 |Hua Mulan|156,300/174,500; 18,200 XP to level 41|8,200|
 |Attila the Hun|9,200/174,500; 165,300 XP to level 41|8,200|
 |Josephine|0/174,500; 174,500 XP to 41|8,200|
-|Rani Durgavati|57,900/86,500|5,200|
+|Rani Durgavati|60,900/86,500|5,200|
 |Joan of Arc|4,600/86,500|5,200|
 |Darius the Great|33,500/86,500|5,200|
 |Cleopatra VII|33,500/86,500|5,200|
@@ -319,13 +319,13 @@ Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 
 
 ## Rani’s current setup
 
-Rani Durgavati is 25/65, XP 57,900/86,500, individual capacity 5,200, zero completed stars. Commander/signature/customizable levels are 15/4/4/locked. Sunder 4 is confirmed equipped in slot 1: 20% activation, after a normal attack deals Might damage and inflicts rout, dealing Might damage each second for 3s. Exact damage and next-level effect are unshown. Armor Piercer is marked for locked slot 2 and is not active; Bloodthirst, Spirited Pursuit, King’s Blade and Warrior’s Hymn are also locked. Warrior Queen remains 4; its next-hero support scope does not make Sunder a gathering effect.
+Rani Durgavati is 25/75, XP 60,900/86,500, individual capacity 5,200, zero completed stars; partial advancement not quantified. Commander/signature/customizable levels 15/10/4/locked: Warrior Queen 10, equipped Sunder 4, Armor Piercer/slot 2 locked. Previously confirmed Sunder description: 20% activation, after a normal attack deals Might damage and inflicts rout, dealing Might damage each second for 3 seconds. Exact current damage, next effect and upgrade/Advance prices are unshown. Bloodthirst, Spirited Pursuit, King’s Blade and Warrior’s Hymn remain last recorded locked; the pool is not reopened. Warrior Queen’s next-hero support scope does not establish an all-hero or gathering-speed effect.
 
-Military Tactics Mastery is 1/1. Upper-right and immediately-right small nodes are 0/2; two lower branch nodes are 0/2. Lit left-side nodes have no visible names or rank counters; do not identify them or infer full ranks from icons. Lower central node is partly visible and locked, with identity unconfirmed. Displayed blue-star balance is 0. Keep the combat allocation; no reset or additional talent purchase prescribed.
+Military Tactics Mastery 1/1 active; specialty attribute contributions increase from 5% to 10%. Might Increase +3 and Commander Normal Attack Damage +1.5% active; ranks unlabelled. The commander damage talent benefits Derrick in the established support position. Upper-right/right and two lower branch nodes 0/2 unnamed; top lit node unopened, lower central keystone locked. Blue-star balance 0. Keep the route and inspect connected tooltips before a future point, without a reset.
 
-All four gear slots are empty. Next hero advancement step shows +1 Might and Rani Durgavati Medals 0/3; three short for this step, not a complete first-star bill. First-star Warrior Queen Might-increase enhancement of 30 points remains locked. Universal legendary medal stock is unshown. XP to level 26 is 28,600. Hero 40 automatically upgrades commander skill 15 → 20; no gathering benefit is established and the commander skill does not apply in a support position.
+All four Rare gear pieces equipped at 1/40, zero completed equipment stars: Buckskin Hat Archers defense +1.0%, Hunter Gauntlets Archers attack +1.0%, Grizzly Chest Armor Archers defense +1.0%, Furry Boots Cavalry attack +1.0%. Secondary health/capacity or damage/elimination lines locked. Retain matching head/hands/chest; use useful owned spare Archer boots at a normal editing opportunity, preserving other teams, gathering trips and removed Cavalry gear. No upgrade price, material stock, socket/gem, ring or refund established.
 
-Keep Rani at 25 with Derrick for march 4 gathering; both portraits show march 4 markers. Consider hero 38 for Armor Piercer only for a defined active combat role, not for gathering. Shared skill points are 66.3K. Current shared XP-tome inventory is unconfirmed after Derrick’s development. No troop-editor counts, combat trio assignment or exact material spend inferred.
+Current hero Advance quote, medals and full-rank cost are unrefreshed. First-star Warrior Queen enhancement is not reopened; no completed rank inferred. XP to 26 is 25,600; shared tome stock unknown. Continue useful earned XP with permanent Derrick/Rani/Kaso Archers. Compare one useful ordinary Sunder improvement with the next Warrior Queen gain for a recurring Island blocker, checking actual cost/effect and target scope; preserve Derrick/Kaso’s gathering skills. Shared skill points 66.3K. Her commander skill remains inactive in support, while commander-targeted talents can benefit Derrick. Current deployment remains in the march table.
 
 ## Josephine’s current setup
 
@@ -354,23 +354,34 @@ Continue leveling in the stable main trio and preserve her combat talents. Defau
 
 ## Nino’s gathering setup
 
-Nino is level 25/65, XP 4,000/86,500, capacity 5,200, one completed star; further partial progress unquantified. Skills are commander 15, signature 6, Rapid Gathering 1 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and +8.20% gathering speed for all resources. Its separate skill Advance preview offers +9.70% for 20 Rare Skill Scrolls; shared stock is 0, so blocked. Narses’s current quote is unrefreshed; do not assume the same price/effect. No purchase recorded. Ordinary level 1 → 2 planning budget is 110 skill points; exact next effect remains unconfirmed. Activation is not +100% speed. Surprise Attack is marked for the locked second slot and is not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver are locked.
+Nino is 25/75, XP 4,000/86,500, capacity 5,200, one completed star; further partial progress unquantified. Skills are commander 15, signature 10, Rapid Gathering 10 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and three gold pips with numeric Advance rank unlabelled. Current speed percentage and next ordinary/Advance quotes are unshown; earlier level-1 price/effect comparison is superseded. Activation is not +100% speed. Surprise Attack is marked for locked slot 2 and is not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver remain locked. Shared skill points 66.3K are the same account pool.
 
-All four gear slots are empty. Military Tactics Mastery is 1/1; immediately-left small node 2/2, immediately-right and two lower branch nodes 0/2. Small-node names/effects are unshown; a partially visible locked lower central node is not identified. Blue-star balance 0. Keep the allocation without a reset or an unpriced next-node purchase.
+Military Tactics Mastery 1/1 and left Gathering Speed 2/2 are active. Mastery specialty attribute contributions change from 5% to 10%, requirement hero25/20; Gathering Speed displays +5%, not multiplied by rank. Immediately-right and two lower branch nodes show 0/2 but remain unnamed; other unopened nodes not identified. Lower central keystone is locked with identity unconfirmed. Blue talent currency 0. Preserve the route; inspect connected effects and gates before a future point, no reset or extra Gathering Speed point.
 
-Nino now has one full star; next medal balance/quote and evolved signature tooltip are unrefreshed. Universal epic medal stock is unshown. His level-40 commander upgrade 15 → 20 does not establish a gathering benefit. Continue useful XP development in this established dual-use team; keep gathering skills equipped.
+Rare Swordsmen Linen Kerchief and Sennit Bracer are equipped at 1/40, zero completed equipment stars. Kerchief gives Swordsmen defense +1.0%, with health/capacity locked; Bracer gives Swordsmen attack +1.0%, with damage/base siege elimination locked. Chest/boots are empty. These equipped bonuses match the established Swordsmen team. Fill gaps with compatible owned spare Swordsmen gear at normal editing opportunities without stripping another team or recalling for Island. No prices, sockets, gems, ring or refunds established.
 
-XP to level 26 is 82,500. Current shared XP-tome inventory is unconfirmed after Derrick’s development. Nino supports Cleopatra before Joan in gathering march3; load588,743, bonus60%, target(1319,176). Cargo and resource type remain unknown.
+Next hero Advance gives +1 Strategy, Nino Medals 1/8, seven short for this step. Rank II troop damage +2.5% remains locked; eight medals is not a verified full-rank bill. Universal Epic medals unknown. No fresh first-rank Combo Strike effect tooltip. Continue useful earned XP for active support attributes, capacity and talents; 82,500 XP remaining to 26. His commander skill stays inactive while Cleopatra leads, so level40’s commander milestone alone does not measure support growth.
+
+Keep Cleopatra → Nino → Joan with Swordsmen and Rapid Gathering equipped for concurrent gathering/Island. Compare one useful signature improvement if this team blocks Island; quote skill Advance and full medal milestones separately. Deployment measures remain in the march table, not refreshed by these hero panels. XP-tome and Rare Scroll stocks are unrefreshed; no purchase, dispatch or stage clear inferred.
 
 ## Cleopatra’s gathering setup
 
-Cleopatra VII is level 25/65, XP 33,500/86,500, capacity 5,200, one completed star; further partial progress unquantified. Skills are commander 15, signature 4, Efficient Harvest 4 equipped in slot 1, second slot locked. Efficient Harvest displays 100% activation and +15.40% gathering speed for all resources. Its separate skill Advance preview offers +17.20% for 20 Epic Skill Scrolls, with 31 owned in the shared stock. No purchase recorded. Ordinary level 4 → 5 planning allowance is 260 skill points; exact next effect remains unconfirmed. Activation is not +100% gathering speed. Sowing Discord is marked for the locked second slot and is not active. Windfall, War Tactic, Double Attack and Crushing Impact are locked.
+Cleopatra VII is 25/75, XP 33,500/86,500, capacity 5,200, zero completed stars with partial Rank I progress unquantified. Skills are commander 15, Mesmerization 10, Efficient Harvest 10 equipped in slot 1, second slot locked. Efficient Harvest shows 100% activation and four gold pips, numeric Advance rank unlabelled. Current gathering-speed percentage and next ordinary/Advance quotes are unshown; discard the earlier level-4 quote. Activation is not +100% gathering speed. Sowing Discord is marked for locked slot 2 and is not active. Windfall, War Tactic, Double Attack and Crushing Impact remain locked. Shared skill points are 66.3K.
 
-One blue-quality level-1 headpiece is equipped; hands, chest and boots are empty. Item name, stats and price remain unshown. Military Tactics Mastery is 1/1, immediately-left small node 2/2, immediately-right 0/2 and two lower branch nodes 0/2. Small-node names/effects are unshown; a partially visible lower central node is locked and not identified. Blue-star balance 0. No reset or additional talent purchase recommended.
+Military Tactics Mastery is 1/1 active, requirement level 25/20; specialty attribute contributions change from 5% to 10%. Left Gathering Speed is 2/2 active, displaying +5%; do not multiply by rank. Immediately-right and two lower branch nodes remain 0/2 and unnamed. Other unopened small nodes remain unidentified; lower central keystone is locked. Blue talent balance 0. Preserve the economy allocation; inspect connected effects and gates before the next available point, with no reset or extra point in completed Gathering Speed.
 
-Cleopatra now has one full star; current next-rank quote, medals and evolved signature tooltip are unrefreshed. Her level-40 commander upgrade 15 → 20 is visible but does not establish a gathering benefit. Continue useful XP development in this established dual-use team; keep gathering skills equipped. XP to level 26 is 53,000.
+|Slot|Equipped Rare Swordsmen piece|Level/stars|Active primary effect|Locked lines|
+|---|---|---|---|---|
+|Head|Linen Kerchief|1/40; zero completed stars|Swordsmen defense +1.0%|Swordsmen health; unit capacity|
+|Hands|Sennit Bracer|1/40; zero completed stars|Swordsmen attack +1.0%|Swordsmen damage; base elimination rate during sieges|
+|Chest|Wornout Armor|1/40; zero completed stars|Swordsmen defense +1.0%|Swordsmen health; unit capacity|
+|Boots|Wanderer’s Boots|1/40; zero completed stars|Swordsmen attack +1.0%|Swordsmen damage; elimination rate|
 
-Cleopatra leads Nino/Joan in gathering march3,6,826/28,100 swords, load588,743, bonus60%, target(1319,176). Cargo and resource type remain unshown. Current shared XP-tome inventory is unconfirmed after Derrick’s development.
+Coverage is complete and matches the established Swordsmen troop type. Keep this set; compare a useful enhancement only when recurring Island needs justify it, prioritizing survival or offense according to the actual blocker. No socket, gem, ring, upgrade price, refund or material stock established; no borrowing from other teams.
+
+Next hero Advance: +2 Strategy, Cleopatra VII Medals 4/8, four short for this step. Rank I Mesmerization damage-rate +30% remains locked; do not count it as active or call eight medals the full remaining rank cost. Universal medals unknown. Continue useful earned XP for active gathering/Island growth, with 53,000 XP remaining to 26. Level 40 is not required merely for gathering; her commander skill applies while she leads the established team.
+
+Keep Cleopatra → Nino → Joan with Swordsmen, preserving gathering skills and productive trips during Island. Deployment measures remain in the march table; no new dispatch or clear inferred. Current XP-tome/scroll stock and next Mesmerization effect/price are unshown. Compare a useful Mesmerization ordinary improvement for an Island blocker separately from XP, medals and the current Efficient Harvest Advance quote.
 
 ## Narses’s gathering setup
 
@@ -401,7 +412,7 @@ All four slots are filled. Boots match his established Cavalry march; the three 
 
 Advance preview: next step +2 Might, Darius Medals 5/18, thirteen short for this step. Rank II troop damage +2.5% remains locked; eighteen medals is not the full-rank bill. Universal medal stock is unshown. Continue leveling with earned XP for active gathering/Island attributes, capacity and reachable talents; level 40’s commander upgrade alone is not a gathering milestone. XP to level 26 is 53,000; tome stock unconfirmed.
 
-Darius leads Narses/Diao in the established gathering Cavalry march. Current deployment measures remain in the march table; these hero panels do not refresh them. Keep Efficient Harvest 10 equipped. Cleopatra’s optional Advance is separately quoted; refresh Darius’s current effect, scroll price and shared stock before comparing the two. No completed Advance or scroll spending inferred.
+Darius leads Narses/Diao in the established gathering Cavalry march. Current deployment measures remain in the march table; these hero panels do not refresh them. Keep Efficient Harvest 10 equipped. Both Cleopatra and Darius have Efficient Harvest 10; refresh their current effects, Advance quotes and shared stock before comparing the two. No completed Advance or scroll spending inferred.
 
 ## VIP policy
 
@@ -415,13 +426,21 @@ King Derrick 25 → Rani 25 → Kaso 25 is the recommended march 4 archer gather
 
 ## King Derrick’s current setup
 
-Level 25/70; XP 0/86,500; individual capacity 5,200. Zero completed stars, with partial Rank I progress. Commander/signature/customizable skills 15/1/10/locked. Efficient Harvest 10 is equipped in slot 1, 100% activation, increases resource gathering speed; exact percentage is unshown. Sunder is marked for locked slot 2; Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement are locked. No scroll Advance cost or completed Advance is established.
+Level 25/75; XP 0/86,500; individual capacity 5,200. Zero completed stars, with partial Rank I progress. Commander/signature/customizable skills 15/10/10/locked: Grace and Blessings 10, Efficient Harvest 10 equipped in slot 1, Sunder marked for locked slot 2. Efficient Harvest has 100% activation and increases resource gathering speed; exact percentage and next ordinary upgrade/Advance prices are unshown. Four gold pips do not establish a numeric Advance rank. Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement remain locked.
 
-Military Tactics Mastery 1/1. Immediately-left small node 2/2, immediately-right 0/2 and two lower branch nodes 0/2; names are not established from icons. Upper-left node lit, other ranks unshown; lower central node locked. Blue-star balance 0. Four gear slots empty. Next hero Advance step +1 Might, King Derrick Medals 2/3; one short for the step, not a completed-rank price. Rank I’s Grace and Blessings activation-chance increase of 3% remains locked. Current shared skill points 66.3K; XP-tome and scroll inventories not refreshed after development. Continue useful XP development in this established dual-use team; keep gathering skills equipped.
+Military Tactics Mastery 1/1 active; specialty attribute contributions increase from 5% to 10%. Immediately-left Gathering Speed 2/2 active, displayed +5%; do not multiply that tooltip by two. Immediately-right and two lower branch nodes 0/2, names unconfirmed. Upper-left node lit but name/rank unopened; lower central keystone locked. Blue-star balance 0. Keep the economy route and inspect connected tooltips before a future point; no reset.
+
+Four Rare pieces equipped at 1/40, zero completed equipment stars: Linen Kerchief gives Swordsmen defense +1.0%, Sennit Bracer Swordsmen attack +1.0%, Grizzly Chest Armor Archers defense +1.0%, and Wanderer’s Boots Swordsmen attack +1.0%. Secondary health/capacity or damage/elimination lines remain locked. Chest matches Derrick/Rani/Kaso Archers; use useful owned spare Archer head/hands/boots replacements at normal editing opportunities, preserving other teams and removed Swordsmen gear. No socket, gem, ring, price or refund established.
+
+Next hero Advance step +2 Might; King Derrick Medals 5/8, three short for this step, not the full rank. Rank I’s Grace and Blessings activation-chance increase of 3% remains locked. Shared skill points 66.3K; XP-tome and scroll inventories unrefreshed. XP to 26 is 86,500. Continue useful earned XP in the established dual-use Archer team; keep Efficient Harvest equipped and compare one useful signature improvement for a recurring Island blocker. Current deployment details remain in the march table; no new deployment or purchase established.
 
 ## Additional gathering candidates
 
-Kaso is 25/70, XP 8,500/86,500, capacity 5,200, skills 15/1/10/locked. Rapid Gathering 10 is equipped in slot 1 with 100% activation; exact standalone speed percentage and next upgrade/Advance quote unshown. Double Strike/slot 2, Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. one completed star; further partial progress unquantified with partial Rank I progress; next step +1 Might, medals 0/3, Rank I Tempered Blade activation +2.5% remains locked. Four gear slots empty. Talents accessible but no allocation, node names or blue-star balance shown. XP to 26 is 78,000; shared tome inventory unrefreshed. Current shared skill points 66.3K. Kaso’s portrait has march 4 marker; his configured role is third in Derrick/Rani/Kaso; current gathering assignment is confirmed in the march table. Continue useful XP development in this established dual-use team; keep gathering skills equipped.
+Kaso is 25/75, XP 8,500/86,500, individual capacity 5,200, zero completed stars with partial Rank I. Skills 15/10/10/locked: commander 15, Tempered Blade 10, Rapid Gathering 10 equipped in slot 1, Double Strike marked for locked slot 2. Rapid Gathering has 100% activation, not +100% speed; exact gathering-speed percentage and next ordinary upgrade/Advance quote unshown. Three gold pips do not establish a labelled numeric Advance rank. Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked.
+
+Next hero Advance step +1 Might, medals 0/3; three short for this step, not the complete first-rank price. Rank I Tempered Blade activation chance +2.5% remains locked. Rare Cavalry Woolen Hood equipped at 1/40, zero completed gear stars, Cavalry defense +1.0%; health/capacity lines locked. Hands/chest/boots empty. The hood’s primary bonus mismatches the established Archer troops; use useful owned spare Archer coverage at normal editing opportunities, preserving other teams, gathering trips and removed gear. No price, material stock, socket/gem, ring or refund established.
+
+Talents are accessible but allocation, node names and blue-star balance are unshown. Inspect the connected tree before directing future points; no reset prescribed. XP to 26 is 78,000; shared tome inventory unrefreshed. Shared skill points 66.3K. Keep Kaso third in permanent Derrick/Rani/Kaso Archers, retain Rapid Gathering and continue useful earned XP. Compare one useful Tempered Blade improvement for a recurring Island blocker against other team needs, checking actual effect/cost. Current deployment remains in the march table; no new dispatch or purchase established.
 
 Léo remains last confirmed 1/70, XP 0/500, capacity 400, skills 1/1/locked/locked, talents locked until 20 and empty gear. He remains an optional later gathering candidate; no new leveling or spending is inferred.
 
@@ -495,3 +514,23 @@ TC19 direct requirements Walls18 and Embassy18 are confirmed. Walls17/Embassy13 
 ## Earned hero XP allocation
 
 XP tomes are separate from wood/food/stone/gold construction budgets. No specific future replacement hero is currently the reason to freeze active levels. Josephine’s Infuriation is equipped; improve useful ordinary ranks and continue main Archer development and the weakest recurring Island team; keep natural tribe XP on the established heroes. Attributes, capacity and reachable talents are valid gains between named unlocks. Levels25/38/40 are milestones, not stopping caps. Do not buy routine XP with reserved Empire Coins or assume leveling requires simultaneous medal, gear or skill spending. Current tome inventory remains unrefreshed; no levels or purchases are inferred.
+
+
+## Joan of Arc’s current setup
+
+Joan is 25/75, XP 4,600/86,500, individual capacity 5,200, one completed star with partial Rank II progress unquantified. Skills are commander 15, signature 10, Vigilance 8 equipped in slot 1, slot 2 locked. Mettle is marked for locked slot 2 and is not active; Tenacity, Righteous Judgement, King’s Blade and Fearless Retribution remain locked. Vigilance has four gold pips with numeric Advance rank unlabelled and displays 100% activation. Its description separately states a chance to counterattack after being hit by a normal attack, dealing Might damage, and a chance to inflict rout with Might damage each second; duration is clipped. Do not interpret the 100% header as guaranteed counterattacks/rout or invent the clipped duration. Exact probabilities, damage, next gains and prices are unshown. Shared skill points remain 66.3K.
+
+Next hero Advance: +2 Might, Joan of Arc Medals 11/18, seven short for this step. Rank II troop damage +2.5% remains locked; eighteen medals is not a verified full-rank bill. Universal medal stock unknown. Commander skill inactive while Cleopatra leads; signature and applicable equipped/talent effects still contribute. XP remaining to 26 is 81,900; current tome stock unknown. Continue useful earned XP for support attributes, capacity and reachable talents rather than freezing her at25.
+
+|Slot|Equipped Rare Pikemen piece|Level/stars|Active primary effect|Locked lines|
+|---|---|---|---|---|
+|Head|Simple Straw Hat|1/40; zero completed stars|Pikemen defense +1.0%|Pikemen health; unit capacity|
+|Hands|Linen Gloves|1/40; zero completed stars|Pikemen attack +1.0%|Pikemen damage; base elimination rate during sieges|
+|Chest|Cotton Top|1/40; zero completed stars|Pikemen defense +1.0%|Pikemen health; unit capacity|
+|Boots|Handmade Boots|1/40; zero completed stars|Pikemen attack +1.0%|Pikemen damage; elimination rate|
+
+All slots filled, but active Pikemen bonuses do not serve the established Swordsmen troop type. Use useful owned spare Swordsmen replacements at normal editing opportunities, preserving other teams and productive gathering trips. Joan’s own Pikemen specialization does not turn these item bonuses into Swordsmen bonuses. Keep removed pieces for compatible future use; no dismantling or extra Pikemen enhancement for this role. No socket, gem, ring, price or refund established.
+
+Military Tactics Mastery is 1/1 active, requirement hero25/20 and specialty attribute contributions5%→10%. Left Might Increase active, own Might+3; upper-left Commander Normal Attack Damage active,+1.5% to commander, hence Cleopatra in this formation. Neither small node shows a rank counter. Mastery upper-right/right and two lower branches show0/2, unnamed; top unopened node not identified. Lower central keystone locked, identity unconfirmed. Blue talent currency0. Preserve route; inspect connected names/effects/gates before prescribing the next point. Do not infer Intrepid active or a point-per-level formula.
+
+Keep Cleopatra → Nino → Joan Swordsmen. Retain Vigilance as her combat contribution without replacing Cleopatra/Nino’s gathering skills. For a recurring Island blocker, compare one useful ordinary Vigilance improvement with the next signature improvement by actual effect and price; the general 8→9 estimate is not a fresh quote. A future Mettle unlock is reviewed when actually reachable and useful, without assuming acquisition or automatic replacement. Medal ranks, scroll Advance and earned XP are separate budgets. No dispatch, new unlock, purchase or clear inferred.

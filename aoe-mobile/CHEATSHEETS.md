@@ -17,8 +17,8 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
 |XP tomes|Spend on established teams; Josephine’s milestone is complete; continue main Archers and the weakest secondary Island team, and improve her equipped Infuriation by useful ordinary ranks. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
 |Skill points|Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
-|Epic Skill Scrolls|One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
-|Rare Skill Scrolls|Nino’s quoted Rapid Gathering Advance needs 20; refresh Narses’s current quote and shared stock before spending.|
+|Epic Skill Scrolls|Refresh current Efficient Harvest Advance effects, quotes and shared stock. Favor the bottleneck march when value is comparable.|
+|Rare Skill Scrolls|Refresh Nino’s and Narses’s current Rapid Gathering Advance gains, quotes and shared stock before spending.|
 |Legendary Skill Scrolls|Stock unconfirmed. Save for a selected active skill’s actual unlock/Advance bill.|
 |Hero-specific medals|Use when the active hero’s next step and completed-rank effect justify it; partial progress is not a completed star.|
 |Universal medals|Reserve for a chosen long-term active hero; Josephine’s three-medal next-step gap alone does not settle the choice.|
@@ -47,14 +47,14 @@ Only position 1 contributes the commander skill. All applicable signatures, equi
 
 |Purchase|Planning budget and release rule|
 |---|---|
-|Cleopatra Efficient Harvest 4 → 5|Allow 260 skill points; useful while gathering.|
+|Cleopatra Efficient Harvest|Keep equipped; compare the next available gain and live quote before further spending.|
 |Darius Efficient Harvest|Keep equipped; compare the next available gain and current quote before further spending.|
-|Nino Rapid Gathering 1 → 2|110 points as a planning estimate; Narses has already passed this step. Ordinary levels are separate from Advance.|
+|Nino and Narses Rapid Gathering|Keep equipped; compare the next available gain and actual quote. Ordinary levels are separate from Advance.|
 |A skill still at 8 → 9|580 points as a planning allowance; Mulan’s equipped follow-ups have already passed this step. Recheck the actual recipient and quote.|
 |Current skill 10 → 15|About 5,220 points; no recommendation to buy the whole batch.|
-|Cleopatra Efficient Harvest Advance|20 Epic Scrolls, 15.40% → 17.20% gathering speed.|
+|Cleopatra Efficient Harvest Advance|Refresh current effect, scroll quote and shared stock before comparing with Darius.|
 |Darius Efficient Harvest Advance|Refresh the current effect, scroll quote and shared stock before comparing with Cleopatra.|
-|Rapid Gathering Advance|Nino: quoted 20 Rare Scrolls, 8.20% → 9.70%; recheck stock. Narses: refresh current effect and quote.|
+|Rapid Gathering Advance|Refresh each current effect, scroll quote and shared stock before comparing recipients.|
 
 Check the confirmation before spending. An unexpectedly different price or lock merits a review; routine standard upgrades do not require a new screenshot collection. Scroll Advance, ordinary level, hero rank and hero level are different systems.
 

@@ -146,3 +146,33 @@ Rare Cavalry Woolen Hood equipped at 1/40, zero completed stars, Cavalry defense
 ## Diao Chan current coverage
 
 All four Rare pieces 1/40, zero completed stars. Buckskin Hat Archer defense+1.0%, Northland Gauntlets Cavalry attack+1.0%, Chamois Shirt Cavalry defense+1.0%, Hare Boots Archer attack+1.0%; secondary lines locked. Keep Cavalry hands/chest in established team; spare Cavalry head/boots replacements at normal editing opportunity, preserving other teams and gathering trips. No socket, gem, ring, price or refund established. Do not upgrade mismatched Archer lines for the Cavalry job.
+
+
+## Cleopatra current coverage
+
+Complete compatible Rare Swordsmen set, all1/40 with zero completed stars: Linen Kerchief defense+1.0%, Sennit Bracer attack+1.0%, Wornout Armor defense+1.0%, Wanderer’s Boots attack+1.0%. Health/capacity or damage/elimination secondary lines locked. Keep coverage; price one useful enhancement for an actual recurring Island survival/damage blocker without stripping other teams. No sockets/gems/ring, prices, stock or refunds established.
+
+
+## Nino current coverage
+
+Rare Swordsmen Linen Kerchief and Sennit Bracer equipped1/40,zero completed stars; defense+1.0% and attack+1.0% respectively. Health/capacity or damage/base siege elimination lines locked. Chest/boots empty. Keep matching coverage; fill gaps with useful owned spare Swordsmen pieces for recurring Island use, preserving other teams and productive trips. No price, socket/gem, ring or refund established.
+
+
+## Joan current coverage
+
+FourRarePikemenpieces1/40,zero completed stars: Simple Straw Hat/Cotton Top defense+1.0%each, Linen Gloves/Handmade Boots attack+1.0%each; secondaryhealth/capacity or damage/eliminationlineslocked. Allslotsfilled but primaryPikemenbonusesmismatchcurrentSwordsmenformation. Use owned spare Swordsmen replacements at normal editingopportunities,preservingotherteamsandtrips;retainremovedPikeitems.No furtherPikemenenhancementforthisrole,no dismantling or fullsetpurchaseprescribed. Prices,sockets/gems,ring,refundunknown.
+
+
+## Derrick current coverage
+
+Four Rare pieces equipped at 1/40, zero completed stars: Linen Kerchief Swordsmen defense +1.0%, Sennit Bracer Swordsmen attack +1.0%, Grizzly Chest Armor Archers defense +1.0%, Wanderer’s Boots Swordsmen attack +1.0%. Secondary health/capacity or damage/elimination lines locked. Keep the matching Archer chest and use useful owned spare Archer head/hands/boots at normal editing opportunities. Preserve other teams, gathering trips and removed Swordsmen gear; no dismantling or full-set purchase solely for gathering. Prices, stock, sockets, gems, ring and refund remain unknown.
+
+
+## Rani current coverage
+
+Four Rare pieces equipped at 1/40, zero completed stars: Buckskin Hat Archers defense +1.0%, Hunter Gauntlets Archers attack +1.0%, Grizzly Chest Armor Archers defense +1.0%, Furry Boots Cavalry attack +1.0%. Health/capacity or damage/elimination secondary lines locked. Retain matching Archer head/hands/chest; replace Cavalry boots with useful owned spare Archer boots at a normal editing opportunity. Preserve other teams, productive gathering trips and removed gear. No price, material stock, socket/gem, ring or refund established.
+
+
+## Kaso current coverage
+
+Rare Cavalry Woolen Hood equipped at 1/40, zero completed stars, Cavalry defense +1.0%; health/capacity lines locked. Hands/chest/boots empty. The hood’s primary bonus mismatches the permanent Archer troops. Use useful owned spare Archer coverage at normal editing opportunities, preserving other teams, productive gathering trips and removed Cavalry gear. No full-set purchase solely for gathering, dismantling, price, material stock, socket/gem, ring or refund established.

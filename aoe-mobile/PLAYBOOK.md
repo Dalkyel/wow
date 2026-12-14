@@ -67,7 +67,7 @@ Deployable Troops 1 and all Skilled unlocks are complete. Keep the established t
 1. Use earned hero XP on established marches; it does not spend construction resources. No specific replacement hero is the reason to keep all tomes banked. Natural tribe XP should continue on active heroes.
 2. Josephine’s two combat skills are equipped; price one ordinary Infuriation rank next, then compare its next gain with Warcry. Continue the main Archer trio and the weakest secondary Island team for useful attributes, capacity, talents or another reachable unlock. Keep permanent teams intact; no blanket holds at 25, 38 or 40.
 3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; Mulan’s developed Starchaser/Armor Piercer/Infuriation setup is retained; compare only a next available effect and cost. No automatic round-number skill targets.
-4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default; refresh Darius’s level-10 effect and Advance quote before comparing him. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
+4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Refresh Cleopatra’s and Darius’s current Efficient Harvest effects, Advance quotes and shared stock; favor the bottleneck march when value is comparable. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
 5. Gear: inspect the vault/forged hood, then keep Mulan’s working Archer equipment and retain Josephine’s complete Archer set and use compatible owned spare Archer pieces for Attila, without stripping another march. Prefer affordable Epic upgrades; first compare a level-10 socket with an owned usable gem against the next relevant advancement line. Check exact refund before any replacement; do not buy a full new set or divert city/healing funds.
 6. Talents: retain Mulan’s Mastery/Intrepid route. For her next available point, compare the lower-left Normal Attack Damage completion above Intrepid with the next reachable milestone; Field Battle XP is the tribe-farming alternative. For Josephine’s next available point, complete top Mastery-ring Commander’s Damage from 1/2 to 2/2 after checking its gain; it benefits Mulan from support. Keep Intrepid and Damage Reduction, and leave completed Field Battle XP alone. Inspect the continuation before further allocation. For Attila, keep the route and inspect the connected branch tooltips before his next purchase; Commander’s Damage and Field Battle XP are already complete. Save universal medals separately and avoid activity-by-activity resets.
 
@@ -99,6 +99,48 @@ Deployable Troops 1 and all Skilled unlocks are complete. Keep the established t
 2. Keep Cavalry gloves/chest; use spare Cavalry head/boots at normal editing opportunities without borrowing from another team.
 3. Compare the next Skill Damage Reduction completion with a reachable gathering benefit when a talent point becomes available. Use the reduction for a skill-damage survival problem; gathering-only defense does not solve Island survival by itself.
 4. Price the complete load rank before medal spending and inspect current skill Advance quotes separately; no reset or economy-skill replacement.
+
+## Cleopatra — next steps
+
+1. Keep Efficient Harvest and Cleopatra/Nino/Joan Swordsmen; continue useful earned XP.
+2. Retain her complete matching gear. Compare one affordable survival or damage improvement for the actual Island blocker.
+3. Keep Mastery and completed Gathering Speed; inspect connected tooltips before the next talent point, without a reset.
+4. Compare one useful Mesmerization improvement separately from skill Advance and full-rank medal costs. Preserve gathering skills and productive trips.
+
+## Nino — next steps
+
+1. Keep Rapid Gathering and Cleopatra/Nino/Joan Swordsmen; continue useful earned XP.
+2. Keep matching head/hands and fill empty chest/boots with spare Swordsmen gear when normal editing permits. Preserve other teams and gathering trips.
+3. Retain Mastery and completed Gathering Speed; inspect the connected route before a future point, without a reset.
+4. Compare a useful signature improvement for an Island blocker; refresh skill Advance quotes and full-rank medal costs separately.
+
+## Joan — next steps
+
+1. Keep Vigilance and her permanent position with Cleopatra/Nino Swordsmen; continue useful earned XP.
+2. Use spare matching Swordsmen gear in place of Pikemen pieces at normal editing opportunities. Preserve other teams and gathering trips.
+3. Compare one useful Vigilance ordinary rank with her next signature gain for the actual Island blocker; price scroll Advance separately.
+4. Keep her talent route, inspect connected tooltips before a future point, and price full medal milestones before spending. No reset or gathering-skill replacement.
+
+## Derrick — next steps
+
+1. Keep Efficient Harvest and permanent Derrick/Rani/Kaso Archers; continue useful earned XP.
+2. Keep matching Grizzly Chest Armor; use spare Archer head/hands/boots at normal editing opportunities, preserving other teams and productive trips.
+3. Retain completed Gathering Speed and Mastery. Inspect connected tooltips before a future point; no reset.
+4. Compare one useful Grace and Blessings improvement for an Island blocker. Check current skill Advance quotes and full-rank medal costs separately; no Windfall rush.
+
+## Rani — next steps
+
+1. Keep permanent Derrick/Rani/Kaso Archers and continue useful earned XP.
+2. Retain matching head/hands/chest; use spare Archer boots at a normal editing opportunity, preserving other teams and productive trips.
+3. Compare one useful ordinary Sunder gain with Warrior Queen’s next gain for the actual Island blocker; check cost and target scope. Keep the team’s gathering skills.
+4. Retain her talent route and inspect connected names/gates before a future point. Refresh the full-rank medal bill separately; no reset or automatic skill target.
+
+## Kaso — next steps
+
+1. Keep Rapid Gathering and permanent Derrick/Rani/Kaso Archers; continue useful earned XP.
+2. Use owned spare Archer gear for empty slots and the Cavalry hood replacement at normal editing opportunities, preserving other teams and productive trips.
+3. Compare one useful Tempered Blade gain for the actual Island blocker; check the current effect/cost and skill Advance quote separately.
+4. Inspect the connected talent tree and full-rank medal bill before those investments. No reset, gathering-skill replacement or automatic level-56 target.
 
 ## Daily routine and stopping rules
 
