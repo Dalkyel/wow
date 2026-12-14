@@ -210,7 +210,7 @@ Battle comparisons are optional targeted verification for a poor outcome, a spec
 
 ## Current cap and reserve planning
 
-Derrick’s refreshed panel shows cap 75; other heroes retain their last recorded caps. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. The eleven unlevelled owned reserves are all 1/75; Tokugawa has zero completed stars with partial Rank I, while Léo has one completed star with partial Rank II. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+Derrick’s refreshed panel shows cap 75; other heroes retain their last recorded caps. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. The twelve unlevelled owned reserves are all 1/75; Tokugawa has zero completed stars with partial Rank I, while Léo has one completed star with partial Rank II. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
 
 ## Dalkyel’s Mulan setup
 
@@ -218,7 +218,7 @@ Mulan is40/75, XP156,300/174,500, capacity8,200 and two completed stars. Current
 
 XP to41 is18,200. Earned XP can continue main-march growth without a city-resource hold. Next hero medal step shows+3Might, stock0/16; RankIII's Starchaser activation+6% is still locked. Full rank cost and the clipped building-speed amount are unknown. Do not spend universal medals as though16 necessarily completes RankIII. Current tree confirms Mastery1/1 and Intrepid1/1, spent11/5 at the latter gate, and balance0; details follow below.
 
-Four equipped Archer pieces remain Rare1/40 with zero completed equipment stars: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor, Hare Boots. Primary defense/attack effects are unchanged; secondary lines locked. Keep useful coverage and compare a priced relevant gear milestone. Shared skill points66.8K; no skill/equipment cost or tome inventory shown. Josephine’s second slot is now confirmed equipped with Infuriation; her current details are below.
+Four equipped Archer pieces remain Rare1/40 with zero completed equipment stars: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor, Hare Boots. Primary defense/attack effects are unchanged; secondary lines locked. Keep useful coverage and compare a priced relevant gear milestone. Shared skill points68.1K; no skill/equipment cost or tome inventory shown. Josephine’s second slot is now confirmed equipped with Infuriation; her current details are below.
 
 ### Mulan’s mapped talent choices
 
@@ -228,7 +228,7 @@ Next damage-oriented point candidate: lower-left Normal Attack Damage1/2→2/2 o
 
 ## Dalkyel’s Attila setup
 
-Attila is 40/75, XP 9,200/174,500, capacity 8,200, zero completed stars. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 66.8K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
+Attila is 40/75, XP 9,200/174,500, capacity 8,200, zero completed stars. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 68.1K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
 
 His four Rare level-1 pieces are Cavalry gear: Woolen Hood, Northland Gauntlets, Chamois Shirt and Furry Boots, all zero completed gear stars. Their active Cavalry bonuses do not apply to the Archer troop role. Use compatible owned spare Archer replacements when editing normally permits; do not borrow gear from another established team, recall for Island or invest in Cavalry lines for this job. Keep removed pieces available for compatible future use.
 
@@ -330,7 +330,7 @@ Kaso is 25/75, XP 8,500/86,500, capacity 5,200, zero completed stars with partia
 
 Rare Cavalry Woolen Hood 1/40 equipped, zero completed gear stars; hands/chest/boots empty. Its Cavalry defense bonus mismatches the permanent Archer team. Use useful owned spare Archer coverage at normal editing opportunities without borrowing, forced recalls or dismantling removed gear. Detailed effects in EQUIPMENT.md. Talent allocation and blue-star balance remain unshown; inspect the connected tree before directing future points, without a reset.
 
-Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. XP to 26 is 78,000, tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 66.8K. Current deployment remains in ACCOUNT.md. Léo remains 1/75 with gathering slot locked and is an optional later economy candidate.
+Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. XP to 26 is 78,000, tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 68.1K. Current deployment remains in ACCOUNT.md. Léo remains 1/75 with gathering slot locked and is an optional later economy candidate.
 
 ## Diao Chan — gathering addition before another reserve
 
@@ -398,13 +398,16 @@ Keep him available alongside Gao while reviewing reserves, without changing the 
 
 ## Axel — unused developed reserve
 
-Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 66.8K.
+Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 68.1K.
 
 User identifies Axel in the unused-reserve review, alongside Gao and Wu. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all four established teams; Bloodnight availability does not establish selection, participation or a normal march role.
 
 
 ## Unlevelled reserves — current ownership
 
-Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo and Li Daoxuan are owned at 1/75, XP 0/500, capacity 400 each. Skills 1/1/locked/locked; talents locked until 20, all gear slots empty. Léo has one completed star with partial Rank II; the other ten have zero completed stars, with some partial Rank I progress. Exact current ranks are in ACCOUNT.md. Skill effects, next costs and medals remain unopened.
+Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan and Luki are owned at 1/75, XP 0/500, capacity 400 each. Skills 1/1/locked/locked; talents locked until 20, all gear slots empty. Léo has one completed star with partial Rank II; the other eleven have zero completed stars, with some partial Rank I progress. Exact current ranks are in ACCOUNT.md. Skill effects, next costs and medals remain unopened.
 
-Keep these eleven separate from developed unused Gao/Wu/Axel and the twelve heroes of the four permanent marches. Ownership permits a future project, but does not establish current combat readiness or an automatic replacement. Define a permanent job and price its useful milestone before assigning XP, skill points, medals or gear. Preserve the active teams’ gathering skills, talents and gear; do not replace Joan simply to use a legendary or start an additional gatherer solely because Léo is owned. No hero among this group has an equipped customizable gathering skill yet.
+Keep these twelve separate from developed unused Gao/Wu/Axel and the twelve heroes of the four permanent marches. Ownership permits a future project, but does not establish current combat readiness or an automatic replacement. Define a permanent job and price its useful milestone before assigning XP, skill points, medals or gear. Preserve the active teams’ gathering skills, talents and gear; do not replace Joan simply to use a legendary or start an additional gatherer solely because Léo is owned. No hero among this group has an equipped customizable gathering skill yet.
+
+
+Luki is newly owned, unassigned and included in the level-1 reserve group: Epic Archer Marshal, Wilderness Survival 1 / Long Volley 1 / locked / locked, no gear, talents locked until 20, zero completed stars. Current signature effect, hero Advance and upgrade costs are unopened. Preserve established marches; inspect a specific useful permanent role before funding a new reserve project.

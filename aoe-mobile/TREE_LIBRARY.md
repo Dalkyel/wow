@@ -8,7 +8,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 |System|Owner / currency|Coverage|Account policy|
 |---|---|---|---|
-|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|Fourth march and Skilled units complete; collect health rank 4, improve early speed research, then archer Attack 2 rank 3 toward Advanced Archers.|
+|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|Collect paid Advanced Archers; finish early Speed 1 foundation, then consolidate Archer Health 1/Defense 1/Attack 2. Broader Advanced tiers and Deployable Troops 2 are a later fully priced route.|
 |University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.|
 |University — Imperial Strategy|personal; Check current panel|Branch presence confirmed; individual dependencies not imported.|Hold until its current unlock panel and account branch are supplied.|
 |Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies only. Terminology/unlock needs client confirmation.|Later: compare economy/recovery with the active troop class after unlock.|
@@ -21,7 +21,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 ## University — Military
 
-Fourth march and Skilled units complete; collect health rank 4, improve early speed research, then archer Attack 2 rank 3 toward Advanced Archers.
+Collect paid Advanced Archers; finish early Speed 1 foundation, then consolidate Archer Health 1/Defense 1/Attack 2. Broader Advanced tiers and Deployable Troops 2 are a later fully priced route.
 
 Reference: [University — Military](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 

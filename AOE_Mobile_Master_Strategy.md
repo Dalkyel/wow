@@ -15,7 +15,7 @@ Complete these four conditions to finish this phase:
 
 ## Start here — your next session
 
-1. Check the paid Advanced Archers research; collect only when complete. Keep T3 as the working force until the tier is actually available.
+1. Finish the paid Advanced Archers research using research speedups after available help, then collect it. Its remaining time is covered by specialized items; keep universal items for later. T3 remains the working force until collection.
 2. Check the first useful promotion batch’s resource/time quote and preserve gathering loads plus healing. Build toward the main march’s displayed capacity gradually.
 3. Collect the paid Embassy step when complete; finish missing Embassy levels through 18 and Tavern 18 → Walls 18, then start TC 19 when its whole remaining route is funded.
 4. Keep Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Archers gathering. Keep their allocations intact for concurrent Island play.
@@ -33,9 +33,9 @@ Complete these four conditions to finish this phase:
 
 **Move on when:** Embassy 18 and Walls 18 are complete, the TC 19 purchase is funded and useful troops/recovery remain affordable.
 
-## Town Center building chains — build prerequisites first
+### Town Center building chains — build prerequisites first
 
-### TC 19 — your active construction route
+#### TC 19 — your active construction route
 
 1. **Collect the paid Embassy upgrade when complete.** Identify the resulting level and skip it in the new-purchase budget.
 2. **Finish Embassy 14, then 15, 16, 17 and 18, skipping completed steps.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
@@ -49,22 +49,25 @@ Complete these four conditions to finish this phase:
 
 Use the available queues on different branches. The longest unfinished branch controls the earliest TC start; accelerating the other branch may merely create idle waiting. Completed TC 18 prerequisite work is excluded from this route.
 
-### TC 20 — after TC 19 completes
+#### TC 20 — after TC 19 completes
 
 1. Finish Tavern 19, then Walls 19.
 2. Bring one House through every missing level to 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
 3. Start TC 20 after Walls 19 and University 19 complete. Keep House, University, Tavern and Walls costs in the route budget; the TC bill alone does not fund the milestone.
 
-### Market branches — include their own prerequisites
+#### Market branches — include their own prerequisites
 
 For a Market target, bring Warehouse to that same level first; Warehouse’s reviewed gate is the corresponding TC level. Keep completed Market work excluded from the active route. Market and Quarry are not new prerequisites for the immediate TC 19 route. Follow any different requirement shown by the current client before spending.
 
 **Completion rule:** a route is ready only when every dependency down to an already-satisfied building is accounted for. For a future TC target beyond this roadmap, expand its branches before setting a budget or recommending acceleration.
 
-## Economy — fund your next unlock
+
+## Economy development
+
+### Resources and gathering — fund your next unlock
 
 1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 18 is excluded because it is complete.
-2. **Use the three gathering teams continuously.** Use Cleopatra/Nino/Joan, Darius/Narses/Diao Chan and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone.
+2. **Use the three gathering teams continuously.** Use Cleopatra/Nino/Joan, Darius/Narses/Diao Chan and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone. Assign returning trips by the next priced purchase and inventory allocation; use fixed stone items for immediate stone costs before treating the low open balance as an overall shortage.
 3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Level the established heroes for their combined gathering and Island roles; the gathering unlock is not a level cap.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
 5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct gatherers to the actual deficit after pricing the remaining Embassy/Tavern/Walls route, recovery and remaining packs. Open only that shortage.
@@ -73,17 +76,86 @@ For a Market target, bring Warehouse to that same level first; Warehouse’s rev
 
 **Move on when:** three economy marches can work while the combat march is busy, the next two purchases are funded, and packs and coins remain protected from routine upkeep.
 
+### Use the resource and speedup reserves now
+
+1. Finish the already-paid Advanced Archers research with research items after available help; collect it and start Research Speed 1’s final rank. Continue the ordered research plan, with useful promotions running separately.
+2. Fund the remaining Embassy/Tavern/Walls route from fixed items and shared choice chests, preserving the first useful Archer promotion batch and a healing reserve. Check each building’s target and current quote; do not wait solely for the open bank to refill.
+3. Use building speedups on the prerequisite branch delaying TC 19, after help and useful villager reductions. Queue the next funded step when it completes; then work toward TC 20 through the full House/University and Tavern/Walls chain. Do not assume this update completed any construction.
+4. Keep fixed packs and choice chests closed until the immediate purchase needs them. Allocate choice resources once across the route; use category-specific speedups before universal items. Keep healing items for recovery and training items for useful promotions/production.
+
+### Coins, events and shops — protect the next milestone
+
+1. Preserve 6,000 Empire Coins. VIP 6 is complete; save toward a useful VIP 8 purchase after checking its current reward and full remaining XP cost. Do not buy partial VIP levels automatically.
+2. Claim the free daily VIP chest when available; a login streak does not require keeping the app open. Skip paid exclusive chests. Avoid coins for basic resources, routine timers, generic XP or extra PvE attempts. Claim earned free recruitment and daily VIP rewards; do not chase a hero preview that is unavailable or requires payment.
+3. Choose an attainable event reward before spending. Align wanted construction, research, training or hero upgrades with the current scoring rules; do not buy unnecessary work for ranking.
+4. Use each shop’s own currency. Prioritize a needed protection/relocation item and a defined main-formation material gap. Buy speedups only for a real category-specific shortage, not while equivalent items sit unused.
+5. Save universal speedups for a justified remainder after specialized items and available help. Save non-expiring stamina items for a productive target or event. Use natural regeneration regularly.
+
 ## Army — finish and field Advanced Archers
 
 Advanced Archers research is paid and running. Keep T3 Archers as the working force until collection actually unlocks the next tier; a research timer does not mean T4 troops exist yet.
 
 1. **Collect Advanced Archers when complete.** Archers’ Attack 2 rank 3 and Health 1 rank 4 are finished; do not repeat those purchases or restart the paid unlock.
 2. **Prepare a useful first promotion batch.** Check current healthy T3 assignments and the live promotion resource/time quote after the unlock. Promote enough for the active combat march while preserving the gathering marches' required loads and recovery budget; do not replace every troop indiscriminately.
-3. **Resume early permanent speed research next.** Research Speed 1 and Building Speed 1 were last recorded 4/5. Check their current ranks, then finish missing rank 5 steps; the new military screens do not establish their completion.
-4. **Use the next military purchase for the actual need.** Improve Archer survivability if wounds are limiting; otherwise price the next useful Archer branch after the tier is usable. Other class Attack 2 routes remain later projects, not a reason to repeat Archer prerequisites.
+3. **Resume early permanent speed research next.** Finish Research Speed 1 to 5, then Building Speed 1 to 5 after the paid military research frees the queue. Follow the ordered economy/military plan below and check each live purchase quote.
+4. **Follow Research development for the next University queue.** Finish the early speed foundation, improve stone/gold gathering and consolidate Archer Health 1, Defense 1 and Attack 2. Other class Attack 2 routes remain later projects, not a reason to repeat Archer prerequisites.
 5. **Keep world readiness distinct from Island tactics.** Use intact established teams in Island while gathering continues. Do not infer which named march holds the troops from the class inventory.
 
 **Move on when:** the tier is collected, a useful affordable promotion batch can field it, and construction/recovery remain funded. The fifth-march route still needs broader troop unlocks and waits for a justified expansion.
+
+## Research development — economy and military
+
+Use one ordered University queue. Finish the already-paid Advanced Archers research first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, promotion batch and recovery affordable.
+
+### Economy — finish the foundation, then improve gathering
+
+1. **Finish Research Speed 1 to 5, then Building Speed 1 to 5**, skipping completed ranks. These improve the continuing development programme. Inspect the current quote; do not assume a new bonus shortens a timer already running.
+2. **Bring Stone Gathering 1 and Gold Gathering 1 to 3.** Default order: Stone 2 → Gold 2 → Stone 3 → Gold 3. Move the shortage resource first if the priced city/research bill makes gold more urgent. Each can proceed through its own ranks once both Speed 1 prerequisites meet rank 3.
+3. **Finish Wood Gathering 1 to 5** when the city route or promotion programme is wood-limited; otherwise take the next Archer military step first. Food Gathering 1 needs no repeat purchase once complete.
+4. **Checkpoint:** both Speed 1 technologies complete and stone/gold gathering at least 3. Then compare the actual recurring shortage and the next military quote before buying more economy ranks. Gathering 3 is a review point, not a permanent cap.
+5. **Later economy expansion:** bring Production of Quarries 1 and Production of Gold Mines 1 to 3 alongside Stone/Gold Gathering 1 at 3; then Gathering Troops’ Attack and Defense to 3; then all four Production 2 nodes to 3; then unlock Research Speed 2 / Building Speed 2. Include every missing dependency, University gate and full cost before funding this longer route. Gathering-combat prerequisites are a route cost, not a general Island damage solution. Do not treat Speed 2 as the next immediate purchase or max every economy node first.
+
+### Military — field Advanced Archers, then strengthen that army
+
+1. **Collect Advanced Archers and promote an affordable first batch.** Promotion uses the training building, so it need not occupy the University queue while economy research runs. Keep gathering loads and healing funded.
+2. **Finish Archers’ Health 1 to 5.** Then finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
+3. **Finish Archers’ Attack 2 to 5** after that, checking each price. Its rank-3 tier prerequisite is already satisfied; ranks 4 and 5 improve attack rather than unlock Advanced Archers again.
+4. **Checkpoint:** Advanced Archers usable, the three named Archer technologies complete, and healing sustainable. Keep the other classes’ existing useful tiers and three-hero formations; broaden research only for a defined demand.
+5. **Longer military route:** other classes’ Attack 2 to 3 → their Advanced unlocks → all four Advanced unlocks → Deployable Troops 2 → Archer Defense 2 to 3 → Archer Health 2 to 3 → Veteran Archers. This is the broader future tier route, not part of the immediate TC 20 bill. Price every prerequisite and building gate before adopting it; a fifth march alone does not supply a useful fifth team or its troops.
+
+### Default queue — what to research next
+
+1. Finish the paid Advanced Archers research with research speedups after available help, then collect; retain universal items for later.
+2. Research Speed 1 to 5 → Building Speed 1 to 5.
+3. Stone Gathering 1 to 2 → Gold Gathering 1 to 2.
+4. Archers’ Health 1 to 5.
+5. Stone Gathering 1 to 3 → Gold Gathering 1 to 3.
+6. Archers’ Defense 1 to 5 → Archers’ Attack 2 to 5; insert Wood Gathering 1 to 5 first when wood is the recurring funding blocker.
+7. Review TC 20, field readiness and the next complete research route before committing to Speed 2 or broader Advanced tiers. Skip any step already finished; a real alliance deadline may move one relevant military purchase forward.
+
+**Finish this research phase when:** both Speed 1 nodes are complete, Stone/Gold Gathering 1 reach 3, and the Advanced Archer force has completed its first Health/Defense/Attack consolidation. Keep useful queues moving rather than saving every research speedup for an unspecified season.
+
+## Season transition — prepare for the server’s actual next content
+
+No season notice is available yet. Keep the TC 20 and Advanced Archer programme running while preparing for the next season. Use the server’s season notice and event eligibility to choose the next content; a global update or hero-release label does not establish the next season, transition date or rewards for this empire.
+
+### Before the transition
+
+1. Read the season name, countdown, entry requirements and settlement/reset rules in the server notice. Distinguish hero release seasons, Stellar Glory/Dynasty, a temporary battlefield and an empire merge; do not apply one system’s reset rule to another.
+2. Keep the four permanent teams and continue useful hero XP, city and research development. Hold universal medals and premium acquisition spending until a specific free-to-play target, source and complete useful milestone justify them; retain 6,000 Empire Coins.
+3. Check every season currency/item’s expiry and conversion rule. Claim earned settlement rewards and use confirmed expiring items on useful eligible rewards before their stated deadline. Keep permanent materials unless a current improvement earns its place; no blanket spend-everything or save-everything rule.
+4. Prepare healthy main Archers, enough recovery resources for an actual healing batch, and the alliance’s entry/relocation instructions. Keep resource packs closed until needed. Do not assume a free shield, relocation or hero reset is granted.
+
+### On entry — choose the applicable content
+
+1. Claim free entry rewards and inspect the current season quests. Follow the alliance’s selected region, route and objectives; check loss/healing rules before committing troops.
+2. **New hero releases:** assess one attainable free-to-play candidate against the job and investment of an active hero. Check acquisition, useful rank, skills and permanent team placement before funding; a newly listed hero does not automatically replace the developed trio or require a reset.
+3. **Season Orders, only if unlocked:** inspect Orders compatible with the permanent troops and chosen alliance role. Use earned Edicts/Queen’s Medals on a useful reachable effect rather than spreading upgrades across every Order. Order progression and its related items are seasonal; review the displayed end-of-season expiry before banking them.
+4. **Chaos Rift, if offered and eligible:** inspect entry rules, use two complete established teams compatible with its rules and pursue attainable participation rewards. Start with the main Archers and a suitable intact secondary team. Check deployment restrictions before assuming the gathering/Island concurrency rule applies here.
+5. **Stormlands or another alliance battlefield, if offered:** follow the marked exploration/territory tasks, fund only useful local progression and read its loss/recovery rules. Do not assume Chaos Rift’s loss rules apply to a different event.
+6. **New permanent research systems:** inspect the actual unlocked branch, currency and building/season gates before allocating materials. Mercenary, Castle and Imperial Strategy options do not automatically displace the current University plan merely because they appear in global notes.
+
+**Season goal:** enter with a healthy useful army, collect attainable free rewards, support the alliance’s objectives and make one justified improvement to the established account. Set a dated content-specific target after the server notice identifies what opens; do not assign a global season calendar to this empire.
 
 ## Heroes development
 
@@ -221,6 +293,8 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 ### Unlevelled reserves — choose a role before starting a project
 
+Keep newly owned Luki as an Archer reserve while developing the established teams; inspect Long Volley’s actual effect and a useful permanent job before funding him.
+
 1. Continue developing the four established marches. Keep the unused developed heroes and unlevelled reserves available for a defined permanent role.
 2. Before starting a reserve, name the team and problem it will solve, inspect the relevant signature and price the useful level/skill milestone. Rarity or a partially advanced star alone does not establish an improvement over an active support.
 3. Keep Léo’s gathering project optional while the established economy teams work. Do not replace a productive team or rush a reserve’s later skill pool simply because the hero is owned.
@@ -250,7 +324,9 @@ Fill useful third slots on the teams used for Island as well as gathering. A sup
 4. **Keep Diao Chan’s gathering skills while leveling for useful growth.** Her early unlocks are complete; further levels remain available for attributes, capacity and talents. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
 5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56 and medal spending pending; recurring Island use is a valid reason to consider useful compatible spare gear and combat improvements now.
 
-## Alliance and combat — contribute without exhausting recovery
+## Alliance
+
+### Combat readiness and recovery
 
 Your current job is a useful **rally contributor**, not an expensive specialist rally leader. Stay with active MajorLeague coordination, give helps, claim eligible rewards and make affordable science donations.
 
@@ -264,7 +340,7 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 
 **Success means:** useful participation and rewards with manageable recovery, not maximum merits or power at any cost.
 
-## Alliance operation — prepare for the announced objectives
+### Alliance operation — prepare for the announced objectives
 
 1. December 13, 2026: Trojan Horse at **13:00 server time**. Check the server clock and latest mail; prepare the eligible combat march with travel time to spare.
 2. December 13: a **level 3 target/area** is planned, but no exact location or hour is specified. Follow the new marker and organizer’s troop requirements.
@@ -275,7 +351,7 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 The announced server time has no verified conversion to Bogotá. Target levels do not establish the required troop tier. These are planned objectives; none is recorded as captured, open or completed.
 
 
-## Alliance research target — Purification Mission
+### Alliance research target — Purification Mission
 
 **Donate resources to Purification Mission first.** The current alliance plan is to unlock this active skill, then probably return to Military technology. Follow a newer officer marker if the priority changes.
 
@@ -287,7 +363,7 @@ The announced server time has no verified conversion to Bogotá. Target levels d
 
 The alliance reports its initial level-1 research pass complete and all four resource types unlocked. This does not mean all economy technology is maxed or Purification Mission is already learned. Donation rewards shown are Alliance Funds and Alliance Coins; do not count them as Merits or a verified Honor award.
 
-## Alliance contribution — become a dependable MajorLeague member
+### Alliance contribution — become a dependable MajorLeague member
 
 Keep building trust through useful work. Contributions are separate from Merits and Honor; no automatic promotion threshold is established. Your best role at TC 18 is a dependable contributor: quick assists, regular resource donations, achievable alliance quests, and an eligible archer march at the agreed time. Promotion and trust come from the officers’ judgment; no single points total guarantees them.
 
@@ -306,7 +382,99 @@ Keep building trust through useful work. Contributions are separate from Merits 
 
 **Before pursuing Honor specifically:** read its earning rules and the alliance’s current contribution requirements. If a category is unclear, its named tooltip or a text copy of the rules is enough to identify the right activity. This does not block helping, donating or joining useful events now.
 
-## PvE — retry Bloodnight Assault 6
+### Announced calls — timing and preparation
+
+|Objective|Announced timing|Your preparation|
+|---|---|---|
+|Trojan Horse event|December 13, 2026 at 13:00 server time.|Be available before launch, allow travel time and join the assigned eligible rally. Confirm the server clock; no Bogotá conversion is established.|
+|Level 3 target/area|December 13, 2026; exact target and hour not specified.|Check the new marker/mail and troop requirements; prepare the combat march without choosing an independent target.|
+|Route toward City of Wyvern (1418,303), level 5|Leadership plans roughly two days of expansion and estimates four flags.|Help the marked flag construction or route task when requested, using the assigned force. The four flags are planned work, not completed territory.|
+|City of Wyvern attack|Tentative December 15 or 16, 2026; no exact hour.|Preserve healthy troops and healing resources; await the final attack time, rally leader, class/tier and deployment role.|
+|Crossing|Attack once it opens; opening time unshown.|Await the opening and officers’ attack call; do not march into it independently.|
+
+Confirm current mail and markers before committing; an announced date is not proof of participation, completion or captured territory.
+
+### Alliance contribution cheat sheet
+
+|Priority / goal|Do this|Limit or mistake to avoid|
+|---|---|---|
+|First every login: useful assists|Tap Help/Assist for available requests; revisit while online, especially during organized recovery.|Personal coin caps do not make remaining useful helps worthless. Do not invent a fixed help quota.|
+|Alliance research|Current priority: Purification Mission; use resource donations, check your attempts/refill, then follow the next officer marker.|Your University queue and Alliance Technology are different. Avoid Empire Coin donations by default.|
+|Alliance Coins|Earn through eligible donations, assists and alliance events; use the current reward counters.|Coins, Honor and Merits are separate; daily limits may differ by action.|
+|Honor / Contribution|Follow the named panel’s earning tasks and the alliance’s stated requirement.|No universal donation-to-Honor conversion or verified current Honor formula is established for this account.|
+|Merits|Use eligible PvP at approved objectives with your group; read the resulting report and actual merit award.|No guaranteed merits per kill/tier, loss refund or fixed daily target. Tribe rewards are a different category.|
+|Rally usefulness|Bring the requested class/tier and arrive before launch; Mulan/Josephine/Attila is the archer default.|Do not occupy a slot with a token force unless the leader explicitly requests that amount.|
+|Boss events|Attend scheduled Trojan Turmoil, Giant’s Roar and other eligible calls; work toward the displayed useful reward.|Check your event’s stamina, attempt and casualty rules; no universal zero-loss assumption.|
+|Alliance Glory|Accept an achievable gathering, donation, help, training or upgrade task when actually offered and compatible with your plan.|Read the counter trigger, deadline and attempt rules first. Skip purchase/coin tasks and unwanted upgrades.|
+|Territory support|Respond to the officers’ marked building/defense target; use their requested troop amount and withdrawal instruction.|Gathering ordinary resources is not automatically the same as donating them to alliance funds. Do not relocate or build off-plan.|
+|Information|Share the relevant map pin, target, troop type and observation time in the correct channel.|Do not spam guesses or publish private alliance plans in world chat.|
+|Trust and promotion|Keep commitments, communicate availability and help newer members with accurate information.|Points do not guarantee rank; ask which contribution the alliance actually needs.|
+|Recovery|Use available healing help and suitable speedups for an agreed deadline; stop when the recovery budget fails.|Do not turn choice chests into an excuse to burn troops for a scoreboard.|
+
+### Alliance mistakes — useful alternatives
+
+|Avoid|Do this instead|
+|---|---|
+|Donate to your favorite tech while officers concentrate elsewhere.|Follow the marked project so the alliance finishes one useful bonus.|
+|Only tap Help when you need help yourself.|Clear requests on login and revisit during active sessions.|
+|Attack a neutral city or gatherer to raise merits.|Fight only approved opponents and objectives under alliance diplomacy.|
+|Lead an expensive rally because you want recognition.|Contribute reliably to the assigned leader; lead only when asked and equipped.|
+|Accept the largest Alliance Glory task before checking resources/time.|Choose one you can complete with planned useful work.|
+|Treat all Honor, Coins, Merits and event points as one reputation score.|Read each counter’s earning rules and the officers’ actual criteria.|
+|Stay in a losing fight to look committed.|Withdraw, heal and communicate when you can return.|
+
+### Upcoming alliance calls — preparation reference
+
+|Call|Action|
+|---|---|
+|December 13, 13:00 server time: Trojan Horse|Check server clock, rally eligibility and travel; have the developed archers ready if requested.|
+|December 13: level 3 target/area|Wait for the precise marker and time; do not interpret level 3 as troop tier.|
+|Four-flag route toward Wyvern (1418,303)|Volunteer for the marked construction task and requested troop amount; keep other gathering working.|
+|December 15 or 16: tentative Wyvern level 5 attack|Keep healthy troops and healing resources; confirm final hour, leader and role.|
+|Crossing once open|Wait for the opening and coordinated call; no exact schedule supplied.|
+
+No local-time conversion, task completion or personal commitment is implied by this announcement.
+
+### Purification Mission — donation and activation reference
+
+|Question|Current instruction|
+|---|---|
+|What should I fund?|Purification Mission first; possible Military research afterward is tentative.|
+|Which donation?|Affordable resource option; skip the premium-coin button.|
+|When should I revisit?|When your own attempts refill during normal sessions; another member’s example is not your current counter.|
+|Is +30% attack always active?|No. This is an activated 30-minute attack/defense/siege skill for qualifying home-region rallies against alliance strongholds/sub-strongholds/flags under construction.|
+|Does it cover Trojan Horse or Wyvern automatically?|Do not assume so; those targets are outside the stated structure-rally description.|
+|Who times it?|Responsible alliance leadership; join the assigned qualifying rally at the called time.|
+|What does donating reward?|Alliance Funds and Alliance Coins are shown; no Merit or exact Honor award is established.|
+
+### Gain alliance trust through reliable habits
+
+1. Open mail/markers first, clear available helps and donate resources to the marked technology. Revisit available donations and helps before logging off; use the actual refill/reset display.
+2. Keep one suitable combat march available around an agreed call. Schedule gathering returns around travel time instead of recalling three full trips at the last minute.
+3. When a fight is called, send a short factual reply: what class/tier you can contribute and when you can arrive. If below the minimum, offer another useful task.
+4. Share concise map information: pin, enemy movement or class, and when you observed it. Officers can act on a timed observation more easily than an unlocated warning.
+5. Ask experienced members for the alliance’s current priority and finish the job you volunteer for. Be helpful to newer players without presenting untested mechanics as facts.
+6. Claim earned gifts and eligible shared rewards before expiry. Keep normal growth useful; do not buy packs to generate alliance gifts.
+
+### Earn merits without making yourself unavailable
+
+1. Use Mulan/Josephine/Attila archers alongside allied forces at approved PvP objectives. Choose a favorable matchup and focus the called target.
+2. Watch movement and incoming pressure. Avoid wandering ahead, chasing retreating cavalry or staying surrounded to accumulate more combat time.
+3. After an engagement, compare the actual merits with wounds, deaths where applicable, healing cost and time until you can rejoin. Do not assume defeat or victory alone determines the award.
+4. Retreat before the next exchange becomes unaffordable. A healthy march returning for the next objective is more useful than a larger personal score followed by days of recovery.
+5. Use event-specific merit opportunities only when offered on your server and their eligibility/loss rules are clear. Do not apply a special no-loss event rule to ordinary world-map PvP.
+
+### Make alliance research contributions count
+
+1. Follow Purification Mission as the current alliance target, unless a newer officer marker supersedes it. Resource donations help advance alliance technology; giving Assist to a teammate shortens that teammate’s eligible queue. These are different useful actions.
+2. Use affordable resource donations across your normal sessions. If donations regenerate, avoid leaving them capped during time you are already playing; if the daily limit is reached, resume at the displayed reset.
+3. Read the cost before repeated taps. Keep your next construction/research purchase and recovery covered; skip coin donations by default and preserve 6,000 Empire Coins.
+4. When a project is ready but has not started, notify the responsible officer once. Donating does not confer permission to choose or launch alliance research.
+5. Save personal research speedups for your University unless the actual alliance interface explicitly offers a relevant use. Do not spend an item merely because both menus use the word research.
+
+## PvE
+
+### Bloodnight Assault — clear the current blocker
 
 1. Use Mulan, Josephine and Joan as the starting Bloodnight defense grid. Keep this separate from both world marches and Walls Garrison; an available hero in one mode does not prove eligibility in another.
 2. Retry Bloodnight 6 with a purposeful change to placement or timing based on the first failure point. Use eligible developed heroes before buying a new hero project.
@@ -317,7 +485,7 @@ Keep building trust through useful work. Contributions are separate from Merits 
 
 **Move on when:** the blocker is cleared or a specific relevant improvement is identified. Keep queues and gathering productive while a mode is blocked.
 
-## Island Tactics — develop the established marches
+### Island Tactics — develop the established marches
 
 1. **Keep the four established teams intact.** Mulan → Josephine → Attila archers; Darius → Narses → Diao Chan cavalry; Cleopatra → Nino → Joan swords; Derrick → Rani → Kaso archers. Diao Chan and Joan stay in their confirmed assigned teams, not heroes to borrow between Island attempts. Add a missing support at the next normal opportunity to edit that march; do not recall a productive gathering trip just to play Island.
 2. **Play Island while gathering continues.** Enter with the same established marches and retained hero order, skills, talents and equipment. Use the strongest three available complete teams as whole units. Start with the main archers plus the cavalry and sword teams; select the intact Derrick/Rani/Kaso team instead of a secondary team when its matchup is better. Selecting a whole established team does not mean moving its heroes into another march. Do not dismantle teams to manufacture a separate Island roster.
@@ -328,13 +496,31 @@ Keep building trust through useful work. Contributions are separate from Merits 
 
 **Move on when:** three complete established marches can fight in Island while their world gathering assignments continue, and the next stage is cleared or its specific blocker is identified. Build sustained combat value into the teams you already use.
 
-## Coins, events and shops — protect the next milestone
+### Island techniques — diagnose a failed stage
 
-1. Preserve 6,000 Empire Coins. VIP 6 is complete; save toward a useful VIP 8 purchase after checking its current reward and full remaining XP cost. Do not buy partial VIP levels automatically.
-2. Claim the free daily VIP chest when available; a login streak does not require keeping the app open. Skip paid exclusive chests. Avoid coins for basic resources, routine timers, generic XP or extra PvE attempts. Claim earned free recruitment and daily VIP rewards; do not chase a hero preview that is unavailable or requires payment.
-3. Choose an attainable event reward before spending. Align wanted construction, research, training or hero upgrades with the current scoring rules; do not buy unnecessary work for ranking.
-4. Use each shop’s own currency. Prioritize a needed protection/relocation item and a defined main-formation material gap. Buy speedups only for a real category-specific shortage, not while equivalent items sit unused.
-5. Save universal speedups for a justified remainder after specialized items and available help. Save non-expiring stamina items for a productive target or event. Use natural regeneration regularly.
+1. Enter three full three-hero formations. Keep Mulan/Josephine/Attila together; start Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords alongside them, with Derrick/Rani/Kaso archers as the matchup alternative. Add the useful developed third before spending XP. Put the main damage team behind an interceptor suited to the actual enemy route.
+2. Start with auto for stages the setup handles. At a failure, watch which team dies first and whether the stage ends from defeat or timeout. A collapsing frontline needs positioning/control; a surviving force that times out needs more effective damage or a different target sequence.
+3. If the available imprisonment card targets the highest remaining enemy troop count, use it to control that dangerous formation according to its tooltip. Do not assume highest troop count means highest damage, that the card is owned, or that it works on every enemy. Try manual card timing at a wall rather than repeating the same auto sequence.
+4. Change one placement or card at a time. Keep archers behind the intercepting frontline, account for enemy counters and observe whether attackers bypass the blockers.
+5. If placement and cards leave a secondary team too weak, buy one relevant combat improvement there rather than treating every gatherer as permanently finished at 25. Gathering skills do not improve combat; preserve gathering skills and talents. Upgrade useful permanent signatures or owned spare gear, or a genuinely spare combat slot, instead of switching loadouts. Keep world gathering running during Island and select only intact established marches.
+6. Push a few reachable stages before a long absence to improve the mode’s passive income, then collect within its displayed storage cap. Spend its currency on the next usable skill or equipment improvement; avoid buying readily farmable XP merely because currency is available.
+
+### Tribe farming — coordinated XP sessions
+
+1. When available teams are idle, select a manageable tribe and use Multi Select. Enable Same Speed/Synchronized Pace and choose the developed combat march as Spearhead; keep weaker economy teams out of the lead.
+2. Check the total stamina preview before launch. Use the coordinated method only when its displayed cost is worthwhile; do not assume five stamina for every target, event or repeat mode. This is a multi-march direct attack, not an instruction to create an alliance rally.
+3. Use the marches already unlocked and heroes who will benefit from XP. Do not rush the fifth march, level filler heroes or interrupt valuable gathering solely to copy a five-march example. Keep sufficient compatible troops in each participating team.
+4. Run one manageable fight first; inspect participating heroes’ XP and wounds before repeating. Choose the tribe level giving useful XP with affordable healing, rather than the largest target that can barely be defeated. For archer-led farming, prefer a favorable swordsman target over comparable cavalry when available.
+5. If using auto-battle, set a limited number of attempts, a conservative minimum troop strength and a hospital stop threshold with room left for another fight’s wounds. Watch the first cycle; stop conditions are not a guarantee against every loss.
+6. After the short XP session, restore gathering assignments and keep tomes for a specific active unlock. Do not replace useful combat or gathering talents merely to chase an XP bonus; Mulan’s right-side Field Battle XP is a tribe-only XP option; choose its next rank only when that benefit outranks the next combat talent. It does not improve Island damage.
+
+### Other modes — rewards and mode-specific rules
+
+1. Claim available Island and Survivor idle rewards; use the displayed accumulation cap.
+2. At the Island wall, adjust placement, target focus and skill-card timing before buying hero levels.
+3. In Bloodnight 6, use the eligible defense grid; world-map third-slot advice is a separate system.
+4. Collect Lost Borderland buffs before stronger fights; use movement and appropriate ability choices in Survivor.
+5. Use offered free arena/Military Exercise attempts; avoid routine coin retries. Read each mode’s own reset countdown.
 
 ## Roadmap — when the priorities change
 
@@ -355,6 +541,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
+|Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
 |Before the next large city purchase|Current Tavern level, paid Embassy target and remaining Embassy/Tavern/Walls quotes.|Skip finished steps, price both complete branches and identify the next build.|
 |Before the next troop-tier push|Advanced Archers completion and the first useful promotion batch quote.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|

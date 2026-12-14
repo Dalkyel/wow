@@ -195,4 +195,4 @@ All four gear slots empty. Axel is an unused developed reserve; keep gear on the
 
 ## Unlevelled reserves current coverage
 
-Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo and Li Daoxuan all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
+Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan and Luki all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.

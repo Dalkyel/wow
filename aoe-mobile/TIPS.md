@@ -65,31 +65,6 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 4. Save stamina items for worthwhile objectives and use natural stamina below its cap.
 5. Stop when the next reward needs an unwanted purchase or an expensive ranking chase.
 
-## Gain alliance trust through reliable habits
-
-1. Open mail/markers first, clear available helps and donate resources to the marked technology. Revisit available donations and helps before logging off; use the actual refill/reset display.
-2. Keep one suitable combat march available around an agreed call. Schedule gathering returns around travel time instead of recalling three full trips at the last minute.
-3. When a fight is called, send a short factual reply: what class/tier you can contribute and when you can arrive. If below the minimum, offer another useful task.
-4. Share concise map information: pin, enemy movement or class, and when you observed it. Officers can act on a timed observation more easily than an unlocated warning.
-5. Ask experienced members for the alliance’s current priority and finish the job you volunteer for. Be helpful to newer players without presenting untested mechanics as facts.
-6. Claim earned gifts and eligible shared rewards before expiry. Keep normal growth useful; do not buy packs to generate alliance gifts.
-
-## Earn merits without making yourself unavailable
-
-1. Use Mulan/Josephine/Attila archers alongside allied forces at approved PvP objectives. Choose a favorable matchup and focus the called target.
-2. Watch movement and incoming pressure. Avoid wandering ahead, chasing retreating cavalry or staying surrounded to accumulate more combat time.
-3. After an engagement, compare the actual merits with wounds, deaths where applicable, healing cost and time until you can rejoin. Do not assume defeat or victory alone determines the award.
-4. Retreat before the next exchange becomes unaffordable. A healthy march returning for the next objective is more useful than a larger personal score followed by days of recovery.
-5. Use event-specific merit opportunities only when offered on your server and their eligibility/loss rules are clear. Do not apply a special no-loss event rule to ordinary world-map PvP.
-
-## Make alliance research contributions count
-
-1. Follow Purification Mission as the current alliance target, unless a newer officer marker supersedes it. Resource donations help advance alliance technology; giving Assist to a teammate shortens that teammate’s eligible queue. These are different useful actions.
-2. Use affordable resource donations across your normal sessions. If donations regenerate, avoid leaving them capped during time you are already playing; if the daily limit is reached, resume at the displayed reset.
-3. Read the cost before repeated taps. Keep your next construction/research purchase and recovery covered; skip coin donations by default and preserve 6,000 Empire Coins.
-4. When a project is ready but has not started, notify the responsible officer once. Donating does not confer permission to choose or launch alliance research.
-5. Save personal research speedups for your University unless the actual alliance interface explicitly offers a relevant use. Do not spend an item merely because both menus use the word research.
-
 ## Prepare for events before doing the scoring action
 
 1. If an Alliance Glory task fits a purchase or gathering return you already planned, accept it before the counted action when its rules require that order.
@@ -97,14 +72,6 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 3. Coordinate boss-rally times with alliance organizers. Check troop-class requests and the current reward thresholds; no five-march example applies to your four-march account.
 4. Use natural stamina for appropriate content; preserve items for a worthwhile deadline. A stamina-free event, when explicitly labeled so, can be useful without consuming stamina items.
 5. Tell the organizer if you will miss a committed call. Do not promise constant availability or disrupt real-life obligations for attendance.
-
-## Solve modes inside their own rules
-
-1. Claim available Island and Survivor idle rewards; use the displayed accumulation cap.
-2. At the Island wall, adjust placement, target focus and skill-card timing before buying hero levels.
-3. In Bloodnight 6, use the eligible defense grid; world-map third-slot advice is a separate system.
-4. Collect Lost Borderland buffs before stronger fights; use movement and appropriate ability choices in Survivor.
-5. Use offered free arena/Military Exercise attempts; avoid routine coin retries. Read each mode’s own reset countdown.
 
 ## Leave the account ready for the next session
 
@@ -125,24 +92,6 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 1. Check whether Task Mobilization is ready at your next login. When ready, have useful building queues running before the 2h reduction rather than spending it on a nearly finished queue.
 2. Use Medical Security for a running healing queue with enough time left to benefit from its 5h reduction. It needs six eligible villagers; there are no idle villagers, and the workers in cooling assignments are not free. Temporarily reassign productive workers only when the recovery benefit is worthwhile, then restore their jobs when permitted.
 3. Keep the current production staffing unless a specific shortage or protection need justifies a move. Market and Warehouse have no workers; staffing them adds exchange capacity or protection while giving up production elsewhere.
-
-## Farm tribe XP with coordinated marches
-
-1. When available teams are idle, select a manageable tribe and use Multi Select. Enable Same Speed/Synchronized Pace and choose the developed combat march as Spearhead; keep weaker economy teams out of the lead.
-2. Check the total stamina preview before launch. Use the coordinated method only when its displayed cost is worthwhile; do not assume five stamina for every target, event or repeat mode. This is a multi-march direct attack, not an instruction to create an alliance rally.
-3. Use the marches already unlocked and heroes who will benefit from XP. Do not rush the fifth march, level filler heroes or interrupt valuable gathering solely to copy a five-march example. Keep sufficient compatible troops in each participating team.
-4. Run one manageable fight first; inspect participating heroes’ XP and wounds before repeating. Choose the tribe level giving useful XP with affordable healing, rather than the largest target that can barely be defeated. For archer-led farming, prefer a favorable swordsman target over comparable cavalry when available.
-5. If using auto-battle, set a limited number of attempts, a conservative minimum troop strength and a hospital stop threshold with room left for another fight’s wounds. Watch the first cycle; stop conditions are not a guarantee against every loss.
-6. After the short XP session, restore gathering assignments and keep tomes for a specific active unlock. Do not replace useful combat or gathering talents merely to chase an XP bonus; Mulan’s right-side Field Battle XP is a tribe-only XP option; choose its next rank only when that benefit outranks the next combat talent. It does not improve Island damage.
-
-## Break an Island wall with three complete teams
-
-1. Enter three full three-hero formations. Keep Mulan/Josephine/Attila together; start Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords alongside them, with Derrick/Rani/Kaso archers as the matchup alternative. Add the useful developed third before spending XP. Put the main damage team behind an interceptor suited to the actual enemy route.
-2. Start with auto for stages the setup handles. At a failure, watch which team dies first and whether the stage ends from defeat or timeout. A collapsing frontline needs positioning/control; a surviving force that times out needs more effective damage or a different target sequence.
-3. If the available imprisonment card targets the highest remaining enemy troop count, use it to control that dangerous formation according to its tooltip. Do not assume highest troop count means highest damage, that the card is owned, or that it works on every enemy. Try manual card timing at a wall rather than repeating the same auto sequence.
-4. Change one placement or card at a time. Keep archers behind the intercepting frontline, account for enemy counters and observe whether attackers bypass the blockers.
-5. If placement and cards leave a secondary team too weak, buy one relevant combat improvement there rather than treating every gatherer as permanently finished at 25. Gathering skills do not improve combat; preserve gathering skills and talents. Upgrade useful permanent signatures or owned spare gear, or a genuinely spare combat slot, instead of switching loadouts. Keep world gathering running during Island and select only intact established marches.
-6. Push a few reachable stages before a long absence to improve the mode’s passive income, then collect within its displayed storage cap. Spend its currency on the next usable skill or equipment improvement; avoid buying readily farmable XP merely because currency is available.
 
 ## Promote useful troops and score planned work
 
