@@ -176,3 +176,23 @@ Four Rare pieces equipped at 1/40, zero completed stars: Buckskin Hat Archers de
 ## Kaso current coverage
 
 Rare Cavalry Woolen Hood equipped at 1/40, zero completed stars, Cavalry defense +1.0%; health/capacity lines locked. Hands/chest/boots empty. The hood’s primary bonus mismatches the permanent Archer troops. Use useful owned spare Archer coverage at normal editing opportunities, preserving other teams, productive gathering trips and removed Cavalry gear. No full-set purchase solely for gathering, dismantling, price, material stock, socket/gem, ring or refund established.
+
+
+## Gao current coverage
+
+All four gear slots empty. User confirms Gao is unused. Keep established teams’ assigned gear intact while reviewing developed reserves; no gear purchase or borrowing prescribed without a defined permanent role. No material stock, socket/gem, ring, price or refund established.
+
+
+## Wu Wei current coverage
+
+All four gear slots empty. Wu is an unused developed reserve. Keep assigned gear on the four permanent teams while reviewing his future role; no borrowing or gear purchase prescribed without a defined permanent job. No material stock, socket/gem, ring, price or refund established.
+
+
+## Axel current coverage
+
+All four gear slots empty. Axel is an unused developed reserve; keep gear on the four permanent teams while reviewing his future role. No borrowing or gear purchase prescribed without a defined permanent job. Prices, material stock, sockets/gems, ring and refund unknown.
+
+
+## Unlevelled reserves current coverage
+
+Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo and Li Daoxuan all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.

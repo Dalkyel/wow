@@ -142,6 +142,14 @@ Deployable Troops 1 and all Skilled unlocks are complete. Keep the established t
 3. Compare one useful Tempered Blade gain for the actual Island blocker; check the current effect/cost and skill Advance quote separately.
 4. Inspect the connected talent tree and full-rank medal bill before those investments. No reset, gathering-skill replacement or automatic level-56 target.
 
+## Unused developed heroes — Gao, Wu and Axel review
+
+Keep Gao, Wu Wei and Axel available while reviewing the other reserves and preserve all four permanent marches. Inspect Bulwark, Tit for Tat and Ferocious Chase’s current effects, target scope and next quotes before assigning a new investment project. Compare a specific permanent contribution with the active team’s needs; no rotating him with Joan, reset or gear purchase for the review.
+
+## Unlevelled reserves — spending rule
+
+Keep the owned unlevelled heroes available while developing the established marches. Start one only for a defined permanent role with a priced useful milestone; compare that benefit with an active-team improvement. Preserve current gathering loadouts and gear assignments, and keep an additional Léo gathering project optional.
+
 ## Daily routine and stopping rules
 
 1. Login: collect completed queues, production, eligible idle rewards, free VIP/recruitment rewards and alliance gifts; give helps and make affordable donations.

@@ -167,6 +167,20 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 3. Compare one useful Tempered Blade improvement for an actual Island blocker against the other teams’ needs. Check the current effect and cost; price Rapid Gathering Advance separately and retain the gathering skill.
 4. Inspect the connected talent tree before choosing a future point, and check the complete useful hero-rank bill before medals. A partial step does not unlock the full rank bonus. No reset or automatic level-56 push.
 
+## Developed reserves — review Gao, Wu and Axel before another project
+
+1. Keep the four established marches intact while reviewing the unused developed heroes. Gao Meng, Wu Wei and Axel remain available as reserves; do not cycle reserves with Joan between Island attempts.
+2. Before directing new investment into Gao, inspect Bulwark’s current protection/support effect and its next upgrade quote, then identify a specific permanent job. Sword matching alone does not establish an improvement over the developed Joan team.
+3. Inspect Wu Wei’s Tit for Tat effect and scope before proposing a permanent Pike combat job. His Wide Arc rank enhancement applies to that commander skill, so check the intended leader/support position before valuing it.
+4. Check Axel’s Ferocious Chase effect and scope before funding talent or customizable-skill unlocks. Existing signature investment makes him worth assessing, without establishing superiority over an active support.
+5. Keep the reserves’ current skills and any existing talents while reviewing the remaining unused heroes. Prioritize a useful upgrade on an active team unless a reserve has a defined role worth funding; no reset or gear purchase is needed for this review.
+
+## Unlevelled reserves — choose a role before starting a project
+
+1. Continue developing the four established marches. Keep the unused developed heroes and unlevelled reserves available for a defined permanent role.
+2. Before starting a reserve, name the team and problem it will solve, inspect the relevant signature and price the useful level/skill milestone. Rarity or a partially advanced star alone does not establish an improvement over an active support.
+3. Keep Léo’s gathering project optional while the established economy teams work. Do not replace a productive team or rush a reserve’s later skill pool simply because the hero is owned.
+
 ## Mulan advancement — level, talents, skills and gear
 
 ### First — continue levels and finish the next mapped damage node
