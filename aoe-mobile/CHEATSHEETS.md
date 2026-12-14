@@ -15,7 +15,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
 |Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Derrick 25 complete; hold his further XP. Kaso 25/Rapid Gathering 10 complete for march 4; Diao Chan’s early gathering unlocks are complete; hold her at 38. Josephine 38 conditional on active support use. Current shared tome stock not refreshed.|
+|XP tomes|Spend on established teams; Josephine 38 is the next focused unlock, then main Archers and the weakest secondary Island team. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
 |Skill points|Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
 |Epic Skill Scrolls|One optional 20-scroll Efficient Harvest Advance fits only if enough remains. Default Cleopatra, or Darius for greater workload.|
 |Rare Skill Scrolls|Nino/Narses Rapid Gathering Advances each need 20 and remain pending.|
@@ -36,7 +36,7 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |Job|Default|Investment limit now|
 |---|---|---|
 |TC 17 combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
-|Economy cavalry|Darius/Narses/Diao Chan.|Hold the established pair; Hold Diao Chan at 38 with both gathering skills equipped. Keep Darius leading.|
+|Economy cavalry|Darius/Narses/Diao Chan.|Keep Darius leading and gathering skills equipped; continue useful leveling across the stable trio.|
 |Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
 |Economy archers|Derrick/Rani/Kaso.|All 25; Efficient Harvest 10 and Rapid Gathering 10 equipped. Assign troops before dispatch.|
 |Pike reserve|Wu Wei; Joan stays with Cleopatra/Nino.|Do not borrow Joan from her permanent dual-use team for a temporary counter formation.|
@@ -88,13 +88,15 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
+|Budget only the buildings named on the TC panel.|Trace each required building’s own prerequisites; include Quarry/Stable and Tavern/Walls for TC 18.|
 |Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
 |Move Josephine away and leave the fourth march idle.|Derrick is ready; use Derrick/Rani when moving Josephine to the trio.|
 |Rebuild marches or remove gathering skills for each Island session.|Select three intact established marches while gathering continues; improve permanent combat contributions within those teams.|
 |Leave gathering teams’ third slots empty when they also fight in Island.|Use three full combat-capable trios; add owned Joan to Cleopatra/Nino now. Spend for relevant weaknesses across the selected nine heroes, without leveling all twelve indiscriminately.|
-|Rush every hero to 40 or 56.|Buy the next specific active skill, talent or capacity benefit.|
+|Freeze every active hero at a gathering unlock level.|Continue earned-XP development for attributes, capacity, talents and skill unlocks; prioritize rather than halt.|
+|Level every reserve equally.|Focus XP on the established marches, with Josephine 38 next.|
 |Buy both gatherers’ Advances without budgeting shared scroll stock.|Choose one; Rare and Epic stocks are separate.|
 |Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|
 |Buy every class’s Attack 2 for the fifth march immediately.|Focus the archer branch and usable next tier.|
@@ -175,3 +177,14 @@ No local-time conversion, task completion or personal commitment is implied by t
 |Gatherers and later systems|Spare economy effects only; defer Mythical and expensive advanced gem projects until their gates and useful budget.|
 
 Named items are alternatives to pursue when available, not a shopping list to buy in full. Read the active lines and actual recipe before investing.
+
+## Town Center prerequisite chains
+
+|Target|Complete building branches before starting|
+|---|---|
+|TC 18|One Quarry 17 → Stable 17; Tavern 17 → Walls 17. TC 17 permits these targets.|
+|TC 19|After TC 18: Tavern 18 → Walls 18; Embassy 18.|
+|TC 20|After TC 19: Tavern 19 → Walls 19; one House 19 → University 19.|
+|Market target|Warehouse at the same target level first; corresponding TC level also required.|
+
+Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.

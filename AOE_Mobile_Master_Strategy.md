@@ -7,8 +7,8 @@ Build a sustainable **four-march Governor**: one coordinated archer core, three 
 1. **Keep the combat trio ready for alliance calls.** Use Mulan 40 → Josephine 30 → Attila 38 with T3 archers; check its actual assignment before recalling or reallocating troops.
 2. **Keep three gathering teams working around combat duties.** Use Derrick → Rani → Kaso with archers, Darius/Narses/Diao Chan with cavalry, and Cleopatra/Nino/Joan with swords. Check their current assignments; fill only the load needed for a suitable node, save and dispatch idle teams.
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Then finish the early economy speed research described below before the longer archer branch.
-4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; hold both gatherers at 25.
-5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Add developed Joan as Cleopatra/Nino’s third support with swords; keep the working Derrick/Rani/Kaso trio. Add Diao Chan as Darius/Narses’s third cavalry support; hold her at 38 and use her equipped gathering skills.
+4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him paired with Rani using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; Continue developing this established team as XP becomes available.
+5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Add developed Joan as Cleopatra/Nino’s third support with swords; keep the working Derrick/Rani/Kaso trio. Add Diao Chan as Darius/Narses’s third cavalry support; retain her equipped gathering skills while continuing useful hero development.
 6. **Fund the next purchase and healing before accelerating more queues.** TC 18 requires 3M each resource plus remaining prerequisite purchases and recovery. Price the remaining packs, prerequisite upgrades and recovery before declaring the route funded or accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
 **Move on when:** useful third heroes fill the selected formations, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
@@ -18,17 +18,53 @@ Build a sustainable **four-march Governor**: one coordinated archer core, three 
 1. **Begin the TC 17 consolidation phase.** The city upgrade is complete; Market 16 remains the last confirmed level. Spend on the next useful gate rather than repeating completed prerequisites.
 2. **Use the unlock immediately.** Add Josephine to the combat formation after returning troops can be edited. Recheck displayed capacity and matching bonuses with three heroes; the TC capacity component is not the full march capacity.
 3. **Keep Egyptians for this phase.** Existing investment and the archer plan are sufficient reasons to stay; a civilization switch is not the current bottleneck. Reconsider only for a clearly available benefit worth the actual switch cost.
-4. **Prepare TC 18 through Walls 17 and Stable 17.** Walls are 16 and Stable is 11. Collect the paid Stable step when complete, then fund the remaining levels to 17 and Walls 16 → 17. TC 18 itself needs 3M each wood, food, stone and gold; prerequisites cost extra.
+4. **Complete both full TC 18 branches.** Bring one Quarry to 17 before finishing Stable 17, and bring Tavern to 17 before Walls 17. Follow the level-by-level order below; a direct TC requirement is not the whole building chain. Collect the paid Stable step only when complete and exclude it from new purchase costs. TC 18 itself needs 3M each resource, separately from every unfinished prerequisite.
 5. **Support the route selectively.** Keep University high enough for the chosen research. Upgrade the Archery Range when it blocks production or the next tier. Upgrade Hospital when expected wounds or the next city gate justify it; avoid filling every building to TC level first.
 6. **Start TC 18 when its complete route and recovery are funded.** Do not remain at 17 simply to perfect every hero or economy building. Do not accelerate into an unfunded next queue either.
 
 **Move on when:** the TC 18 prerequisite route is affordable, the new combat formation can field useful healthy troops, and research remains active. Town Center 19–20 and higher tiers are subsequent plans, not a bill to pay today.
 
+## Town Center building chains — build prerequisites first
+
+### TC 18 — complete both branches at TC 17
+
+1. **Collect the paid Stable upgrade when complete.** Check its actual target and the levels already finished before ordering another step. A running timer is not a second unpaid purchase.
+2. **Finish one Quarry through every missing level to 17.** Use the highest developed Quarry; do not upgrade every copy. Quarry upgrades through 17 require the corresponding Town Center level, which this phase permits.
+3. **Finish Stable through every missing level to 17.** Each Stable target needs a Quarry at that same level: Quarry 12 → Stable 12, Quarry 13 → Stable 13, Quarry 14 → Stable 14, Quarry 15 → Stable 15, Quarry 16 → Stable 16, Quarry 17 → Stable 17. Skip completed steps. You can finish Quarry 17 first, then catch Stable up, or alternate each pair.
+4. **Finish Tavern through every missing level to 17, then Walls 17.** Tavern 17 needs TC 17; Walls 17 needs TC 17 and Tavern 17. Upgrade the Tavern first rather than discovering it after budgeting only the Walls.
+5. **Start TC 18 after Stable 17 and Walls 17 are complete.** Fund the actual remaining Quarry, Stable, Tavern and Walls purchases plus TC 18 and recovery. These are four prerequisite building types, not just the two shown on the TC panel.
+
+|Build first|Then unlock|Required level|Other gate|
+|---|---|---|---|
+|One Quarry|Stable|Quarry must match each Stable target, through 17.|TC must meet the target level.|
+|Tavern|Walls|Tavern 17 before Walls 17.|TC 17.|
+|Stable and Walls|Town Center|Both 17 before TC 18.|Fund the TC purchase separately.|
+
+The Quarry/Stable and Tavern/Walls branches can progress independently. Use available construction queues on different branches when affordable; two levels of the same building must finish in sequence. Keep the longest unfinished branch moving before spending speedups on a branch that would merely wait.
+
+### TC 19 — after TC 18 completes
+
+1. Finish Tavern through 18, then Walls 18.
+2. Finish Embassy through every missing level to 18; its reviewed building requirement is the corresponding TC level, without another building branch.
+3. Start TC 19 only after Walls 18 and Embassy 18 complete, with both branches and recovery budgeted.
+
+### TC 20 — after TC 19 completes
+
+1. Finish Tavern 19, then Walls 19.
+2. Bring one House through every missing level to 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
+3. Start TC 20 after Walls 19 and University 19 complete. Keep House, University, Tavern and Walls costs in the route budget; the TC bill alone does not fund the milestone.
+
+### Market branches — include their own prerequisites
+
+For a Market target, bring Warehouse to that same level first; Warehouse’s reviewed gate is the corresponding TC level. The completed TC 17 route was Warehouse 16 → Market 16 alongside Tavern 16 → Walls 16. Do not repeat completed purchases. Market is not part of the immediate TC 18 route; Quarry is needed now for Stable. Follow any different requirement shown by the current client before spending.
+
+**Completion rule:** a route is ready only when every dependency down to an already-satisfied building is accounted for. For a future TC target beyond this roadmap, expand its branches before setting a budget or recommending acceleration.
+
 ## Economy — fund your next unlock
 
 1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 17 is excluded because it is paid.
 2. **Use the three gathering teams continuously.** Use Cleopatra/Nino/Joan, Darius/Narses/Diao Chan and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone.
-3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Hold established gatherers at 25 for economy alone; recurring Island combat can justify a relevant upgrade.
+3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Level the established heroes for their combined gathering and Island roles; the gathering unlock is not a level cap.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
 5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct gatherers to the actual deficit after pricing the remaining Stable/Walls route, recovery and remaining packs. Open only that shortage.
 6. **Keep villagers productive.** Keep productive villagers working. Reassign only when the next purchase’s resource shortage or recovery need justifies lost production. Add Market workers only for needed exchange capacity; Warehouse workers add protection when that benefit justifies lost production.
@@ -66,15 +102,15 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 ## Hero spending — the next useful upgrades
 
-1. **Hold Derrick and Kaso at 25; both economy unlocks are complete.** These are economy stopping points, not permanent combat caps: review a useful Island signature, skill or talent upgrade when that formation blocks progress. Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund every reserve; Kaso’s equipped gathering skill already serves the economy job.
-2. **After the trio is working, Josephine 38 is the next combat XP candidate** for Infuriation and the second customizable slot. Fund it when you can equip and improve the skill; do not automatically push her to 40 for a commander skill that is inactive in support.
+1. **Spend earned hero XP on the established marches.** XP tomes are a separate budget from wood, food, stone and gold. Do not freeze Mulan at 40, Attila or Diao Chan at 38, or the other active heroes at 25 to save for TC 18. There is no named replacement hero currently worth banking all their XP for. Keep natural tribe XP flowing to the heroes you use.
+2. **Give Josephine the next focused tome allocation toward 38**, unlocking her second customizable slot and Infuriation option. Skill points and any skill acquisition requirements are a separate budget; leveling does not require maxing the new skill immediately. After this milestone, continue the main Archer trio and strengthen the weakest secondary Island march, keeping Joan and the established gathering cores in place. Choose the next affordable level, useful talent or skill unlock; ordinary attribute and capacity growth also count. Do not automatically level every hero equally or stop all progress until a distant milestone is fully funded.
 3. **Use shared skill points on active effects.** Hold Diao Chan’s current gathering investment; consider useful ordinary gathering ranks on the established teams, then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and equipped follow-ups remain offensive candidates. Buy one useful rank, read the improvement, and reassess.
 4. **Keep scroll Advances optional.** Cleopatra’s Efficient Harvest Advance gives 15.40% → 17.20%; Darius’s gives 15.75% → 17.55%. Each costs 20 Epic Scrolls; check the shared stock before choosing one. Derrick’s Efficient Harvest 10 is already equipped. With enough current stock, default to Cleopatra for an optional Advance while her team handles the largest ongoing deficit; choose Darius instead when his gathering workload is greater. The gain is modest, so this does not outrank an important combat unlock.
 5. **Leave Rapid Gathering Advance pending.** Nino and Narses each offer 8.20% → 9.70% for 20 Rare Scrolls, so wait until the required stock is available. Ordinary skill-point levels are separate purchases.
 6. **Save medals for the formation you field.** Budget the full desired rank effect rather than just the next medal step. Do not spend universal medals merely because one step is close.
-7. **Keep later pools on hold.** Check the chosen hero’s cap before planning another unlock. Level 56 choices still require a complete XP and skill plan. No blanket level 56 rush, gatherer awakening, new legendary project or talent reset is part of this phase.
+7. **Keep later pools on hold.** Check the chosen hero’s cap before planning another unlock. Level 56 choices are later options; their cost is a reason to prioritize, not to stop ordinary levels. No blanket level 56 rush, gatherer awakening, new legendary project or talent reset is part of this phase.
 
-**Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the purchase delays the economy transition or recovery. No universal skill level 5, 10 or 15 target applies.
+**Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the specific material purchase competes with a higher-priority use of that same material. Earned XP books do not consume the city resource budget. No universal skill level 5, 10 or 15 target applies.
 
 ## Equipment and talents — build one useful Archer set across the trio
 
@@ -181,7 +217,7 @@ Keep building trust through useful work. Contributions are separate from Merits 
 |---|---|---|
 |Use the completed city unlock|Assign the developed third hero; collect health rank 4 when complete.|One combat trio and research free for the next useful purchase.|
 |Consolidate at TC 17|Derrick/Rani gathering, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
-|Advance the city and archers|Walls/Stable 17 → TC 18; Attack 2 rank 3 → Advanced Archers when gates and promotion are funded.|New capacity or tier can be used immediately.|
+|Advance the city and archers|Quarry 17 → Stable 17 and Tavern 17 → Walls 17 → TC 18; Attack 2 rank 3 → Advanced Archers when gates and promotion are funded.|New capacity or tier can be used immediately.|
 |Extend the proven formation|Josephine 38, useful skills and compatible gear; survivability where wounds demand it.|The next improvement pays for the content being played.|
 |Support recurring Island progression now|Three complete compatible trios; useful signatures, combat skills and spare gear on the selected secondary teams.|A relevant secondary-team weakness is improved without draining city/recovery funding.|
 |Expand world armies later|Further TC gates, wider tier research or another full PvP army.|Repeated demand and surplus economy justify the full route.|
@@ -194,7 +230,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
-|Before the next large city purchase|Remaining Stable levels to 17 and Walls 16 → 17 purchase costs.|Exact prerequisite budget and whether to start or gather longer.|
+|Before the next large city purchase|Highest Quarry and Tavern levels; current Stable target; remaining Quarry/Stable/Tavern/Walls purchase quotes.|Skip finished steps, price both complete branches and identify the next build.|
 |Before the next troop-tier push|Advanced Archers and any blocking University requirement, including the unlock/promotion quote.|Earliest affordable next tier; no guessed building gate.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|
@@ -205,8 +241,8 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 Fill useful third slots on the teams used for Island as well as gathering. A support can justify its place through combat skills, compatible troops, talents or capacity; it does not need a gathering skill to be worthwhile.
 
-1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. Hold him at 25 for the gathering job; price combat upgrades separately if this trio is selected for Island. Do not rush level 56.
+1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. His gathering unlock is complete; continue leveling him when this active team is the next useful XP recipient. Do not rush level 56.
 2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
 3. Add **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Add Joan to Cleopatra/Nino swords and preserve Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
-4. **Hold Diao Chan at 38; her early gathering unlocks are complete.** Use the equipped gathering skills instead of funding another level milestone. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
+4. **Keep Diao Chan’s gathering skills while leveling for useful growth.** Her early unlocks are complete; further levels remain available for attributes, capacity and talents. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
 5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56 and medal spending pending; recurring Island use is a valid reason to consider useful compatible spare gear and combat improvements now.

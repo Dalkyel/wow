@@ -35,7 +35,7 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 
 ## Improve one hero effect at a time
 
-1. Spend XP for a useful unlock: Derrick 25 is complete; hold further economy XP. Consider Josephine 38 if the active trio can use Infuriation.
+1. Use earned XP on active heroes: Josephine 38 is the next focused unlock, followed by continued main-trio and secondary Island growth. Gathering unlocks are not permanent level caps; attributes and capacity are useful too.
 2. Read the next ordinary skill rank’s actual gain; a lower skill level is not automatically the best purchase.
 3. Keep signature, commander, customizable slots, medals and scroll Advances separate.
 4. Preserve useful learned talents. Josephine’s recovery scales with Might; choose stats from the actual effect rather than the recovery label.
@@ -158,3 +158,10 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 3. Unlock a socket only when you can use it; read its family and the gem's wearer/troop scope. Do not spend kits to create an empty socket while a more useful purchase waits.
 4. Before changing rings, read the downside as carefully as the benefit. A whole-formation normal-attack penalty can undermine the combat plan even on a support hero.
 5. Price recovery separately: Reset and Dismantle do different jobs. Keep the old item until the replacement and the exact refund are confirmed.
+
+## Follow the whole construction chain
+
+1. Before funding a Town Center target, open each required building's own upgrade requirements. Continue until every branch ends at a completed prerequisite; do not stop at the two buildings on the TC panel.
+2. For TC 18, keep one Quarry progressing toward 17 for Stable 17 and Tavern toward 17 for Walls 17. Advance both branches using available queues; every building level must finish before its next level begins.
+3. Skip paid and completed steps. Use speedups on the branch delaying the next useful start, after available help; finishing the other branch early does not remove that blocker.
+4. Count shared dependencies once and keep recovery funded. Upgrade one qualifying resource building instead of every copy when the gate requires a single building at that level.

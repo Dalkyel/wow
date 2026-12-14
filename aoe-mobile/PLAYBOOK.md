@@ -43,15 +43,16 @@ These are current announced plans, not completed attacks, captured territory or 
 |Gathering 2 / Island swords|Cleopatra/Nino/Joan, swords.|Fill the third slot with developed Joan; keep gathering active during Island.|
 |Gathering 3|Derrick/Rani/Kaso, archers.|Check its current load and job before adding scarce available archers.|
 
-Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Hold Diao Chan at 38 and use both equipped gathering skills; no new Léo project is needed. Those are gathering holds, not a ban on improving an Island team. Use three full Island trios: the main archers, Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords as the starting lineup; Derrick/Rani/Kaso archers are the ready matchup alternative. Keep the main trio together. Prioritize a useful secondary combat improvement when it blocks stages; keep gathering loadouts and hero allocations fixed. Select whole established teams for Island while they continue gathering; do not recall, borrow heroes or swap economy skills to play the mode. Add missing permanent supports when the march can next be edited normally.
+Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 and Diao Chan’s two gathering skills stay equipped while their hero levels can grow; no new Léo project is needed. Gathering unlock levels are not stopping caps. Use three full Island trios: the main archers, Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords as the starting lineup; Derrick/Rani/Kaso archers are the ready matchup alternative. Keep the main trio together. Prioritize a useful secondary combat improvement when it blocks stages; keep gathering loadouts and hero allocations fixed. Select whole established teams for Island while they continue gathering; do not recall, borrow heroes or swap economy skills to play the mode. Add missing permanent supports when the march can next be edited normally.
 
 ## Construction order
 
-1. TC 17 is complete; plan the next useful prerequisite. Market 16 is already complete.
-2. Collect the paid Stable step when complete; continue the remaining Stable chain to 17 and Walls to 17, pricing each new step separately.
-3. Upgrade University or Archery Range when the selected research or production route needs it. Hospital gets priority if wounds or a city gate make it the blocker.
-4. Fund about 3M of each resource for TC 18 itself, plus its prerequisite upgrades and recovery. Keep queues moving without upgrading every building equally.
-5. Start TC 18 once that route is ready; do not wait for perfect hero gear or all economy research.
+1. TC 17 and Market 16 are complete. Collect the paid Stable step when complete; check its actual target and skip completed purchases.
+2. Bring one Quarry through missing levels to 17, then bring Stable through missing levels to 17. Each Stable target requires a Quarry at that same level: 12/12, 13/13, 14/14, 15/15, 16/16, 17/17. Completing Quarry 17 first also satisfies all lower Quarry gates.
+3. Bring Tavern through missing levels to 17, then upgrade Walls to 17. Work this branch alongside Quarry/Stable where queues and resources permit.
+4. Price every unfinished Quarry, Stable, Tavern and Walls step plus TC 18 and recovery. TC 18 alone costs 3M of each resource; do not mistake that for the full route.
+5. Start TC 18 when both branches finish. After TC 18: Tavern 18 → Walls 18 and Embassy 18 → TC 19. After TC 19: Tavern 19 → Walls 19 and one House 19 → University 19 → TC 20. Upgrade through missing intermediate levels, not directly from a low level to the target.
+6. Treat any separate research or troop-building project the same way: expand its own building prerequisites before assigning resources. A Market branch includes Warehouse; it is not an additional immediate TC 18 requirement.
 
 ## Research order
 
@@ -65,8 +66,8 @@ Deployable Troops 1 and all Skilled troop unlocks are complete. Do not repeat th
 
 ## Hero and equipment order
 
-1. XP: Derrick’s level-25 economy unlock is complete. Kaso 25/Rapid Gathering 10 is complete; hold their further XP. Add Diao Chan to Darius/Narses cavalry; hold her at 38 with both gathering skills equipped. Josephine 38 remains the next conditional combat unlock.
-2. Next combat XP candidate: Josephine 38 for Infuriation, when the slot and skill can be used. Hold Mulan 40, Attila 38, Rani 25 and the four established gatherers 25.
+1. Use earned hero XP on established marches; it does not spend construction resources. No specific replacement hero is the reason to keep all tomes banked. Natural tribe XP should continue on active heroes.
+2. Next focused tome target: Josephine 38 for the second customizable slot/Infuriation option. Then continue the main Archer trio and the weakest secondary Island team for useful attributes, capacity, talents or another reachable unlock. Keep permanent teams intact; no blanket holds at 25, 38 or 40.
 3. Skill points: modest useful gathering ranks, then Annihilator and Warcry for the trio; compare Starchaser and equipped follow-ups by their next actual effect. No automatic round-number skill targets.
 4. Epic Scrolls: Derrick’s Efficient Harvest is equipped. Check remaining stock before one optional Advance on Cleopatra by default, or Darius if his gathering workload is greater. Keep materials for a useful unlock ahead of this modest improvement. Rare Scroll Advances wait for stock.
 5. Gear: inspect the vault/forged hood, then keep Mulan’s working Archer equipment and prioritize useful Josephine coverage without stripping Attila. Prefer affordable Epic upgrades; first compare a level-10 socket with an owned usable gem against the next relevant advancement line. Check exact refund before any replacement; do not buy a full new set or divert city/healing funds.
