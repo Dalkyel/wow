@@ -22,7 +22,7 @@ Keep gathering and useful funded queues active while following it. Earned hero X
 ## Civilization — advance from Town Center 18
 
 1. **Work toward TC 20 through TC 19.** The TC 18 milestone is finished; skip its Quarry/Stable prerequisite work. Keep the third-hero teams intact and productive.
-2. **Finish the paid Embassy 13 → 14 step.** All available help is received; use building speedups when the next Embassy purchase is funded. Do not buy the running step again.
+2. **Finish the paid Embassy 14 → 15 step.** Receive available alliance help first; use building speedups when the next Embassy purchase is funded. Do not buy the running step again.
 3. **Continue Embassy through every missing level to 18.** Follow the detailed sequence below. In parallel, finish Tavern 18 before Walls 18 where construction queues and funding allow.
 4. **Fund TC 19 as a complete route.** Include missing Embassy, Tavern and Walls levels plus 3.8M each resource for TC itself and recovery. Recheck packs before claiming affordability.
 5. **Keep Egyptians and support useful research/production.** Upgrade Archery Range or Hospital when a relevant production, recovery or city gate requires it; avoid equalizing every building first.
@@ -34,8 +34,8 @@ Keep gathering and useful funded queues active while following it. Earned hero X
 
 #### TC 19 — your active construction route
 
-1. **Finish the paid Embassy 13 → 14 job.** Then fund 14 → 15; do not budget the running job again.
-2. **After Embassy 14 completes, finish 15, then 16, 17 and 18.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
+1. **Finish the paid Embassy 14 → 15 job after available help.** Then fund 15 → 16; do not budget the running job again.
+2. **After Embassy 15 completes, finish 16, then 17 and 18.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
 3. **Finish the paid Tavern 17 → 18 job, then fund Walls 17 → 18.** Tavern 18 needs TC 18; Walls 18 needs both TC 18 and Tavern 18. Keep this separate branch moving alongside Embassy where queues and resources permit.
 4. **Start TC 19 after Embassy 18 and Walls 18 complete.** Its own resource requirement is 3.8M each wood, food, stone and gold; all unfinished prerequisite purchases and recovery are additional.
 
@@ -75,7 +75,7 @@ For a Market target, bring Warehouse to that same level first; Warehouse’s rev
 
 ### Use the resource and speedup reserves now
 
-1. Finish the already-paid Archers’ Health 1 research; its help is full. Check its resulting rank, then start Research Speed 1’s missing final rank. Continue the ordered research plan, with useful promotions running separately.
+1. Finish the paid Research Speed 1 job after remaining alliance help, then collect and check the rank before funding Building Speed 1 to 5. Archers’ Health 1 needs no further purchase. Continue the ordered research plan, with useful promotions running separately.
 2. Fund the remaining Embassy/Tavern/Walls route from fixed items and shared choice chests, preserving any real Archer shortfall and a healing reserve. Check each building’s target and current quote; do not wait solely for the open bank to refill.
 3. Use building speedups on the prerequisite branch delaying TC 19, after help and useful villager reductions. Queue the next funded step when it completes; then work toward TC 20 through the full House/University and Tavern/Walls chain. Do not assume this update completed any construction.
 4. Keep fixed packs and choice chests closed until the immediate purchase needs them. Allocate choice resources once across the route; use category-specific speedups before universal items. Keep healing items for recovery and training items for useful promotions/production.
@@ -94,7 +94,7 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 1. **Check Mulan/Josephine/Attila’s assigned tier and current capacity.** Fill a real shortfall from available Advanced Archers at a normal editing opportunity, retaining productive gathering loads and recovery. The class inventory does not identify which named march carries the deployed Archers.
 2. **Train or promote only what is needed.** Compare the live quote for an actual remaining troop shortfall; do not promote other classes or interrupt gathering merely to inflate power.
-3. **Finish the running Archers’ Health 1 job.** All helps are received; use research speedups if useful, collect it and check the completed rank. Resume Research Speed 1 to 5 → Building Speed 1 to 5 afterward.
+3. **Finish the running Research Speed 1 job after remaining help.** Use research speedups if useful, collect and check its rank, then complete Building Speed 1 to 5. Archers’ Health 1 is already complete.
 4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Keep the paid House upgrade; continue its later University route when funding permits.
 5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
 
@@ -102,7 +102,7 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 ## Research development — economy and military
 
-Use one ordered University queue. Finish the already-paid Archers’ Health 1 research first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, promotion batch and recovery affordable.
+Use one ordered University queue. Finish the already-paid Research Speed 1 job after remaining alliance help first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, promotion batch and recovery affordable.
 
 ### Economy — finish the foundation, then improve gathering
 
@@ -115,17 +115,17 @@ Use one ordered University queue. Finish the already-paid Archers’ Health 1 re
 ### Military — field Advanced Archers, then strengthen that army
 
 1. **Use existing Advanced Archers before commissioning more.** Verify main-march assignment and price only a real shortfall in the training building while economy research runs. Keep gathering loads and healing funded.
-2. **Collect the running Archers’ Health 1 job and check its rank.** Complete any remaining rank to 5 without repeating a finished purchase. Then finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
+2. **Keep completed Archers’ Health 1.** After the early economy foundation, finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
 3. **Finish Archers’ Attack 2 to 5** after that, checking each price. Its rank-3 tier prerequisite is already satisfied; ranks 4 and 5 improve attack rather than unlock Advanced Archers again.
 4. **Checkpoint:** Advanced Archers usable, the three named Archer technologies complete, and healing sustainable. Keep the other classes’ existing useful tiers and three-hero formations; broaden research only for a defined demand.
 5. **Longer military route:** other classes’ Attack 2 to 3 → their Advanced unlocks → all four Advanced unlocks → Deployable Troops 2 → Archer Defense 2 to 3 → Archer Health 2 to 3 → Veteran Archers. This is the broader future tier route, not part of the immediate TC 20 bill. Price every prerequisite and building gate before adopting it; a fifth march alone does not supply a useful fifth team or its troops.
 
 ### Default queue — what to research next
 
-1. Finish the paid Archers’ Health 1 job; helps are full. Collect and check its rank, using research speedups if useful; retain universal items for later.
+1. Finish paid Research Speed 1 after remaining alliance help. Collect and inspect its rank, using research speedups if useful; retain universal items for later.
 2. Research Speed 1 to 5 → Building Speed 1 to 5.
 3. Stone Gathering 1 to 2 → Gold Gathering 1 to 2.
-4. Skip Archers’ Health 1 if already 5; buy only a genuinely missing rank.
+4. Archers’ Health 1 is complete; skip it and continue the gathering route.
 5. Stone Gathering 1 to 3 → Gold Gathering 1 to 3.
 6. Archers’ Defense 1 to 5 → Archers’ Attack 2 to 5; insert Wood Gathering 1 to 5 first when wood is the recurring funding blocker.
 7. Review TC 20, field readiness and the next complete research route before committing to Speed 2 or broader Advanced tiers. Skip any step already finished; a real alliance deadline may move one relevant military purchase forward.
@@ -558,7 +558,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
 |Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
-|Before the next large city purchase|Remaining Embassy 14 → 18 and Walls 17 → 18 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
+|Before the next large city purchase|Remaining unpaid Embassy 15 → 18 and Walls 17 → 18 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
 |Before the next troop-tier push|Advanced Archers completion and the first useful promotion batch quote.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|

@@ -62,8 +62,8 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Finish paid Embassy 13 → 14 and Tavern 17 → 18; then Embassy 15 → 16 → 17 → 18 and Walls 18 → TC 19. Keep paid House 14 → 15 for the later University route. TC itself costs 3.8M each resource, with prerequisites extra.|
-|Research|Finish paid Archers’ Health 1 with full help already received; inspect the result, then finish missing Research Speed 1 and Building Speed 1 ranks to 5.|
+|Construction|Finish paid Embassy 14 → 15 after remaining helps and Tavern 17 → 18; then Embassy 16 → 17 → 18 and Walls 18 → TC 19. Keep paid House 14 → 15 for the later University route. TC itself costs 3.8M each resource, with prerequisites extra.|
+|Research|Archers’ Health 1 is complete. Finish paid Research Speed 1 after remaining helps, inspect the result, then Building Speed 1 to 5.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
@@ -163,7 +163,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Archers’ Health 1 → Speed 1 completions → stone/gold gathering foundation interleaved with Archer Health → Archer Defense/Attack consolidation.|
+|University queue|Paid Research Speed 1 → Building Speed 1 completion → stone/gold gathering foundation → Archer Defense/Attack consolidation.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
 |Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|

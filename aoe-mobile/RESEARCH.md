@@ -1568,3 +1568,11 @@ Direct8148: Citadel98163 + deployed32047 =130210. CitadelArchers37561IV, Swords1
 8150 latest: construction3/3 Tavern17→18 08:58:51, Embassy13→14 00:14:43, House14→15 00:25:50, each12/12helps. Research1/1 ArchersHealth1 11:07:26,12/12helps; targetrankunlabelled, previouscompleted4/5 makes5likely but not explicit. Forge1/1 unnamedRareSwordchest00:53:07. Silvercurrency38340 identityunopened, not EmpireCoins. No timercompletion inferred. All current resource bills are paid; exclude them from future budget. House current14→15 supersedes prior12→13.
 
 Editorial: central priorities now protect recovery, use existingT4allocation, finish paidHealth, then nextcitygate and speedfoundation. Resume missingHealth5onlyifneeded aftercollecting; no cancellation or restart. Embassy14then15→18, Tavern18thenWalls18; preserve House15 for later16→19/University route. Existing3helmetplan unchanged, no Epic forge/equip completion inferred. FullTC20main-march readiness still requires capacity/allocation check; no newseason/hero/currency assumption.
+
+## Health completion and new paid jobs — 2026-12-14, IMG_8151–8152
+
+Direct8151 ArchersHealth1=5/5 complete; otherHealth1=3/5, ArcherAttack2=3/5, otherAttack2=0/5, Deploy1=1/1, Military25/71 unchanged. ResearchSpeed1 timer05:16:30. Bank306Kwood163Kfood653Kstone787Kgold, unidentifieditem0. Supersedes previousbank; no precise material consumption calculation from rounded changes.
+
+Latest8152: Tavern17→18 08:48:05 12/12helps; Embassy14→15 08:48:20 0/12helps; House14→15 00:15:05 12/12helps; ResearchSpeed1 05:15:41 1/12helps. Construction3/3,research1/1,forge1/1. UnnamedRareSwordchestforge00:42:23. Silver38340 unchanged. Embassy14 completion confirmed by current14, new15jobpaid. Health5confirmed directly, ResearchSpeednewpaidjobtargetrankunlabelled (lastcompleted4makes5likely only). No Tavern18/House15/ResearchSpeed5/forgecompletion inferred.
+
+Centralpriorities remove Health spending and Embassy13→14. Request/receive helps on new Embassy and ResearchSpeed before specialized acceleration; Tavern/House help alreadyfull. AftercollectingEmbassy15 fund16→18; ResearchSpeed result check then BuildingSpeed1to5. Paidjobs excludedfromnewbudget, oldpack/speedupstocks unrefreshed. Hero/gear/troop assignments and season status unchanged.
