@@ -37,9 +37,9 @@ Quick policies for the current Governor plan. Every inventory is shared across i
 |---|---|---|
 |TC 17 combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
 |Economy cavalry|Darius/Narses/Diao Chan.|Hold the established pair; Hold Diao Chan at 38 with both gathering skills equipped. Keep Darius leading.|
-|Economy swords|Cleopatra/Nino.|25 each; Efficient Harvest/Rapid Gathering.|
+|Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
 |Economy archers|Derrick/Rani/Kaso.|All 25; Efficient Harvest 10 and Rapid Gathering 10 equipped. Assign troops before dispatch.|
-|Cavalry counter|Joan/Wu Wei pikes.|Occasional task; no automatic new hero project.|
+|Pike reserve|Wu Wei; Joan stays with Cleopatra/Nino.|Do not borrow Joan from her permanent dual-use team for a temporary counter formation.|
 
 Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
 
@@ -68,7 +68,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
 |Fourth march|Already unlocked; Derrick 25 is ready with Efficient Harvest 10.|
-|Third hero per formation|Available with completed TC 17; fund one combat trio first.|
+|Third hero per formation|Available with completed TC 17; fill useful thirds on the three Island teams and keep the main Archer core together.|
 |Fifth-march research|Needs all four Advanced troop unlocks; hold the broad route.|
 |Hospital|Check occupancy and price before another fight; upgrade only for an actual blocker.|
 |University/Archery Range|Raise for the actual research/production gate; no automatic all-buildings-to-17 rule.|
@@ -92,7 +92,8 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
 |Move Josephine away and leave the fourth march idle.|Derrick is ready; use Derrick/Rani when moving Josephine to the trio.|
-|Level twelve heroes to fill all third slots.|Fund the combat trio and working gathering teams; add Kaso 25 for a real gathering skill, not merely to fill a slot.|
+|Rebuild marches or remove gathering skills for each Island session.|Select three intact established marches while gathering continues; improve permanent combat contributions within those teams.|
+|Leave gathering teams’ third slots empty when they also fight in Island.|Use three full combat-capable trios; add owned Joan to Cleopatra/Nino now. Spend for relevant weaknesses across the selected nine heroes, without leveling all twelve indiscriminately.|
 |Rush every hero to 40 or 56.|Buy the next specific active skill, talent or capacity benefit.|
 |Buy both gatherers’ Advances without budgeting shared scroll stock.|Choose one; Rare and Epic stocks are separate.|
 |Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|

@@ -1,17 +1,17 @@
 # Dalkyel’s Governor strategy
 
-Build a sustainable **four-march Governor**: one coordinated archer combat formation, three productive gathering teams, useful city and research queues, and affordable alliance participation. **Town Center 17 is complete**: use its third hero slot, then advance toward **Town Center 18** without starving recovery. Stay free-to-play and preserve **6,000 Empire Coins**.
+Build a sustainable **four-march Governor**: one coordinated archer core, three productive gathering teams that also support three full Island Tactics formations, useful city and research queues, and affordable alliance participation. **Town Center 17 is complete**: use its third hero slot, then advance toward **Town Center 18** without starving recovery. Stay free-to-play and preserve **6,000 Empire Coins**.
 
 ## Start here — your next session
 
 1. **Keep the combat trio ready for alliance calls.** Use Mulan 40 → Josephine 30 → Attila 38 with T3 archers; check its actual assignment before recalling or reallocating troops.
-2. **Keep three gathering teams working around combat duties.** Use Derrick → Rani → Kaso with archers, Darius/Narses with cavalry, and Cleopatra/Nino with swords. Check their current assignments; fill only the load needed for a suitable node, save and dispatch idle teams.
+2. **Keep three gathering teams working around combat duties.** Use Derrick → Rani → Kaso with archers, Darius/Narses/Diao Chan with cavalry, and Cleopatra/Nino/Joan with swords. Check their current assignments; fill only the load needed for a suitable node, save and dispatch idle teams.
 3. **Collect paid Archers’ Health 1 rank 4 when complete.** Then finish the early economy speed research described below before the longer archer branch.
 4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him at 25 and pair him with Rani 25 using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; hold both gatherers at 25.
-5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Keep Cleopatra/Nino and the working Derrick/Rani/Kaso trio. Add Diao Chan as Darius/Narses’s third cavalry support; hold her at 38 and use her equipped gathering skills.
+5. **Keep the selected hero allocation.** The combat trio and Derrick/Rani/Kaso gathering trio are configured. Add developed Joan as Cleopatra/Nino’s third support with swords; keep the working Derrick/Rani/Kaso trio. Add Diao Chan as Darius/Narses’s third cavalry support; hold her at 38 and use her equipped gathering skills.
 6. **Fund the next purchase and healing before accelerating more queues.** TC 18 requires 3M each resource plus remaining prerequisite purchases and recovery. Price the remaining packs, prerequisite upgrades and recovery before declaring the route funded or accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
 
-**Move on when:** the third hero is assigned, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
+**Move on when:** useful third heroes fill the selected formations, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
 
 ## Civilization — advance from Town Center 17
 
@@ -27,8 +27,8 @@ Build a sustainable **four-march Governor**: one coordinated archer combat forma
 ## Economy — fund your next unlock
 
 1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 17 is excluded because it is paid.
-2. **Use the three gathering teams continuously.** Use Cleopatra/Nino, Darius/Narses and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone.
-3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Keep the established gatherers at 25.
+2. **Use the three gathering teams continuously.** Use Cleopatra/Nino/Joan, Darius/Narses/Diao Chan and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone.
+3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Hold established gatherers at 25 for economy alone; recurring Island combat can justify a relevant upgrade.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
 5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct gatherers to the actual deficit after pricing the remaining Stable/Walls route, recovery and remaining packs. Open only that shortage.
 6. **Keep villagers productive.** Keep productive villagers working. Reassign only when the next purchase’s resource shortage or recovery need justifies lost production. Add Market workers only for needed exchange capacity; Warehouse workers add protection when that benefit justifies lost production.
@@ -46,7 +46,7 @@ T3 archers and the fourth march are already unlocked. The next phase is **consol
 4. **Unlock Advanced Archers when its whole route and a useful promotion batch are affordable.** Until then, T3 archers remain the working force. Do not spend the entire resource reserve unlocking a tier you cannot field or heal.
 5. **Train or promote enough healthy archers for the active combat march.** Check actual march assignments and available troops before ordering more. Train only the useful shortfall using the current batch quote, while preserving gathering loads.
 6. **Improve archer defense or health further when wounds justify it.** A specific damaging matchup can move survivability ahead of the next attack purchase. Do not equalize every class’s Attack 2 for appearance.
-7. **Keep backup pikes inexpensive.** Joan 25/Wu Wei 25 is the developed cavalry-counter option. Add production only for repeated alliance demand or a specific task; keep the main funding route on archers.
+7. **Keep backup pikes inexpensive.** Joan is allocated permanently to Cleopatra/Nino. Keep Wu Wei as a reserve; do not borrow Joan from her established team to manufacture a separate counter march. Add world production only for a relevant task; keep the main funding route on archers.
 
 **Move on when:** one compatible combat march has useful healthy troops, healing is sustainable, and the next tier can be used immediately. The fifth-march research needs all four Advanced troop unlocks; postpone that wide investment.
 
@@ -66,7 +66,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 ## Hero spending — the next useful upgrades
 
-1. **Hold Derrick and Kaso at 25; both economy unlocks are complete.** Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund every reserve; Kaso’s equipped gathering skill already serves the economy job.
+1. **Hold Derrick and Kaso at 25; both economy unlocks are complete.** These are economy stopping points, not permanent combat caps: review a useful Island signature, skill or talent upgrade when that formation blocks progress. Hold Mulan 40 and Attila 38. Retain Josephine 30 and Rani 25 during the change; do not fund every reserve; Kaso’s equipped gathering skill already serves the economy job.
 2. **After the trio is working, Josephine 38 is the next combat XP candidate** for Infuriation and the second customizable slot. Fund it when you can equip and improve the skill; do not automatically push her to 40 for a commander skill that is inactive in support.
 3. **Use shared skill points on active effects.** Hold Diao Chan’s current gathering investment; consider useful ordinary gathering ranks on the established teams, then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and equipped follow-ups remain offensive candidates. Buy one useful rank, read the improvement, and reassess.
 4. **Keep scroll Advances optional.** Cleopatra’s Efficient Harvest Advance gives 15.40% → 17.20%; Darius’s gives 15.75% → 17.55%. Each costs 20 Epic Scrolls; check the shared stock before choosing one. Derrick’s Efficient Harvest 10 is already equipped. With enough current stock, default to Cleopatra for an optional Advance while her team handles the largest ongoing deficit; choose Darius instead when his gathering workload is greater. The gain is modest, so this does not outrank an important combat unlock.
@@ -98,7 +98,7 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 3. Spend natural stamina below its cap on affordable reward-producing tribes and eligible alliance objectives. For a short XP session, use Multi Select with Same Speed and the developed combat march as Spearhead; check the total stamina quote and one fight’s XP/wounds before repeating. Restore gathering afterward; no fifth-march rush is needed. Use stamina items for a worthwhile event or deadline rather than routine failures.
 4. Check wounded count, hospital space and healing price before another fight. Use available help on healing; choose manageable batches while allies are active. Use Medical Security only when a useful healing queue exists; do not move productive villagers merely to use it. Keep dedicated healing speedups for a useful return to battle.
 5. Use troop counters for target selection: archers against swords, swords against pikes, pikes against cavalry, cavalry against archers. Avoid comparable cavalry with the main archers unless allied support changes the trade.
-6. For a second requested contribution, use Joan/Wu Wei pikes when appropriate. If another class is required, assemble an eligible owned pair and account for displaced gathering. Do not permanently develop a second army from a single request.
+6. For a second requested contribution, use an intact eligible established march; Joan now stays with Cleopatra/Nino. If another class is required, assemble an eligible owned pair and account for displaced gathering. Do not permanently develop a second army from a single request.
 7. Follow alliance protection and relocation instructions. Check item eligibility, destination and actual requirements before consuming a relocation or exposing gatherers. Stop discretionary PvP when recovery delays the city/research plan.
 
 **Success means:** useful participation and rewards with manageable recovery, not maximum merits or power at any cost.
@@ -149,12 +149,23 @@ Keep building trust through useful work. Contributions are separate from Merits 
 
 1. Use Mulan, Josephine and Joan as the starting Bloodnight defense grid. Keep this separate from both world marches and Walls Garrison; an available hero in one mode does not prove eligibility in another.
 2. Retry Bloodnight 6 with a purposeful change to placement or timing based on the first failure point. Use eligible developed heroes before buying a new hero project.
-3. For Island Tactics, work on the reported wall around the City Size 40 objective. Read the actual stage and editor limits; 40/50 is not proof of stage 40 or 41 access.
-4. If Island offers three two-hero teams, start with Mulan/Attila archers, Josephine/Gao Meng swords and Joan/Wu Wei pikes. Gao Meng’s low signature makes this a starting lineup, not an established clear. Put the damage formation behind the intercepting frontline. At a wall, watch the first failure, adjust one placement and manually time a useful control card when auto wastes it; use the imprisonment card only if available and its tooltip suits the target.
+3. For Island Tactics, use three full three-hero formations. Follow the dedicated Island plan below and read the actual stage; 40/50 is not proof of stage 40 or 41 access.
+4. Keep Mulan/Josephine/Attila together; do not split the developed core into pairs. Fill the other selected formations with useful third heroes before retrying. Put the damage formation behind a suitable intercepting frontline. At a wall, watch the first failure, adjust one placement and manually time a useful control card when auto wastes it; use the imprisonment card only if available and its tooltip suits the target.
 5. Claim available mode idle rewards and use offered free arena or Military Exercise attempts. In Lost Borderland, collect useful buffs before difficult fights; in Survivor, prioritize movement and ability choices.
 6. Stop repeated failures after a few deliberate changes. Do not buy world troop promotions solely for a mode unless its imported stats make them relevant.
 
 **Move on when:** the blocker is cleared or a specific relevant improvement is identified. Keep queues and gathering productive while a mode is blocked.
+
+## Island Tactics — develop the established marches
+
+1. **Keep the four established teams intact.** Mulan → Josephine → Attila archers; Darius → Narses → Diao Chan cavalry; Cleopatra → Nino → Joan swords; Derrick → Rani → Kaso archers. Diao Chan and Joan are permanent third-slot additions to their assigned teams, not heroes to borrow between Island attempts. Add a missing support at the next normal opportunity to edit that march; do not recall a productive gathering trip just to play Island.
+2. **Play Island while gathering continues.** Enter with the same established marches and retained hero order, skills, talents and equipment. Use the strongest three available complete teams as whole units. Start with the main archers plus the cavalry and sword teams; select the intact Derrick/Rani/Kaso team instead of a secondary team when its matchup is better. Selecting a whole established team does not mean moving its heroes into another march. Do not dismantle teams to manufacture a separate Island roster.
+3. **Complete Cleopatra/Nino with Joan as the permanent third.** Keep swords and Cleopatra leading. Joan brings developed counterattack skills and rank investment; use the stronger displayed march configuration rather than preferring Gao Meng solely for sword matching. Joan is a Pike Warrior supporting two Sword Tacticians, so compatibility is a tradeoff. Displayed power matters but is not a direct damage or win percentage, and it is not the same as troop capacity. Keep this trio stable for gathering and Island; do not cycle Joan and Gao between attempts or strip Joan’s combat skills to make her a gatherer.
+4. **Improve the stable teams for both jobs.** Keep the established gathering skills and economy talent routes. Diao Chan’s gathering signature and gathering skills do not deal combat damage; their economy benefit remains valuable while Island is running. Prioritize permanent useful signature improvements, compatible owned spare equipment and justified hero milestones on a failing secondary team. Consider a combat skill only in a genuinely spare unlocked slot without removing a needed gathering skill; do not assume such a slot is currently free. Do not fund blanket upgrades for all twelve heroes.
+5. **Solve the fight inside Island.** Use placement, enemy counters, card choice and timing with the teams already available. Put main archers behind an interceptor suited to the enemy route; do not assume a sword label guarantees enough survival. Auto handles suitable stages; watch the first loss or timeout at a wall, then change placement or card timing. Improve a relevant permanent weakness if those adjustments are insufficient.
+6. **Keep both activities productive.** Collect Island rewards while world gathering continues. No routine recall, hero exchange, gathering-skill replacement, talent reset, gear borrowing or post-Island restoration belongs in this plan.
+
+**Move on when:** three complete established marches can fight in Island while their world gathering assignments continue, and the next stage is cleared or its specific blocker is identified. Build sustained combat value into the teams you already use.
 
 ## Coins, events and shops — protect the next milestone
 
@@ -172,7 +183,8 @@ Keep building trust through useful work. Contributions are separate from Merits 
 |Consolidate at TC 17|Derrick/Rani gathering, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
 |Advance the city and archers|Walls/Stable 17 → TC 18; Attack 2 rank 3 → Advanced Archers when gates and promotion are funded.|New capacity or tier can be used immediately.|
 |Extend the proven formation|Josephine 38, useful skills and compatible gear; survivability where wounds demand it.|The next improvement pays for the content being played.|
-|Expand later|Further TC gates, wider tier research or a second combat army.|Repeated demand and surplus economy justify the full route.|
+|Support recurring Island progression now|Three complete compatible trios; useful signatures, combat skills and spare gear on the selected secondary teams.|A relevant secondary-team weakness is improved without draining city/recovery funding.|
+|Expand world armies later|Further TC gates, wider tier research or another full PvP army.|Repeated demand and surplus economy justify the full route.|
 
 City and research proceed in parallel. A combat deadline can temporarily move healing and troop readiness ahead of a city purchase; routine PvP does not justify permanently draining development.
 
@@ -191,10 +203,10 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 
 ## Gathering supports — fill slots for a useful bonus
 
-Keep gathering teams productive and add a support with a useful economy effect before funding another reserve.
+Fill useful third slots on the teams used for Island as well as gathering. A support can justify its place through combat skills, compatible troops, talents or capacity; it does not need a gathering skill to be worthwhile.
 
-1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. Hold him at 25; do not spend on combat skills or level 56 options for this job.
+1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. Hold him at 25 for the gathering job; price combat upgrades separately if this trio is selected for Island. Do not rush level 56.
 2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
-3. Add **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Preserve Cleopatra/Nino and Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
+3. Add **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Add Joan to Cleopatra/Nino swords and preserve Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
 4. **Hold Diao Chan at 38; her early gathering unlocks are complete.** Use the equipped gathering skills instead of funding another level milestone. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
-5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56, medals, gear and combat development for a specific later need.
+5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56 and medal spending pending; recurring Island use is a valid reason to consider useful compatible spare gear and combat improvements now.

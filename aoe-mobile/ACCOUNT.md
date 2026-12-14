@@ -160,10 +160,10 @@ Deployment locations and hero assignments cannot be inferred from class totals. 
 |---|---:|---:|---|
 |1: Mulan 40 → Josephine 30 → Attila 38, archers|33,200|13%|90% / Epic|
 |2: Darius 25 → Narses 25 → Diao Chan 38, cavalry|New trio unconfirmed|New trio unconfirmed|New trio unconfirmed|
-|3: Cleopatra 25 → Nino 25, swords|21,400|60%|40% / Excellent|
+|3: Cleopatra 25 → Nino 25 → Joan 25, swords|New trio unconfirmed|New trio unconfirmed|New trio unconfirmed|
 |4: Derrick 25 → Rani 25 → Kaso 25, archers|26,600|50%|75% / Excellent|
 
-Current units per march, targets, cargo, load and power are not refreshed. Check actual assignments before moving deployed troops or training a replacement batch. Preserve the ready combat force while filling useful gathering loads. Third slots are filled in the recommended marches 1 and 4; the other supports can wait. Only the leader’s commander skill is active. Auto Activate/Auto Replenish settings do not prove dispatch or supply units.
+Current units per march, targets, cargo, load and power are not refreshed. Check actual assignments before moving deployed troops or training a replacement batch. Preserve the ready combat force while filling useful gathering loads. All four recommended marches now have three heroes; Diao Chan and Joan additions remain recommendations, not confirmed saved deployment. User reports Joan gives more march power than the alternative; exact compared values and troop counts are unrecorded. This does not establish greater capacity or a verified clear. Only the leader’s commander skill is active. Auto Activate/Auto Replenish settings do not prove dispatch or supply units.
 
 |Class|Attack increase|Defense increase|Health increase|Siege damage increase|Training speed increase|Batch capacity|
 |---|---:|---:|---:|---:|---:|---:|
@@ -271,9 +271,9 @@ Mulan leads the recommended Josephine/Attila archer formation, with last configu
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
 |Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Three defense heroes selected: Mulan 40, Josephine 30, Joan of Arc 25. Darius 25, King Derrick 25, Axel 15 and Leonidas I 1 are also visibly offered without lock overlays. These are offered options, not newly acquired heroes. This is a separate defense grid, not the normal march’s third hero slot.|
-|Island Tactics|City Size Island progress 40/50; defeat around 40 previously reported|Exact failed stage, enemy lineup, cards, deployment, imported stats and defeat condition remain unknown. Do not infer stage 39 cleared.|
+|Island Tactics|City Size Island progress 40/50; defeat around 40 previously reported|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Exact failed stage, enemy lineup, cards, saved lineup, imported stats and defeat condition remain unknown. Do not infer stage 39 cleared.|
 
-Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island formation and cards remain unrecorded.
+Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island’s three-formation format is user-reported; the actual selected heroes and cards remain unrecorded.
 
 ## Rani’s current setup
 

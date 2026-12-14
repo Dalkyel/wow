@@ -37,6 +37,11 @@
       "type": "publisher",
       "published": "2024-10-30",
       "read": "Full dynamic browser article; current event rules control quotas and eligibility."
+    },
+    "account-island-format": {
+      "type": "direct user report",
+      "reported": "2026-12-13",
+      "statement": "Island Tactics fights with three strongest marches; plan full three-hero formations rather than pairs."
     }
   },
   "modes": [
@@ -111,7 +116,12 @@
           "current": 40,
           "target": 50,
           "meaning": "City Size objective counter; not a newly observed battle clear or defeat"
-        }
+        },
+        "formation_count_reported": 3,
+        "recommended_heroes_per_formation": 3,
+        "saved_lineup_confirmed": false,
+        "concurrent_world_gathering_reported": true,
+        "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps."
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",
@@ -120,15 +130,16 @@
       "unknown": [
         "Account enemy formation",
         "Available cards and descriptions",
-        "Allowed account deployment",
         "Current stat carryover rules",
-        "Current shop prices and income cap"
+        "Current shop prices and income cap",
+        "Current saved nine-hero lineup and independent versus shared skill/talent/gear settings"
       ],
       "sources": [
         "publisher-special-modes",
-        "island-community"
+        "island-community",
+        "account-island-format"
       ],
-      "recommendation_status": "Inspect enemy; test positioning, counters and card timing; no verified stage40 clear build"
+      "recommendation_status": "Improve permanent combat value within established dual-use marches; placement and cards during concurrent world gathering; no verified clear"
     },
     {
       "id": "battlefield-survivor",

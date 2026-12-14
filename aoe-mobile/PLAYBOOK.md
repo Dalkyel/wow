@@ -30,7 +30,7 @@ These are current announced plans, not completed attacks, captured territory or 
 
 1. Keep Mulan 40 → Josephine 30 → Attila 38 ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
 2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
-3. Send idle Darius/Narses/Diao Chan cavalry and Cleopatra/Nino swords to useful safe nodes; their current jobs are unconfirmed.
+3. Send idle Darius/Narses/Diao Chan cavalry and Cleopatra/Nino/Joan swords to useful safe nodes; their current jobs are unconfirmed.
 4. Check the paid Stable upgrade and Archers’ Health 1 rank 4; collect only when complete. The new aggregate bonuses do not establish individual research ranks.
 5. Price the next city/research purchase and recovery before opening packs. TC 18 requires 3M each plus prerequisites; check remaining packs before declaring the route funded. Fund the remaining route and recovery before acceleration.
 
@@ -40,10 +40,10 @@ These are current announced plans, not completed attacks, captured territory or 
 |---|---|---|
 |Combat|Mulan → Josephine → Attila, archers.|Check the assigned troops and rally requirements before dispatch.|
 |Gathering 1|Darius/Narses/Diao Chan, cavalry.|Use available cavalry for the required node load.|
-|Gathering 2|Cleopatra/Nino, swords.|Keep a useful safe gathering assignment.|
+|Gathering 2 / Island swords|Cleopatra/Nino/Joan, swords.|Fill the third slot with developed Joan; keep gathering active during Island.|
 |Gathering 3|Derrick/Rani/Kaso, archers.|Check its current load and job before adding scarce available archers.|
 
-Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Hold Diao Chan at 38 and use both equipped gathering skills; no new Léo project is needed.
+Check each march’s actual job rather than assuming every formation is active. Kaso’s Rapid Gathering 10 is equipped; hold him at 25. Hold Diao Chan at 38 and use both equipped gathering skills; no new Léo project is needed. Those are gathering holds, not a ban on improving an Island team. Use three full Island trios: the main archers, Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords as the starting lineup; Derrick/Rani/Kaso archers are the ready matchup alternative. Keep the main trio together. Prioritize a useful secondary combat improvement when it blocks stages; keep gathering loadouts and hero allocations fixed. Select whole established teams for Island while they continue gathering; do not recall, borrow heroes or swap economy skills to play the mode. Add missing permanent supports when the march can next be edited normally.
 
 ## Construction order
 

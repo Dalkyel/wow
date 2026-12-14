@@ -65,7 +65,7 @@ Ordinary reference caps are Rare 40, Epic 60 and Legendary 80; these are ceiling
 |Mulan|Archer offense and survivability; Might and applicable after-normal-attack effects|Cavalry pieces, generic Strategy investment, or a ring assumed to multiply Attila's double attacks|
 |Josephine|Archer bonuses and Might for both Warcry damage and recovery; appropriate healing effects when actually applicable|Choosing Armor only because she heals; assuming every skill-damage bonus also increases healing|
 |Attila|Archer troop contribution and durability; relevant Might damage from his equipped follow-ups|Assuming Might automatically increases the fixed chance of Annihilator's support effect|
-|Diao Chan and established gatherers|Useful spare gathering speed/load/yield effects with an actual job|New combat sets, legendary rarity chasing or diverting the combat trio's essential materials|
+|Diao Chan and established gatherers|Economy effects for gathering; compatible owned combat spares when selected for a recurring Island formation|Legendary rarity chasing or blindly funding full sets without a relevant Island weakness|
 |Joan/Wu Wei and reserves|Only the equipment needed for a repeated assigned role|A second full equipment project from one occasional counter request|
 
 ## Gems without wasting an early budget

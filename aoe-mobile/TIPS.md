@@ -135,13 +135,14 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 5. If using auto-battle, set a limited number of attempts, a conservative minimum troop strength and a hospital stop threshold with room left for another fight’s wounds. Watch the first cycle; stop conditions are not a guarantee against every loss.
 6. After the short XP session, restore gathering assignments and keep tomes for a specific active unlock. Do not replace useful combat or gathering talents merely to chase an XP bonus; read any accessible Field Battle XP node’s scope and cost first.
 
-## Break an Island wall before buying power
+## Break an Island wall with three complete teams
 
-1. Put the strongest damage formation behind an affordable developed frontline. Use mode-eligible pikes or swords to intercept the actual enemy route; do not spend XP on random reserve heroes just to create tanks.
+1. Enter three full three-hero formations. Keep Mulan/Josephine/Attila together; start Darius/Narses/Diao cavalry and Cleopatra/Nino/Joan swords alongside them, with Derrick/Rani/Kaso archers as the matchup alternative. Add the useful developed third before spending XP. Put the main damage team behind an interceptor suited to the actual enemy route.
 2. Start with auto for stages the setup handles. At a failure, watch which team dies first and whether the stage ends from defeat or timeout. A collapsing frontline needs positioning/control; a surviving force that times out needs more effective damage or a different target sequence.
 3. If the available imprisonment card targets the highest remaining enemy troop count, use it to control that dangerous formation according to its tooltip. Do not assume highest troop count means highest damage, that the card is owned, or that it works on every enemy. Try manual card timing at a wall rather than repeating the same auto sequence.
 4. Change one placement or card at a time. Keep archers behind the intercepting frontline, account for enemy counters and observe whether attackers bypass the blockers.
-5. Push a few reachable stages before a long absence to improve the mode’s passive income, then collect within its displayed storage cap. Spend its currency on the next usable skill or equipment improvement; avoid buying readily farmable XP merely because currency is available.
+5. If placement and cards leave a secondary team too weak, buy one relevant combat improvement there rather than treating every gatherer as permanently finished at 25. Gathering skills do not improve combat; preserve gathering skills and talents. Upgrade useful permanent signatures or owned spare gear, or a genuinely spare combat slot, instead of switching loadouts. Keep world gathering running during Island and select only intact established marches.
+6. Push a few reachable stages before a long absence to improve the mode’s passive income, then collect within its displayed storage cap. Spend its currency on the next usable skill or equipment improvement; avoid buying readily farmable XP merely because currency is available.
 
 ## Promote useful troops and score planned work
 
