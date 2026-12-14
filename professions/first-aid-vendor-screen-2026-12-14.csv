@@ -1,0 +1,33 @@
+recipe,known_in_catalog,learning_skill_database_lead,yield,vendor_per_item_copper,payout_copper,lowest_ask_cost_amortized_copper,lowest_ask_profit_copper,caution,source
+First Aid Kit,False,,1,0,0,35,-35,zero vendor payout; not a vendor-profit candidate,https://forevermastery.com/en/recipes/1230117-first-aid-kit
+Linen Bandage,True,1,1,10,10,24,-14,,https://forevermastery.com/en/recipes/3275-linen-bandage
+Heavy Linen Bandage,True,40,1,20,20,48,-28,,https://forevermastery.com/en/recipes/3276-heavy-linen-bandage
+Minor Healing Potion,True,,1,5,5,79,-74,,https://forevermastery.com/en/recipes/1244431-minor-healing-potion
+Anti-Venom,True,80,3,28,84,195,-111,,https://forevermastery.com/en/recipes/7934-anti-venom
+Wool Bandage,True,80,1,28,28,187,-159,,https://forevermastery.com/en/recipes/3277-wool-bandage
+Lesser Healing Potion,True,,1,25,25,131,-106,,https://forevermastery.com/en/recipes/1244432-lesser-healing-potion
+Simple Poultice,True,,3,28,84,721,-637,,https://forevermastery.com/en/recipes/1259342-simple-poultice
+Heavy Wool Bandage,True,115,1,57,57,374,-317,,https://forevermastery.com/en/recipes/3278-heavy-wool-bandage
+Woolen Tourniquet,True,,1,50,50,574,-524,,https://forevermastery.com/en/recipes/1259347-woolen-tourniquet
+Strong Anti-Venom,False,130,3,62,186,185,1,,https://forevermastery.com/en/recipes/7935-strong-anti-venom
+Healing Potion,True,,1,75,75,170,-95,,https://forevermastery.com/en/recipes/1244433-healing-potion
+Toxin Study,False,140,1,0,0,918,-918,zero vendor payout; not a vendor-profit candidate,https://forevermastery.com/en/recipes/1262996-toxin-study
+Silk Bandage,False,150,1,200,200,196,4,,https://forevermastery.com/en/recipes/7928-silk-bandage
+Clever Poultice,False,140,3,62,186,1376,-1190,,https://forevermastery.com/en/recipes/1259343-clever-poultice
+Greater Healing Potion,True,155,1,125,125,545,-420,,https://forevermastery.com/en/recipes/1244434-greater-healing-potion
+Heavy Silk Bandage,False,180,1,400,400,392,8,,https://forevermastery.com/en/recipes/7929-heavy-silk-bandage
+Mageweave Bandage,False,210,1,400,400,592,-192,,https://forevermastery.com/en/recipes/10840-mageweave-bandage
+Leather Tourniquet,False,200,1,125,125,2056,-1931,,https://forevermastery.com/en/recipes/1259348-leather-tourniquet
+Superior Poultice,False,210,3,125,375,1494,-1119,,https://forevermastery.com/en/recipes/1259344-superior-poultice
+Superior Healing Potion,False,215,1,250,250,2491,-2241,,https://forevermastery.com/en/recipes/1244435-superior-healing-potion
+Potent Anti-Venom,False,215,3,125,375,2348,-1973,,https://forevermastery.com/en/recipes/1259341-potent-anti-venom
+Heavy Mageweave Bandage,False,240,1,600,600,1184,-584,,https://forevermastery.com/en/recipes/10841-heavy-mageweave-bandage
+Runecloth Bandage,False,260,1,500,500,100,400,Only one Runecloth within 5% of 100c ask; no support for a batch at lowest ask.,https://forevermastery.com/en/recipes/18629-runecloth-bandage
+Surgical Tourniquet,False,265,1,500,500,6608,-6108,,https://forevermastery.com/en/recipes/1259349-surgical-tourniquet
+Major Healing Potion,False,275,1,1000,1000,3040,-2040,,https://forevermastery.com/en/recipes/1244436-major-healing-potion
+Heavy Runecloth Bandage,False,290,1,1000,1000,200,800,Only one Runecloth within 5% of 100c ask; no support for a batch at lowest ask.,https://forevermastery.com/en/recipes/18630-heavy-runecloth-bandage
+Powerful Poultice,False,280,3,500,1500,43740,-42240,,https://forevermastery.com/en/recipes/1259345-powerful-poultice
+Plague Doctor's Laboratory,False,300,1,0,0,1213.3333333333333,-1213.3333333333333,zero vendor payout; not a vendor-profit candidate,https://forevermastery.com/en/recipes/1263001-plague-doctor-s-laboratory
+Crystal Infused Bandage,False,300,4,,,,,deprecated ingredient,https://forevermastery.com/en/recipes/30021-crystal-infused-bandage
+Powerful Anti-Venom,False,300,3,500,1500,1608,-108,,https://forevermastery.com/en/recipes/23787-powerful-anti-venom
+Dense Runecloth Bandage,False,300,1,,,400,,learning availability unverified; missing market output; sources disagree,https://forevermastery.com/en/recipes/470349-dense-runecloth-bandage

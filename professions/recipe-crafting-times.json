@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 1,
+  "researchedOn": "2026-12-14",
+  "game": "WoW Forever",
+  "timeBasis": "Database-listed cast time for one crafting action, not an observed batch duration. Excludes vendor/AH/travel time, latency and intermediate crafting unless separately summed.",
+  "scope": "Known catalog recipes with positive vendor profit at a saved purchase plan or the bundled direct-input quotes on research date.",
+  "recipes": {
+    "leatherworking:earthen-leather-shoulders": {
+      "recipeName": "Earthen Leather Shoulders",
+      "spellId": 9147,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9147/earthen-leather-shoulders"
+    },
+    "leatherworking:murloc-scale-breastplate": {
+      "recipeName": "Murloc Scale Breastplate",
+      "spellId": 6703,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6703/murloc-scale-breastplate"
+    },
+    "leatherworking:murloc-scale-belt": {
+      "recipeName": "Murloc Scale Belt",
+      "spellId": 6702,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6702/murloc-scale-belt"
+    },
+    "leatherworking:guardian-gloves": {
+      "recipeName": "Guardian Gloves",
+      "spellId": 7156,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7156/guardian-gloves"
+    },
+    "leatherworking:barbaric-harness": {
+      "recipeName": "Barbaric Harness",
+      "spellId": 6661,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6661"
+    },
+    "leatherworking:dusky-bracers": {
+      "recipeName": "Dusky Bracers",
+      "spellId": 9201,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9201"
+    },
+    "leatherworking:frost-leather-cloak": {
+      "recipeName": "Frost Leather Cloak",
+      "spellId": 9198,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9198"
+    },
+    "leatherworking:green-leather-bracers": {
+      "recipeName": "Green Leather Bracers",
+      "spellId": 3776,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3776"
+    },
+    "leatherworking:murloc-scale-bracers": {
+      "recipeName": "Murloc Scale Bracers",
+      "spellId": 6705,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6705"
+    },
+    "leatherworking:thick-murloc-armor": {
+      "recipeName": "Thick Murloc Armor",
+      "spellId": 6704,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6704"
+    },
+    "leatherworking:stormriders-leather-helm": {
+      "recipeName": "Stormrider's Leather Helm",
+      "spellId": 1255089,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255089"
+    },
+    "leatherworking:stormriders-leather-pants": {
+      "recipeName": "Stormrider's Leather Pants",
+      "spellId": 1255111,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255111"
+    },
+    "leatherworking:barbaric-gloves": {
+      "recipeName": "Barbaric Gloves",
+      "spellId": 3771,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3771"
+    },
+    "leatherworking:stormriders-leather-armor": {
+      "recipeName": "Stormrider's Leather Armor",
+      "spellId": 1255132,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255132/stormriders-leather-armor"
+    },
+    "leatherworking:guardian-armor": {
+      "recipeName": "Guardian Armor",
+      "spellId": 3773,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3773/guardian-armor"
+    },
+    "leatherworking:wisdoms-leather-pants": {
+      "recipeName": "Wisdom's Leather Pants",
+      "spellId": 1255110,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255110"
+    },
+    "leatherworking:dusky-leather-leggings": {
+      "recipeName": "Dusky Leather Leggings",
+      "spellId": 9195,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9195"
+    },
+    "leatherworking:dusky-leather-armor": {
+      "recipeName": "Dusky Leather Armor",
+      "spellId": 9196,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9196"
+    },
+    "leatherworking:barbaric-shoulders": {
+      "recipeName": "Barbaric Shoulders",
+      "spellId": 7151,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7151"
+    },
+    "leatherworking:guardian-pants": {
+      "recipeName": "Guardian Pants",
+      "spellId": 7147,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7147"
+    },
+    "leatherworking:green-leather-belt": {
+      "recipeName": "Green Leather Belt",
+      "spellId": 3774,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3774"
+    },
+    "leatherworking:wardens-leather-belt": {
+      "recipeName": "Warden's Leather Belt",
+      "spellId": 1255078,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255078"
+    },
+    "leatherworking:stalkers-leather-belt": {
+      "recipeName": "Stalker's Leather Belt",
+      "spellId": 1255079,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255079"
+    },
+    "leatherworking:skycallers-leather-belt": {
+      "recipeName": "Skycaller's Leather Belt",
+      "spellId": 1255076,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255076"
+    },
+    "leatherworking:skulkers-leather-belt": {
+      "recipeName": "Skulker's Leather Belt",
+      "spellId": 1255080,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255080"
+    },
+    "leatherworking:skirmishers-leather-belt": {
+      "recipeName": "Skirmisher's Leather Belt",
+      "spellId": 1255077,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255077"
+    },
+    "leatherworking:prowlers-leather-belt": {
+      "recipeName": "Prowler's Leather Belt",
+      "spellId": 1255081,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255081"
+    },
+    "leatherworking:menders-leather-belt": {
+      "recipeName": "Mender's Leather Belt",
+      "spellId": 1255075,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1255075"
+    },
+    "leatherworking:heavy-earthen-gloves": {
+      "recipeName": "Heavy Earthen Gloves",
+      "spellId": 9149,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9149"
+    },
+    "leatherworking:dark-leather-tunic": {
+      "recipeName": "Dark Leather Tunic",
+      "spellId": 2169,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2169"
+    },
+    "leatherworking:hillmans-belt": {
+      "recipeName": "Hillman's Belt",
+      "spellId": 3767,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3767"
+    },
+    "leatherworking:dark-leather-gloves": {
+      "recipeName": "Dark Leather Gloves",
+      "spellId": 3765,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3765"
+    },
+    "leatherworking:fine-leather-boots": {
+      "recipeName": "Fine Leather Boots",
+      "spellId": 2158,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2158"
+    },
+    "leatherworking:white-leather-jerkin": {
+      "recipeName": "White Leather Jerkin",
+      "spellId": 2163,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2163"
+    },
+    "leatherworking:hillmans-leather-vest": {
+      "recipeName": "Hillman's Leather Vest",
+      "spellId": 3762,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3762/hillmans-leather-vest"
+    },
+    "leatherworking:heavy-leather": {
+      "recipeName": "Heavy Leather",
+      "spellId": 20649,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=20649"
+    },
+    "leatherworking:heavy-armor-kit": {
+      "recipeName": "Heavy Armor Kit",
+      "spellId": 3780,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3780"
+    },
+    "leatherworking:hillmans-cloak": {
+      "recipeName": "Hillman's Cloak",
+      "spellId": 3760,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3760"
+    },
+    "leatherworking:heavy-quiver": {
+      "recipeName": "Heavy Quiver",
+      "spellId": 9193,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9193"
+    },
+    "leatherworking:heavy-leather-ammo-pouch": {
+      "recipeName": "Heavy Leather Ammo Pouch",
+      "spellId": 9194,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9194"
+    },
+    "leatherworking:cured-heavy-hide": {
+      "recipeName": "Cured Heavy Hide",
+      "spellId": 3818,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3818"
+    },
+    "leatherworking:hillmans-leather-gloves": {
+      "recipeName": "Hillman's Leather Gloves",
+      "spellId": 3764,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3764"
+    },
+    "leatherworking:embossed-leather-boots": {
+      "recipeName": "Embossed Leather Boots",
+      "spellId": 2161,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2161"
+    },
+    "leatherworking:embossed-leather-pants": {
+      "recipeName": "Embossed Leather Pants",
+      "spellId": 3759,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3759"
+    },
+    "leatherworking:embossed-leather-vest": {
+      "recipeName": "Embossed Leather Vest",
+      "spellId": 2160,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2160"
+    },
+    "leatherworking:fine-leather-belt": {
+      "recipeName": "Fine Leather Belt",
+      "spellId": 3763,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3763"
+    },
+    "leatherworking:fine-leather-gloves": {
+      "recipeName": "Fine Leather Gloves",
+      "spellId": 2164,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2164"
+    },
+    "leatherworking:medium-armor-kit": {
+      "recipeName": "Medium Armor Kit",
+      "spellId": 2165,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2165"
+    },
+    "leatherworking:cured-medium-hide": {
+      "recipeName": "Cured Medium Hide",
+      "spellId": 3817,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3817"
+    },
+    "leatherworking:medium-leather": {
+      "recipeName": "Medium Leather",
+      "spellId": 20648,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=20648"
+    },
+    "leatherworking:light-leather": {
+      "recipeName": "Light Leather",
+      "spellId": 2881,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2881"
+    },
+    "leatherworking:cured-light-hide": {
+      "recipeName": "Cured Light Hide",
+      "spellId": 3816,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3816"
+    },
+    "leatherworking:kodo-hide-bag": {
+      "recipeName": "Kodo Hide Bag",
+      "spellId": 5244,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=5244"
+    },
+    "leatherworking:light-leather-reagent-bag": {
+      "recipeName": "Light Leather Reagent Bag",
+      "spellId": 1302604,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1302604"
+    },
+    "leatherworking:fine-leather-cloak": {
+      "recipeName": "Fine Leather Cloak",
+      "spellId": 2159,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2159"
+    },
+    "leatherworking:embossed-leather-cloak": {
+      "recipeName": "Embossed Leather Cloak",
+      "spellId": 2162,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2162"
+    },
+    "leatherworking:handstitched-leather-vest": {
+      "recipeName": "Handstitched Leather Vest",
+      "spellId": 7126,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7126"
+    },
+    "leatherworking:hillmans-shoulders": {
+      "recipeName": "Hillman's Shoulders",
+      "spellId": 3768,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3768"
+    },
+    "leatherworking:toughened-leather-armor": {
+      "recipeName": "Toughened Leather Armor",
+      "spellId": 2166,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2166"
+    },
+    "leatherworking:fine-leather-tunic": {
+      "recipeName": "Fine Leather Tunic",
+      "spellId": 3761,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3761"
+    },
+    "leatherworking:light-leather-bracers": {
+      "recipeName": "Light Leather Bracers",
+      "spellId": 9065,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9065"
+    },
+    "leatherworking:toughened-leather-gloves": {
+      "recipeName": "Toughened Leather Gloves",
+      "spellId": 3770,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3770"
+    },
+    "leatherworking:fletchers-gloves": {
+      "recipeName": "Fletcher's Gloves",
+      "spellId": 9145,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9145"
+    },
+    "leatherworking:nimble-leather-gloves": {
+      "recipeName": "Nimble Leather Gloves",
+      "spellId": 9074,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9074"
+    },
+    "leatherworking:embossed-leather-gloves": {
+      "recipeName": "Embossed Leather Gloves",
+      "spellId": 3756,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3756"
+    },
+    "leatherworking:dark-leather-belt": {
+      "recipeName": "Dark Leather Belt",
+      "spellId": 3766,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3766"
+    },
+    "leatherworking:handstitched-leather-belt": {
+      "recipeName": "Handstitched Leather Belt",
+      "spellId": 3753,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3753"
+    },
+    "leatherworking:dark-leather-pants": {
+      "recipeName": "Dark Leather Pants",
+      "spellId": 7135,
+      "castTimeSeconds": 25,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7135"
+    },
+    "leatherworking:light-leather-pants": {
+      "recipeName": "Light Leather Pants",
+      "spellId": 9068,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9068"
+    },
+    "leatherworking:rugged-leather-pants": {
+      "recipeName": "Rugged Leather Pants",
+      "spellId": 9064,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9064/rugged-leather-pants"
+    },
+    "leatherworking:handstitched-leather-pants": {
+      "recipeName": "Handstitched Leather Pants",
+      "spellId": 2153,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2153"
+    },
+    "leatherworking:handstitched-leather-boots": {
+      "recipeName": "Handstitched Leather Boots",
+      "spellId": 2149,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2149"
+    },
+    "leatherworking:light-armor-kit": {
+      "recipeName": "Light Armor Kit",
+      "spellId": 2152,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2152/light-armor-kit"
+    },
+    "leatherworking:light-leather-quiver": {
+      "recipeName": "Light Leather Quiver",
+      "spellId": 9060,
+      "castTimeSeconds": 5.125,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9060"
+    },
+    "cooking:blood-sausage": {
+      "recipeName": "Blood Sausage",
+      "spellId": 3371,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3371"
+    },
+    "cooking:gooey-spider-cake": {
+      "recipeName": "Gooey Spider Cake",
+      "spellId": 3377,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3377"
+    },
+    "cooking:seasoned-wolf-kabob": {
+      "recipeName": "Seasoned Wolf Kabob",
+      "spellId": 2549,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2549"
+    },
+    "cooking:dig-rat-stew": {
+      "recipeName": "Dig Rat Stew",
+      "spellId": 6417,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6417"
+    },
+    "cooking:spiced-chili-crab": {
+      "recipeName": "Spiced Chili Crab",
+      "spellId": 15915,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=15915"
+    },
+    "cooking:curiously-tasty-omelet": {
+      "recipeName": "Curiously Tasty Omelet",
+      "spellId": 3376,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3376"
+    },
+    "cooking:jungle-stew": {
+      "recipeName": "Jungle Stew",
+      "spellId": 15861,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=15861"
+    },
+    "cooking:roast-raptor": {
+      "recipeName": "Roast Raptor",
+      "spellId": 15855,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=15855"
+    },
+    "cooking:smoked-bear-meat": {
+      "recipeName": "Smoked Bear Meat",
+      "spellId": 8607,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=8607"
+    },
+    "cooking:filet-of-redgill": {
+      "recipeName": "Filet of Redgill",
+      "spellId": 18241,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=18241"
+    },
+    "cooking:giant-clam-scorcho": {
+      "recipeName": "Giant Clam Scorcho",
+      "spellId": 7213,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7213"
+    },
+    "cooking:rockscale-cod": {
+      "recipeName": "Rockscale Cod",
+      "spellId": 7828,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7828"
+    },
+    "cooking:mithril-headed-trout": {
+      "recipeName": "Mithril Headed Trout",
+      "spellId": 20916,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=20916"
+    },
+    "cooking:spider-sausage": {
+      "recipeName": "Spider Sausage",
+      "spellId": 21175,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=21175"
+    },
+    "cooking:sagefish-delight": {
+      "recipeName": "Sagefish Delight",
+      "spellId": 25954,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=25954"
+    },
+    "cooking:scorpid-surprise": {
+      "recipeName": "Scorpid Surprise",
+      "spellId": 6413,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6413"
+    },
+    "cooking:hot-lion-chops": {
+      "recipeName": "Hot Lion Chops",
+      "spellId": 3398,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3398"
+    },
+    "cooking:boiled-clams": {
+      "recipeName": "Boiled Clams",
+      "spellId": 6499,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6499"
+    },
+    "cooking:charred-wolf-meat": {
+      "recipeName": "Charred Wolf Meat",
+      "spellId": 2538,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2538"
+    },
+    "cooking:roasted-kodo-meat": {
+      "recipeName": "Roasted Kodo Meat",
+      "spellId": 6414,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6414"
+    },
+    "cooking:herb-baked-egg": {
+      "recipeName": "Herb Baked Egg",
+      "spellId": 8604,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=8604"
+    },
+    "cooking:dry-pork-ribs": {
+      "recipeName": "Dry Pork Ribs",
+      "spellId": 2546,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2546"
+    },
+    "cooking:roasted-boar-meat": {
+      "recipeName": "Roasted Boar Meat",
+      "spellId": 2540,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2540"
+    },
+    "cooking:coyote-steak": {
+      "recipeName": "Coyote Steak",
+      "spellId": 2541,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2541"
+    },
+    "cooking:spiced-wolf-meat": {
+      "recipeName": "Spiced Wolf Meat",
+      "spellId": 2539,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2539"
+    },
+    "cooking:crab-cake": {
+      "recipeName": "Crab Cake",
+      "spellId": 2544,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=2544"
+    },
+    "cooking:tasty-raptor-bites": {
+      "recipeName": "Tasty Raptor Bites",
+      "spellId": 1250156,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1250156"
+    },
+    "cooking:smoked-sagefish": {
+      "recipeName": "Smoked Sagefish",
+      "spellId": 25704,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=25704"
+    },
+    "cooking:rainbow-fin-albacore": {
+      "recipeName": "Rainbow Fin Albacore",
+      "spellId": 7827,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7827"
+    },
+    "cooking:bristle-whisker-catfish": {
+      "recipeName": "Bristle Whisker Catfish",
+      "spellId": 7755,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7755"
+    },
+    "cooking:crispy-lizard-tail": {
+      "recipeName": "Crispy Lizard Tail",
+      "spellId": 6418,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6418"
+    },
+    "cooking:strider-stew": {
+      "recipeName": "Strider Stew",
+      "spellId": 6416,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6416"
+    },
+    "cooking:goblin-deviled-clams": {
+      "recipeName": "Goblin Deviled Clams",
+      "spellId": 6500,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=6500"
+    },
+    "first-aid:strong-anti-venom": {
+      "recipeName": "Strong Anti-Venom",
+      "spellId": 7935,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7935"
+    },
+    "first-aid:heavy-wool-bandage": {
+      "recipeName": "Heavy Wool Bandage",
+      "spellId": 3278,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3278"
+    },
+    "first-aid:wool-bandage": {
+      "recipeName": "Wool Bandage",
+      "spellId": 3277,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3277"
+    },
+    "first-aid:heavy-linen-bandage": {
+      "recipeName": "Heavy Linen Bandage",
+      "spellId": 3276,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3276"
+    },
+    "first-aid:linen-bandage": {
+      "recipeName": "Linen Bandage",
+      "spellId": 3275,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3275"
+    },
+    "first-aid:simple-poultice": {
+      "recipeName": "Simple Poultice",
+      "spellId": 1259342,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1259342"
+    },
+    "first-aid:anti-venom": {
+      "recipeName": "Anti-Venom",
+      "spellId": 7934,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=7934"
+    },
+    "first-aid:lesser-healing-potion": {
+      "recipeName": "Lesser Healing Potion",
+      "spellId": 1244432,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=1244432"
+    }
+  }
+}

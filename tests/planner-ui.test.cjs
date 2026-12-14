@@ -392,9 +392,14 @@ test('the calculator blocks the cloak chain against its own Heavy Leather limit'
 });
 
 function savedFixturePlans() {
-  const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../professions/recipe-profit-plans.json'),'utf8'));
-  return {schemaVersion:1,unit:'copper-per-item',recipes:Object.fromEntries([['pants','light-leather-pants'],['hide','cured-light-hide'],['leather','light-leather']]
-    .map(([id,slug])=>[id,structuredClone(data.recipes[`leatherworking:${slug}`])]))};
+  // Fixed 1c examples exercise legacy/custom plans independently of live policy.
+  const source=JSON.parse(fs.readFileSync(path.join(__dirname,'../professions/recipe-profit-plans.json'),'utf8'));
+  const maxima={pants:{'Light Leather':35,'Cured Light Hide':148,'Fine Thread':100},hide:{'Light Hide':59,Salt:50},leather:{'Ruined Leather Scraps':4}};
+  const recipes=Object.fromEntries([['pants','light-leather-pants'],['hide','cured-light-hide'],['leather','light-leather']].map(([id,slug])=>{
+    const plan=structuredClone(source.recipes[`leatherworking:${slug}`]);
+    return [id,{...plan,minimumProfitCopper:1,status:'ready',maximumBuyCopper:maxima[id]}];
+  }));
+  return {schemaVersion:1,unit:'copper-per-item',recipes};
 }
 test('the calculator loads the saved 35c/148c pants plan and preserves it across live AH changes',()=>{
   const plans=savedFixturePlans(),{document,context}=page(plans);
@@ -570,14 +575,14 @@ test('Recipes and Calculator block the same cloak conversions using its saved He
     selectRecipe('cloak');`,context);
   const detail=document.querySelector('#recipe-detail');
   const route=()=>find(detail,e=>e.className==='route-control');
-  assert.match(text(route()),/Maximum buy price for this recipe: 1s 65c each · Cost to craft: 3s 95c each/);
+  assert.match(text(route()),/Maximum buy price for this recipe: 1s 59c each · Cost to craft: 3s 95c each/);
   assert.equal(find(route(),e=>e.tag==='button' && e.textContent==='Craft Heavy Leather').disabled,true);
   vm.runInContext(`auctionQuotes['Medium Leather']={auctionCopper:1,status:'available',quantity:1000};renderRecipes()`,context);
   assert.match(text(route()),/Cost to craft: 3s 95c each/);
   assert.equal(find(route(),e=>e.tag==='button' && e.textContent==='Craft Heavy Leather').disabled,true);
   find(detail,e=>e.tag==='button' && e.textContent==='Try your own purchase prices').listeners.click();
   const calculator=document.querySelector('#calculator-route');
-  assert.match(text(calculator),/Maximum buy price for this recipe: 1s 65c each · Cost to craft: 3s 95c each/);
+  assert.match(text(calculator),/Maximum buy price for this recipe: 1s 59c each · Cost to craft: 3s 95c each/);
   assert.equal(find(calculator,e=>e.tag==='button' && e.textContent==='Craft Heavy Leather').disabled,true);
 });
 
@@ -724,4 +729,34 @@ test('inventory explains auction proceeds versus three pants after salt and thre
   assert.match(text(pants),/Option 1 — sell the materials: keep 19s 61c after fees/);
   assert.match(text(pants),/Option 2 — craft and vendor: keep 13s 47c after purchases/);
   assert.match(text(pants),/Buy: 3 × Salt \(1s 50c\), 3 × Fine Thread \(3s\)/);
+});
+
+
+test('time recommendations include intermediate batches and preserve custom targets through quote updates',()=>{
+  const plans=savedFixturePlans();plans.minimumProfitPolicy={floorCopper:15,copperPerCastingMinute:150};
+  for (const plan of Object.values(plans.recipes)) plan.minimumProfitCopper=15;
+  plans.recipes.pants.status='below-profit-target';
+  const {document,context}=page(plans);
+  assert.equal(document.querySelector('#calculator-min-profit').value,'15');
+  assert.match(text(document.querySelector('#calculator-results')),/Recommended minimum: 15c for 5.125 seconds/);
+  assert.match(document.querySelector('#calculator-plan-status').textContent,/above the budget/);
+  vm.runInContext("calculatorState.choices.set('pants',{'Light Leather':'craft','Cured Light Hide':'craft'});renderPriceCalculator()",context);
+  assert.equal(document.querySelector('#calculator-min-profit').value,'154');
+  assert.match(text(document.querySelector('#calculator-results')),/1s 54c for 61.5 seconds/);
+  const input=document.querySelector('#calculator-min-profit');input.value='20';input.listeners.input();
+  vm.runInContext('renderPriceCalculator()',context);
+  assert.equal(input.value,'20');
+  const restore=find(document.querySelector('#calculator-results'),e=>e.tag==='button' && e.textContent==='Use recommended minimum');
+  restore.listeners.click();assert.equal(input.value,'154');
+  vm.runInContext("calculatorState.choices.set('pants',{});renderPriceCalculator()",context);
+  assert.equal(input.value,'15');
+});
+
+test('an unknown intermediate time retains the chosen minimum instead of inventing a complete route rate',()=>{
+  const plans=savedFixturePlans();plans.minimumProfitPolicy={floorCopper:15,copperPerCastingMinute:150};
+  plans.recipes.pants.minimumProfitCopper=15;delete plans.recipes.hide.craftTimeSeconds;
+  const {document,context}=page(plans);
+  vm.runInContext("calculatorState.choices.set('pants',{'Cured Light Hide':'craft'});renderPriceCalculator()",context);
+  assert.equal(document.querySelector('#calculator-min-profit').value,'15');
+  assert.match(text(document.querySelector('#calculator-results')),/crafting time is missing for Cured Light Hide/);
 });

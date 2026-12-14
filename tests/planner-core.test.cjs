@@ -253,7 +253,7 @@ test('the player’s bought-leather and cured-hide prices are shared across reci
   assert.equal(context.plannerComparePurchasePrices(all[0],all,quotes,prices).selected.profit,151);
 });
 
-test('other purchase options reproduce the player’s four alternative buy ceilings from the real recipe catalog',()=>{
+test('other purchase options choose the best known recipe for each alternative material',()=>{
   const catalog=vm.createContext({});
   for(const file of ['known-recipes-data.js','auction-prices.js','recipe-buying-plan.js','planner-core.js'])
     vm.runInContext(fs.readFileSync(path.join(__dirname,'../professions',file),'utf8'),catalog);
@@ -264,7 +264,7 @@ test('other purchase options reproduce the player’s four alternative buy ceili
       .map(option=>({name:option.recipe.name,material:option.material,maximum:option.maximum,profit:option.profit,quantity:option.quantity}));
   })())`,catalog));
   for(const [name,material,maximum,profit,quantity] of [
-    ["Hillman's Cloak",'Heavy Leather',165,2,5],['Dark Leather Pants','Medium Leather',53,3,12],
+    ["Dusky Leather Leggings",'Heavy Leather',189,7,10],['Dark Leather Pants','Medium Leather',53,3,12],
     ['Cured Light Hide','Light Hide',58,2,1],['Kodo Hide Bag','Thin Kodo Leather',32,4,3]]) {
     assert.deepEqual(result.find(option=>option.name===name),{name,material,maximum,profit,quantity});
   }

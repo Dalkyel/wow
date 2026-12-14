@@ -35,6 +35,25 @@ function plannerProjection(recipe, recipes, quotes, {destination='vendor',route=
     status:net===null ? 'no-sale-price' : currentProfit===null ? 'missing-quotes' : currentProfit>0 ? 'profitable' : 'wait'};
 }
 
+// Recommendations cover the actual route, including whole intermediate batches.
+function plannerTimeProfitRecommendation(view, recipes, savedPlans) {
+  const policy=savedPlans?.minimumProfitPolicy;
+  if (!policy) return null;
+  const suppliers=new Map(recipes.map(recipe=>[recipe.name,recipe]));
+  const actions=[{recipe:view.recipe,crafts:1},...(view.plan.decisions ?? []).filter(item=>item.craft).map(item=>{
+    const recipe=suppliers.get(item.name);
+    return {recipe,crafts:recipe ? Math.ceil(item.quantity/recipe.unitsPerCraft) : 1};
+  })];
+  let seconds=0;const missing=[];
+  for (const action of actions) {
+    const time=savedPlans.recipes[action.recipe?.recipeId]?.craftTimeSeconds;
+    if (!(time>0)) missing.push(action.recipe?.name ?? 'Unknown intermediate');
+    else seconds+=action.crafts*time;
+  }
+  if (missing.length) return {seconds:null,minimumProfit:null,missing:[...new Set(missing)]};
+  return {seconds,minimumProfit:Math.max(policy.floorCopper,Math.ceil(seconds*policy.copperPerCastingMinute/60)),missing:[]};
+}
+
 function plannerProfitBlocker(view,net=view.net) {
   if (net===null || !Number.isFinite(net) || view.plan.status==='unknown') return null;
   const fixedCost=view.inputs.filter(input=>input.fixed).reduce((sum,input)=>sum+input.quantity*input.price,0);

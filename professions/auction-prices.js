@@ -20,12 +20,12 @@ const auctionPriceSnapshot = {
     "Bear Meat": {
       "name": "Bear Meat",
       "itemId": 3173,
-      "auctionCopper": 33,
+      "auctionCopper": 22,
       "vendorCopper": null,
-      "purchaseCopper": 33,
-      "quantity": 2425,
+      "purchaseCopper": 22,
+      "quantity": 293,
       "status": "available",
-      "scannedAt": "2026-12-04T23:04:44.000Z",
+      "scannedAt": "2026-12-14T14:29:48.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/3173?hours=1"
     },
     "Black Dye": {
@@ -999,13 +999,13 @@ const auctionPriceSnapshot = {
     "Spider Ichor": {
       "name": "Spider Ichor",
       "itemId": 3174,
-      "auctionCopper": 25,
-      "quantity": 849,
+      "auctionCopper": 23,
       "vendorCopper": null,
-      "purchaseCopper": 25,
+      "purchaseCopper": 23,
+      "quantity": 246,
       "status": "available",
-      "scannedAt": "2026-11-30T19:26:18.000Z",
-      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/spider-ichor-3174"
+      "scannedAt": "2026-12-14T14:29:48.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/3174?hours=1"
     },
     "Spider's Silk": {
       "name": "Spider's Silk",
@@ -1138,6 +1138,50 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-11-30T19:26:18.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/wool-cloth-2592"
+    },
+    "Lean Wolf Flank": {
+      "name": "Lean Wolf Flank",
+      "itemId": 1015,
+      "auctionCopper": 165,
+      "quantity": 369,
+      "vendorCopper": null,
+      "purchaseCopper": 165,
+      "status": "available",
+      "scannedAt": "2026-12-14T14:29:48.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/lean-wolf-flank-1015"
+    },
+    "Gooey Spider Leg": {
+      "name": "Gooey Spider Leg",
+      "itemId": 2251,
+      "auctionCopper": 47,
+      "quantity": 1065,
+      "vendorCopper": null,
+      "purchaseCopper": 47,
+      "status": "available",
+      "scannedAt": "2026-12-14T14:29:48.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/gooey-spider-leg-2251"
+    },
+    "Boar Intestines": {
+      "name": "Boar Intestines",
+      "itemId": 3172,
+      "auctionCopper": 18,
+      "vendorCopper": null,
+      "purchaseCopper": 18,
+      "quantity": 209,
+      "status": "available",
+      "scannedAt": "2026-12-14T14:29:48.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/3172?hours=1"
+    },
+    "Large Venom Sac": {
+      "name": "Large Venom Sac",
+      "itemId": 1288,
+      "auctionCopper": 185,
+      "vendorCopper": null,
+      "purchaseCopper": 185,
+      "quantity": 321,
+      "status": "available",
+      "scannedAt": "2026-12-14T15:29:48.000Z",
+      "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/1288?hours=1"
     }
   }
 };

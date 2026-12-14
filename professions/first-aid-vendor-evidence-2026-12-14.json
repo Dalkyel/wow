@@ -1,0 +1,1470 @@
+{
+  "market": {
+    "key": "us-2-114",
+    "region": "us",
+    "ruleset": 2,
+    "ruleset_name": "Normal",
+    "house": 114,
+    "name": "Horde Auction House",
+    "faction": "horde",
+    "grp": 2,
+    "snapshot": 1797262188000,
+    "processed": 1797262215296,
+    "listings": 219016,
+    "units": 2515051,
+    "items": 7331,
+    "value": 7019372481,
+    "traded": 8738837423,
+    "sold": 6330805,
+    "hours": 24
+  },
+  "snapshotUtc": "2026-12-14T15:29:48.000Z",
+  "firstAidSkill": 160,
+  "notes": [
+    "No bonus yields. Vendor payouts only. Snapshot supply prices are conditional on available quantities.",
+    "Runecloth lowest ask 100c has depth5=1; next ask 496c. Multi-unit crafts cannot assume two units at 100c.",
+    "Negative ceilings mean no nonnegative purchase price for that ingredient makes the craft profitable while holding other snapshot input prices fixed.",
+    "Learning skill null means verify source; known catalog is not proof of current training level.",
+    "Intermediate crafting costs are amortized across complete output batches; a single craft may require buying or producing a whole intermediate batch."
+  ],
+  "results": [
+    {
+      "name": "First Aid Kit",
+      "known": false,
+      "spell": 1230117,
+      "learningSkill": null,
+      "yield": 1,
+      "vendorPerItem": 0,
+      "payout": 0,
+      "cost": 35,
+      "profit": -35,
+      "inputs": [
+        {
+          "name": "Linen Bandage",
+          "quantity": 3,
+          "price": 10,
+          "route": "AH ask",
+          "itemId": 1251,
+          "listed": 655,
+          "depth5": 158,
+          "nextAsk": 12
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "quantity": 1,
+          "price": 5,
+          "route": "project vendor supply"
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Linen Bandage",
+          "maxCopper": -2
+        },
+        {
+          "name": "Refreshing Spring Water",
+          "maxCopper": -31
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1230117-first-aid-kit",
+      "excluded": null
+    },
+    {
+      "name": "Linen Bandage",
+      "known": true,
+      "spell": 3275,
+      "learningSkill": 1,
+      "yield": 1,
+      "vendorPerItem": 10,
+      "payout": 10,
+      "cost": 24,
+      "profit": -14,
+      "inputs": [
+        {
+          "name": "Linen Cloth",
+          "quantity": 1,
+          "price": 24,
+          "route": "AH ask",
+          "itemId": 2589,
+          "listed": 24299,
+          "depth5": 15428,
+          "nextAsk": 25
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Linen Cloth",
+          "maxCopper": 9
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/3275-linen-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Heavy Linen Bandage",
+      "known": true,
+      "spell": 3276,
+      "learningSkill": 40,
+      "yield": 1,
+      "vendorPerItem": 20,
+      "payout": 20,
+      "cost": 48,
+      "profit": -28,
+      "inputs": [
+        {
+          "name": "Linen Cloth",
+          "quantity": 2,
+          "price": 24,
+          "route": "AH ask",
+          "itemId": 2589,
+          "listed": 24299,
+          "depth5": 15428,
+          "nextAsk": 25
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Linen Cloth",
+          "maxCopper": 9
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/3276-heavy-linen-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Minor Healing Potion",
+      "known": true,
+      "spell": 1244431,
+      "learningSkill": null,
+      "yield": 1,
+      "vendorPerItem": 5,
+      "payout": 5,
+      "cost": 79,
+      "profit": -74,
+      "inputs": [
+        {
+          "name": "Empty Vial",
+          "quantity": 1,
+          "price": 4,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Mild Spices",
+          "quantity": 1,
+          "price": 2,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Peacebloom",
+          "quantity": 1,
+          "price": 73,
+          "route": "AH ask",
+          "itemId": 2447,
+          "listed": 9690,
+          "depth5": 2939,
+          "nextAsk": 74
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Empty Vial",
+          "maxCopper": -71
+        },
+        {
+          "name": "Mild Spices",
+          "maxCopper": -73
+        },
+        {
+          "name": "Peacebloom",
+          "maxCopper": -2
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1244431-minor-healing-potion",
+      "excluded": null
+    },
+    {
+      "name": "Anti-Venom",
+      "known": true,
+      "spell": 7934,
+      "learningSkill": 80,
+      "yield": 3,
+      "vendorPerItem": 28,
+      "payout": 84,
+      "cost": 195,
+      "profit": -111,
+      "inputs": [
+        {
+          "name": "Small Venom Sac",
+          "quantity": 1,
+          "price": 195,
+          "route": "AH ask",
+          "itemId": 1475,
+          "listed": 233,
+          "depth5": 40,
+          "nextAsk": 199
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Small Venom Sac",
+          "maxCopper": 83
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/7934-anti-venom",
+      "excluded": null
+    },
+    {
+      "name": "Wool Bandage",
+      "known": true,
+      "spell": 3277,
+      "learningSkill": 80,
+      "yield": 1,
+      "vendorPerItem": 28,
+      "payout": 28,
+      "cost": 187,
+      "profit": -159,
+      "inputs": [
+        {
+          "name": "Wool Cloth",
+          "quantity": 1,
+          "price": 187,
+          "route": "AH ask",
+          "itemId": 2592,
+          "listed": 14820,
+          "depth5": 2096,
+          "nextAsk": 188
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Wool Cloth",
+          "maxCopper": 27
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/3277-wool-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Lesser Healing Potion",
+      "known": true,
+      "spell": 1244432,
+      "learningSkill": null,
+      "yield": 1,
+      "vendorPerItem": 25,
+      "payout": 25,
+      "cost": 131,
+      "profit": -106,
+      "inputs": [
+        {
+          "name": "Empty Vial",
+          "quantity": 1,
+          "price": 4,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Mild Spices",
+          "quantity": 2,
+          "price": 2,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Briarthorn",
+          "quantity": 1,
+          "price": 123,
+          "route": "AH ask",
+          "itemId": 2450,
+          "listed": 3329,
+          "depth5": 54,
+          "nextAsk": 150
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Empty Vial",
+          "maxCopper": -103
+        },
+        {
+          "name": "Mild Spices",
+          "maxCopper": -52
+        },
+        {
+          "name": "Briarthorn",
+          "maxCopper": 16
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1244432-lesser-healing-potion",
+      "excluded": null
+    },
+    {
+      "name": "Simple Poultice",
+      "known": true,
+      "spell": 1259342,
+      "learningSkill": null,
+      "yield": 3,
+      "vendorPerItem": 28,
+      "payout": 84,
+      "cost": 721,
+      "profit": -637,
+      "inputs": [
+        {
+          "name": "Spider Ichor",
+          "quantity": 1,
+          "price": 669,
+          "route": "AH ask",
+          "itemId": 3174,
+          "listed": 123,
+          "depth5": 117,
+          "nextAsk": 670
+        },
+        {
+          "name": "Mild Spices",
+          "quantity": 1,
+          "price": 2,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Bottle of Dalaran Noir",
+          "quantity": 1,
+          "price": 50,
+          "route": "project vendor supply"
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Spider Ichor",
+          "maxCopper": 31
+        },
+        {
+          "name": "Mild Spices",
+          "maxCopper": -636
+        },
+        {
+          "name": "Bottle of Dalaran Noir",
+          "maxCopper": -588
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259342-simple-poultice",
+      "excluded": null
+    },
+    {
+      "name": "Heavy Wool Bandage",
+      "known": true,
+      "spell": 3278,
+      "learningSkill": 115,
+      "yield": 1,
+      "vendorPerItem": 57,
+      "payout": 57,
+      "cost": 374,
+      "profit": -317,
+      "inputs": [
+        {
+          "name": "Wool Cloth",
+          "quantity": 2,
+          "price": 187,
+          "route": "AH ask",
+          "itemId": 2592,
+          "listed": 14820,
+          "depth5": 2096,
+          "nextAsk": 188
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Wool Cloth",
+          "maxCopper": 28
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/3278-heavy-wool-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Woolen Tourniquet",
+      "known": true,
+      "spell": 1259347,
+      "learningSkill": null,
+      "yield": 1,
+      "vendorPerItem": 50,
+      "payout": 50,
+      "cost": 574,
+      "profit": -524,
+      "inputs": [
+        {
+          "name": "Wool Cloth",
+          "quantity": 2,
+          "price": 187,
+          "route": "AH ask",
+          "itemId": 2592,
+          "listed": 14820,
+          "depth5": 2096,
+          "nextAsk": 188
+        },
+        {
+          "name": "Fine Thread",
+          "quantity": 2,
+          "price": 100,
+          "route": "project vendor supply"
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Wool Cloth",
+          "maxCopper": -76
+        },
+        {
+          "name": "Fine Thread",
+          "maxCopper": -163
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259347-woolen-tourniquet",
+      "excluded": null
+    },
+    {
+      "name": "Strong Anti-Venom",
+      "known": false,
+      "spell": 7935,
+      "learningSkill": 130,
+      "yield": 3,
+      "vendorPerItem": 62,
+      "payout": 186,
+      "cost": 185,
+      "profit": 1,
+      "inputs": [
+        {
+          "name": "Large Venom Sac",
+          "quantity": 1,
+          "price": 185,
+          "route": "AH ask",
+          "itemId": 1288,
+          "listed": 321,
+          "depth5": 261,
+          "nextAsk": 186
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Large Venom Sac",
+          "maxCopper": 185
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/7935-strong-anti-venom",
+      "excluded": null
+    },
+    {
+      "name": "Healing Potion",
+      "known": true,
+      "spell": 1244433,
+      "learningSkill": null,
+      "yield": 1,
+      "vendorPerItem": 75,
+      "payout": 75,
+      "cost": 170,
+      "profit": -95,
+      "inputs": [
+        {
+          "name": "Leaded Vial",
+          "quantity": 1,
+          "price": 40,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Hot Spices",
+          "quantity": 1,
+          "price": 40,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Bruiseweed",
+          "quantity": 1,
+          "price": 90,
+          "route": "AH ask",
+          "itemId": 2453,
+          "listed": 2968,
+          "depth5": 20,
+          "nextAsk": 95
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Leaded Vial",
+          "maxCopper": -56
+        },
+        {
+          "name": "Hot Spices",
+          "maxCopper": -56
+        },
+        {
+          "name": "Bruiseweed",
+          "maxCopper": -6
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1244433-healing-potion",
+      "excluded": null
+    },
+    {
+      "name": "Toxin Study",
+      "known": false,
+      "spell": 1262996,
+      "learningSkill": 140,
+      "yield": 1,
+      "vendorPerItem": 0,
+      "payout": 0,
+      "cost": 918,
+      "profit": -918,
+      "inputs": [
+        {
+          "name": "Anti-Venom",
+          "quantity": 1,
+          "price": 28,
+          "route": "AH ask",
+          "itemId": 6452,
+          "listed": 425,
+          "depth5": 418,
+          "nextAsk": 30
+        },
+        {
+          "name": "Mageweave Bandage",
+          "quantity": 2,
+          "price": 400,
+          "route": "AH ask",
+          "itemId": 8544,
+          "listed": 894,
+          "depth5": 890,
+          "nextAsk": 501
+        },
+        {
+          "name": "Simple Wood",
+          "quantity": 2,
+          "price": 45,
+          "route": "AH ask",
+          "itemId": 4470,
+          "listed": 700,
+          "depth5": 167,
+          "nextAsk": 57
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Anti-Venom",
+          "maxCopper": -891
+        },
+        {
+          "name": "Mageweave Bandage",
+          "maxCopper": -60
+        },
+        {
+          "name": "Simple Wood",
+          "maxCopper": -415
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1262996-toxin-study",
+      "excluded": null
+    },
+    {
+      "name": "Silk Bandage",
+      "known": false,
+      "spell": 7928,
+      "learningSkill": 150,
+      "yield": 1,
+      "vendorPerItem": 200,
+      "payout": 200,
+      "cost": 196,
+      "profit": 4,
+      "inputs": [
+        {
+          "name": "Silk Cloth",
+          "quantity": 1,
+          "price": 196,
+          "route": "AH ask",
+          "itemId": 4306,
+          "listed": 12268,
+          "depth5": 680,
+          "nextAsk": 198
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Silk Cloth",
+          "maxCopper": 199
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/7928-silk-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Clever Poultice",
+      "known": false,
+      "spell": 1259343,
+      "learningSkill": 140,
+      "yield": 3,
+      "vendorPerItem": 62,
+      "payout": 186,
+      "cost": 1376,
+      "profit": -1190,
+      "inputs": [
+        {
+          "name": "Murloc Fin",
+          "quantity": 1,
+          "price": 816,
+          "route": "AH ask",
+          "itemId": 1468,
+          "listed": 20,
+          "depth5": 5,
+          "nextAsk": 916
+        },
+        {
+          "name": "Soothing Spices",
+          "quantity": 1,
+          "price": 160,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Thunder Ale",
+          "quantity": 1,
+          "price": 400,
+          "route": "AH ask",
+          "itemId": 2686,
+          "listed": 228,
+          "depth5": 201,
+          "nextAsk": 457
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Murloc Fin",
+          "maxCopper": -375
+        },
+        {
+          "name": "Soothing Spices",
+          "maxCopper": -1031
+        },
+        {
+          "name": "Thunder Ale",
+          "maxCopper": -791
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259343-clever-poultice",
+      "excluded": null
+    },
+    {
+      "name": "Greater Healing Potion",
+      "known": true,
+      "spell": 1244434,
+      "learningSkill": 155,
+      "yield": 1,
+      "vendorPerItem": 125,
+      "payout": 125,
+      "cost": 545,
+      "profit": -420,
+      "inputs": [
+        {
+          "name": "Leaded Vial",
+          "quantity": 1,
+          "price": 40,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Hot Spices",
+          "quantity": 3,
+          "price": 40,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Liferoot",
+          "quantity": 1,
+          "price": 385,
+          "route": "AH ask",
+          "itemId": 3357,
+          "listed": 1579,
+          "depth5": 92,
+          "nextAsk": 400
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Leaded Vial",
+          "maxCopper": -381
+        },
+        {
+          "name": "Hot Spices",
+          "maxCopper": -101
+        },
+        {
+          "name": "Liferoot",
+          "maxCopper": -36
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1244434-greater-healing-potion",
+      "excluded": null
+    },
+    {
+      "name": "Heavy Silk Bandage",
+      "known": false,
+      "spell": 7929,
+      "learningSkill": 180,
+      "yield": 1,
+      "vendorPerItem": 400,
+      "payout": 400,
+      "cost": 392,
+      "profit": 8,
+      "inputs": [
+        {
+          "name": "Silk Cloth",
+          "quantity": 2,
+          "price": 196,
+          "route": "AH ask",
+          "itemId": 4306,
+          "listed": 12268,
+          "depth5": 680,
+          "nextAsk": 198
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Silk Cloth",
+          "maxCopper": 199
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/7929-heavy-silk-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Mageweave Bandage",
+      "known": false,
+      "spell": 10840,
+      "learningSkill": 210,
+      "yield": 1,
+      "vendorPerItem": 400,
+      "payout": 400,
+      "cost": 592,
+      "profit": -192,
+      "inputs": [
+        {
+          "name": "Mageweave Cloth",
+          "quantity": 1,
+          "price": 592,
+          "route": "AH ask",
+          "itemId": 4338,
+          "listed": 2667,
+          "depth5": 1620,
+          "nextAsk": 598
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Mageweave Cloth",
+          "maxCopper": 399
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/10840-mageweave-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Leather Tourniquet",
+      "known": false,
+      "spell": 1259348,
+      "learningSkill": 200,
+      "yield": 1,
+      "vendorPerItem": 125,
+      "payout": 125,
+      "cost": 2056,
+      "profit": -1931,
+      "inputs": [
+        {
+          "name": "Thick Leather",
+          "quantity": 2,
+          "price": 528,
+          "route": "AH ask",
+          "itemId": 4304,
+          "listed": 10931,
+          "depth5": 7376,
+          "nextAsk": 529
+        },
+        {
+          "name": "Silken Thread",
+          "quantity": 2,
+          "price": 500,
+          "route": "project vendor supply"
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Thick Leather",
+          "maxCopper": -438
+        },
+        {
+          "name": "Silken Thread",
+          "maxCopper": -466
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259348-leather-tourniquet",
+      "excluded": null
+    },
+    {
+      "name": "Superior Poultice",
+      "known": false,
+      "spell": 1259344,
+      "learningSkill": 210,
+      "yield": 3,
+      "vendorPerItem": 125,
+      "payout": 375,
+      "cost": 1494,
+      "profit": -1119,
+      "inputs": [
+        {
+          "name": "Elemental Water",
+          "quantity": 1,
+          "price": 1059,
+          "route": "AH ask",
+          "itemId": 7070,
+          "listed": 1294,
+          "depth5": 300,
+          "nextAsk": 1060
+        },
+        {
+          "name": "Hot Spices",
+          "quantity": 1,
+          "price": 40,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Skin of Dwarven Stout",
+          "quantity": 1,
+          "price": 395,
+          "route": "AH ask",
+          "itemId": 2596,
+          "listed": 564,
+          "depth5": 564,
+          "nextAsk": null
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Elemental Water",
+          "maxCopper": -61
+        },
+        {
+          "name": "Hot Spices",
+          "maxCopper": -1080
+        },
+        {
+          "name": "Skin of Dwarven Stout",
+          "maxCopper": -725
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259344-superior-poultice",
+      "excluded": null
+    },
+    {
+      "name": "Superior Healing Potion",
+      "known": false,
+      "spell": 1244435,
+      "learningSkill": 215,
+      "yield": 1,
+      "vendorPerItem": 250,
+      "payout": 250,
+      "cost": 2491,
+      "profit": -2241,
+      "inputs": [
+        {
+          "name": "Crystal Vial",
+          "quantity": 1,
+          "price": 454,
+          "route": "AH ask",
+          "itemId": 8925,
+          "listed": 204,
+          "depth5": 182,
+          "nextAsk": 495
+        },
+        {
+          "name": "Soothing Spices",
+          "quantity": 1,
+          "price": 160,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Sungrass",
+          "quantity": 1,
+          "price": 1877,
+          "route": "AH ask",
+          "itemId": 8838,
+          "listed": 2291,
+          "depth5": 1159,
+          "nextAsk": 1878
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Crystal Vial",
+          "maxCopper": -1788
+        },
+        {
+          "name": "Soothing Spices",
+          "maxCopper": -2082
+        },
+        {
+          "name": "Sungrass",
+          "maxCopper": -365
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1244435-superior-healing-potion",
+      "excluded": null
+    },
+    {
+      "name": "Potent Anti-Venom",
+      "known": false,
+      "spell": 1259341,
+      "learningSkill": 215,
+      "yield": 3,
+      "vendorPerItem": 125,
+      "payout": 375,
+      "cost": 2348,
+      "profit": -1973,
+      "inputs": [
+        {
+          "name": "Swollen Venom Sac",
+          "quantity": 1,
+          "price": 2348,
+          "route": "AH ask",
+          "itemId": 255645,
+          "listed": 86,
+          "depth5": 21,
+          "nextAsk": 2349
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Swollen Venom Sac",
+          "maxCopper": 374
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259341-potent-anti-venom",
+      "excluded": null
+    },
+    {
+      "name": "Heavy Mageweave Bandage",
+      "known": false,
+      "spell": 10841,
+      "learningSkill": 240,
+      "yield": 1,
+      "vendorPerItem": 600,
+      "payout": 600,
+      "cost": 1184,
+      "profit": -584,
+      "inputs": [
+        {
+          "name": "Mageweave Cloth",
+          "quantity": 2,
+          "price": 592,
+          "route": "AH ask",
+          "itemId": 4338,
+          "listed": 2667,
+          "depth5": 1620,
+          "nextAsk": 598
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Mageweave Cloth",
+          "maxCopper": 299
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/10841-heavy-mageweave-bandage",
+      "excluded": null
+    },
+    {
+      "name": "Runecloth Bandage",
+      "known": false,
+      "spell": 18629,
+      "learningSkill": 260,
+      "yield": 1,
+      "vendorPerItem": 500,
+      "payout": 500,
+      "cost": 100,
+      "profit": 400,
+      "inputs": [
+        {
+          "name": "Runecloth",
+          "quantity": 1,
+          "price": 100,
+          "route": "AH ask",
+          "itemId": 14047,
+          "listed": 8359,
+          "depth5": 1,
+          "nextAsk": 496
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Runecloth",
+          "maxCopper": 499
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/18629-runecloth-bandage",
+      "excluded": null,
+      "depthCaution": "Only one Runecloth within 5% of 100c ask; no support for a batch at lowest ask.",
+      "nextAskScenario": {
+        "runeclothCopper": 496,
+        "cost": 496,
+        "profit": 4
+      }
+    },
+    {
+      "name": "Surgical Tourniquet",
+      "known": false,
+      "spell": 1259349,
+      "learningSkill": 265,
+      "yield": 1,
+      "vendorPerItem": 500,
+      "payout": 500,
+      "cost": 6608,
+      "profit": -6108,
+      "inputs": [
+        {
+          "name": "Rugged Leather",
+          "quantity": 2,
+          "price": 1474,
+          "route": "AH ask",
+          "itemId": 8170,
+          "listed": 5272,
+          "depth5": 3069,
+          "nextAsk": 1475
+        },
+        {
+          "name": "Runecloth",
+          "quantity": 2,
+          "price": 100,
+          "route": "AH ask",
+          "itemId": 14047,
+          "listed": 8359,
+          "depth5": 1,
+          "nextAsk": 496
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "quantity": 2,
+          "price": 1730,
+          "route": "AH ask",
+          "itemId": 8343,
+          "listed": 1200,
+          "depth5": 957,
+          "nextAsk": 1740
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Rugged Leather",
+          "maxCopper": -1581
+        },
+        {
+          "name": "Runecloth",
+          "maxCopper": -2955
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "maxCopper": -1325
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259349-surgical-tourniquet",
+      "excluded": null
+    },
+    {
+      "name": "Major Healing Potion",
+      "known": false,
+      "spell": 1244436,
+      "learningSkill": 275,
+      "yield": 1,
+      "vendorPerItem": 1000,
+      "payout": 1000,
+      "cost": 3040,
+      "profit": -2040,
+      "inputs": [
+        {
+          "name": "Crystal Vial",
+          "quantity": 1,
+          "price": 454,
+          "route": "AH ask",
+          "itemId": 8925,
+          "listed": 204,
+          "depth5": 182,
+          "nextAsk": 495
+        },
+        {
+          "name": "Soothing Spices",
+          "quantity": 3,
+          "price": 160,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Golden Sansam",
+          "quantity": 1,
+          "price": 2106,
+          "route": "AH ask",
+          "itemId": 13464,
+          "listed": 3475,
+          "depth5": 45,
+          "nextAsk": 2306
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Crystal Vial",
+          "maxCopper": -1587
+        },
+        {
+          "name": "Soothing Spices",
+          "maxCopper": -521
+        },
+        {
+          "name": "Golden Sansam",
+          "maxCopper": 65
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1244436-major-healing-potion",
+      "excluded": null
+    },
+    {
+      "name": "Heavy Runecloth Bandage",
+      "known": false,
+      "spell": 18630,
+      "learningSkill": 290,
+      "yield": 1,
+      "vendorPerItem": 1000,
+      "payout": 1000,
+      "cost": 200,
+      "profit": 800,
+      "inputs": [
+        {
+          "name": "Runecloth",
+          "quantity": 2,
+          "price": 100,
+          "route": "AH ask",
+          "itemId": 14047,
+          "listed": 8359,
+          "depth5": 1,
+          "nextAsk": 496
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Runecloth",
+          "maxCopper": 499
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/18630-heavy-runecloth-bandage",
+      "excluded": null,
+      "depthCaution": "Only one Runecloth within 5% of 100c ask; no support for a batch at lowest ask.",
+      "nextAskScenario": {
+        "runeclothCopper": 496,
+        "cost": 992,
+        "profit": 8
+      }
+    },
+    {
+      "name": "Powerful Poultice",
+      "known": false,
+      "spell": 1259345,
+      "learningSkill": 280,
+      "yield": 3,
+      "vendorPerItem": 500,
+      "payout": 1500,
+      "cost": 43740,
+      "profit": -42240,
+      "inputs": [
+        {
+          "name": "Essence of Water",
+          "quantity": 1,
+          "price": 42000,
+          "route": "AH ask",
+          "itemId": 7080,
+          "listed": 139,
+          "depth5": 63,
+          "nextAsk": 42997
+        },
+        {
+          "name": "Hot Spices",
+          "quantity": 1,
+          "price": 40,
+          "route": "project vendor supply"
+        },
+        {
+          "name": "Flagon of Dwarven Honeymead",
+          "quantity": 1,
+          "price": 1700,
+          "route": "AH ask",
+          "itemId": 2594,
+          "listed": 66,
+          "depth5": 43,
+          "nextAsk": 1799
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Essence of Water",
+          "maxCopper": -241
+        },
+        {
+          "name": "Hot Spices",
+          "maxCopper": -42201
+        },
+        {
+          "name": "Flagon of Dwarven Honeymead",
+          "maxCopper": -40541
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1259345-powerful-poultice",
+      "excluded": null
+    },
+    {
+      "name": "Plague Doctor's Laboratory",
+      "known": false,
+      "spell": 1263001,
+      "learningSkill": 300,
+      "yield": 1,
+      "vendorPerItem": 0,
+      "payout": 0,
+      "cost": 1213.3333333333333,
+      "profit": -1213.3333333333333,
+      "inputs": [
+        {
+          "name": "Simple Wood",
+          "quantity": 2,
+          "price": 45,
+          "route": "AH ask",
+          "itemId": 4470,
+          "listed": 700,
+          "depth5": 167,
+          "nextAsk": 57
+        },
+        {
+          "name": "Strong Anti-Venom",
+          "quantity": 2,
+          "price": 61.666666666666664,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Large Venom Sac",
+              "quantity": 1,
+              "price": 185,
+              "route": "AH ask",
+              "itemId": 1288,
+              "listed": 321,
+              "depth5": 261,
+              "nextAsk": 186
+            }
+          ]
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "quantity": 5,
+          "price": 200,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Runecloth",
+              "quantity": 2,
+              "price": 100,
+              "route": "AH ask",
+              "itemId": 14047,
+              "listed": 8359,
+              "depth5": 1,
+              "nextAsk": 496
+            }
+          ]
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Simple Wood",
+          "maxCopper": -563
+        },
+        {
+          "name": "Strong Anti-Venom",
+          "maxCopper": -546
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "maxCopper": -43
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/1263001-plague-doctor-s-laboratory",
+      "excluded": null
+    },
+    {
+      "name": "Crystal Infused Bandage",
+      "known": false,
+      "spell": 30021,
+      "learningSkill": 300,
+      "yield": 4,
+      "vendorPerItem": null,
+      "payout": null,
+      "cost": null,
+      "profit": null,
+      "inputs": [
+        {
+          "name": "item removed from the game",
+          "quantity": 1,
+          "price": null,
+          "route": "unknown"
+        },
+        {
+          "name": "Runecloth",
+          "quantity": 10,
+          "price": 100,
+          "route": "AH ask",
+          "itemId": 14047,
+          "listed": 8359,
+          "depth5": 1,
+          "nextAsk": 496
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "item removed from the game",
+          "maxCopper": null
+        },
+        {
+          "name": "Runecloth",
+          "maxCopper": null
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/30021-crystal-infused-bandage",
+      "excluded": "deprecated ingredient"
+    },
+    {
+      "name": "Powerful Anti-Venom",
+      "known": false,
+      "spell": 23787,
+      "learningSkill": 300,
+      "yield": 3,
+      "vendorPerItem": 500,
+      "payout": 1500,
+      "cost": 1608,
+      "profit": -108,
+      "inputs": [
+        {
+          "name": "Huge Venom Sac",
+          "quantity": 1,
+          "price": 1608,
+          "route": "AH ask",
+          "itemId": 19441,
+          "listed": 251,
+          "depth5": 143,
+          "nextAsk": 1610
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Huge Venom Sac",
+          "maxCopper": 1499
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/23787-powerful-anti-venom",
+      "excluded": null
+    },
+    {
+      "name": "Dense Runecloth Bandage",
+      "known": false,
+      "spell": 470349,
+      "learningSkill": 300,
+      "yield": 1,
+      "vendorPerItem": null,
+      "payout": null,
+      "cost": 400,
+      "profit": null,
+      "inputs": [
+        {
+          "name": "Heavy Runecloth Bandage",
+          "quantity": 2,
+          "price": 200,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Runecloth",
+              "quantity": 2,
+              "price": 100,
+              "route": "AH ask",
+              "itemId": 14047,
+              "listed": 8359,
+              "depth5": 1,
+              "nextAsk": 496
+            }
+          ]
+        }
+      ],
+      "ceilingsAtOtherSnapshotPrices": [
+        {
+          "name": "Heavy Runecloth Bandage",
+          "maxCopper": null
+        }
+      ],
+      "source": "https://forevermastery.com/en/recipes/470349-dense-runecloth-bandage",
+      "excluded": "learning availability unverified; missing market output; sources disagree"
+    }
+  ],
+  "priceEvidence": [
+    {
+      "name": "Large Venom Sac",
+      "itemId": 1288,
+      "askCopper": 185,
+      "nextAskCopper": 186,
+      "listed": 321,
+      "depth5": 261
+    },
+    {
+      "name": "Small Venom Sac",
+      "itemId": 1475,
+      "askCopper": 195,
+      "nextAskCopper": 199,
+      "listed": 233,
+      "depth5": 40
+    },
+    {
+      "name": "Silk Cloth",
+      "itemId": 4306,
+      "askCopper": 196,
+      "nextAskCopper": 198,
+      "listed": 12268,
+      "depth5": 680
+    },
+    {
+      "name": "Manual: Strong Anti-Venom",
+      "itemId": 6454,
+      "askCopper": 9399,
+      "nextAskCopper": 9400,
+      "listed": 14,
+      "depth5": 9
+    },
+    {
+      "name": "Runecloth",
+      "itemId": 14047,
+      "askCopper": 100,
+      "nextAskCopper": 496,
+      "listed": 8359,
+      "depth5": 1
+    },
+    {
+      "name": "Manual: Heavy Silk Bandage",
+      "itemId": 16112,
+      "askCopper": 2099,
+      "nextAskCopper": 2597,
+      "listed": 75,
+      "depth5": 69
+    },
+    {
+      "name": "Manual: Mageweave Bandage",
+      "itemId": 16113,
+      "askCopper": 4599,
+      "nextAskCopper": 4999,
+      "listed": 66,
+      "depth5": 61
+    },
+    {
+      "name": "Huge Venom Sac",
+      "itemId": 19441,
+      "askCopper": 1608,
+      "nextAskCopper": 1610,
+      "listed": 251,
+      "depth5": 143
+    }
+  ]
+}

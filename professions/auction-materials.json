@@ -18,6 +18,10 @@
     "vendorCopper": 25
   },
   {
+    "name": "Boar Intestines",
+    "itemId": 3172
+  },
+  {
     "name": "Boar Ribs",
     "itemId": 2677
   },
@@ -180,6 +184,10 @@
     "itemId": 4235
   },
   {
+    "name": "Gooey Spider Leg",
+    "itemId": 2251
+  },
+  {
     "name": "Heavy Leather",
     "itemId": 4234
   },
@@ -209,6 +217,10 @@
     "itemId": 5637
   },
   {
+    "name": "Large Venom Sac",
+    "itemId": 1288
+  },
+  {
     "name": "Leaded Vial",
     "itemId": 3372,
     "vendorCopper": 40
@@ -216,6 +228,10 @@
   {
     "name": "Lesser Mana Potion",
     "itemId": 3385
+  },
+  {
+    "name": "Lean Wolf Flank",
+    "itemId": 1015
   },
   {
     "name": "Liferoot",

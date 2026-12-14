@@ -2,11 +2,16 @@
 let recipeProfitPlans=null;
 function validateRecipeProfitPlans(data,recipes,vendorQuotes={}) {
   if (data?.schemaVersion!==1 || data.unit!=='copper-per-item' || !data.recipes) throw new Error('Invalid recipe profit plans');
+  if (data.minimumProfitPolicy && (!Number.isSafeInteger(data.minimumProfitPolicy.floorCopper) || data.minimumProfitPolicy.floorCopper<1 ||
+      !Number.isSafeInteger(data.minimumProfitPolicy.copperPerCastingMinute) || data.minimumProfitPolicy.copperPerCastingMinute<1))
+    throw new Error('Invalid time-based profit policy');
   for (const recipe of recipes) {
     const plan=data.recipes[recipe.recipeId];
     if (!plan || plan.recipeName!==recipe.name || plan.destination!=='vendor' || plan.ingredientRoute!=='buy' ||
         !Number.isSafeInteger(plan.minimumProfitCopper) || plan.minimumProfitCopper<1 ||
         !plan.buyPricesCopper || !plan.maximumBuyCopper || !plan.craftInputPricesCopper) throw new Error(`Invalid plan for ${recipe.name}`);
+    if (plan.craftTimeSeconds!==undefined && (!Number.isFinite(plan.craftTimeSeconds) || plan.craftTimeSeconds<=0))
+      throw new Error(`Invalid crafting time for ${recipe.name}`);
     for (const [name,price] of [...Object.entries(plan.buyPricesCopper),...Object.entries(plan.craftInputPricesCopper)]) {
       if (price!==null && (!Number.isSafeInteger(price) || price<0)) throw new Error(`Invalid ${name} price in ${recipe.name}`);
     }

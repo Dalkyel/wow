@@ -661,6 +661,35 @@ const knownRecipes = [
 
 const cookingRecipes = [
   {
+    recipeId: "cooking:blood-sausage",
+    name: "Blood Sausage",
+    unitsPerCraft: 2,
+    vendorCopper: 40,
+    materials: [["Bear Meat", 1, 33], ["Boar Intestines", 1, 18], ["Spider Ichor", 1, 17]],
+    stockMaterials: ["Bear Meat", "Boar Intestines", "Spider Ichor"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3371/blood-sausage",
+  },
+  {
+    recipeId: "cooking:gooey-spider-cake",
+    name: "Gooey Spider Cake",
+    unitsPerCraft: 1,
+    vendorCopper: 100,
+    materials: [["Gooey Spider Leg", 2, 47], ["Hot Spices", 1, 40]],
+    stockMaterials: ["Gooey Spider Leg", "Hot Spices"],
+    buyIfMissing: ["Hot Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3377/gooey-spider-cake",
+  },
+  {
+    recipeId: "cooking:seasoned-wolf-kabob",
+    name: "Seasoned Wolf Kabob",
+    unitsPerCraft: 3,
+    vendorCopper: 100,
+    materials: [["Lean Wolf Flank", 2, 165], ["Mild Spices", 1, 2]],
+    stockMaterials: ["Lean Wolf Flank", "Mild Spices"],
+    buyIfMissing: ["Mild Spices"],
+    sourceUrl: "https://warcraftforever.wiki/wiki/Seasoned_Wolf_Kabob",
+  },
+  {
     recipeId: "cooking:dig-rat-stew",
     name: "Dig Rat Stew",
     unitsPerCraft: 2,
@@ -989,6 +1018,15 @@ const cookingRecipes = [
 ];
 
 const firstAidRecipes = [
+  {
+    recipeId: "first-aid:strong-anti-venom",
+    name: "Strong Anti-Venom",
+    unitsPerCraft: 3,
+    vendorCopper: 62,
+    materials: [["Large Venom Sac", 1, 185]],
+    stockMaterials: ["Large Venom Sac"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=7935/strong-anti-venom",
+  },
   {
     recipeId: "first-aid:greater-healing-potion",
     name: "Greater Healing Potion",

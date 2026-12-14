@@ -18,9 +18,10 @@ test('every saved recipe plan has consistent ingredient assumptions, profitable 
   vm.runInContext('validateRecipeProfitPlans(plans,plannerRecipes,auctionQuotes)',c);
   const pants=plans.recipes['leatherworking:light-leather-pants'];
   assert.equal(pants.buyPricesCopper['Light Leather'],35);
-  assert.equal(pants.maximumBuyCopper['Light Leather'],35);
+  assert.equal(pants.maximumBuyCopper['Light Leather'],33);
   assert.equal(pants.buyPricesCopper['Cured Light Hide'],148);
-  assert.equal(599-(35*10+148+100),pants.minimumProfitCopper);
+  assert.equal(599-(35*10+148+100),1);
+  assert.equal(pants.minimumProfitCopper,15);assert.equal(pants.status,'below-profit-target');
   assert.notEqual(plans.recipes['leatherworking:dark-leather-pants'].maximumBuyCopper['Medium Leather'],
     plans.recipes['leatherworking:hillmans-cloak'].maximumBuyCopper['Heavy Leather']);
   const invalid=structuredClone(plans);invalid.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']=20;
@@ -30,10 +31,10 @@ test('every saved recipe plan has consistent ingredient assumptions, profitable 
 test('the loader reads only the JSON and does not accept stale limits or substitute AH quotes',async()=>{
   const c=runtime();
   await c.loadRecipeProfitPlans(async url=>{assert.equal(url,'recipe-profit-plans.json');return {ok:true,json:async()=>plans};});
-  assert.equal(vm.runInContext("recipeProfitPlans.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']",c),35);
+  assert.equal(vm.runInContext("recipeProfitPlans.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']",c),33);
   const invalid=structuredClone(plans);invalid.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']=20;
   await assert.rejects(c.loadRecipeProfitPlans(async()=>({ok:true,json:async()=>invalid})),/Stale Light Leather/);
-  assert.equal(vm.runInContext("recipeProfitPlans.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']",c),35);
+  assert.equal(vm.runInContext("recipeProfitPlans.recipes['leatherworking:light-leather-pants'].maximumBuyCopper['Light Leather']",c),33);
 });
 
 test('crafting is compared to the selected recipe plan, independently of current AH prices',()=>{
@@ -45,11 +46,11 @@ test('crafting is compared to the selected recipe plan, independently of current
     return c.plannerBudgetCraftRecommendation(view,name,qty,recipes,quotes,prices,{minimumProfit:p.minimumProfitCopper});
   };
   const pants=compare('leatherworking:light-leather-pants','Light Leather',10);
-  assert.equal(pants.buyCost,350);assert.equal(pants.craftCost,270);assert.equal(pants.allowed,true);
+  assert.equal(pants.buyCost,330);assert.equal(pants.craftCost,270);assert.equal(pants.allowed,true);
   quotes['Light Leather']={auctionCopper:1,status:'available',quantity:1000};
-  assert.equal(compare('leatherworking:light-leather-pants','Light Leather',10).buyCost,350);
+  assert.equal(compare('leatherworking:light-leather-pants','Light Leather',10).buyCost,330);
   const cloak=compare('leatherworking:hillmans-cloak','Heavy Leather',5);
-  assert.equal(cloak.buyCost,825);assert.equal(cloak.craftCost,1975);assert.equal(cloak.allowed,false);
+  assert.equal(cloak.buyCost,795);assert.equal(cloak.craftCost,1975);assert.equal(cloak.allowed,false);
 });
 
 test('the local-file fallback is generated from the sole JSON source and stays identical',()=>{
@@ -64,7 +65,7 @@ test('an available but invalid JSON plan is reported even when a fallback exists
   await assert.rejects(c.loadRecipeProfitPlans(async()=>({ok:true,json:async()=>invalid})),/Stale Light Leather/);
 });
 
-test('Mithril Headed Trout loads a 5c profit limit independently of its AH quote',()=>{
+test('Mithril Headed Trout cannot fund a 15c minimum from a 6c payout',()=>{
   const c=runtime();
   const recipe=vm.runInContext("plannerRecipes.find(recipe=>recipe.recipeId==='cooking:mithril-headed-trout')",c);
   const quotes=vm.runInContext('auctionQuotes',c);
@@ -76,13 +77,13 @@ test('Mithril Headed Trout loads a 5c profit limit independently of its AH quote
   assert.equal(quotes['Raw Mithril Head Trout'].itemId,8365);
   const view=c.plannerProjection(recipe,vm.runInContext('plannerRecipes',c),quotes,{route:plan.ingredientRoute});
   const calculation=c.plannerPriceCalculation(view,c.plannerSavedPlanPrices(plan),{minimumProfit:plan.minimumProfitCopper});
-  assert.equal(plan.maximumBuyCopper['Raw Mithril Head Trout'],5);
+  assert.equal(plan.maximumBuyCopper['Raw Mithril Head Trout'],-9);
   assert.equal(calculation.total,5);assert.equal(calculation.profit,1);
   const observed=c.plannerPurchaseQuote('Raw Mithril Head Trout',quotes).price;
   assert.equal(view.currentCost,observed);assert.equal(view.currentProfit,observed===null ? null : 6-observed);
   const market={...quotes,'Raw Mithril Head Trout':{itemId:8365,auctionCopper:4,status:'available',quantity:100}};
   const cheaper=c.plannerProjection(recipe,vm.runInContext('plannerRecipes',c),market,{route:plan.ingredientRoute});
-  assert.equal(cheaper.currentProfit,2);assert.equal(plan.maximumBuyCopper['Raw Mithril Head Trout'],5);
+  assert.equal(cheaper.currentProfit,2);assert.equal(plan.maximumBuyCopper['Raw Mithril Head Trout'],-9);
 });
 
 test('Mystic Heavy Armor Kit has complete mappings and an honest AH-only profit calculation',()=>{
@@ -115,4 +116,23 @@ test('Mystic Heavy Armor Kit has complete mappings and an honest AH-only profit 
   assert.equal(higherSale.profit,32);
   const missing={...market};delete missing['Mystic Heavy Armor Kit'];
   assert.equal(c.plannerProjection(recipe,recipes,missing,{destination:'auction',route:'buy'}).currentProfit,null);
+});
+
+
+test('researched recipe targets reserve time without rewriting recorded material prices',()=>{
+  const times=JSON.parse(fs.readFileSync(path.join(directory,'recipe-crafting-times.json'),'utf8'));
+  for (const [id,time] of Object.entries(times.recipes)) {
+    const plan=plans.recipes[id];
+    assert.equal(plan.craftTimeSeconds,time.castTimeSeconds);
+    assert.equal(plan.minimumProfitCopper,Math.max(15,Math.ceil(time.castTimeSeconds*150/60)));
+  }
+  const strong=plans.recipes['first-aid:strong-anti-venom'];
+  assert.equal(strong.buyPricesCopper['Large Venom Sac'],185);
+  assert.equal(strong.maximumBuyCopper['Large Venom Sac'],171);
+  assert.equal(strong.status,'below-profit-target');
+  const blood=plans.recipes['cooking:blood-sausage'];
+  assert.equal(blood.minimumProfitCopper,15);assert.equal(blood.status,'ready');
+  assert.equal(blood.maximumBuyCopper['Bear Meat'],24);
+  const c=runtime();c.plans=structuredClone(plans);c.plans.minimumProfitPolicy.copperPerCastingMinute=-1;
+  assert.throws(()=>vm.runInContext('validateRecipeProfitPlans(plans,plannerRecipes,auctionQuotes)',c),/Invalid time-based profit policy/);
 });

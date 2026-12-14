@@ -1,0 +1,1202 @@
+{
+  "market": {
+    "key": "us-2-114",
+    "region": "us",
+    "ruleset": 2,
+    "ruleset_name": "Normal",
+    "house": 114,
+    "name": "Horde Auction House",
+    "faction": "horde",
+    "grp": 2,
+    "snapshot": 1797258588000,
+    "processed": 1797258605404,
+    "listings": 217136,
+    "units": 2380489,
+    "items": 7314,
+    "value": 6827989280,
+    "traded": 8773387099,
+    "sold": 6287661,
+    "hours": 24
+  },
+  "snapshot_utc": "2026-12-14T14:29:48.000Z",
+  "scope": "Selected research evidence; not a known-recipe catalog update. Prices are copper. Base yields only. Learning availability must be checked separately.",
+  "target_overrides_copper": {
+    "Ruined Leather Scraps": 9,
+    "Light Leather": 35,
+    "Light Hide": 83,
+    "Cured Light Hide": 148,
+    "Heavy Leather": 165
+  },
+  "recipes": [
+    {
+      "prof": "leatherworking",
+      "name": "Light Leather Pants",
+      "known": true,
+      "spell": 9068,
+      "source": "https://forevermastery.com/en/recipes/9068-light-leather-pants",
+      "learn": 95,
+      "yield": 1,
+      "vendor": 599,
+      "payout": 599,
+      "cost": 584,
+      "profit": 15,
+      "targetCost": 503,
+      "targetProfit": 96,
+      "inputs": [
+        {
+          "name": "Light Leather",
+          "qty": 10,
+          "price": 36,
+          "route": "AH",
+          "itemId": 2318,
+          "listed": 19361,
+          "depth5": 4
+        },
+        {
+          "name": "Cured Light Hide",
+          "qty": 1,
+          "price": 124,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Light Hide",
+              "qty": 1,
+              "price": 74,
+              "route": "AH",
+              "itemId": 783,
+              "listed": 4022,
+              "depth5": 306
+            },
+            {
+              "name": "Salt",
+              "qty": 1,
+              "price": 50,
+              "route": "vendor"
+            }
+          ]
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 1,
+          "price": 100,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Light Leather",
+          "qty": 10,
+          "price": 27,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Ruined Leather Scraps",
+              "qty": 3,
+              "price": 9,
+              "route": "project target"
+            }
+          ]
+        },
+        {
+          "name": "Cured Light Hide",
+          "qty": 1,
+          "price": 133,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Light Hide",
+              "qty": 1,
+              "price": 83,
+              "route": "project target"
+            },
+            {
+              "name": "Salt",
+              "qty": 1,
+              "price": 50,
+              "route": "vendor"
+            }
+          ]
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 1,
+          "price": 100,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Green Leather Armor",
+      "known": false,
+      "spell": 3772,
+      "source": "https://forevermastery.com/en/recipes/3772-green-leather-armor",
+      "learn": 130,
+      "yield": 1,
+      "vendor": 2366,
+      "payout": 2366,
+      "cost": 2724,
+      "profit": -358,
+      "targetCost": 2085,
+      "targetProfit": 281,
+      "inputs": [
+        {
+          "name": "Heavy Leather",
+          "qty": 9,
+          "price": 236,
+          "route": "AH",
+          "itemId": 4234,
+          "listed": 12771,
+          "depth5": 1296
+        },
+        {
+          "name": "Green Dye",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 4,
+          "price": 100,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Heavy Leather",
+          "qty": 9,
+          "price": 165,
+          "route": "project target"
+        },
+        {
+          "name": "Green Dye",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 4,
+          "price": 100,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Dusky Leather Leggings",
+      "known": true,
+      "spell": 9195,
+      "source": "https://forevermastery.com/en/recipes/9195-dusky-leather-leggings",
+      "learn": 140,
+      "yield": 1,
+      "vendor": 3097,
+      "payout": 3097,
+      "cost": 3560,
+      "profit": -463,
+      "targetCost": 2850,
+      "targetProfit": 247,
+      "inputs": [
+        {
+          "name": "Heavy Leather",
+          "qty": 10,
+          "price": 236,
+          "route": "AH",
+          "itemId": 4234,
+          "listed": 12771,
+          "depth5": 1296
+        },
+        {
+          "name": "Black Dye",
+          "qty": 1,
+          "price": 1000,
+          "route": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Heavy Leather",
+          "qty": 10,
+          "price": 165,
+          "route": "project target"
+        },
+        {
+          "name": "Black Dye",
+          "qty": 1,
+          "price": 1000,
+          "route": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Raptor Hide Harness",
+      "known": false,
+      "spell": 4096,
+      "source": "https://forevermastery.com/en/recipes/4096-raptor-hide-harness",
+      "learn": 140,
+      "yield": 1,
+      "vendor": 3096,
+      "payout": 3096,
+      "cost": 2464,
+      "profit": 632,
+      "targetCost": 2180,
+      "targetProfit": 916,
+      "inputs": [
+        {
+          "name": "Raptor Hide",
+          "qty": 6,
+          "price": 220,
+          "route": "AH",
+          "itemId": 4461,
+          "listed": 1527,
+          "depth5": 710
+        },
+        {
+          "name": "Heavy Leather",
+          "qty": 4,
+          "price": 236,
+          "route": "AH",
+          "itemId": 4234,
+          "listed": 12771,
+          "depth5": 1296
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Raptor Hide",
+          "qty": 6,
+          "price": 220,
+          "route": "AH",
+          "itemId": 4461,
+          "listed": 1527,
+          "depth5": 710
+        },
+        {
+          "name": "Heavy Leather",
+          "qty": 4,
+          "price": 165,
+          "route": "project target"
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Barbaric Leggings",
+      "known": false,
+      "spell": 7149,
+      "source": "https://forevermastery.com/en/recipes/7149-barbaric-leggings",
+      "learn": 145,
+      "yield": 1,
+      "vendor": 3151,
+      "payout": 3151,
+      "cost": 3253,
+      "profit": -102,
+      "targetCost": 2543,
+      "targetProfit": 608,
+      "inputs": [
+        {
+          "name": "Heavy Leather",
+          "qty": 10,
+          "price": 236,
+          "route": "AH",
+          "itemId": 4234,
+          "listed": 12771,
+          "depth5": 1296
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        },
+        {
+          "name": "Moss Agate",
+          "qty": 1,
+          "price": 693,
+          "route": "AH",
+          "itemId": 1206,
+          "listed": 611,
+          "depth5": 162
+        }
+      ],
+      "targets": [
+        {
+          "name": "Heavy Leather",
+          "qty": 10,
+          "price": 165,
+          "route": "project target"
+        },
+        {
+          "name": "Fine Thread",
+          "qty": 2,
+          "price": 100,
+          "route": "vendor"
+        },
+        {
+          "name": "Moss Agate",
+          "qty": 1,
+          "price": 693,
+          "route": "AH",
+          "itemId": 1206,
+          "listed": 611,
+          "depth5": 162
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Wild Leather Helmet",
+      "known": false,
+      "spell": 10546,
+      "source": "https://forevermastery.com/en/recipes/10546-wild-leather-helmet",
+      "learn": 200,
+      "yield": 1,
+      "vendor": 6230,
+      "payout": 6230,
+      "cost": 6168,
+      "profit": 62,
+      "targetCost": 6168,
+      "targetProfit": 62,
+      "inputs": [
+        {
+          "name": "Thick Leather",
+          "qty": 10,
+          "price": 524,
+          "route": "AH",
+          "itemId": 4304,
+          "listed": 13703,
+          "depth5": 10136
+        },
+        {
+          "name": "Wildvine",
+          "qty": 2,
+          "price": 34,
+          "route": "AH",
+          "itemId": 8153,
+          "listed": 3367,
+          "depth5": 38
+        },
+        {
+          "name": "Cured Thick Hide",
+          "qty": 1,
+          "price": 860,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Thick Hide",
+              "qty": 1,
+              "price": 560,
+              "route": "AH",
+              "itemId": 8169,
+              "listed": 593,
+              "depth5": 179
+            },
+            {
+              "name": "Deeprock Salt",
+              "qty": 1,
+              "price": 300,
+              "route": "AH",
+              "itemId": 8150,
+              "listed": 926,
+              "depth5": 32
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "name": "Thick Leather",
+          "qty": 10,
+          "price": 524,
+          "route": "AH",
+          "itemId": 4304,
+          "listed": 13703,
+          "depth5": 10136
+        },
+        {
+          "name": "Wildvine",
+          "qty": 2,
+          "price": 34,
+          "route": "AH",
+          "itemId": 8153,
+          "listed": 3367,
+          "depth5": 38
+        },
+        {
+          "name": "Cured Thick Hide",
+          "qty": 1,
+          "price": 860,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Thick Hide",
+              "qty": 1,
+              "price": 560,
+              "route": "AH",
+              "itemId": 8169,
+              "listed": 593,
+              "depth5": 179
+            },
+            {
+              "name": "Deeprock Salt",
+              "qty": 1,
+              "price": 300,
+              "route": "AH",
+              "itemId": 8150,
+              "listed": 926,
+              "depth5": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Wild Leather Vest",
+      "known": false,
+      "spell": 10544,
+      "source": "https://forevermastery.com/en/recipes/10544-wild-leather-vest",
+      "learn": 200,
+      "yield": 1,
+      "vendor": 8002,
+      "payout": 8002,
+      "cost": 7216,
+      "profit": 786,
+      "targetCost": 7216,
+      "targetProfit": 786,
+      "inputs": [
+        {
+          "name": "Thick Leather",
+          "qty": 12,
+          "price": 524,
+          "route": "AH",
+          "itemId": 4304,
+          "listed": 13703,
+          "depth5": 10136
+        },
+        {
+          "name": "Wildvine",
+          "qty": 2,
+          "price": 34,
+          "route": "AH",
+          "itemId": 8153,
+          "listed": 3367,
+          "depth5": 38
+        },
+        {
+          "name": "Cured Thick Hide",
+          "qty": 1,
+          "price": 860,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Thick Hide",
+              "qty": 1,
+              "price": 560,
+              "route": "AH",
+              "itemId": 8169,
+              "listed": 593,
+              "depth5": 179
+            },
+            {
+              "name": "Deeprock Salt",
+              "qty": 1,
+              "price": 300,
+              "route": "AH",
+              "itemId": 8150,
+              "listed": 926,
+              "depth5": 32
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "name": "Thick Leather",
+          "qty": 12,
+          "price": 524,
+          "route": "AH",
+          "itemId": 4304,
+          "listed": 13703,
+          "depth5": 10136
+        },
+        {
+          "name": "Wildvine",
+          "qty": 2,
+          "price": 34,
+          "route": "AH",
+          "itemId": 8153,
+          "listed": 3367,
+          "depth5": 38
+        },
+        {
+          "name": "Cured Thick Hide",
+          "qty": 1,
+          "price": 860,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Thick Hide",
+              "qty": 1,
+              "price": 560,
+              "route": "AH",
+              "itemId": 8169,
+              "listed": 593,
+              "depth5": 179
+            },
+            {
+              "name": "Deeprock Salt",
+              "qty": 1,
+              "price": 300,
+              "route": "AH",
+              "itemId": 8150,
+              "listed": 926,
+              "depth5": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "prof": "leatherworking",
+      "name": "Wild Leather Leggings",
+      "known": false,
+      "spell": 10572,
+      "source": "https://forevermastery.com/en/recipes/10572-wild-leather-leggings",
+      "learn": 225,
+      "yield": 1,
+      "vendor": 11585,
+      "payout": 11585,
+      "cost": 10172,
+      "profit": 1413,
+      "targetCost": 10172,
+      "targetProfit": 1413,
+      "inputs": [
+        {
+          "name": "Thick Leather",
+          "qty": 16,
+          "price": 524,
+          "route": "AH",
+          "itemId": 4304,
+          "listed": 13703,
+          "depth5": 10136
+        },
+        {
+          "name": "Wildvine",
+          "qty": 2,
+          "price": 34,
+          "route": "AH",
+          "itemId": 8153,
+          "listed": 3367,
+          "depth5": 38
+        },
+        {
+          "name": "Cured Thick Hide",
+          "qty": 2,
+          "price": 860,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Thick Hide",
+              "qty": 1,
+              "price": 560,
+              "route": "AH",
+              "itemId": 8169,
+              "listed": 593,
+              "depth5": 179
+            },
+            {
+              "name": "Deeprock Salt",
+              "qty": 1,
+              "price": 300,
+              "route": "AH",
+              "itemId": 8150,
+              "listed": 926,
+              "depth5": 32
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "name": "Thick Leather",
+          "qty": 16,
+          "price": 524,
+          "route": "AH",
+          "itemId": 4304,
+          "listed": 13703,
+          "depth5": 10136
+        },
+        {
+          "name": "Wildvine",
+          "qty": 2,
+          "price": 34,
+          "route": "AH",
+          "itemId": 8153,
+          "listed": 3367,
+          "depth5": 38
+        },
+        {
+          "name": "Cured Thick Hide",
+          "qty": 2,
+          "price": 860,
+          "route": "craft",
+          "inputs": [
+            {
+              "name": "Thick Hide",
+              "qty": 1,
+              "price": 560,
+              "route": "AH",
+              "itemId": 8169,
+              "listed": 593,
+              "depth5": 179
+            },
+            {
+              "name": "Deeprock Salt",
+              "qty": 1,
+              "price": 300,
+              "route": "AH",
+              "itemId": 8150,
+              "listed": 926,
+              "depth5": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Kaldorei Spider Kabob",
+      "known": false,
+      "spell": 6412,
+      "source": "https://forevermastery.com/en/recipes/6412-kaldorei-spider-kabob",
+      "learn": 10,
+      "yield": 1,
+      "vendor": 10,
+      "payout": 10,
+      "cost": 3,
+      "profit": 7,
+      "targetCost": 3,
+      "targetProfit": 7,
+      "inputs": [
+        {
+          "name": "Small Spider Leg",
+          "qty": 1,
+          "price": 3,
+          "route": "AH",
+          "itemId": 5465,
+          "listed": 6058,
+          "depth5": 1028
+        }
+      ],
+      "targets": [
+        {
+          "name": "Small Spider Leg",
+          "qty": 1,
+          "price": 3,
+          "route": "AH",
+          "itemId": 5465,
+          "listed": 6058,
+          "depth5": 1028
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Blood Sausage",
+      "known": false,
+      "spell": 3371,
+      "source": "https://forevermastery.com/en/recipes/3371-blood-sausage",
+      "learn": 60,
+      "yield": 2,
+      "vendor": 40,
+      "payout": 80,
+      "cost": 63,
+      "profit": 17,
+      "targetCost": 63,
+      "targetProfit": 17,
+      "inputs": [
+        {
+          "name": "Bear Meat",
+          "qty": 1,
+          "price": 22,
+          "route": "AH",
+          "itemId": 3173,
+          "listed": 293,
+          "depth5": 144
+        },
+        {
+          "name": "Boar Intestines",
+          "qty": 1,
+          "price": 18,
+          "route": "AH",
+          "itemId": 3172,
+          "listed": 209,
+          "depth5": 21
+        },
+        {
+          "name": "Spider Ichor",
+          "qty": 1,
+          "price": 23,
+          "route": "AH",
+          "itemId": 3174,
+          "listed": 246,
+          "depth5": 88
+        }
+      ],
+      "targets": [
+        {
+          "name": "Bear Meat",
+          "qty": 1,
+          "price": 22,
+          "route": "AH",
+          "itemId": 3173,
+          "listed": 293,
+          "depth5": 144
+        },
+        {
+          "name": "Boar Intestines",
+          "qty": 1,
+          "price": 18,
+          "route": "AH",
+          "itemId": 3172,
+          "listed": 209,
+          "depth5": 21
+        },
+        {
+          "name": "Spider Ichor",
+          "qty": 1,
+          "price": 23,
+          "route": "AH",
+          "itemId": 3174,
+          "listed": 246,
+          "depth5": 88
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Seasoned Wolf Kabob",
+      "known": true,
+      "spell": 2549,
+      "source": "https://forevermastery.com/en/recipes/2549-seasoned-wolf-kabob",
+      "learn": 100,
+      "yield": 3,
+      "vendor": 100,
+      "payout": 300,
+      "cost": 332,
+      "profit": -32,
+      "targetCost": 332,
+      "targetProfit": -32,
+      "inputs": [
+        {
+          "name": "Lean Wolf Flank",
+          "qty": 2,
+          "price": 165,
+          "route": "AH",
+          "itemId": 1015,
+          "listed": 369,
+          "depth5": 35
+        },
+        {
+          "name": "Mild Spices",
+          "qty": 1,
+          "price": 2,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Lean Wolf Flank",
+          "qty": 2,
+          "price": 165,
+          "route": "AH",
+          "itemId": 1015,
+          "listed": 369,
+          "depth5": 35
+        },
+        {
+          "name": "Mild Spices",
+          "qty": 1,
+          "price": 2,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Gooey Spider Cake",
+      "known": true,
+      "spell": 3377,
+      "source": "https://forevermastery.com/en/recipes/3377-gooey-spider-cake",
+      "learn": 110,
+      "yield": 1,
+      "vendor": 100,
+      "payout": 100,
+      "cost": 134,
+      "profit": -34,
+      "targetCost": 134,
+      "targetProfit": -34,
+      "inputs": [
+        {
+          "name": "Gooey Spider Leg",
+          "qty": 2,
+          "price": 47,
+          "route": "AH",
+          "itemId": 2251,
+          "listed": 1065,
+          "depth5": 4
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Gooey Spider Leg",
+          "qty": 2,
+          "price": 47,
+          "route": "AH",
+          "itemId": 2251,
+          "listed": 1065,
+          "depth5": 4
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Spinefin Halibut",
+      "known": false,
+      "spell": 1247741,
+      "source": "https://forevermastery.com/en/recipes/1247741-spinefin-halibut",
+      "learn": 0,
+      "yield": 1,
+      "vendor": 200,
+      "payout": 200,
+      "cost": 160,
+      "profit": 40,
+      "targetCost": 160,
+      "targetProfit": 40,
+      "inputs": [
+        {
+          "name": "Raw Spinefin Halibut",
+          "qty": 1,
+          "price": 160,
+          "route": "AH",
+          "itemId": 8959,
+          "listed": 301,
+          "depth5": 300
+        }
+      ],
+      "targets": [
+        {
+          "name": "Raw Spinefin Halibut",
+          "qty": 1,
+          "price": 160,
+          "route": "AH",
+          "itemId": 8959,
+          "listed": 301,
+          "depth5": 300
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Barbecued Buzzard Wing",
+      "known": false,
+      "spell": 4094,
+      "source": "https://forevermastery.com/en/recipes/4094-barbecued-buzzard-wing",
+      "learn": 175,
+      "yield": 1,
+      "vendor": 300,
+      "payout": 300,
+      "cost": 510,
+      "profit": -210,
+      "targetCost": 510,
+      "targetProfit": -210,
+      "inputs": [
+        {
+          "name": "Buzzard Wing",
+          "qty": 1,
+          "price": 470,
+          "route": "AH",
+          "itemId": 3404,
+          "listed": 1128,
+          "depth5": 268
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Buzzard Wing",
+          "qty": 1,
+          "price": 470,
+          "route": "AH",
+          "itemId": 3404,
+          "listed": 1128,
+          "depth5": 268
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Carrion Surprise",
+      "known": false,
+      "spell": 15863,
+      "source": "https://forevermastery.com/en/recipes/15863-carrion-surprise",
+      "learn": 175,
+      "yield": 1,
+      "vendor": 300,
+      "payout": 300,
+      "cost": 390,
+      "profit": -90,
+      "targetCost": 390,
+      "targetProfit": -90,
+      "inputs": [
+        {
+          "name": "Mystery Meat",
+          "qty": 1,
+          "price": 350,
+          "route": "AH",
+          "itemId": 12037,
+          "listed": 1342,
+          "depth5": 383
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Mystery Meat",
+          "qty": 1,
+          "price": 350,
+          "route": "AH",
+          "itemId": 12037,
+          "listed": 1342,
+          "depth5": 383
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Hot Wolf Ribs",
+      "known": false,
+      "spell": 15856,
+      "source": "https://forevermastery.com/en/recipes/15856-hot-wolf-ribs",
+      "learn": 175,
+      "yield": 1,
+      "vendor": 312,
+      "payout": 312,
+      "cost": 390,
+      "profit": -78,
+      "targetCost": 390,
+      "targetProfit": -78,
+      "inputs": [
+        {
+          "name": "Red Wolf Meat",
+          "qty": 1,
+          "price": 350,
+          "route": "AH",
+          "itemId": 12203,
+          "listed": 705,
+          "depth5": 2
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Red Wolf Meat",
+          "qty": 1,
+          "price": 350,
+          "route": "AH",
+          "itemId": 12203,
+          "listed": 705,
+          "depth5": 2
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Tender Wolf Steak",
+      "known": false,
+      "spell": 22480,
+      "source": "https://forevermastery.com/en/recipes/22480-tender-wolf-steak",
+      "learn": 225,
+      "yield": 1,
+      "vendor": 300,
+      "payout": 300,
+      "cost": 386,
+      "profit": -86,
+      "targetCost": 386,
+      "targetProfit": -86,
+      "inputs": [
+        {
+          "name": "Tender Wolf Meat",
+          "qty": 1,
+          "price": 226,
+          "route": "AH",
+          "itemId": 12208,
+          "listed": 3049,
+          "depth5": 648
+        },
+        {
+          "name": "Soothing Spices",
+          "qty": 1,
+          "price": 160,
+          "route": "vendor"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Tender Wolf Meat",
+          "qty": 1,
+          "price": 226,
+          "route": "AH",
+          "itemId": 12208,
+          "listed": 3049,
+          "depth5": 648
+        },
+        {
+          "name": "Soothing Spices",
+          "qty": 1,
+          "price": 160,
+          "route": "vendor"
+        }
+      ]
+    },
+    {
+      "prof": "cooking",
+      "name": "Undermine Clam Chowder",
+      "known": false,
+      "spell": 20626,
+      "source": "https://forevermastery.com/en/recipes/20626-undermine-clam-chowder",
+      "learn": 225,
+      "yield": 2,
+      "vendor": 100,
+      "payout": 200,
+      "cost": 206,
+      "profit": -6,
+      "targetCost": 206,
+      "targetProfit": -6,
+      "inputs": [
+        {
+          "name": "Zesty Clam Meat",
+          "qty": 2,
+          "price": 71,
+          "route": "AH",
+          "itemId": 7974,
+          "listed": 3050,
+          "depth5": 741
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        },
+        {
+          "name": "Ice Cold Milk",
+          "qty": 1,
+          "price": 24,
+          "route": "AH",
+          "itemId": 1179,
+          "listed": 3423,
+          "depth5": 24
+        }
+      ],
+      "targets": [
+        {
+          "name": "Zesty Clam Meat",
+          "qty": 2,
+          "price": 71,
+          "route": "AH",
+          "itemId": 7974,
+          "listed": 3050,
+          "depth5": 741
+        },
+        {
+          "name": "Hot Spices",
+          "qty": 1,
+          "price": 40,
+          "route": "vendor"
+        },
+        {
+          "name": "Ice Cold Milk",
+          "qty": 1,
+          "price": 24,
+          "route": "AH",
+          "itemId": 1179,
+          "listed": 3423,
+          "depth5": 24
+        }
+      ]
+    }
+  ]
+}
