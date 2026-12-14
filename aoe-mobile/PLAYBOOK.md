@@ -1,23 +1,39 @@
-# Recommendations
+# Priorities
 
-Use this order for the current four-march account. Keep construction, research and economy working together; reserve 6,000 Empire Coins.
+Use Priorities — what to advance next as the single spending order across every development path. Construction, research, heroes, Alliance and PvE sections explain how to carry out the selected work; their local lists do not create competing global priorities. Preserve 6,000 Empire Coins.
 
 ## Current phase — TC 20 and a field-ready Advanced Archer march
 
 Your main goal is TC 20 with a full healthy Mulan/Josephine/Attila Advanced Archer march, supported by three productive gathering teams and affordable healing. TC 19 is the construction step along the way. Collecting the tier is the first milestone; promoting a useful batch puts it to work, and filling the main march sustainably completes the army target.
 
-1. Collect the paid Advanced Archers research when complete; price the first promotion batch and build toward the main march’s current capacity without draining gathering loads or healing.
-2. Finish the full Embassy/Tavern/Walls route to TC 19, then House/University and Tavern/Walls to TC 20. Keep research and construction moving in parallel when funded.
-3. Use earned XP toward Mulan 50 as a review checkpoint; continue useful active-support growth and one targeted secondary Island improvement. Preserve all permanent teams and gathering skills.
-4. Finish the phase when TC 20 is complete, the main march can field its full healthy Advanced Archer capacity, and the economy can maintain combat/recovery alongside useful queues. Reassess further city levels, broader tiers and a fifth march afterward.
+Review the next phase when TC 20 is complete, the main march can field its full healthy Advanced Archer capacity, and gathering can maintain useful queues plus ordinary combat/recovery. Review further city levels, broader tiers and a fifth march then.
 
-## Next session
+## Priorities — what to advance next
 
-1. Keep Mulan → Josephine → Attila ready for eligible archer calls. Check their actual assignment and available troops before committing to a call.
-2. Check Derrick 25 → Rani 25 → Kaso 25 in march 4; use enough archers for the chosen gathering load while preserving combat readiness.
-3. Keep gathering productive; assign returning teams by the next priced purchase and planned inventory use. Fixed stone items can cover immediate costs without waiting for open-bank stone.
-4. Finish paid Advanced Archers using research speedups after available help, collect it, then start the economy queue and a funded useful promotion batch. Use building items on the prerequisite branch delaying TC 19; verify the paid Embassy target first.
-5. Price the next city/research purchase and recovery before opening packs. TC 19 requires 3.8M each plus remaining Embassy/Tavern/Walls prerequisites; allocate fixed items and shared choice chests once across the unfinished route. Fund the remaining route and recovery before acceleration.
+**Start with the first unfinished step whose budget or queue competes with your proposed purchase.** Fund that step before lower-priority work using the same resources. A higher step waiting on its own timer does not stop useful affordable work in another queue. Before spending shared resources, earmark the selected next purchase, its missing prerequisites and recovery; do not promise the same packs to two projects.
+
+1. **Protect productive gathering and recovery.** Keep the three permanent economy teams gathering with useful troop loads. Check healthy troops and the actual healing bill before fighting or committing resources. **Budget:** shared wood, food, stone and gold, plus healing items. **Done when:** the planned activity leaves the teams productive and its recovery affordable. Recheck this condition before each major purchase; reduce optional fighting if it fails.
+2. **Finish the paid Advanced Archers unlock.** Apply available alliance help, use research speedups to finish and collect the research. **Budget:** research speedups; the running research bill is already paid. Preserve universal speedups. **Done when:** Advanced Archers are collected and a useful promotion batch is priced. Do not wait for the entire city route to finish before collecting this benefit.
+3. **Put the unlocked tier to work.** Fund the first useful Advanced Archer promotion batch, retaining gathering troops and recovery. **Budget:** the batch’s actual resource bill and training queue; training speedups only when an earlier usable batch serves a real objective. **Done when:** that batch is healthy and available to Mulan/Josephine/Attila. Continue filling the march in affordable batches alongside the city route; do not spend the whole construction budget merely to fill it immediately.
+4. **Fund the next city gate and permanent speed research together.** Collect the paid Embassy job and verify its resulting level. Follow every missing Embassy level through 18, plus Tavern 18 → Walls 18 → TC 19. In the University, complete Research Speed 1 to 5, then Building Speed 1 to 5. **Budget:** shared resources, fixed packs, the shared choice-chest pool, building and research speedups. When the next city gate and research cannot both be funded, fund the city gate first and research next; if the gate is already paid and running, use the free research queue when its bill and recovery fit. **Done when:** TC 19 and both speed researches are complete. Price the full unfinished city route before accelerating; use specialized speedups after help when the next useful purchase is funded.
+5. **Build sustainable army strength while advancing to TC 20.** Continue Tavern 19 → Walls 19 and one House 19 → University 19, including missing levels, then TC 20. Follow Research order below for stone/gold gathering and Archer health, defense and attack. **Budget:** shared city, research and troop resources. Fund the next critical city gate first when bills compete; bring a gathering research forward when that resource repeatedly blocks it, or Archer survival forward when ordinary combat losses prevent recovery. Pause optional fighting before spending away the city route. **Done when:** TC 20, the full healthy Advanced Archer main march and sustainable recovery are achieved.
+6. **Release shared resources to targeted secondary improvements.** Choose one recurring Island or alliance blocker with a concrete reward or useful role; improve its permanent team without displacing gathering skills, heroes or equipment. **Budget:** only resources left after the selected higher purchases and recovery, plus the relevant hero or equipment materials. **Done when:** the chosen blocker is resolved or the next upgrade no longer offers worthwhile value. Review before buying another milestone; do not equalize every hero or troop class.
+
+### Advance alongside the spending order
+
+- **Earned hero XP:** develop Mulan toward 50 as a review checkpoint, then useful active supports and a targeted secondary Island team. XP books do not spend the city resource budget; city construction is not a reason to freeze all hero levels.
+- **Hero materials:** compare active main-team skill gains before reserves; use hero-specific medals only for useful active steps. Shared skill points, scrolls and universal medals each need their own recipient decision. A resource component in the purchase must still pass the spending order above.
+- **Forge and gems:** finish the occupied job, then Eagle Eye → Mulan with the freed Buckskin Hat → Attila, Lion Helmet → Darius, and Laurel Crown → Joan. These compete for forging materials and queue time, not the research queue. Prioritize Mulan’s new defense-gem socket and Josephine’s healing chest; check any enhancement resource bill before spending. Preserve removed useful gear and all permanent teams.
+- **Alliance and PvE:** give helps, claim earned rewards, make affordable marked resource donations, use natural stamina and free attempts, and work on a specific affordable blocker. Donation resources and combat healing still compete with the city and army plan.
+- **Queues and gathering:** keep useful funded construction, research and training working concurrently. Assign returning gatherers to the next purchase’s remaining shortage; use fixed packs before choice chests. Open only the needed amount immediately before purchase.
+
+### When to change the order
+
+**A confirmed deadline may temporarily take priority.** Before redirecting resources for an alliance objective or event, name the attainable reward, exact deadline, extra cost and higher-priority purchase it will delay. Proceed only when the reward or alliance need justifies that delay, while retaining recovery and the coin reserve. Stop at the chosen reward; resume the first unfinished normal step afterward.
+
+Without a confirmed season notice, keep permanent growth moving. Check local expiry rules before spending seasonal currency, and price an attainable role before funding a new seasonal hero or system. An announcement, red dot or power increase alone does not change this order.
+
+**If blocked:** identify the missing resource, queue or prerequisite; gather, use appropriately allocated items or complete that dependency. Continue independent work above. Do not replace a blocked useful purchase with an unrelated upgrade simply to spend materials.
 
 ## Construction order
 

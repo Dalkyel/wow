@@ -31,9 +31,9 @@ Resource items, combined totals, shared choice chests, stamina and all six speed
 |Town Center 18|Complete; TC 19 preview only, not started|Not applicable|Not applicable|
 |Advanced Archers|0/1; research running, paid; not yet unlocked|1d 07:19:10|Not shown|
 |Archer production|Current queue not reopened; completed stock is recorded below|Unknown|Not shown|
-|Forge, unnamed hood item|Last observed running; not reopened; item level/stats not shown|00:35:56|Not shown|
+|Forge, unnamed Rare Swordsmen chest item|Running and paid; exact name not opened|01:38:49|Not shown|
 
-TC 18 is complete. Walls are 17 and Embassy 13; the Embassy upgrade is running and paid, but its immediate target is unconfirmed. The displayed18 is the final TC19 requirement, not proof of a direct13→18 job. Market16 and Hospital15 retain their last observations. Stable is at least17 by the completedTC18 gate; its prior level11 timer is superseded. Advanced Archers research is running; Archers’ Health1 rank4 and Attack2 rank3 are complete. One Quarry17 and Tavern17 are researched prerequisites implied by completed gates, not directly refreshed level panels. University and Archery Range exact levels remain unrefreshed; do not assign a specific gate from the research start alone. House and forge are not reopened.
+TC 18 is complete. Walls are 17 and Embassy 13; the Embassy upgrade is running and paid, but its immediate target is unconfirmed. The displayed18 is the final TC19 requirement, not proof of a direct13→18 job. Market16 and Hospital15 retain their last observations. Stable is at least17 by the completedTC18 gate; its prior level11 timer is superseded. Advanced Archers research is running; Archers’ Health1 rank4 and Attack2 rank3 are complete. One Quarry17 and Tavern17 are researched prerequisites implied by completed gates, not directly refreshed level panels. University and Archery Range exact levels remain unrefreshed; do not assign a specific gate from the research start alone. House is not reopened. Forge now shows an unnamed Rare Swordsmen chest job; exact name remains unknown.
 
 ## Next construction requirements
 
@@ -608,3 +608,22 @@ User reports no season notice is shown yet. Empire #499’s current named season
 Luki is owned at 1/75, XP 0/500, individual capacity 400, zero completed stars and no quantified partial progress. Skills 1/1/locked/locked; Wilderness Survival and Long Volley names from the existing hero reference, current effects/prices unopened. Both customizable slots locked, talents locked until 20, all four gear slots empty. Epic Archer Marshal, Attack/Active roles. Shared skill points 68.1K is the latest global balance, not an additional hero-specific pool. Hero medals, Advance quote, acquisition method and material stock unshown.
 
 Keep as an unassigned reserve while the established four marches develop. Archer compatibility alone does not establish superiority over their developed heroes; define a useful permanent job and inspect signature effect/cost before new investment. No new level, spending, dispatch, season change or hero reset inferred. Other locked 0/10 portraits remain unowned previews.
+
+
+## Current unequipped gems
+
+Vault shows three gem entries, five gems total: Strategy – Unit Defense blue ×1, all unit types’ defense +0.9%; Tactic – Healing blue ×1, hero’s recovery effect +0.7%; Strategy – Unit Attack gray ×3, all unit types’ attack +0.4% each. The displayed 3 is entry/type count, not total individual gem count. Helmet/boots compatibility icons shown for Strategy gems; chest/boots for Healing. Exact rarity labels, labelled gem levels, fusion recipe/result/cost and any removal fee unshown. No inlay or fusion executed. All current main-team gear was last recorded at 1/40; no unlocked socket is established by this vault screen.
+
+Recommended allocation: defense to Mulan’s Eagle Eye Forehead Protector after forging and equipping it, healing to Josephine’s Grizzly Chest Armor, using a suitable first socket after inspecting its level/material gate. Published first sockets are level10, helmet Strategy and chest Tactics; client decides. Keep matching gear, do not upgrade Attila’s mismatched Cavalry hood just to use a gem. Attack gems can fill later compatible helmets on Josephine and Attila after his Archer replacement, with remaining copy held for coverage or a useful priced fusion. Do not assume Strategy category means Strategy-stat heroes only: these attack/defense lines apply to unit types. Healing is combat recovery effect, not Hospital queue speed. No troop-benefit stacking formula or exact strength improvement inferred.
+
+## Current Epic headpiece forge recipes
+
+|Recipe preview|Base active effect|Blueprint / Meteorite requirement|Duration|
+|---|---|---|---|
+|Eagle Eye Forehead Protector, Epic Archer head, 1/60, zero completed stars|Archers’ defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+|Lion Helmet, Epic Cavalry head, 1/60, zero completed stars|Cavalry’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+|Laurel Crown, Epic Swordsmen head, 1/60, zero completed stars|Swordsmen’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+
+Shared Iron Meteorite stock 3.63K, counted once across previews. All three consume 1,200, leaving approximately 2.43K before other spending; three sequential new jobs total 15:15:15. Health, unit capacity and counter damage reduction lines are locked on all three. Existing paid queue shows an unnamed Rare Swordsmen chest item with 01:38:49 remaining; no exact item name or completion inferred. Other queue slots show Blacksmith 18/21/24 locks, not a current building-level observation. Auto Dismantle settings are unopened. No forge, collection, enhancement, inlay or equipment replacement confirmed. Current equipped inventory remains unchanged.
+
+Recommended order: Eagle Eye to Mulan, freed Buckskin Hat permanently to Attila; Lion Helmet to Darius; Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Finish the paid queue or use specialized forging speedups if useful; no coin/universal spending required.

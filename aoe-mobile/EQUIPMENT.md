@@ -74,7 +74,7 @@ Separate troop-stat gems, hero-attribute gems and skill-channel gems. Match the 
 
 For skill gems, use the actual skill classification: normal attack, secondary strike, active, passive, turn-based and recovery are not interchangeable. Prefer applicable secondary-strike or normal-attack effects for the corresponding damage plan; healing effects are a separate consideration for Josephine. Do not pay for an assumed squad-wide multiplier from a wearer-only line. Keep ordinary socket upgrades ahead of expensive fusion, smelting or resonance chases. Fill useful sockets before sacrificing several usable gems to one upgrade unless the preview clearly makes that worthwhile.
 
-A spare gathering-speed gem can be useful on an economy assignment. Do not remove combat effects merely to improve an occasional gathering trip. No exact gem inventory, guaranteed fusion outcome, transfer fee or per-hero optimized gem array has been established for this account.
+A spare gathering-speed gem can be useful on an economy assignment. Do not remove combat effects merely to improve an occasional gathering trip. Current owned gem stock and the next allocation are below; guaranteed fusion outcome, transfer fee and an optimized gem array remain unestablished.
 
 ## Signet rings: choose the effect before the color
 
@@ -196,3 +196,28 @@ All four gear slots empty. Axel is an unused developed reserve; keep gear on the
 ## Unlevelled reserves current coverage
 
 Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan and Luki all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
+
+
+## Current gems — next allocation
+
+|Owned gem|Quantity / visible effect|Recommended use|
+|---|---|---|
+|Strategy – Unit Defense, blue|1; all unit types’ defense +0.9%|Mulan’s Eagle Eye Forehead Protector after forging/equipping, first compatible socket; freed Buckskin Hat to Attila.|
+|Tactic – Healing, blue|1; hero’s recovery effect +0.7%|Josephine’s matching Grizzly Chest Armor, supporting her active Warcry recovery.|
+|Strategy – Unit Attack, gray|3; all unit types’ attack +0.4% each|Later matching helmets on Josephine and Attila after Archer coverage correction; preserve the third copy until coverage or a useful fusion is priced.|
+
+First gem project: inspect Mulan head and Josephine chest prices/socket gates, then improve one useful piece toward 10 and inlay its compatible gem when normal editing permits. This supersedes a hands-first socket default for these actual owned gems: hands’ first socket is Hero, not Strategy/Tactics. Hands upgrades can still supply their own primary stats. Avoid upgrading every slot or Attila’s mismatched Cavalry hood merely to socket a gem. Published socket1 at10 accepts Strategy on helmet, Hero on hands/boots, Tactics on chest; later boots family differs. Client’s actual lock/family is decisive, with rarity-specific later gates unconfirmed.
+
+Strategy is a gem category, not a requirement for a Tactician hero; all-unit attack/defense suit the Archer formation. Healing affects the wearing hero’s recovery effect and is appropriate to Josephine’s active recovery, not Hospital speed or Mulan simply because she commands. Preserve scarce usable coverage before fusion; inspect exact input count, output effect/type and costs before consuming gems. Current3graycopies do not establish an offered fusion or guaranteed output. No smelting/Composite/Resonance project, fee or completed inlay inferred.
+
+## Current Epic headpiece forge recipes
+
+|Recipe preview|Base active effect|Blueprint / Meteorite requirement|Duration|
+|---|---|---|---|
+|Eagle Eye Forehead Protector, Epic Archer head, 1/60, zero completed stars|Archers’ defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+|Lion Helmet, Epic Cavalry head, 1/60, zero completed stars|Cavalry’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+|Laurel Crown, Epic Swordsmen head, 1/60, zero completed stars|Swordsmen’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+
+Shared Iron Meteorite stock 3.63K, counted once across previews. All three consume 1,200, leaving approximately 2.43K before other spending; three sequential new jobs total 15:15:15. Health, unit capacity and counter damage reduction lines are locked on all three. Existing paid queue shows an unnamed Rare Swordsmen chest item with 01:38:49 remaining; no exact item name or completion inferred. Other queue slots show Blacksmith 18/21/24 locks, not a current building-level observation. Auto Dismantle settings are unopened. No forge, collection, enhancement, inlay or equipment replacement confirmed. Current equipped inventory remains unchanged.
+
+Recommended order: Eagle Eye to Mulan, freed Buckskin Hat permanently to Attila; Lion Helmet to Darius; Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Finish the paid queue or use specialized forging speedups if useful; no coin/universal spending required.

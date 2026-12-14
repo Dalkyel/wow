@@ -1,6 +1,6 @@
 # Cheat sheets
 
-Quick policies for the current Governor plan. Every inventory is shared across its eligible heroes or queues; a saved balance is not a promise that it remains unspent.
+Quick policies for the current Governor plan. Use [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) to settle competing purchases; these tables explain how to spend each budget after choosing the next action. Every inventory is shared across its eligible heroes or queues; a saved balance is not a promise that it remains unspent.
 
 ## Inventory — spend, save and release rules
 
@@ -169,3 +169,23 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
 |Season currency|Check expiry/conversion; claim earned rewards and spend confirmed expiring currency usefully before its deadline.|
 |New season heroes/systems|Confirm local eligibility, free acquisition path, useful milestone and permanent role before spending.|
+
+
+## Owned gems — allocation reference
+
+|Gem|Next use|
+|---|---|
+|Strategy – Unit Defense|Mulan’s forged Eagle Eye Forehead Protector; inspect the level 10 gate and cost. Pass her freed Buckskin Hat to Attila.|
+|Tactic – Healing|Josephine’s Grizzly Chest Armor, compatible Tactics socket; combat recovery, not Hospital speed.|
+|Strategy – Unit Attack|Keep for matching main-team helmets as useful sockets open; correct Attila’s Archer coverage first.|
+|Fuse|Prioritize useful coverage; inspect inputs, output and cost before sacrificing copies.|
+
+## Epic headpiece forge order
+
+|Order / piece|Permanent recipient and next action|
+|---|---|
+|1. Eagle Eye Forehead Protector|Mulan; pass her freed Buckskin Hat to Attila. Prioritize Eagle Eye’s first compatible defense-gem socket.|
+|2. Lion Helmet|Darius; replace the Pikemen hat in the Cavalry formation.|
+|3. Laurel Crown|Joan; replace the Pikemen hat in the Swordsmen formation.|
+|Forge spending|400 Iron Meteorite and one named blueprint per piece; 1,200 total. Finish the occupied job, use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
+|Enhancement|One useful socket milestone first; locked health/capacity/counter lines need star unlocks. Do not buy duplicates or max all three immediately.|

@@ -15,12 +15,9 @@ Complete these four conditions to finish this phase:
 
 ## Start here — your next session
 
-1. Finish the paid Advanced Archers research using research speedups after available help, then collect it. Its remaining time is covered by specialized items; keep universal items for later. T3 remains the working force until collection.
-2. Check the first useful promotion batch’s resource/time quote and preserve gathering loads plus healing. Build toward the main march’s displayed capacity gradually.
-3. Collect the paid Embassy step when complete; finish missing Embassy levels through 18 and Tavern 18 → Walls 18, then start TC 19 when its whole remaining route is funded.
-4. Keep Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Archers gathering. Keep their allocations intact for concurrent Island play.
-5. Use earned hero XP toward Mulan 50; keep active supports growing and buy one useful skill/talent improvement for the actual blocker. Price Josephine’s next ordinary Infuriation gain before committing skill points.
-6. Once TC 19 completes, finish Tavern 19 → Walls 19 and one House 19 → University 19, including every missing intermediate level, then fund TC 20. Keep early permanent speed research moving when its queue is free.
+Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before spending. It is the single order for competing city, army, research, hero, Alliance and PvE purchases, with budgets, completion conditions and deadline exceptions. The development sections below explain each route after that order selects the next action.
+
+Keep gathering and useful funded queues active while following it. Earned hero XP, compatible helmet forging and free activities can advance alongside the shared-resource plan; check any resource component before committing. Preserve all permanent teams and the recovery budget.
 
 ## Civilization — advance from Town Center 18
 
@@ -301,7 +298,7 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Equipment and talents — build one useful Archer set across the trio
 
-1. **Use owned Archer equipment before forging.** Return the relevant march if editing is blocked. Inspect names, unit icons and active bonuses in the vault; read the forged hood after collection. Keep Mulan's working Archer coverage and retain Josephine's complete Archer set and a compatible spare Archer set for Attila. Do not assume a pictured blueprint guarantees its exact output. Attila’s Cavalry bonuses do not help this Archer formation: use owned spare Archer pieces first, then price a useful matching replacement if needed. Keep other established teams equipped and retain the removed pieces for compatible use; no extra Cavalry enhancement for this role.
+1. **Forge Eagle Eye Forehead Protector for Mulan first.** Finish the occupied forge job, then craft the named Epic Archer headpiece. Equip it at a normal editing opportunity and permanently pass Mulan’s freed Buckskin Hat to Attila, replacing his mismatched Cavalry hood. Keep Josephine’s complete Archer set and preserve productive trips; no forced recall or borrowing. Retain the removed Cavalry hood for compatible use.
 2. **Use accessible Epic Archer pieces as the working upgrade path.** Keep compatible Rare pieces useful in the meantime; equip a worthwhile earned Legendary when its active benefit and cost justify it. Build coverage across the trio before heavily developing one hero, and keep the next city prerequisite and recovery funded.
 3. **Choose offense or survival deliberately.** For a damage shortage, compare Josephine's hand/boot upgrades and applicable offensive lines. For repeated wounds, bring head/chest coverage and relevant health/defense effects forward. Match Might to Mulan's follow-ups and Josephine's Warcry; do not choose Armor merely because she recovers units or assume Might increases Attila's support activation chance.
 4. **Buy one useful equipment milestone.** For Mulan offense, compare Hunter Gauntlets and Hare Boots by the next cost and usable socket; no replacement chest is needed for basic coverage. First consider level 10 on a chosen piece when its socket can accept an owned useful gem. Inspect later socket locks and the next rank's actual price; do not automatically max every item. Advance only for a relevant newly unlocked line, preserving the required duplicate and materials. Extra capacity is useful only when you can field and heal the additional troops.
@@ -313,6 +310,25 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 10. **Keep Attila’s support talent route.** His completed Commander’s Damage and Field Battle XP nodes need no more points. Preserve Mastery, Intrepid Warrior and Damage Reduction. Before his next talent purchase, read the connected branch tooltips and choose a useful commander-damage or troop-survival effect against the next reachable milestone; no reset or march change.
 
 **Move on when:** the complete combat sets are retained, the next equipment purchase unlocks a usable benefit, and city progression plus healing remain affordable.
+
+### Forge the matching Epic headpieces
+
+1. Finish the existing forge job; keep its resulting item until its name and useful recipient are checked. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
+2. Forge **Eagle Eye Forehead Protector → Mulan**. Move her freed Buckskin Hat permanently to Attila, correcting his Archer head coverage.
+3. Forge **Lion Helmet → Darius**, replacing his mismatched Pikemen headpiece in the Cavalry team.
+4. Forge **Laurel Crown → Joan**, replacing her mismatched Pikemen headpiece in the Swordsmen team.
+5. Each recipe costs its named blueprint and 400 Iron Meteorite: budget 1,200 for the three. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
+6. Prioritize Mulan’s new headpiece toward a useful first socket; keep Josephine’s healing-chest project next. Health, capacity and counter-damage reduction require their displayed star unlocks; forging alone does not activate those locked lines. Make permanent equipment edits at normal opportunities without interrupting productive trips.
+
+**Move on when:** all three crafted pieces have useful permanent recipients, Attila has the freed Archer hat, and the next enhancement or gem purchase unlocks a useful effect at an acceptable cost.
+
+### Gems — use the owned effects on the main team
+
+1. **First defensive socket:** forge and equip Eagle Eye Forehead Protector on Mulan, then inspect its level 10 socket gate and upgrade price for Strategy – Unit Defense. Pass her freed Buckskin Hat to Attila; develop that matching Archer helmet for an attack gem later. Avoid deeper investment in Mulan’s Rare hat before this replacement.
+2. **First healing socket:** inspect Josephine’s Grizzly Chest Armor; develop its compatible Tactics socket toward level 10 and inlay Tactic – Healing. This improves her recovery effect; it does not shorten Hospital healing queues.
+3. **Keep the attack gems for useful coverage.** Use compatible Strategy sockets on Josephine’s helmet and Attila’s eventual matching Archer helmet as those pieces develop. Preserve remaining copies until another useful socket or a worthwhile fusion is available. Do not upgrade Attila’s Cavalry hood for this purpose.
+4. Open the actual item’s socket panel before leveling: the first helmet socket takes Strategy, chest takes Tactics, while first hands/boots take Hero. For these owned gems, head/chest socket projects take precedence over upgrading hands solely to create an unusable socket. Ordinary hands upgrades still give their own stats.
+5. Inspect the Fuse preview before consuming any gems. Prefer useful socket coverage first; confirm exact inputs, output and cost. Keep smelting and resonance as later systems, and preserve all four permanent teams and productive trips.
 
 ### Gathering supports — fill slots for a useful bonus
 
