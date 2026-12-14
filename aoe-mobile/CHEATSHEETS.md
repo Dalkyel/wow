@@ -199,3 +199,14 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Skill scrolls|Compare the next applicable equipped-skill Advance.|Keep separate from ordinary skill levels and hero medals.|
 |Mulan medals|Progress toward Rank III with earned specific medals.|Price the whole remaining rank before assigning universal Legendary medals.|
 |Forge materials|Hunter Gauntlets toward 10; Hare Boots if better live value.|Other offensive piece next, or head/chest first when survival limits progress.|
+
+
+## After TC 18 — the next finish line
+
+|Priority|Target / completion|
+|---|---|
+|Immediate army milestone|Collect Advanced Archers when complete and field an affordable first promotion batch.|
+|City checkpoint|TC 19 through Embassy/Tavern/Walls, then TC 20 through House/University and Tavern/Walls; include all missing prerequisites.|
+|Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
+|Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
+|Phase complete|TC 20, field-ready main army and an economy that maintains useful queues plus recovery.|

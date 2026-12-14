@@ -1,21 +1,30 @@
 # Dalkyel’s Governor strategy
 
-Build a sustainable **four-march Governor**: one coordinated archer core, three productive gathering teams that also support three full Island Tactics formations, useful city and research queues, and affordable alliance participation. **Advance toward Town Center 19** through the Embassy and Tavern/Walls branches without starving recovery. Stay free-to-play and preserve **6,000 Empire Coins**.
+**Your next phase goal: reach Town Center 20 with a field-ready Advanced Archer march.** Use Mulan → Josephine → Attila as the main army, keep the other three permanent teams gathering, and develop three intact teams for Island. TC 19 is the next construction step; TC 20 is the review checkpoint. Stay free-to-play and preserve 6,000 Empire Coins.
+
+## Next goal — TC 20 and a usable Advanced Archer army
+
+Complete these four conditions to finish this phase:
+
+1. **Town Center 20 is complete.** Build the full TC 19 route first, then the House/University and Tavern/Walls branches for TC 20. Skip completed and already-paid steps; do not equalize unrelated buildings.
+2. **Mulan/Josephine/Attila can field a full healthy Advanced Archer march.** Collect the paid research when complete, then promote in affordable batches toward the march’s current displayed capacity. Keep the other teams’ gathering loads and a real healing reserve funded. An unlocked tier alone does not complete this goal.
+3. **The economy supports the army.** The other three permanent marches keep gathering, useful construction/research can continue, and an ordinary combat/healing cycle does not repeatedly force the city queues idle. Do not spend the recovery reserve merely to fill the troop bar sooner.
+4. **Hero development has a clear next checkpoint.** Use earned XP toward Mulan 50, then review connected talents and the next useful skill option; continue Josephine/Attila and targeted secondary-team growth alongside her. Level 50 is a planning checkpoint, not a new skill-unlock claim or a stopping cap. Keep the three complete Island teams progressing without changing their gathering loadouts.
+
+**First finish line:** collect Advanced Archers and field the first useful promotion batch. **Phase finish line:** TC 20 plus a full healthy Advanced Archer main march and an economy that can maintain it. Review the next city/research expansion then; do not automatically start every troop class or a fifth march.
 
 ## Start here — your next session
 
-1. **Keep the combat trio ready for alliance calls.** Use Mulan → Josephine → Attila with T3 archers; check its actual assignment before recalling or reallocating troops.
-2. **Keep three gathering teams working around combat duties.** Use Derrick → Rani → Kaso with archers, Darius/Narses/Diao Chan with cavalry, and Cleopatra/Nino/Joan with swords. Check their current assignments; fill only the load needed for a suitable node, save and dispatch idle teams.
-3. **Collect Advanced Archers when its paid research completes.** Prepare an affordable promotion batch; do not purchase the unlock or Attack 2 rank 3 again.
-4. **Derrick 25 with Efficient Harvest 10 is ready.** Keep him paired with Rani using archers for march 4. Kaso 25 with Rapid Gathering 10 is now equipped as the third hero; continue developing this established team as XP becomes available.
-5. **Keep the selected hero allocation.** All four established trios are gathering. Keep Joan as Cleopatra/Nino’s third support with swords; keep the working Derrick/Rani/Kaso trio. Keep Diao Chan as Darius/Narses’s third cavalry support; retain her equipped gathering skills while continuing useful hero development.
-6. **Fund the next purchase and healing before accelerating more queues.** TC 19 requires 3.8M each resource plus remaining Embassy and Tavern/Walls purchases and recovery. Price the remaining packs, prerequisite upgrades and recovery before declaring the route funded or accelerating. Claim free rewards, spend natural stamina efficiently and send returning gatherers to the actual shortage.
-
-**Move on when:** useful third heroes fill the selected formations, three gathering teams remain productive, and the next useful research and construction purchases can be paid without consuming the recovery budget.
+1. Check the paid Advanced Archers research; collect only when complete. Keep T3 as the working force until the tier is actually available.
+2. Check the first useful promotion batch’s resource/time quote and preserve gathering loads plus healing. Build toward the main march’s displayed capacity gradually.
+3. Collect the paid Embassy step when complete; finish missing Embassy levels through 18 and Tavern 18 → Walls 18, then start TC 19 when its whole remaining route is funded.
+4. Keep Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Archers gathering. Keep their allocations intact for concurrent Island play.
+5. Use earned hero XP toward Mulan 50; keep active supports growing and buy one useful skill/talent improvement for the actual blocker. Price Josephine’s next ordinary Infuriation gain before committing skill points.
+6. Once TC 19 completes, finish Tavern 19 → Walls 19 and one House 19 → University 19, including every missing intermediate level, then fund TC 20. Keep early permanent speed research moving when its queue is free.
 
 ## Civilization — advance from Town Center 18
 
-1. **Work toward TC 19.** The TC 18 milestone is finished; skip its Quarry/Stable prerequisite work. Keep the third-hero teams intact and productive.
+1. **Work toward TC 20 through TC 19.** The TC 18 milestone is finished; skip its Quarry/Stable prerequisite work. Keep the third-hero teams intact and productive.
 2. **Collect the paid Embassy step when complete.** Check its actual target; the TC requirement of 18 is the final gate, not a direct multi-level upgrade. Do not buy the running step again.
 3. **Continue Embassy through every missing level to 18.** Follow the detailed sequence below. In parallel, finish Tavern 18 before Walls 18 where construction queues and funding allow.
 4. **Fund TC 19 as a complete route.** Include missing Embassy, Tavern and Walls levels plus 3.8M each resource for TC itself and recovery. Recheck packs before claiming affordability.
@@ -76,7 +85,18 @@ Advanced Archers research is paid and running. Keep T3 Archers as the working fo
 
 **Move on when:** the tier is collected, a useful affordable promotion batch can field it, and construction/recovery remain funded. The fifth-march route still needs broader troop unlocks and waits for a justified expansion.
 
-## Heroes — develop the established trio
+## Heroes development
+
+### Permanent march allocation
+
+|March|Recommended formation|Next action|
+|---|---|---|
+|Combat|Mulan → Josephine → Attila, archers.|Check the assigned troops and rally requirements before dispatch.|
+|Gathering 1|Darius/Narses/Diao Chan, cavalry.|Use available cavalry for the required node load.|
+|Gathering 2 / Island swords|Cleopatra/Nino/Joan, swords.|Fill the third slot with developed Joan; keep gathering active during Island.|
+|Gathering 3|Derrick/Rani/Kaso, archers.|Check its current load and job before adding scarce available archers.|
+
+### Main Archer team — Mulan, Josephine and Attila
 
 **Recommended default with the third slot available: Mulan → Josephine → Attila, with archers.** All three support the same unit/style plan. Attila supplies all-hero double attacks; both Mulan’s follow-ups and Josephine’s damage/recovery benefit from normal attacks. Josephine’s three completed stars and Warcry 10 are substantial current investment.
 
@@ -90,7 +110,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 **Move on when:** the trio is deployed successfully, gathering coverage remains intact, and its recovery cost supports the activities you actually play.
 
-## Hero spending — the next useful upgrades
+### Hero spending — the next useful upgrades
 
 1. **Spend earned hero XP on the established marches.** XP tomes are a separate budget from wood, food, stone and gold. Do not freeze the main trio or the active secondary heroes at their current levels to save for TC 19. There is no named replacement hero currently worth banking all their XP for. Keep natural tribe XP flowing to the heroes you use.
 2. **Improve Josephine’s equipped Infuriation next.** Buy one useful ordinary rank using its current quote, then compare the next gain with Warcry’s damage/recovery improvement. Keep Sunder and Infuriation equipped; both slots are configured. Skill points and any skill acquisition requirements are a separate budget; leveling does not require maxing the new skill immediately. Continue the main Archer trio and strengthen the weakest secondary Island march, keeping Joan and the established gathering cores in place. Choose the next affordable level, useful talent or skill unlock; ordinary attribute and capacity growth also count. Do not automatically level every hero equally or stop all progress until a distant milestone is fully funded.
@@ -102,102 +122,23 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 **Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the specific material purchase competes with a higher-priority use of that same material. Earned XP books do not consume the city resource budget. No universal skill level 5, 10 or 15 target applies.
 
-## Darius — improve the permanent Cavalry team
+### Mulan advancement — level, talents, skills and gear
 
-1. Keep Darius → Narses → Diao Chan together with Cavalry and retain Efficient Harvest. Continue useful earned-XP development for this recurring gathering/Island team; level 25 is not a permanent cap.
-2. Use his next available talent point on Gathering Speed, 1/2 → 2/2, after checking the offered gain. Preserve Military Tactics Mastery and the economy route; inspect the continuation afterward.
-3. Keep Furry Boots. Replace Simple Straw Hat, Linen Gloves and Cotton Top with compatible owned spare Cavalry pieces when normal editing permits. Their Pikemen bonuses do not serve this team. Preserve other marches and gathering trips; no full-set purchase solely for gathering.
-4. Compare a useful signature improvement if this team blocks Island progress. Price medals separately toward a complete useful rank effect; do not mistake a single advancement step for the full Rank II cost.
-
-## Narses — strengthen the permanent Cavalry support
-
-1. Keep Rapid Gathering equipped in Darius → Narses → Diao Chan Cavalry. Continue useful earned-XP leveling for attributes, capacity and reachable talents; level 25 is not a cap.
-2. Preserve Military Tactics Mastery and completed Gathering Speed. Read the next connected talent’s effect and gate before spending a future point; no reset or additional point in the completed node.
-3. Keep Woolen Hood and fill hands, chest and boots with useful owned spare Cavalry pieces when editing normally permits. Preserve other established teams and productive gathering trips.
-4. If this team blocks Island, compare one useful signature improvement. Keep economy skills equipped, price medals toward a complete useful effect, and inspect the current Rapid Gathering Advance quote separately.
-
-## Diao Chan — keep gathering and improve support durability
-
-1. Keep Diao third in Darius → Narses → Diao Chan Cavalry, with Rapid Gathering and Efficient Harvest equipped. Continue useful earned-XP leveling for attributes, capacity and talents; no automatic level-56 rush.
-2. Keep Northland Gauntlets and Chamois Shirt. Use owned spare Cavalry head/boot replacements for Buckskin Hat/Hare Boots at normal editing opportunities, preserving other teams and gathering trips.
-3. Preserve the current talent route. For her next available point, compare Skill Damage Reduction 1/2 → 2/2 with the next reachable gathering benefit, checking the actual gain. Favor the damage reduction when skill damage is the Island survival problem. Gathering Defense applies while gathering; personal Skill Damage does not establish a boost to gathering speed.
-4. Keep hero-specific medals toward a complete useful load milestone, checking the full remaining rank cost first. Improve load only when carrying capacity limits trips. Compare skill Advances separately by current effect and scroll quote; keep both gathering skills in place.
-
-## Cleopatra — grow the permanent Swordsmen team
-
-1. Keep Cleopatra → Nino → Joan with Swordsmen and Efficient Harvest equipped. Continue useful earned-XP leveling; the gathering unlock is complete, but level 25 is not a cap.
-2. Keep her complete matching Swordsmen set. Compare a defensive enhancement when survival blocks Island, or an offensive hand/boot enhancement when damage does; price one useful gain without stripping another team.
-3. Preserve Military Tactics Mastery and completed Gathering Speed. Inspect the connected talent effects and gates before the next point; no reset or extra point in the completed node.
-4. Compare one useful Mesmerization improvement when this team needs combat help. Keep medals toward a fully priced useful rank effect, and inspect Efficient Harvest’s current Advance quote separately. Preserve the gathering skill and permanent team throughout.
-
-## Nino — develop the permanent Swordsmen support
-
-1. Keep Nino with Cleopatra and Joan using Swordsmen and Rapid Gathering equipped. Continue useful earned-XP growth; level 25 is not a permanent cap.
-2. Keep Linen Kerchief and Sennit Bracer. Fill empty chest/boots with useful owned spare Swordsmen gear at normal editing opportunities, preserving other teams and productive gathering trips.
-3. Preserve Mastery and completed Gathering Speed. Inspect the next connected talent’s effect and gate before spending a future point; no reset or extra point in the completed node.
-4. Compare one useful signature improvement if this team blocks Island. Price a complete useful medal milestone and current Rapid Gathering Advance separately, keeping the economy skill equipped.
-
-## Joan — develop the permanent combat support
-
-1. Keep Joan third with Cleopatra and Nino using Swordsmen. Retain Vigilance and the other heroes’ gathering skills; continue useful earned-XP leveling for support growth.
-2. Use useful owned spare Swordsmen replacements for her Pikemen gear when normal editing permits. The item’s troop bonus follows the fielded troops, so avoid further Pikemen enhancement for this job. Preserve other teams, productive trips and removed gear.
-3. Compare one useful ordinary Vigilance improvement with her next signature improvement if this team blocks Island. Read the actual new effect and cost; the activation header does not guarantee every counterattack or rout.
-4. Preserve Military Tactics Mastery and current combat nodes. Read connected tooltips before the next talent point; no reset. Price a complete useful rank effect before medal spending, and review Mettle only when its actual unlock and acquisition are available.
-
-## Derrick — strengthen the fourth Archer team
-
-1. Keep Derrick → Rani → Kaso Archers intact with Efficient Harvest equipped. Continue useful earned XP for their gathering and Island roles; level 25 is not a development cap.
-2. Retain Grizzly Chest Armor. Use owned spare Archer head, hands and boots in place of Swordsmen pieces at normal editing opportunities; preserve other teams, gathering trips and removed gear.
-3. Keep completed Gathering Speed and Military Tactics Mastery. Inspect connected talent names and gates before spending a future point; no reset or extra point into the completed gathering node.
-4. Compare one useful Grace and Blessings improvement for a recurring Island blocker with the other teams’ needs. Check its actual effect and cost, and price Efficient Harvest Advance separately; keep the gathering skill equipped.
-5. Price a complete useful hero-rank milestone before medals. The next partial step does not by itself unlock the rank bonus. Do not rush Windfall or purchase a full gear set solely for gathering.
-
-## Rani — improve the fourth team’s combat support
-
-1. Keep Rani between Derrick and Kaso with Archers; continue useful earned XP for their combined gathering and Island roles.
-2. Retain Buckskin Hat, Hunter Gauntlets and Grizzly Chest Armor. Use useful owned spare Archer boots in place of Furry Boots at a normal editing opportunity, preserving other teams, gathering trips and removed gear.
-3. Compare one useful ordinary Sunder improvement with the next Warrior Queen gain for a recurring Island blocker. Check actual effect, cost and next-hero target scope; avoid an automatic all-skills-to-10 target or Armor Piercer rush.
-4. Keep Military Tactics Mastery, Might Increase and Commander Normal Attack Damage. The commander-targeted talent supports Derrick; inspect connected tooltips before a future point, without resetting.
-5. Check the current full hero-rank milestone and medal bill before spending. Preserve Derrick’s and Kaso’s gathering skills while developing Rani’s combat contribution.
-
-## Kaso — grow the fourth team’s gathering support
-
-1. Keep Kaso third in Derrick → Rani → Kaso Archers with Rapid Gathering equipped. Continue useful earned XP for gathering and recurring Island use; the gathering unlock is not a level cap.
-2. Use useful owned spare Archer gear for empty hands/chest/boots and to replace Woolen Hood at normal editing opportunities. Preserve other teams, productive trips and removed Cavalry gear; do not buy a full set solely for gathering.
-3. Compare one useful Tempered Blade improvement for an actual Island blocker against the other teams’ needs. Check the current effect and cost; price Rapid Gathering Advance separately and retain the gathering skill.
-4. Inspect the connected talent tree before choosing a future point, and check the complete useful hero-rank bill before medals. A partial step does not unlock the full rank bonus. No reset or automatic level-56 push.
-
-## Developed reserves — review Gao, Wu and Axel before another project
-
-1. Keep the four established marches intact while reviewing the unused developed heroes. Gao Meng, Wu Wei and Axel remain available as reserves; do not cycle reserves with Joan between Island attempts.
-2. Before directing new investment into Gao, inspect Bulwark’s current protection/support effect and its next upgrade quote, then identify a specific permanent job. Sword matching alone does not establish an improvement over the developed Joan team.
-3. Inspect Wu Wei’s Tit for Tat effect and scope before proposing a permanent Pike combat job. His Wide Arc rank enhancement applies to that commander skill, so check the intended leader/support position before valuing it.
-4. Check Axel’s Ferocious Chase effect and scope before funding talent or customizable-skill unlocks. Existing signature investment makes him worth assessing, without establishing superiority over an active support.
-5. Keep the reserves’ current skills and any existing talents while reviewing the remaining unused heroes. Prioritize a useful upgrade on an active team unless a reserve has a defined role worth funding; no reset or gear purchase is needed for this review.
-
-## Unlevelled reserves — choose a role before starting a project
-
-1. Continue developing the four established marches. Keep the unused developed heroes and unlevelled reserves available for a defined permanent role.
-2. Before starting a reserve, name the team and problem it will solve, inspect the relevant signature and price the useful level/skill milestone. Rarity or a partially advanced star alone does not establish an improvement over an active support.
-3. Keep Léo’s gathering project optional while the established economy teams work. Do not replace a productive team or rush a reserve’s later skill pool simply because the hero is owned.
-
-## Mulan advancement — level, talents, skills and gear
-
-### First — continue levels and finish the next mapped damage node
+#### First — continue levels and finish the next mapped damage node
 
 1. **Level Mulan to 41 next with earned XP**, then continue toward **50 as the next planning checkpoint**. Use existing tomes and affordable tribe XP; XP is separate from the TC 19 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
 2. **Keep Military Tactics Mastery and Intrepid Warrior.** With the next available talent point, finish **Normal Attack Damage 1/2 → 2/2 on the lower-left connector above Intrepid Warrior**. This is the node below Mastery, not the already-activated upper-left Normal Attack Damage node. Read the offered next-rank effect and activate once; a new hero level does not itself prove a point was awarded.
 3. **Use subsequent points toward the next connected offensive milestone.** Prefer applicable Might, hero or skill damage along the actual route; use only the connecting ranks needed for its gate. At the level-50 checkpoint inspect the lower continuation and any offered **Strength in Numbers** node before committing a route to it. Its availability, exact connections and spent-point gate must come from the current tree; do not spend all points filling optional side nodes first. Continue leveling while that route is being resolved.
 4. **Keep Field Battle XP as the alternative, not the default next point.** Finish its right-side 1/2 → 2/2 only if frequent tribe XP farming is your chosen priority over immediate combat growth. It serves world tribes, not Island damage. Keep the same talent build between Island and gathering; no routine reset.
 
-### In parallel — improve skills and equipment with their own materials
+#### In parallel — improve skills and equipment with their own materials
 
 1. **Retain Armor Piercer and Infuriation.** Keep the normal-attack/Might build. Check Starchaser's next available ordinary level first; buy one useful increase if the current menu permits it and the quote is worthwhile. If it is capped, move on to another active improvement rather than waiting with every hero frozen.
 2. **Price customizable-skill Advance separately.** Compare the offered Armor Piercer and Infuriation improvement using actual scroll cost and effect. Armor Piercer is the first candidate when its armor reduction improves the active matchup; Infuriation is the first candidate when its personal damage/Might gain is more useful or the debuff already has adequate coverage. Do not assume repeated Armor Piercer effects stack, buy an unidentified rank, or replace an equipped skill just because a new one is available.
 3. **Choose Hunter Gauntlets as Mulan's first gear-level project.** Use owned forge materials for a priced level-10 checkpoint; choose Hare Boots instead if their actual upgrade quote gives better value. Inspect the socket at that checkpoint and use an owned compatible offensive gem if available. Then bring the other offensive piece toward the same useful checkpoint. The level-10 target is a manageable improvement step, not a demand to acquire a gem first or a reason to leave useful levels unspent.
 4. **Move Buckskin Hat/Grizzly Chest Armor forward when survival limits progress.** Otherwise retain their current coverage while improving offense. A worthwhile earned Epic Archer replacement can take priority over deeper Rare investment. Keep useful owned pieces on Josephine and Attila; no borrowing their gear for a single Island attempt. Gear purchases use their own materials and live resource quotes, separately from earned hero XP.
 
-### Medium term — Rank III and the next skill-pool checkpoint
+#### Medium term — Rank III and the next skill-pool checkpoint
 
 1. **Direct earned Mulan-specific medals toward Rank III.** Its Starchaser activation enhancement fits the build. Advance through the required steps as her own medals become available; budget each step and the whole remaining route. The next displayed medal bill is one step, not the full star. Reserve universal Legendary medals until the complete remaining rank cost and competing main-team milestones can be compared. Continue XP and talents while medals accumulate.
 2. **After the level-50 review, continue toward 56 for the next skill-pool review.** Her current cap permits this route. Inspect **Furious Charge** and **Weak Spot Attack** as offensive candidates, and compare them with the developed equipped skills using actual acquisition costs and effect levels. Do not buy both automatically. Attila already supplies double-attack support, so do not replace a developed skill with **Double Attack** without checking overlap and uptime. No new skill is assumed owned or equipped merely because Mulan reaches 56.
@@ -205,7 +146,86 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 **Next-session order:** level toward 41 → finish the mapped lower-left Normal Attack Damage rank when a point is available → check one Starchaser improvement → price the first offensive gear checkpoint. Mulan-medal progression runs independently. Use placement and cards with the established teams while these improvements accumulate.
 
-## Equipment and talents — build one useful Archer set across the trio
+### Darius — improve the permanent Cavalry team
+
+1. Keep Darius → Narses → Diao Chan together with Cavalry and retain Efficient Harvest. Continue useful earned-XP development for this recurring gathering/Island team; level 25 is not a permanent cap.
+2. Use his next available talent point on Gathering Speed, 1/2 → 2/2, after checking the offered gain. Preserve Military Tactics Mastery and the economy route; inspect the continuation afterward.
+3. Keep Furry Boots. Replace Simple Straw Hat, Linen Gloves and Cotton Top with compatible owned spare Cavalry pieces when normal editing permits. Their Pikemen bonuses do not serve this team. Preserve other marches and gathering trips; no full-set purchase solely for gathering.
+4. Compare a useful signature improvement if this team blocks Island progress. Price medals separately toward a complete useful rank effect; do not mistake a single advancement step for the full Rank II cost.
+
+### Narses — strengthen the permanent Cavalry support
+
+1. Keep Rapid Gathering equipped in Darius → Narses → Diao Chan Cavalry. Continue useful earned-XP leveling for attributes, capacity and reachable talents; level 25 is not a cap.
+2. Preserve Military Tactics Mastery and completed Gathering Speed. Read the next connected talent’s effect and gate before spending a future point; no reset or additional point in the completed node.
+3. Keep Woolen Hood and fill hands, chest and boots with useful owned spare Cavalry pieces when editing normally permits. Preserve other established teams and productive gathering trips.
+4. If this team blocks Island, compare one useful signature improvement. Keep economy skills equipped, price medals toward a complete useful effect, and inspect the current Rapid Gathering Advance quote separately.
+
+### Diao Chan — keep gathering and improve support durability
+
+1. Keep Diao third in Darius → Narses → Diao Chan Cavalry, with Rapid Gathering and Efficient Harvest equipped. Continue useful earned-XP leveling for attributes, capacity and talents; no automatic level-56 rush.
+2. Keep Northland Gauntlets and Chamois Shirt. Use owned spare Cavalry head/boot replacements for Buckskin Hat/Hare Boots at normal editing opportunities, preserving other teams and gathering trips.
+3. Preserve the current talent route. For her next available point, compare Skill Damage Reduction 1/2 → 2/2 with the next reachable gathering benefit, checking the actual gain. Favor the damage reduction when skill damage is the Island survival problem. Gathering Defense applies while gathering; personal Skill Damage does not establish a boost to gathering speed.
+4. Keep hero-specific medals toward a complete useful load milestone, checking the full remaining rank cost first. Improve load only when carrying capacity limits trips. Compare skill Advances separately by current effect and scroll quote; keep both gathering skills in place.
+
+### Cleopatra — grow the permanent Swordsmen team
+
+1. Keep Cleopatra → Nino → Joan with Swordsmen and Efficient Harvest equipped. Continue useful earned-XP leveling; the gathering unlock is complete, but level 25 is not a cap.
+2. Keep her complete matching Swordsmen set. Compare a defensive enhancement when survival blocks Island, or an offensive hand/boot enhancement when damage does; price one useful gain without stripping another team.
+3. Preserve Military Tactics Mastery and completed Gathering Speed. Inspect the connected talent effects and gates before the next point; no reset or extra point in the completed node.
+4. Compare one useful Mesmerization improvement when this team needs combat help. Keep medals toward a fully priced useful rank effect, and inspect Efficient Harvest’s current Advance quote separately. Preserve the gathering skill and permanent team throughout.
+
+### Nino — develop the permanent Swordsmen support
+
+1. Keep Nino with Cleopatra and Joan using Swordsmen and Rapid Gathering equipped. Continue useful earned-XP growth; level 25 is not a permanent cap.
+2. Keep Linen Kerchief and Sennit Bracer. Fill empty chest/boots with useful owned spare Swordsmen gear at normal editing opportunities, preserving other teams and productive gathering trips.
+3. Preserve Mastery and completed Gathering Speed. Inspect the next connected talent’s effect and gate before spending a future point; no reset or extra point in the completed node.
+4. Compare one useful signature improvement if this team blocks Island. Price a complete useful medal milestone and current Rapid Gathering Advance separately, keeping the economy skill equipped.
+
+### Joan — develop the permanent combat support
+
+1. Keep Joan third with Cleopatra and Nino using Swordsmen. Retain Vigilance and the other heroes’ gathering skills; continue useful earned-XP leveling for support growth.
+2. Use useful owned spare Swordsmen replacements for her Pikemen gear when normal editing permits. The item’s troop bonus follows the fielded troops, so avoid further Pikemen enhancement for this job. Preserve other teams, productive trips and removed gear.
+3. Compare one useful ordinary Vigilance improvement with her next signature improvement if this team blocks Island. Read the actual new effect and cost; the activation header does not guarantee every counterattack or rout.
+4. Preserve Military Tactics Mastery and current combat nodes. Read connected tooltips before the next talent point; no reset. Price a complete useful rank effect before medal spending, and review Mettle only when its actual unlock and acquisition are available.
+
+### Derrick — strengthen the fourth Archer team
+
+1. Keep Derrick → Rani → Kaso Archers intact with Efficient Harvest equipped. Continue useful earned XP for their gathering and Island roles; level 25 is not a development cap.
+2. Retain Grizzly Chest Armor. Use owned spare Archer head, hands and boots in place of Swordsmen pieces at normal editing opportunities; preserve other teams, gathering trips and removed gear.
+3. Keep completed Gathering Speed and Military Tactics Mastery. Inspect connected talent names and gates before spending a future point; no reset or extra point into the completed gathering node.
+4. Compare one useful Grace and Blessings improvement for a recurring Island blocker with the other teams’ needs. Check its actual effect and cost, and price Efficient Harvest Advance separately; keep the gathering skill equipped.
+5. Price a complete useful hero-rank milestone before medals. The next partial step does not by itself unlock the rank bonus. Do not rush Windfall or purchase a full gear set solely for gathering.
+
+### Rani — improve the fourth team’s combat support
+
+1. Keep Rani between Derrick and Kaso with Archers; continue useful earned XP for their combined gathering and Island roles.
+2. Retain Buckskin Hat, Hunter Gauntlets and Grizzly Chest Armor. Use useful owned spare Archer boots in place of Furry Boots at a normal editing opportunity, preserving other teams, gathering trips and removed gear.
+3. Compare one useful ordinary Sunder improvement with the next Warrior Queen gain for a recurring Island blocker. Check actual effect, cost and next-hero target scope; avoid an automatic all-skills-to-10 target or Armor Piercer rush.
+4. Keep Military Tactics Mastery, Might Increase and Commander Normal Attack Damage. The commander-targeted talent supports Derrick; inspect connected tooltips before a future point, without resetting.
+5. Check the current full hero-rank milestone and medal bill before spending. Preserve Derrick’s and Kaso’s gathering skills while developing Rani’s combat contribution.
+
+### Kaso — grow the fourth team’s gathering support
+
+1. Keep Kaso third in Derrick → Rani → Kaso Archers with Rapid Gathering equipped. Continue useful earned XP for gathering and recurring Island use; the gathering unlock is not a level cap.
+2. Use useful owned spare Archer gear for empty hands/chest/boots and to replace Woolen Hood at normal editing opportunities. Preserve other teams, productive trips and removed Cavalry gear; do not buy a full set solely for gathering.
+3. Compare one useful Tempered Blade improvement for an actual Island blocker against the other teams’ needs. Check the current effect and cost; price Rapid Gathering Advance separately and retain the gathering skill.
+4. Inspect the connected talent tree before choosing a future point, and check the complete useful hero-rank bill before medals. A partial step does not unlock the full rank bonus. No reset or automatic level-56 push.
+
+### Developed reserves — review Gao, Wu and Axel before another project
+
+1. Keep the four established marches intact while reviewing the unused developed heroes. Gao Meng, Wu Wei and Axel remain available as reserves; do not cycle reserves with Joan between Island attempts.
+2. Before directing new investment into Gao, inspect Bulwark’s current protection/support effect and its next upgrade quote, then identify a specific permanent job. Sword matching alone does not establish an improvement over the developed Joan team.
+3. Inspect Wu Wei’s Tit for Tat effect and scope before proposing a permanent Pike combat job. His Wide Arc rank enhancement applies to that commander skill, so check the intended leader/support position before valuing it.
+4. Check Axel’s Ferocious Chase effect and scope before funding talent or customizable-skill unlocks. Existing signature investment makes him worth assessing, without establishing superiority over an active support.
+5. Keep the reserves’ current skills and any existing talents while reviewing the remaining unused heroes. Prioritize a useful upgrade on an active team unless a reserve has a defined role worth funding; no reset or gear purchase is needed for this review.
+
+### Unlevelled reserves — choose a role before starting a project
+
+1. Continue developing the four established marches. Keep the unused developed heroes and unlevelled reserves available for a defined permanent role.
+2. Before starting a reserve, name the team and problem it will solve, inspect the relevant signature and price the useful level/skill milestone. Rarity or a partially advanced star alone does not establish an improvement over an active support.
+3. Keep Léo’s gathering project optional while the established economy teams work. Do not replace a productive team or rush a reserve’s later skill pool simply because the hero is owned.
+
+### Equipment and talents — build one useful Archer set across the trio
 
 1. **Use owned Archer equipment before forging.** Return the relevant march if editing is blocked. Inspect names, unit icons and active bonuses in the vault; read the forged hood after collection. Keep Mulan's working Archer coverage and retain Josephine's complete Archer set and a compatible spare Archer set for Attila. Do not assume a pictured blueprint guarantees its exact output. Attila’s Cavalry bonuses do not help this Archer formation: use owned spare Archer pieces first, then price a useful matching replacement if needed. Keep other established teams equipped and retain the removed pieces for compatible use; no extra Cavalry enhancement for this role.
 2. **Use accessible Epic Archer pieces as the working upgrade path.** Keep compatible Rare pieces useful in the meantime; equip a worthwhile earned Legendary when its active benefit and cost justify it. Build coverage across the trio before heavily developing one hero, and keep the next city prerequisite and recovery funded.
@@ -220,6 +240,15 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 **Move on when:** the complete combat sets are retained, the next equipment purchase unlocks a usable benefit, and city progression plus healing remain affordable.
 
+### Gathering supports — fill slots for a useful bonus
+
+Fill useful third slots on the teams used for Island as well as gathering. A support can justify its place through combat skills, compatible troops, talents or capacity; it does not need a gathering skill to be worthwhile.
+
+1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. His gathering unlock is complete; continue leveling him when this active team is the next useful XP recipient. Do not rush level 56.
+2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
+3. Keep **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Keep Joan with Cleopatra/Nino swords and preserve Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
+4. **Keep Diao Chan’s gathering skills while leveling for useful growth.** Her early unlocks are complete; further levels remain available for attributes, capacity and talents. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
+5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56 and medal spending pending; recurring Island use is a valid reason to consider useful compatible spare gear and combat improvements now.
 
 ## Alliance and combat — contribute without exhausting recovery
 
@@ -332,13 +361,3 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|
 |Before a VIP purchase|Labeled coin balance, XP purchase quote and VIP 8 reward/threshold.|Affordable milestone while preserving 6,000.|
 |When a mode remains blocked|Actual stage, allowed lineup, cards and first failure point.|Placement or skill solution before more spending.|
-
-## Gathering supports — fill slots for a useful bonus
-
-Fill useful third slots on the teams used for Island as well as gathering. A support can justify its place through combat skills, compatible troops, talents or capacity; it does not need a gathering skill to be worthwhile.
-
-1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. His gathering unlock is complete; continue leveling him when this active team is the next useful XP recipient. Do not rush level 56.
-2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
-3. Keep **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Keep Joan with Cleopatra/Nino swords and preserve Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
-4. **Keep Diao Chan’s gathering skills while leveling for useful growth.** Her early unlocks are complete; further levels remain available for attributes, capacity and talents. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
-5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56 and medal spending pending; recurring Island use is a valid reason to consider useful compatible spare gear and combat improvements now.

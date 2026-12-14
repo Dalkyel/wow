@@ -586,3 +586,8 @@ All eleven are level 1/75, XP 0/500, individual capacity 400, skills 1/1/locked/
 |Li Daoxuan|0|Swordsmen Marshal|
 
 These are owned unused heroes, separate from the developed reserves Gao/Wu/Axel and the twelve active march heroes. Li Daoxuan ownership is confirmed. A locked portrait outside this group is not an owned hero. Keep the permanent marches intact; choose a reserve project only for a specific useful permanent role and costed milestone. Rarity, existing partial stars or a gathering label alone do not establish a reason to replace a developed active hero. Léo’s Rapid Gathering slot remains locked; no new gathering effect is credited.
+
+
+## Current strategic objective
+
+Recommended phase goal after completed TC 18: TC 20 with a full healthy Advanced Archer Mulan/Josephine/Attila march, three productive permanent gathering teams and sustainable recovery. TC 19 is an intermediate construction step. Paid Advanced Archers remains unconfirmed complete; no troops promoted or city gates newly completed are inferred. Mulan 50 is an editorial XP review checkpoint, not a claimed automatic skill unlock. Preserve all four allocations and separate earned XP from city-resource spending.
