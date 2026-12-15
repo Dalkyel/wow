@@ -83,7 +83,7 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 
 ## Use the available army before ordering more
 
-1. Check current deployed assignments and available archers before training replacements. Recall or reassign troops only when their current job can stop.
+1. Keep Auto Replenish enabled on the main march; filling is automatic. Check available healthy Archer stock before training replacements. Preserve productive gathering trips.
 2. Match an archer production batch to the actual shortfall, within the current batch capacity. A higher capacity does not require filling every batch or spending speedups.
 3. Check hospital occupancy and the actual healing price before another costly fight. Total capacity does not establish free beds or an affordable recovery bill.
 

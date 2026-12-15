@@ -140,7 +140,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Budget|Next action|Later checkpoint|
 |---|---|---|
-|Earned XP|41 next; continue useful levels.|Review talents at 50, skill pool at 56; neither is a permanent cap.|
+|Earned XP|Main trio 41; continue useful levels toward the next review.|Review talents at 50, skill pool at 56; neither is a permanent cap.|
 |Talent points|Lower-left Normal Attack Damage above Intrepid, 1/2 → 2/2.|Inspect the next connected offensive milestone; Field Battle XP is the tribe-farming alternative.|
 |Skill points|One available useful Starchaser improvement.|Keep Armor Piercer/Infuriation; reprice actual next steps.|
 |Skill scrolls|Compare the next applicable equipped-skill Advance.|Keep separate from ordinary skill levels and hero medals.|
@@ -152,7 +152,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Priority|Target / completion|
 |---|---|
-|Immediate army milestone|Use existing Advanced Archers in the main march; price only a real troop shortfall.|
+|Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
 |City checkpoint|TC 19 through Embassy/Tavern/Walls, then TC 20 through House/University and Tavern/Walls; include all missing prerequisites.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
 |Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|

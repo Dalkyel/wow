@@ -162,23 +162,23 @@ Total units **130,210**: **98,163 in Citadel**, **32,047 deployed**. Hospital an
 |Cavalry|18,926|10,574|29,500|III|
 |All classes|98,163|32,047|130,210|Archers IV; other classes III|
 
-Class and location sums agree. Existing Advanced Archer stock and deployed tier IV Archers are confirmed; exact promotion/training transactions, named recipients, full main-march capacity, casualties and current wounded are not shown. Check permanent formation allocation before commissioning more troops; no recall of productive gathering teams solely for this check.
+Class and location sums agree. Existing Advanced Archer stock and deployed tier IV Archers are confirmed; exact promotion/training transactions, casualties and current wounded are not shown. A separate main-march editor now confirms its full Advanced Archer allocation; do not infer a new global inventory from it. Check a real shortfall before commissioning more troops; no recall of productive gathering teams solely for this check.
 
 |Observed march / ordered heroes|Units / capacity|Tier / unit|Power|Gathering bonus|Matching / compatibility|
 |---|---:|---|---:|---:|---|
-|1: Mulan 40 → Josephine 40 → Attila 40|10,574 / 37,100|III Archers|419,899|13%|90% / Epic|
+|1: Mulan 41 → Josephine 41 → Attila 41|37,700 / 37,700 in editor|IV Advanced Archers|487,096|13%|90% / Epic|
 |2: Darius 25 → Narses 25 → Diao Chan 38|10,574 / 30,700|III Cavalry|147,062|88%|90% / Epic|
 |3: Cleopatra 25 → Nino 25 → Joan 25|6,826 / 28,100|III Swordsmen|141,297|60%|40% / Excellent|
 |4: Derrick 25 → Rani 25 → Kaso 25|6,241 / 28,100|III Archers|109,848|60%|90% / Epic|
 
 |March|Load|Siege|Target|Observed status|
 |---|---:|---:|---|---|
-|1|912,008|140|Resource Point (1306,155)|Gathering|
+|1|3,901,950|141 Max|Current target not shown|Editor opened; current trip/dispatch unconfirmed|
 |2|912,008|114|Resource Point (1306,179)|Gathering; deployed/cannot edit message|
 |3|588,743|101|Resource Point (1319,176)|Gathering|
 |4|538,287|153|Resource Point (1333,156)|Gathering|
 
-All four trios are now confirmed gathering with their listed third heroes. Auto Activate is checked; Auto Replenish controls are grey and do not establish current replenishment behavior. Load is capacity, not gathered cargo. Resource type, node remaining amount and trip duration are unshown. These four march counts sum34,215 (Archers16,815, Swords6,826, Cavalry10,574); the separately recorded troop inventory’s deployed 32,047 is a different observation, not a simultaneous reconciliation. No casualties, returns or training inferred from the difference. Only the first hero's commander skill is active; grey support commander icons do not mean all support effects are inactive. No Island clear or combat result is shown.
+Main formation editor confirms Mulan → Josephine → Attila at level 41 each with Advanced Archers selected and Units in Troop 37,700/37,700. Auto Activate and Auto Replenish are checked and visibly available. User confirms troop filling is automatic; no manual march-filling task is required. Flying Swallow is active; Steel Rose and Nomadic Strength are grey support commander skills, not evidence that signatures or other support effects are inactive. Save is grey; no new save, dispatch, combat result or gathering trip is inferred. Secondary formations retain their last gathering observations; green icons alone do not refresh all assignments. Load is capacity, not collected cargo. Latest troop inventory and this editor are separate observations; do not subtract their figures to manufacture a current city balance. No extra Archer batch is prescribed merely to fill the already-full editor.
 
 |Class|Attack increase|Defense increase|Health increase|Siege damage increase|Training speed increase|Batch capacity|
 |---|---:|---:|---:|---:|---:|---:|
@@ -206,7 +206,7 @@ Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capac
 
 Current Walls Garrison shows full durability 435,000/435,000. Reinforcement limit is 490,000.
 
-Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current world-march levels are40 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Wall level17 is separately confirmed by the latest TC19 preview; this older durability view is not a new level18 upgrade.
+Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current world-march levels are 41 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Wall level17 is separately confirmed by the latest TC19 preview; this older durability view is not a new level18 upgrade.
 
 City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/5,400, Town Center 10/10, Military 0/4,000, Technology 1/1, Island Tactics 40/50. These are objective counters, not current population 28, TC 10, army 0 or total production 5,400. Island counter 40/50 supports progress toward 50, but is not a stage 41 clear or a new defeat diagnosis. Governor Imperial Age and City Size EmpireII are separate labels.
 
@@ -216,10 +216,10 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
-|Hua Mulan|Legendary|40|2|20 / 15 / 10 / 10|Archer Warrior|
+|Hua Mulan|Legendary|41|2|20 / 15 / 10 / 10|Archer Warrior|
 |Rani Durgavati|Legendary|25|0|15 / 10 / 4 / locked|Archer/Cavalry Warrior|
-|Attila the Hun|Legendary|40|0|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
-|Josephine|Legendary|40|3; partial Rank IV|20 / 10 / 10 / 1|Sword/Archer Warrior|
+|Attila the Hun|Legendary|41|0|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
+|Josephine|Legendary|41|3; partial Rank IV|20 / 10 / 10 / 1|Sword/Archer Warrior|
 |Joan of Arc|Legendary|25|1; partial II|15 / 10 / 8 / locked|Pike Warrior|
 |Darius the Great|Legendary|25|1; partial II|15 / 10 / 10 / locked|Pike/Cavalry Warrior|
 |Cleopatra VII|Legendary|25|0; partial I|15 / 10 / 10 / locked|Cavalry/Sword Tactician|
@@ -246,9 +246,9 @@ City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/
 
 |Hero|XP toward next level|Individual unit capacity|
 |---|---|---:|
-|Hua Mulan|156,300/174,500; 18,200 XP to level 41|8,200|
-|Attila the Hun|9,200/174,500; 165,300 XP to level 41|8,200|
-|Josephine|0/174,500; 174,500 XP to 41|8,200|
+|Hua Mulan|Unrefreshed at level 41|Unrefreshed|
+|Attila the Hun|Unrefreshed at level 41|Unrefreshed|
+|Josephine|Unrefreshed at level 41|Unrefreshed|
 |Rani Durgavati|60,900/86,500|5,200|
 |Joan of Arc|4,600/86,500|5,200|
 |Darius the Great|33,500/86,500|5,200|
@@ -284,7 +284,7 @@ Visible unallocated neighbors around Intrepid include the upper-right, right and
 
 Keep this offense route and both keystones. When another point is actually available, the lower-left Normal Attack Damage1/2→2/2 is a concrete damage-oriented option; compare the next connected milestone before filling every optional node. Field Battle XP's next rank is an alternative for frequent tribe farming, not an Island damage upgrade. No reset or premium point purchase recommended. The unseen continuation and exact next keystone route remain unrecorded.
 
-Mulan is40/75, XP156,300/174,500 and individual unit capacity8,200. She has two completed stars (RanksI/II); further partial rank progress is unquantified. Current skill levels are commander20, Starchaser15, Armor Piercer10 in slot1 and Infuriation10 in slot2, all confirmed equipped/active positions. Armor Piercer and Infuriation each show20% activation and one red plus three gold rank pips; numeric skill-Advance rank labels are not shown. Do not equate these pips with hero stars or infer a scroll purchase.
+Mulan is level 41; last observed cap 75, current XP and individual capacity unrefreshed. She has two completed stars (RanksI/II); further partial rank progress is unquantified. Current skill levels are commander20, Starchaser15, Armor Piercer10 in slot1 and Infuriation10 in slot2, all confirmed equipped/active positions. Armor Piercer and Infuriation each show20% activation and one red plus three gold rank pips; numeric skill-Advance rank labels are not shown. Do not equate these pips with hero stars or infer a scroll purchase.
 
 Armor Piercer triggers after a normal attack, deals Might damage and reduces all enemy heroes' Armor for3s. Infuriation triggers after a normal attack, deals Might damage and raises the wearer's Might for3s. Exact damage/buff/debuff magnitudes, rank-specific next effects and upgrade prices are unshown. Act of Mercy, Weak Spot Attack, Double Attack and Furious Charge remain locked in the visible pool.
 
@@ -292,7 +292,7 @@ Next hero Advance preview gives +3Might and requires16 Hua Mulan Medals; stock0/
 
 All four Rare Archer gear pieces remain equipped at1/40, zero completed equipment stars: Buckskin Hat and Grizzly Chest Armor each give+1.0% Archer defense; Hunter Gauntlets and Hare Boots each give+1.0% Archer attack. Secondary lines remain locked. Names and effects are in the equipment table below. No upgrade, socket, gem, ring or material cost is established. Shared skill points68.1K are refreshed; XP-tome stock remains unknown.
 
-Attila is 40/75, XP 9,200/174,500, individual capacity 8,200, zero completed stars. Current commander/signature/slots are 20/10/10/10: commander 20, Annihilator 10, Armor Piercer 10 in slot 1 and Infuriation 10 in slot 2. Both customizable skills are equipped with four gold pips; numeric Advance rank is unlabelled. Both show 20% activation. Armor Piercer deals Might damage after a normal attack and reduces all enemy heroes’ Armor for 3s; Infuriation deals Might damage after a normal attack and increases Attila’s own Might for 3s. Exact magnitudes, next gains and prices are unshown. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight remain locked. Shared skill points are 68.1K, not an additional Attila-specific balance.
+Attila is level 41, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Current commander/signature/slots are 20/10/10/10: commander 20, Annihilator 10, Armor Piercer 10 in slot 1 and Infuriation 10 in slot 2. Both customizable skills are equipped with four gold pips; numeric Advance rank is unlabelled. Both show 20% activation. Armor Piercer deals Might damage after a normal attack and reduces all enemy heroes’ Armor for 3s; Infuriation deals Might damage after a normal attack and increases Attila’s own Might for 3s. Exact magnitudes, next gains and prices are unshown. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight remain locked. Shared skill points are 68.1K, not an additional Attila-specific balance.
 
 All four equipped pieces are Rare Cavalry gear at 1/40 with zero completed equipment stars: Woolen Hood and Chamois Shirt each give Cavalry defense +1.0%; Northland Gauntlets and Furry Boots each give Cavalry attack +1.0%. Hood/shirt health and capacity lines remain locked; gauntlets damage/base siege elimination and boots damage/elimination lines remain locked. These active unit-specific bonuses do not serve the established Archer troop type. No socket, gem, ring, replacement, refund or upgrade cost is established. Replace with compatible owned spare Archer pieces at a normal editing opportunity, without stripping another march or upgrading this Cavalry set for the Archer role. Keep the Cavalry pieces for a future compatible use; no dismantling is prescribed.
 
@@ -312,7 +312,7 @@ Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1 and activa
 
 Commander-targeted talents benefit Mulan while Attila supports; they do not activate his own commander skill or raise Annihilator’s activation chance. Intrepid upper-left, upper-right, lower-left and lower-right nodes show 0/2 but their names, effects and prices remain unopened. The lower continuation is not mapped. Keep the active route without a reset. Both named 2/2 nodes are complete: do not prescribe another point there. Before the next talent purchase, inspect the connected 0/2 branch tooltips and compare a commander-damage or troop-survival benefit with the next reachable milestone. No exact next click is established.
 
-Mulan leads Josephine/Attila in the confirmed gathering Archer march; current march details and capacity37,100 are in the march table. Current shared XP-tome inventory is unconfirmed after Derrick’s development.
+Mulan leads Josephine/Attila in the confirmed gathering Archer march; current editor details and capacity 37,700 are in the march table. Current shared XP-tome inventory is unconfirmed after Derrick’s development.
 
 ## PvE progression and defense selection
 
@@ -335,7 +335,7 @@ Current hero Advance quote, medals and full-rank cost are unrefreshed. First-sta
 
 ## Josephine’s current setup
 
-Josephine is40/75, XP0/174,500, individual capacity8,200 and three completed stars with partial RankIV progress unquantified. Current skills20/10/10/1: Steel Rose20, Warcry10, Sunder10 in slot1 and Infuriation1 in slot2. Both customizable skills are confirmed equipped with four gold pips, numeric Advance rank unlabelled. Both show20% activation. Sunder after-normal-attack Might damage also inflicts rout with Might damage every second for3s; Infuriation after-normal-attack Might damage increases her own Might for3s. Exact damage, buff magnitude and next-level effects/prices are unshown. Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack remain locked in the displayed pool. Only Mulan's commander skill is active in the established march; Steel Rose20 is not credited as an active support effect.
+Josephine is level 41, last observed cap 75; current XP and individual capacity unrefreshed. Three completed stars with partial Rank IV progress unquantified. Current skills20/10/10/1: Steel Rose20, Warcry10, Sunder10 in slot1 and Infuriation1 in slot2. Both customizable skills are confirmed equipped with four gold pips, numeric Advance rank unlabelled. Both show20% activation. Sunder after-normal-attack Might damage also inflicts rout with Might damage every second for3s; Infuriation after-normal-attack Might damage increases her own Might for3s. Exact damage, buff magnitude and next-level effects/prices are unshown. Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack remain locked in the displayed pool. Only Mulan's commander skill is active in the established march; Steel Rose20 is not credited as an active support effect.
 
 Next hero Advance preview:+2Might, Josephine Medals18/25, short7 for that step. RankIV's troop damage-taken reduction2.5% remains locked. This is not proof that seven additional medals complete RankIV. Universal medals/full remaining rank cost are unrefreshed. Shared skill points68.1K remain the same shared pool, not an additional hero-specific balance.
 
@@ -597,7 +597,7 @@ These are owned unused heroes, separate from the developed reserves Gao/Wu/Axel 
 
 ## Current strategic objective
 
-Recommended phase goal after completed TC 18: TC 20 with a full healthy Advanced Archer Mulan/Josephine/Attila march, three productive permanent gathering teams and sustainable recovery. TC 19 is an intermediate construction step. Advanced Archers is complete with tier IV stock in Citadel and deployed. Current main-march capacity and allocation remain unrefreshed; construction jobs are running, not complete. Mulan 50 is an editorial XP review checkpoint, not a claimed automatic skill unlock. Preserve all four allocations and separate earned XP from city-resource spending.
+Recommended phase goal after completed TC 18: TC 20 with a full healthy Advanced Archer Mulan/Josephine/Attila march, three productive permanent gathering teams and sustainable recovery. TC 19 is an intermediate construction step. Advanced Archers is complete with tier IV stock in Citadel and deployed. Main-march editor confirms full Advanced Archers with all three heroes at 41; current dispatch and recovery reserve remain unrefreshed; construction jobs are running, not complete. Mulan 50 is an editorial XP review checkpoint, not a claimed automatic skill unlock. Preserve all four allocations and separate earned XP from city-resource spending.
 
 
 ## Season planning status

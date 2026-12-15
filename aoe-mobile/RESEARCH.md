@@ -1576,3 +1576,13 @@ Direct8151 ArchersHealth1=5/5 complete; otherHealth1=3/5, ArcherAttack2=3/5, oth
 Latest8152: Tavern17→18 08:48:05 12/12helps; Embassy14→15 08:48:20 0/12helps; House14→15 00:15:05 12/12helps; ResearchSpeed1 05:15:41 1/12helps. Construction3/3,research1/1,forge1/1. UnnamedRareSwordchestforge00:42:23. Silver38340 unchanged. Embassy14 completion confirmed by current14, new15jobpaid. Health5confirmed directly, ResearchSpeednewpaidjobtargetrankunlabelled (lastcompleted4makes5likely only). No Tavern18/House15/ResearchSpeed5/forgecompletion inferred.
 
 Centralpriorities remove Health spending and Embassy13→14. Request/receive helps on new Embassy and ResearchSpeed before specialized acceleration; Tavern/House help alreadyfull. AftercollectingEmbassy15 fund16→18; ResearchSpeed result check then BuildingSpeed1to5. Paidjobs excludedfromnewbudget, oldpack/speedupstocks unrefreshed. Hero/gear/troop assignments and season status unchanged.
+
+## Main Advanced Archer formation — 2026-12-14, IMG_8153
+
+Direct EditTroop slot1: Mulan41→Josephine41→Attila41, AdvancedArchersIV selected, Units37700/37700, power487096, load3901950, siege141Max, gathering13%, troopbonus90%, Epiccompatibility. Mulan2fullstars,Josephine3fullpartialIV,Attila0fullconsistent with priorpanels. AutoActivate/AutoReplenish bothchecked. FlyingSwallow active, supportcommanderSteelRose/NomadicStrengthgrey; no supportsignature suppression inferred. Savegrey; no new save, dispatch, trip target, casualties, currentHospital, gear, skills, talentpoints or exactlevelXP inferred. Lastcap75retainedunrefreshed, currentXPandindividualcapacityunknown. Old40XPbarsandXPto41removed. Maineditor allocation replaces oldrow; secondary deployment observations retain qualifiers, do not recompute currentglobalinventory from separatecaptures.
+
+Editorial: fullmainformation milestone satisfied in editor, remove finitefill taskfromcentralPriorities; protection/readinessongoingwithoutcheckbox. Continue paidResearchSpeed afterhelps and citychain, Mulan41toward50/supportgrowth. PhaseTC20/recoverygoalnotcomplete. No additionaltrainingbatch merelytofill, equipmentforge/gemprojectunchanged.
+
+## Automatic troop filling — user clarification, 2026-12-14
+
+User explicitly confirms troops fill automatically; IMG_8153 shows Auto Replenish checked. Remove manual march-filling priority/instructions. Keep stock sufficiency, affordable recovery and justified training/promotion separate from automatic assignment. No claim that Auto Replenish creates new units, heals wounded or executes paid training. This is user-reported account behavior, not a new inferred transaction.

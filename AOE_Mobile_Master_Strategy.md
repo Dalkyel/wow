@@ -7,11 +7,11 @@
 Complete these four conditions to finish this phase:
 
 1. **Town Center 20 is complete.** Build the full TC 19 route first, then the House/University and Tavern/Walls branches for TC 20. Skip completed and already-paid steps; do not equalize unrelated buildings.
-2. **Mulan/Josephine/Attila can field a full healthy Advanced Archer march.** Use the unlocked Advanced Archers already available; check the main march’s assigned tier and capacity before training or promoting only a real shortfall. Keep the other teams’ gathering loads and a real healing reserve funded. An unlocked tier alone does not complete this goal.
+2. **Mulan/Josephine/Attila can field a full healthy Advanced Archer march.** The main formation editor is full with Advanced Archers. Preserve its readiness; add troops only for later losses or a genuine capacity increase. Keep the other teams’ gathering loads and a real healing reserve funded. An unlocked tier alone does not complete this goal.
 3. **The economy supports the army.** The other three permanent marches keep gathering, useful construction/research can continue, and an ordinary combat/healing cycle does not repeatedly force the city queues idle. Do not spend the recovery reserve merely to fill the troop bar sooner.
 4. **Hero development has a clear next checkpoint.** Use earned XP toward Mulan 50, then review connected talents and the next useful skill option; continue Josephine/Attila and targeted secondary-team growth alongside her. Level 50 is a planning checkpoint, not a new skill-unlock claim or a stopping cap. Keep the three complete Island teams progressing without changing their gathering loadouts.
 
-**Immediate army check:** assign existing Advanced Archers to the main march at a normal editing opportunity; preserve the other teams’ gathering loads. **Phase finish line:** TC 20 plus a full healthy Advanced Archer main march and an economy that can maintain it. Review the next city/research expansion then; do not automatically start every troop class or a fifth march.
+**Army milestone reached in the formation editor:** the main Advanced Archer formation is full. Keep it ready while completing the city route, preserving other teams’ gathering loads and affordable recovery. **Phase finish line:** TC 20 plus a full healthy Advanced Archer main march and an economy that can maintain it. Review the next city/research expansion then; do not automatically start every troop class or a fifth march.
 
 ## Start here — your next session
 
@@ -92,8 +92,8 @@ For a Market target, bring Warehouse to that same level first; Warehouse’s rev
 
 Advanced Archers are unlocked and available in Citadel and deployed. Move from unlocking the tier to using existing troops effectively; do not repeat the unlock or buy a blanket first promotion batch.
 
-1. **Check Mulan/Josephine/Attila’s assigned tier and current capacity.** Fill a real shortfall from available Advanced Archers at a normal editing opportunity, retaining productive gathering loads and recovery. The class inventory does not identify which named march carries the deployed Archers.
-2. **Train or promote only what is needed.** Compare the live quote for an actual remaining troop shortfall; do not promote other classes or interrupt gathering merely to inflate power.
+1. **Keep the full Mulan/Josephine/Attila Advanced Archer formation ready.** Its editor allocation is full; no extra batch is needed merely to complete this milestone. Leave Auto Replenish enabled; filling the formation is automatic. Maintain available healthy Archer stock and affordable recovery while keeping gathering productive.
+2. **Produce troops only for an actual stock shortage.** Auto Replenish handles march filling; compare a live training or promotion quote only when available healthy stock cannot support the planned activity; do not promote other classes or interrupt gathering merely to inflate power.
 3. **Finish the running Research Speed 1 job after remaining help.** Use research speedups if useful, collect and check its rank, then complete Building Speed 1 to 5. Archers’ Health 1 is already complete.
 4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Keep the paid House upgrade; continue its later University route when funding permits.
 5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
@@ -102,7 +102,7 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 ## Research development — economy and military
 
-Use one ordered University queue. Finish the already-paid Research Speed 1 job after remaining alliance help first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, promotion batch and recovery affordable.
+Use one ordered University queue. Finish the already-paid Research Speed 1 job after remaining alliance help first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, any justified troop-production need and recovery affordable.
 
 ### Economy — finish the foundation, then improve gathering
 
@@ -114,7 +114,7 @@ Use one ordered University queue. Finish the already-paid Research Speed 1 job a
 
 ### Military — field Advanced Archers, then strengthen that army
 
-1. **Use existing Advanced Archers before commissioning more.** Verify main-march assignment and price only a real shortfall in the training building while economy research runs. Keep gathering loads and healing funded.
+1. **Maintain the already-full Advanced Archer formation.** Price only a later real shortfall in the training building while economy research runs. Keep gathering loads and healing funded.
 2. **Keep completed Archers’ Health 1.** After the early economy foundation, finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
 3. **Finish Archers’ Attack 2 to 5** after that, checking each price. Its rank-3 tier prerequisite is already satisfied; ranks 4 and 5 improve attack rather than unlock Advanced Archers again.
 4. **Checkpoint:** Advanced Archers usable, the three named Archer technologies complete, and healing sustainable. Keep the other classes’ existing useful tiers and three-hero formations; broaden research only for a defined demand.
@@ -195,7 +195,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 #### First — continue levels and finish the next mapped damage node
 
-1. **Level Mulan to 41 next with earned XP**, then continue toward **50 as the next planning checkpoint**. Use existing tomes and affordable tribe XP; XP is separate from the TC 19 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
+1. **Continue Mulan from 41 toward 50 as the next planning checkpoint with earned XP**. Josephine and Attila are also 41; keep useful support growth moving. Use existing tomes and affordable tribe XP; XP is separate from the TC 19 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
 2. **Keep Military Tactics Mastery and Intrepid Warrior.** With the next available talent point, finish **Normal Attack Damage 1/2 → 2/2 on the lower-left connector above Intrepid Warrior**. This is the node below Mastery, not the already-activated upper-left Normal Attack Damage node. Read the offered next-rank effect and activate once; a new hero level does not itself prove a point was awarded.
 3. **Use subsequent points toward the next connected offensive milestone.** Prefer applicable Might, hero or skill damage along the actual route; use only the connecting ranks needed for its gate. At the level-50 checkpoint inspect the lower continuation and any offered **Strength in Numbers** node before committing a route to it. Its availability, exact connections and spent-point gate must come from the current tree; do not spend all points filling optional side nodes first. Continue leveling while that route is being resolved.
 4. **Keep Field Battle XP as the alternative, not the default next point.** Finish its right-side 1/2 → 2/2 only if frequent tribe XP farming is your chosen priority over immediate combat growth. It serves world tribes, not Island damage. Keep the same talent build between Island and gathering; no routine reset.
@@ -213,7 +213,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 2. **After the level-50 review, continue toward 56 for the next skill-pool review.** Her current cap permits this route. Inspect **Furious Charge** and **Weak Spot Attack** as offensive candidates, and compare them with the developed equipped skills using actual acquisition costs and effect levels. Do not buy both automatically. Attila already supplies double-attack support, so do not replace a developed skill with **Double Attack** without checking overlap and uptime. No new skill is assumed owned or equipped merely because Mulan reaches 56.
 3. **Continue beyond 56 when the next useful gain warrants it.** Level 50 is a checkpoint and 56 a pool review, not permanent caps or a requirement to max the entire hero. Keep the main trio and secondary Island teams growing; review the next XP allocation after each useful milestone.
 
-**Next-session order:** level toward 41 → finish the mapped lower-left Normal Attack Damage rank when a point is available → check one Starchaser improvement → price the first offensive gear checkpoint. Mulan-medal progression runs independently. Use placement and cards with the established teams while these improvements accumulate.
+**Next-session order:** continue beyond 41 toward 50 → finish the mapped lower-left Normal Attack Damage rank when a point is available → check one Starchaser improvement → price the first offensive gear checkpoint. Mulan-medal progression runs independently. Use placement and cards with the established teams while these improvements accumulate.
 
 ### Darius — improve the permanent Cavalry team
 
@@ -544,7 +544,7 @@ No local-time conversion, task completion or personal commitment is implied by t
 |---|---|---|
 |Use the completed city unlock|Keep permanent trios working; use existing Advanced Archers at the main march’s actual capacity.|A usable next troop tier and productive gathering.|
 |Consolidate at TC 18|Derrick/Rani gathering, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
-|Advance the city and archers|Embassy 18 and Tavern 18 → Walls 18 → TC 19; assign existing Advanced Archers and fund only a real shortfall.|New capacity or tier can be used immediately.|
+|Advance the city and archers|Embassy 18 and Tavern 18 → Walls 18 → TC 19; let Auto Replenish maintain the march and fund production only for a stock shortage.|New capacity or tier can be used immediately.|
 |Extend the proven formation|Useful Infuriation/Warcry gains and compatible equipment enhancements; survivability where wounds demand it.|The next improvement pays for the content being played.|
 |Support recurring Island progression now|Three complete compatible trios; useful signatures, combat skills and spare gear on the selected secondary teams.|A relevant secondary-team weakness is improved without draining city/recovery funding.|
 |Expand world armies later|Further TC gates, wider tier research or another full PvP army.|Repeated demand and surplus economy justify the full route.|

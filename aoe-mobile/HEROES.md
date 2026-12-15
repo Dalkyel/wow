@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-All four established trios are confirmed gathering: Mulan40/Josephine40/Attila40 archers, Darius25/Narses25/Diao38 cavalry, Cleopatra25/Nino25/Joan25 swords and Derrick25/Rani25/Kaso25 archers. Current march measures are in ACCOUNT.md. Preserve these allocations for concurrent Island/gathering.
+All four established trios are confirmed gathering: Mulan41/Josephine41/Attila41 archers, Darius25/Narses25/Diao38 cavalry, Cleopatra25/Nino25/Joan25 swords and Derrick25/Rani25/Kaso25 archers. Current march measures are in ACCOUNT.md. Preserve these allocations for concurrent Island/gathering.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -214,9 +214,9 @@ Derrick’s refreshed panel shows cap 75; other heroes retain their last recorde
 
 ## Dalkyel’s Mulan setup
 
-Mulan is40/75, XP156,300/174,500, capacity8,200 and two completed stars. Current skills20/15/10/10: Flying Swallow20, Starchaser15, Armor Piercer10 and Infuriation10. Both customizable skills are equipped,20% activation, with one red/three gold pips; exact numeric Advance rank unshown. Keep the developed follow-up build; no need to repeat the prior8→9 or Infuriation1→2 work. Compare any next available skill purchase by its actual new effect and cost, including a separate skill Advance quote.
+Mulan is level 41, last observed cap 75; XP and individual capacity unrefreshed, with two completed stars. Current skills20/15/10/10: Flying Swallow20, Starchaser15, Armor Piercer10 and Infuriation10. Both customizable skills are equipped,20% activation, with one red/three gold pips; exact numeric Advance rank unshown. Keep the developed follow-up build; no need to repeat the prior8→9 or Infuriation1→2 work. Compare any next available skill purchase by its actual new effect and cost, including a separate skill Advance quote.
 
-XP to41 is18,200. Earned XP can continue main-march growth without a city-resource hold. Next hero medal step shows+3Might, stock0/16; RankIII's Starchaser activation+6% is still locked. Full rank cost and the clipped building-speed amount are unknown. Do not spend universal medals as though16 necessarily completes RankIII. Current tree confirms Mastery1/1 and Intrepid1/1, spent11/5 at the latter gate, and balance0; details follow below.
+Current XP to 42 is unrefreshed. Earned XP can continue main-march growth without a city-resource hold. Next hero medal step shows+3Might, stock0/16; RankIII's Starchaser activation+6% is still locked. Full rank cost and the clipped building-speed amount are unknown. Do not spend universal medals as though16 necessarily completes RankIII. Current tree confirms Mastery1/1 and Intrepid1/1, spent11/5 at the latter gate, and balance0; details follow below.
 
 Four equipped Archer pieces remain Rare1/40 with zero completed equipment stars: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor, Hare Boots. Primary defense/attack effects are unchanged; secondary lines locked. Keep useful coverage and compare a priced relevant gear milestone. Shared skill points68.1K; no skill/equipment cost or tome inventory shown. Josephine’s second slot is now confirmed equipped with Infuriation; her current details are below.
 
@@ -228,11 +228,11 @@ Next damage-oriented point candidate: lower-left Normal Attack Damage1/2→2/2 o
 
 ## Dalkyel’s Attila setup
 
-Attila is 40/75, XP 9,200/174,500, capacity 8,200, zero completed stars. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 68.1K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
+Attila is level 41, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 68.1K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
 
 His four Rare level-1 pieces are Cavalry gear: Woolen Hood, Northland Gauntlets, Chamois Shirt and Furry Boots, all zero completed gear stars. Their active Cavalry bonuses do not apply to the Archer troop role. Use compatible owned spare Archer replacements when editing normally permits; do not borrow gear from another established team, recall for Island or invest in Cavalry lines for this job. Keep removed pieces available for compatible future use.
 
-Next advance remains last observed 0/3 Attila Medals; the first-star Annihilator commander Might buff is locked. The medal panel is not reopened. Continue earned XP for support attributes, capacity and reachable talents; 165,300 XP remains to 41. His commander skill stays inactive while Mulan leads. No purchase, reset or medal change inferred.
+Next advance remains last observed 0/3 Attila Medals; the first-star Annihilator commander Might buff is locked. The medal panel is not reopened. Continue earned XP for support attributes, capacity and reachable talents; current XP to 42 is unrefreshed. His commander skill stays inactive while Mulan leads. No purchase, reset or medal change inferred.
 
 ### Attila’s mapped support talents
 
@@ -290,7 +290,7 @@ For this account, the four current gathering Advance quotes already establish re
 
 ## Dalkyel’s Josephine setup
 
-Josephine is40/75, XP0/174,500, capacity8,200; three completed stars and partialIV. Skills20/10/10/1: SteelRose20,Warcry10,Sunder10,Infuriation1; both customizable skills equipped,20% activation,four gold pips with numericAdvancerankunlabelled. Sunder causes Might/rout damage; Infuriation causes Might damage and increases ownMight3s. These are combat effects, not gathering bonuses. The other four pool skills are locked. CommanderSteelRose is inactive while Mulan leads.
+Josephine is level 41, last observed cap 75; current XP and individual capacity unrefreshed; three completed stars and partialIV. Skills20/10/10/1: SteelRose20,Warcry10,Sunder10,Infuriation1; both customizable skills equipped,20% activation,four gold pips with numericAdvancerankunlabelled. Sunder causes Might/rout damage; Infuriation causes Might damage and increases ownMight3s. These are combat effects, not gathering bonuses. The other four pool skills are locked. CommanderSteelRose is inactive while Mulan leads.
 
 All four named RareArcherpieces are equipped1/40,zeroequipmentstars: BuckskinHat,HunterGauntlets,GrizzlyChestArmor,HareBoots. Current primary effects and locked lines are in ACCOUNT.md. No need to forge merely to fill her slots. New gear allocation compares useful enhancements with Mulan's next purchase; no stripping her set for another hero.
 
@@ -362,7 +362,7 @@ XP tomes are separate from wood/food/stone/gold construction budgets. No specifi
 
 ## Mulan personal advancement targets
 
-Editorial progression:41 next (18,200XP from the last observed bar),50 talent-review checkpoint,56 next skill-pool review. These are allocation targets, not new account levels or a promise each level awards a point. Next known one-point choice is lower-left Normal Attack Damage1/2→2/2; continuation/Strength in Numbers exact availability, prerequisites and route remain unobserved. Preserve current keystones and gathering/Island allocations.
+Editorial progression: continue from confirmed 41 toward 50 as a talent-review checkpoint, then 56 for skill-pool review. Later milestones are allocation targets, not confirmed account levels or a promise each level awards a point. Next known one-point choice is lower-left Normal Attack Damage1/2→2/2; continuation/Strength in Numbers exact availability, prerequisites and route remain unobserved. Preserve current keystones and gathering/Island allocations.
 
 One available Starchaser ordinary improvement first if affordable; do not invent15→16 availability. Customizable Advance quotes separate. RankIII with specific medals, full remaining cost before universalmedals. HunterGauntlets10 first gear project if quoted useful, HareBoots alternative by value, survivalpieces when needed; no special gem ownership prerequisite to gain gearlevels. At56 compare FuriousCharge/WeakSpotAttack against developed currentbuild and cost; DoubleAttack overlapwithAttila needs actualscope/uptimecheck. No exclusive acquisition, reset, newlevel, purchase or clear is inferred.
 
