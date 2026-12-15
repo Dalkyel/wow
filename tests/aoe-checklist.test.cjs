@@ -82,3 +82,16 @@ test('ongoing responsibilities have no checkbox and do not count toward completi
   page.inputs()[0].checked = true; page.inputs()[0].change();
   assert.match(page.list.note.textContent, /1 of 1 checked/);
 });
+
+
+test('generated page versions local assets using their current contents', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { createHash } = require('node:crypto');
+  const root = path.resolve(__dirname, '..', 'aoe-mobile');
+  const page = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const name of ['guide.css', 'guide.js', 'priority-checklist.js']) {
+    const version = createHash('sha256').update(fs.readFileSync(path.join(root, name))).digest('hex').slice(0, 12);
+    assert.ok(page.includes(`${name}?v=${version}`), `Stale asset URL for ${name}`);
+  }
+});
