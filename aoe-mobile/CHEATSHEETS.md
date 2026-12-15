@@ -175,7 +175,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Gem|Next use|
 |---|---|
-|Strategy – Unit Defense|Mulan’s forged Eagle Eye Forehead Protector; inspect the level 10 gate and cost. Pass her freed Buckskin Hat to Attila.|
+|Strategy – Unit Defense|Mulan’s forged Eagle Eye Forehead Protector; inspect the level 10 gate and cost. Attila already wears the matching Buckskin Hat.|
 |Tactic – Healing|Josephine’s Grizzly Chest Armor, compatible Tactics socket; combat recovery, not Hospital speed.|
 |Strategy – Unit Attack|Keep for matching main-team helmets as useful sockets open; correct Attila’s Archer coverage first.|
 |Fuse|Prioritize useful coverage; inspect inputs, output and cost before sacrificing copies.|
@@ -184,8 +184,8 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Order / piece|Permanent recipient and next action|
 |---|---|
-|1. Finish paid Eagle Eye Forehead Protector|Mulan; pass her freed Buckskin Hat to Attila. Prioritize Eagle Eye’s first compatible defense-gem socket.|
+|1. Develop equipped Eagle Eye Forehead Protector|Mulan; Attila already wears Buckskin Hat. Prioritize Eagle Eye’s first compatible defense-gem socket.|
 |2. Lion Helmet|Darius; replace the Pikemen hat in the Cavalry formation.|
 |3. Laurel Crown|Joan; replace the Pikemen hat in the Swordsmen formation.|
-|Forge spending|Eagle Eye is paid and running; the two remaining recipes cost 800 Iron Meteorite plus their blueprints. Finish Eagle Eye, use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
+|Forge spending|Eagle Eye is equipped; the two remaining recipes cost 800 Iron Meteorite plus their blueprints. Check current queue availability before Lion Helmet; use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
 |Enhancement|One useful socket milestone first; locked health/capacity/counter lines need star unlocks. Do not buy duplicates or max all three immediately.|

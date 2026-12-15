@@ -308,7 +308,7 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Equipment and talents — build one useful Archer set across the trio
 
-1. **Finish the paid Eagle Eye Forehead Protector forge for Mulan.** Do not forge another copy for basic coverage. Equip it at a normal editing opportunity and permanently pass Mulan’s freed Buckskin Hat to Attila, replacing his mismatched Cavalry hood. Keep Josephine’s complete Archer set and preserve productive trips; no forced recall or borrowing. Retain the removed Cavalry hood for compatible use.
+1. **Keep Eagle Eye on Mulan and Buckskin Hat on Attila.** This headgear allocation is complete. Retain Josephine’s Archer set and correct Attila’s remaining Cavalry hands/chest/boots using useful spare Archer pieces at normal editing opportunities. Keep all permanent teams intact; no forced recalls or borrowing.
 2. **Use accessible Epic Archer pieces as the working upgrade path.** Keep compatible Rare pieces useful in the meantime; equip a worthwhile earned Legendary when its active benefit and cost justify it. Build coverage across the trio before heavily developing one hero, and keep the next city prerequisite and recovery funded.
 3. **Choose offense or survival deliberately.** For a damage shortage, compare Josephine's hand/boot upgrades and applicable offensive lines. For repeated wounds, bring head/chest coverage and relevant health/defense effects forward. Match Might to Mulan's follow-ups and Josephine's Warcry; do not choose Armor merely because she recovers units or assume Might increases Attila's support activation chance.
 4. **Buy one useful equipment milestone.** For Mulan offense, compare Hunter Gauntlets and Hare Boots by the next cost and usable socket; no replacement chest is needed for basic coverage. First consider level 10 on a chosen piece when its socket can accept an owned useful gem. Inspect later socket locks and the next rank's actual price; do not automatically max every item. Advance only for a relevant newly unlocked line, preserving the required duplicate and materials. Extra capacity is useful only when you can field and heal the additional troops.
@@ -323,18 +323,18 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Forge the matching Epic headpieces
 
-1. Finish the paid Eagle Eye Forehead Protector job; reserve the result for Mulan. Its recipe is already paid. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
-2. Collect and equip **Eagle Eye Forehead Protector → Mulan** when finished. Move her freed Buckskin Hat permanently to Attila, correcting his Archer head coverage.
+1. Keep Mulan’s equipped Eagle Eye Forehead Protector and Attila’s matching Buckskin Hat. No second Eagle Eye is needed for basic coverage. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
+2. Inspect Mulan’s Eagle Eye enhancement price and first socket lock for the owned defense gem; take one useful milestone without automatically maxing it.
 3. Forge **Lion Helmet → Darius**, replacing his mismatched Pikemen headpiece in the Cavalry team.
 4. Forge **Laurel Crown → Joan**, replacing her mismatched Pikemen headpiece in the Swordsmen team.
 5. Each recipe costs its named blueprint and 400 Iron Meteorite. Eagle Eye is already paid; budget 800 for the remaining Lion Helmet and Laurel Crown recipes after checking inventory. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
 6. Prioritize Mulan’s new headpiece toward a useful first socket; keep Josephine’s healing-chest project next. Health, capacity and counter-damage reduction require their displayed star unlocks; forging alone does not activate those locked lines. Make permanent equipment edits at normal opportunities without interrupting productive trips.
 
-**Move on when:** all three crafted pieces have useful permanent recipients, Attila has the freed Archer hat, and the next enhancement or gem purchase unlocks a useful effect at an acceptable cost.
+**Move on when:** the remaining two headpieces have useful permanent recipients, and the next enhancement or gem purchase unlocks a useful effect at an acceptable cost.
 
 ### Gems — use the owned effects on the main team
 
-1. **First defensive socket:** forge and equip Eagle Eye Forehead Protector on Mulan, then inspect its level 10 socket gate and upgrade price for Strategy – Unit Defense. Pass her freed Buckskin Hat to Attila; develop that matching Archer helmet for an attack gem later. Avoid deeper investment in Mulan’s Rare hat before this replacement.
+1. **First defensive socket:** keep Eagle Eye Forehead Protector equipped on Mulan and inspect its level 10 socket gate and upgrade price for Strategy – Unit Defense. Attila already wears Buckskin Hat; develop that matching Archer helmet for an attack gem later. Keep her new Epic head as the defensive enhancement project.
 2. **First healing socket:** inspect Josephine’s Grizzly Chest Armor; develop its compatible Tactics socket toward level 10 and inlay Tactic – Healing. This improves her recovery effect; it does not shorten Hospital healing queues.
 3. **Keep the attack gems for useful coverage.** Use compatible Strategy sockets on Josephine’s helmet and Attila’s eventual matching Archer helmet as those pieces develop. Preserve remaining copies until another useful socket or a worthwhile fusion is available. Do not upgrade Attila’s Cavalry hood for this purpose.
 4. Open the actual item’s socket panel before leveling: the first helmet socket takes Strategy, chest takes Tactics, while first hands/boots take Hero. For these owned gems, head/chest socket projects take precedence over upgrading hands solely to create an unusable socket. Ordinary hands upgrades still give their own stats.

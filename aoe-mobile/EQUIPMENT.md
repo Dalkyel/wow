@@ -121,7 +121,7 @@ These details refine item-by-item spending; their absence does not block the def
 
 ## Mulan current coverage
 
-All four named Rare Archer pieces remain equipped at1/40 with zero completed gear stars: Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Hare Boots. Head/chest primary defense+1.0% each; hands/boots attack+1.0% each. Health/capacity or damage/elimination secondary lines are locked. No socket/gem, ring, next price or material stock refreshed. Retain the set and the existing allocation policy; a notification is not an upgrade quote. Detailed inventory stays in ACCOUNT.md.
+Mulan now wears Epic Archer Eagle Eye Forehead Protector at 1/60, zero completed equipment stars, Archer defense +1.5% active; Archer health, unit capacity and counter damage reduction remain locked. Hunter Gauntlets, Grizzly Chest Armor and Hare Boots remain Rare level 1 with zero completed stars by the equipped thumbnails; their last named effects remain unchanged. No socket, inlay, enhancement quote, material stock or current ring is shown.
 
 ## Josephine current coverage
 
@@ -130,7 +130,7 @@ Josephine has allfourRareArcherpieces equipped1/40,zeroequipmentstars: BuckskinH
 
 ## Attila current coverage
 
-Attila wears Rare Cavalry Woolen Hood, Northland Gauntlets, Chamois Shirt and Furry Boots at 1/40, zero completed stars. Head/chest give Cavalry defense +1.0% each; hands/boots give Cavalry attack +1.0% each. Secondary lines remain locked. These primary effects do not benefit the established Archer troops. Correct unit compatibility before deepening equipment investment: use owned spare Archer pieces at normal editing opportunities, then price a matching replacement if needed. Preserve other teams and removed Cavalry items. No refund, socket, gem, ring, upgrade price or material stock is refreshed.
+Attila now wears Rare Archer Buckskin Hat at 1/40, zero completed equipment stars, Archer defense +1.0% active; health and unit capacity locked. Head coverage now matches his Archer march. Equipped hands/chest/boots remain Rare level 1 Cavalry Northland Gauntlets, Chamois Shirt and Furry Boots by the thumbnails; retain their last effects but do not invest further in mismatched Cavalry lines. Use future useful spare Archer replacements without borrowing from established teams. Removed Woolen Hood location and any refund are unknown.
 
 
 ## Darius current coverage
@@ -202,11 +202,11 @@ Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Y
 
 |Owned gem|Quantity / visible effect|Recommended use|
 |---|---|---|
-|Strategy – Unit Defense, blue|1; all unit types’ defense +0.9%|Mulan’s Eagle Eye Forehead Protector after forging/equipping, first compatible socket; freed Buckskin Hat to Attila.|
+|Strategy – Unit Defense, blue|1; all unit types’ defense +0.9%|Mulan’s Eagle Eye Forehead Protector first compatible socket; Attila already has Buckskin Hat.|
 |Tactic – Healing, blue|1; hero’s recovery effect +0.7%|Josephine’s matching Grizzly Chest Armor, supporting her active Warcry recovery.|
 |Strategy – Unit Attack, gray|3; all unit types’ attack +0.4% each|Later matching helmets on Josephine and Attila after Archer coverage correction; preserve the third copy until coverage or a useful fusion is priced.|
 
-First gem project: inspect Mulan head and Josephine chest prices/socket gates, then improve one useful piece toward 10 and inlay its compatible gem when normal editing permits. This supersedes a hands-first socket default for these actual owned gems: hands’ first socket is Hero, not Strategy/Tactics. Hands upgrades can still supply their own primary stats. Avoid upgrading every slot or Attila’s mismatched Cavalry hood merely to socket a gem. Published socket1 at10 accepts Strategy on helmet, Hero on hands/boots, Tactics on chest; later boots family differs. Client’s actual lock/family is decisive, with rarity-specific later gates unconfirmed.
+First gem project: inspect Mulan head and Josephine chest prices/socket gates, then improve one useful piece toward 10 and inlay its compatible gem when normal editing permits. This supersedes a hands-first socket default for these actual owned gems: hands’ first socket is Hero, not Strategy/Tactics. Hands upgrades can still supply their own primary stats. Avoid upgrading every slot; Attila’s matching Buckskin Hat is the future attack-gem candidate. Published socket1 at10 accepts Strategy on helmet, Hero on hands/boots, Tactics on chest; later boots family differs. Client’s actual lock/family is decisive, with rarity-specific later gates unconfirmed.
 
 Strategy is a gem category, not a requirement for a Tactician hero; all-unit attack/defense suit the Archer formation. Healing affects the wearing hero’s recovery effect and is appropriate to Josephine’s active recovery, not Hospital speed or Mulan simply because she commands. Preserve scarce usable coverage before fusion; inspect exact input count, output effect/type and costs before consuming gems. Current3graycopies do not establish an offered fusion or guaranteed output. No smelting/Composite/Resonance project, fee or completed inlay inferred.
 
@@ -218,6 +218,6 @@ Strategy is a gem category, not a requirement for a Tactician hero; all-unit att
 |Lion Helmet, Epic Cavalry head, 1/60, zero completed stars|Cavalry’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
 |Laurel Crown, Epic Swordsmen head, 1/60, zero completed stars|Swordsmen’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
 
-Iron Meteorite 3.63K and three blueprints were last observed before the current forge purchase; remaining inventory is unrefreshed. Eagle Eye is now paid and running, 04:36:02 remaining; do not charge its 400-material recipe again. Lion Helmet and Laurel Crown each retain their last quoted 400-material cost, 800 total for the two unstarted recipes; actual stock and blueprint availability require a current check. Epic head health/capacity/counter lines remain locked in previews. Old Rare chest is no longer running, but collection/equipping is unconfirmed. No Eagle Eye collection, enhancement, inlay or replacement is confirmed. Other forge slot locks retain last observation; Blacksmith level and Auto Dismantle settings remain unknown.
+Iron Meteorite 3.63K and three blueprints were last observed before the current forge purchase; remaining inventory is unrefreshed. Eagle Eye is completed and equipped on Mulan; Buckskin Hat is equipped on Attila. Do not charge the Eagle Eye recipe again; current forge occupancy is unknown. Lion Helmet and Laurel Crown each retain their last quoted 400-material cost, 800 total for the two unstarted recipes; actual stock and blueprint availability require a current check. Epic head health/capacity/counter lines remain locked in previews. Old Rare chest is no longer running, but collection/equipping is unconfirmed. Eagle Eye collection/equipping and Attila’s Archer head replacement are confirmed; no enhancement or inlay is shown. Other forge slot locks retain last observation; Blacksmith level and Auto Dismantle settings remain unknown.
 
-Recommended order: Eagle Eye to Mulan, freed Buckskin Hat permanently to Attila; Lion Helmet to Darius; Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Finish the paid queue or use specialized forging speedups if useful; no coin/universal spending required.
+Head allocation completed: Eagle Eye on Mulan, Buckskin Hat on Attila. Remaining forge order: Lion Helmet to Darius, then Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Check current forge availability before Lion Helmet; use specialized forging speedups if useful; no coin/universal spending required.
