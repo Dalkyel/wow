@@ -191,6 +191,16 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 **Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the specific material purchase competes with a higher-priority use of that same material. Earned XP books do not consume the city resource budget. No universal skill level 5, 10 or 15 target applies.
 
+### Gathering march leveling — develop the permanent teams
+
+**Yes: continue earned-XP leveling.** Gathering unlock levels are not permanent caps. The same heroes also serve Island; ordinary attributes, capacity and reachable talents are useful even when another gathering skill is not yet available. Hero levels alone are not a guaranteed gathering-speed increase; read the actual talent or skill effect.
+
+1. Keep the main Archer trio developing toward its next review while giving secondary teams targeted XP. Do not hold all XP for city construction or level every hero equally.
+2. **Default secondary XP order: Darius, then Cleopatra.** Give one useful level at a time, buy a reachable useful talent when a point is actually available, and review around 30. Level 30 is an allocation checkpoint, not a new gathering-skill unlock or a permanent cap. Darius’s next known Gathering Speed rank is a concrete candidate when a point becomes available.
+3. **Then develop the supports of the secondary team limiting Island.** Default to Narses for the Cavalry team, or Nino/Joan for the Swordsmen team. Preserve gathering skills and all three-hero teams. Diao Chan is already more developed; she can continue useful leveling, but does not need scarce tome priority merely to match levels.
+4. **Continue Derrick/Rani/Kaso after the immediate secondary combat need.** Move that team forward sooner if it is one of the three teams actually used for a recurring Island blocker or a specific reachable gathering talent supplies the next useful benefit. Keep the entire permanent team intact.
+5. Review after each useful level or talent milestone. Keep medals, skill points, scrolls and gear on separate purchase decisions; do not automatically max them because a hero leveled. No blanket level-56 rush, reserve-hero project, premium XP purchase or gathering-skill replacement is needed.
+
 ### Mulan advancement — level, talents, skills and gear
 
 #### First — continue levels and finish the next mapped damage node
