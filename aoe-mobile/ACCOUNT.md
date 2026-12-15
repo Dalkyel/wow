@@ -13,7 +13,7 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Town Center|18 complete; TC 19 requires Walls 18 and Embassy 18|
 |Power|1,423,566; component breakdown not refreshed|
 |VIP / XP|6 confirmed; displayed XP 55.5K/90K, rounded; about 34.5K to displayed threshold|
-|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 38,340 without its label; identity unconfirmed.|
+|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 40,490 without its label; identity unconfirmed.|
 |Marches / heroes|4 formation slots last confirmed; 32,047 units deployed; all four hero assignments and gathering jobs confirmed; inventory and march-count observations are separate|
 |Stamina / merits|100 natural inferred from resource summary, 120 in items, total 220; Merits 47 last recorded|
 |Banked wood / food / stone / gold|306K / 163K / 653K / 787K, rounded; fixed-item/choice-chest totals not reopened after current work|
@@ -26,15 +26,15 @@ Resource items, combined totals, shared choice chests, stamina and speedups reta
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Embassy 14 → 15|Running; paid|08:48:20|0/12|
-|Tavern 17 → 18|Running; paid|08:48:05|12/12|
-|One House 14 → 15|Running; paid|00:15:05|12/12|
+|Embassy 15 → 16|Running; paid|10:31:08|4/13|
+|Walls 17 → 18|Running; paid|22:51:06|4/13|
+|Construction slot 3|Idle; prior House job no longer listed; current House level not reopened|Not applicable|Not applicable|
 |Town Center 18|Complete; TC 19 not confirmed started|Not applicable|Not applicable|
-|Research Speed 1|Running; paid; last completed rank 4/5, target not labelled in queue|05:15:41|1/12|
+|Research Speed 1|Running; paid; last completed rank 4/5, target not labelled|03:05:14|10/12|
 |Archer production|Not reopened; Advanced troops present in inventory|Unknown|Not shown|
-|Forge, unnamed Rare Swordsmen chest item|Running; paid; exact name unopened|00:42:23|Not shown|
+|Eagle Eye Forehead Protector forge|Running; paid; Epic Archer head matches selected prior recipe|04:36:02|Not shown|
 
-Construction 3/3, research 1/1 and forge 1/1 occupied. TC 18 complete, Walls last confirmed 17, Embassy 14 upgrading to 15, Tavern 17 upgrading to 18, one House 14 upgrading to 15. Tavern and House have 12/12 helps; Embassy has 0/12 and Research Speed 1 has 1/12. Request/receive remaining help on those new jobs before using speedups. Exclude every running bill from new costs. Market 16 and Hospital 15 retain their last observations. Stable at least 17 and one Quarry at least 17 follow completed gates; University and Archery Range exact levels remain unrefreshed. Advanced Archers is unlocked at 1/1 and tier IV troops are present; no promotion method or spending amount inferred. Archers’ Health 1 is confirmed complete at 5/5. Research Speed 1’s current target is not labelled; last completed rank 4/5 makes 5 likely, not directly shown. No timer completion inferred.
+Construction 2/3 occupied, one slot idle; research 1/1 and forge 1/1 occupied. Embassy 15 confirmed, upgrading to 16; Walls 17 upgrading to 18. Tavern at least 18 follows the running Walls 18 prerequisite; no exact Tavern level panel reopened. Prior House 14→15 no longer listed; completion/collection and resulting level not directly confirmed. Embassy/Walls each have 4/13 helps, Research Speed 10/12; receive remaining helps before specialized speedups. Exclude all running bills from new costs. Current forge is Eagle Eye, not the prior unnamed Rare Swordsmen chest; old chest collection/equipping remains unconfirmed. Market 16/Hospital 15 retain last observations, Stable/Quarry at least 17 from completed gates; University/Archery Range exact levels remain unrefreshed. Advanced Archers and Archers’ Health 1 are complete. No timer completion or Research Speed 5 inferred.
 
 ## Next construction requirements
 
@@ -44,7 +44,7 @@ Construction 3/3, research 1/1 and forge 1/1 occupied. TC 18 complete, Walls las
 |TC 16|Complete|Already paid|Collected|
 |TC 17|Complete; Market 16 and Walls 16 prerequisites satisfied|Already paid|Complete|
 |TC 18|Complete|Already paid|Complete|
-|TC 19|Tavern through 18 → Walls 17 → 18; Embassy through 14, 15, 16, 17, 18 after the paid running step is collected|3.8M each wood, food, stone and gold; prerequisite costs and recovery extra|Preview; not started|
+|TC 19|Paid Walls 17→18 and Embassy 15→16; then unpaid Embassy 16→17→18. Tavern 18 prerequisite satisfied|3.8M each wood, food, stone and gold; prerequisite costs and recovery extra|Preview; not started|
 |TC 20|After TC 19: Tavern 19 → Walls 19; one House through 19 → University through 19|Requote when this route becomes active|Later plan|
 
 Building speed9% and research speed19% are last recorded, not refreshed. TC18 capacity component12,500 is confirmed; TC19 previews14,000. TC building-power contribution98,773→129,445 is prospective, not total Governor power. Reinforcement limit490,000 is last recorded. Resource inventory is refreshed and substantial; current unfinished building quotes and recovery allocation still determine the exact route budget.
@@ -83,9 +83,9 @@ These are aggregate account modifiers, not new individual research ranks or curr
 |Healing|2d 22h 29m|4,229|
 |Forging|1d 22h 20m|2,780|
 
-Repeated speedup rows count once. Stocks are last observed, not refreshed after the completed unlock and new jobs; research and building speedups may have changed by unknown amounts. Universal is one shared flexible pool. Use category-specific items before universals; Tavern/House have full helps; Embassy and Research Speed have remaining helps. Finish paid Research Speed 1, inspect its resulting rank, then Building Speed 1 to 5. No exact remaining stock or consumption is inferred.
+Repeated speedup rows count once. Stocks are last observed, not refreshed after the completed unlock and new jobs; research and building speedups may have changed by unknown amounts. Universal is one shared flexible pool. Use category-specific items before universals; Embassy/Walls have 4/13 helps and Research Speed has 10/12; receive remaining helps before accelerating. Finish paid Research Speed 1, inspect its resulting rank, then Building Speed 1 to 5. No exact remaining stock or consumption is inferred.
 
-TC 19 and TC 20 standalone bills together are 8.7M each resource, excluding prerequisite buildings and recovery. Recheck fixed packs and shared choice stock before assigning a full-route budget; older totals no longer prove the current deficit. Exclude running Tavern, Embassy, House and Research Speed bills already paid. Price Embassy 15→16→17→18, Walls 17→18 after Tavern collection, and later House 15→16→17→18→19 and University prerequisites. No need to fund another blanket first Archer batch: existing tier IV stock is confirmed; allocation and current main-march capacity decide any shortfall.
+TC 19 and TC 20 standalone bills together are 8.7M each resource, excluding prerequisite buildings and recovery. Recheck fixed packs and shared choice stock before assigning a full-route budget; older totals no longer prove the current deficit. Exclude running Embassy 15→16, Walls 17→18, Research Speed and Eagle Eye bills already paid. Price unpaid Embassy 16→17→18 and TC 19; check current House level before funding its remaining route through 19 and University prerequisites. No need to fund another blanket first Archer batch: existing tier IV stock is confirmed; allocation and current main-march capacity decide any shortfall.
 
 ## Villagers and codes
 
@@ -515,7 +515,7 @@ Recommendation: keep the working set; prioritize useful compatible coverage on J
 
 ## Building-chain planning gaps
 
-TC19 direct requirements Walls18 and Embassy18 are confirmed. Walls17/Embassy14 are current observed levels. Tavern 17→18 and Embassy 14→15 are directly confirmed running and paid. Walls 18 follows Tavern collection; remaining new Embassy purchases start at 15→16. TC18/Stable17 prerequisite work no longer belongs in the remaining budget. Current complete remaining resource total needs remaining Embassy/Walls quotes; staffing limits are not building levels.
+TC 19 requires Walls 18 and Embassy 18. Walls 17→18 and Embassy 15→16 are paid and running; Tavern at least 18 follows the Walls gate. Remaining unpaid Embassy levels are 17 then 18. House’s prior job is absent; inspect the actual resulting level before pricing the optional parallel House branch toward University 19. One construction slot is idle; funding current TC 19/recovery takes precedence over optional House spending. Missing rank-specific quotes and current packs still prevent an exact complete budget.
 
 ## Earned hero XP allocation
 
@@ -626,6 +626,6 @@ Recommended allocation: defense to Mulan’s Eagle Eye Forehead Protector after 
 |Lion Helmet, Epic Cavalry head, 1/60, zero completed stars|Cavalry’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
 |Laurel Crown, Epic Swordsmen head, 1/60, zero completed stars|Swordsmen’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
 
-Shared Iron Meteorite stock 3.63K, counted once across previews. All three consume 1,200, leaving approximately 2.43K before other spending; three sequential new jobs total 15:15:15. Health, unit capacity and counter damage reduction lines are locked on all three. Existing paid queue shows an unnamed Rare Swordsmen chest item with 00:42:23 remaining; no exact item name or completion inferred. Other queue slots show Blacksmith 18/21/24 locks, not a current building-level observation. Auto Dismantle settings are unopened. No forge, collection, enhancement, inlay or equipment replacement confirmed. Current equipped inventory remains unchanged.
+Iron Meteorite 3.63K and three blueprints were last observed before the current forge purchase; remaining inventory is unrefreshed. Eagle Eye is now paid and running, 04:36:02 remaining; do not charge its 400-material recipe again. Lion Helmet and Laurel Crown each retain their last quoted 400-material cost, 800 total for the two unstarted recipes; actual stock and blueprint availability require a current check. Epic head health/capacity/counter lines remain locked in previews. Old Rare chest is no longer running, but collection/equipping is unconfirmed. No Eagle Eye collection, enhancement, inlay or replacement is confirmed. Other forge slot locks retain last observation; Blacksmith level and Auto Dismantle settings remain unknown.
 
-Recommended order: Eagle Eye to Mulan, freed Buckskin Hat permanently to Attila; Lion Helmet to Darius; Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Finish the paid queue or use specialized forging speedups if useful; no coin/universal spending required.
+Recommended order: Eagle Eye to Mulan, freed Buckskin Hat permanently to Attila; Lion Helmet to Darius; Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Finish the paid Eagle Eye job or use specialized forging speedups if useful; no coin/universal spending required.

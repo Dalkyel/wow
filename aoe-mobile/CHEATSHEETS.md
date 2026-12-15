@@ -62,7 +62,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Finish paid Embassy 14 → 15 after remaining helps and Tavern 17 → 18; then Embassy 16 → 17 → 18 and Walls 18 → TC 19. Keep paid House 14 → 15 for the later University route. TC itself costs 3.8M each resource, with prerequisites extra.|
+|Construction|Finish paid Embassy 15 → 16 and Walls 17 → 18 after helps; then Embassy 17 → 18 → TC 19. Use the free slot for missing House prerequisites only after protecting the next city gate and recovery; inspect its current level first.|
 |Research|Archers’ Health 1 is complete. Finish paid Research Speed 1 after remaining helps, inspect the result, then Building Speed 1 to 5.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
@@ -184,8 +184,8 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Order / piece|Permanent recipient and next action|
 |---|---|
-|1. Eagle Eye Forehead Protector|Mulan; pass her freed Buckskin Hat to Attila. Prioritize Eagle Eye’s first compatible defense-gem socket.|
+|1. Finish paid Eagle Eye Forehead Protector|Mulan; pass her freed Buckskin Hat to Attila. Prioritize Eagle Eye’s first compatible defense-gem socket.|
 |2. Lion Helmet|Darius; replace the Pikemen hat in the Cavalry formation.|
 |3. Laurel Crown|Joan; replace the Pikemen hat in the Swordsmen formation.|
-|Forge spending|400 Iron Meteorite and one named blueprint per piece; 1,200 total. Finish the occupied job, use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
+|Forge spending|Eagle Eye is paid and running; the two remaining recipes cost 800 Iron Meteorite plus their blueprints. Finish Eagle Eye, use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
 |Enhancement|One useful socket milestone first; locked health/capacity/counter lines need star unlocks. Do not buy duplicates or max all three immediately.|

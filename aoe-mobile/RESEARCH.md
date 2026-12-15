@@ -1586,3 +1586,9 @@ Editorial: fullmainformation milestone satisfied in editor, remove finitefill ta
 ## Automatic troop filling — user clarification, 2026-12-14
 
 User explicitly confirms troops fill automatically; IMG_8153 shows Auto Replenish checked. Remove manual march-filling priority/instructions. Keep stock sufficiency, affordable recovery and justified training/promotion separate from automatic assignment. No claim that Auto Replenish creates new units, heals wounded or executes paid training. This is user-reported account behavior, not a new inferred transaction.
+
+## Queue refresh — 2026-12-14, IMG_8154
+
+Direct construction2/3: Embassy15→16 10:31:08 helps4/13; Walls17→18 22:51:06 helps4/13; oneidle. ResearchSpeed1 03:05:14 helps10/12, ranktargetunlabelled. Forge1/1 EpicArcherhead04:36:02, artwork/unit/slotmatches previouslyopened EagleEyeForeheadProtector recipe, nowpaid/running. Silver40490 identityunopened, notEmpireCoins. No bank/pack/speedup/meteorite refresh. Embassy15confirmed,current16pending; Tavernatleast18 follows startedWalls18gate. Houseoldjobabsentdoesnotproveexactresult/collection; inspectcurrentlevel. PriorRareSwordchestnotactive; collection/equippingunknown. No elapsedtimerscompletion inferred.
+
+EditorialremainingnewTC19bills: Embassy16→17→18 thenTC19; Walls18/Embassy16/ResearchSpeed/EagleEyealreadypaid. Receiveavailablehelpsbeforeacceleration. IdlequeueHousebranchconditionalcity/recoverybudget,currentlevelcheck. EagleEyefinishthenMulan/Attilahatpass; Lion/Laurelremainingquoted800Meteorite, old3630stockunrefreshedafterpaidjob, no inventedremainingstock.

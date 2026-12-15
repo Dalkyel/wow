@@ -22,8 +22,8 @@ Keep gathering and useful funded queues active while following it. Earned hero X
 ## Civilization — advance from Town Center 18
 
 1. **Work toward TC 20 through TC 19.** The TC 18 milestone is finished; skip its Quarry/Stable prerequisite work. Keep the third-hero teams intact and productive.
-2. **Finish the paid Embassy 14 → 15 step.** Receive available alliance help first; use building speedups when the next Embassy purchase is funded. Do not buy the running step again.
-3. **Continue Embassy through every missing level to 18.** Follow the detailed sequence below. In parallel, finish Tavern 18 before Walls 18 where construction queues and funding allow.
+2. **Finish the paid Embassy 15 → 16 step.** Receive available alliance help first; use building speedups when the next Embassy purchase is funded. Do not buy the running step again.
+3. **Continue Embassy through every missing level to 18.** Follow the detailed sequence below. In parallel, finish the paid Walls 18 job after remaining helps.
 4. **Fund TC 19 as a complete route.** Include missing Embassy, Tavern and Walls levels plus 3.8M each resource for TC itself and recovery. Recheck packs before claiming affordability.
 5. **Keep Egyptians and support useful research/production.** Upgrade Archery Range or Hospital when a relevant production, recovery or city gate requires it; avoid equalizing every building first.
 6. **Start TC 19 when both branches and its resource bill are ready.** Keep construction and Advanced Archer preparation moving in parallel. Hero XP remains its own budget.
@@ -34,9 +34,9 @@ Keep gathering and useful funded queues active while following it. Earned hero X
 
 #### TC 19 — your active construction route
 
-1. **Finish the paid Embassy 14 → 15 job after available help.** Then fund 15 → 16; do not budget the running job again.
-2. **After Embassy 15 completes, finish 16, then 17 and 18.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
-3. **Finish the paid Tavern 17 → 18 job, then fund Walls 17 → 18.** Tavern 18 needs TC 18; Walls 18 needs both TC 18 and Tavern 18. Keep this separate branch moving alongside Embassy where queues and resources permit.
+1. **Finish the paid Embassy 15 → 16 job after available help.** Then fund 16 → 17; do not budget the running job again.
+2. **After Embassy 16 completes, finish 17, then 18.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
+3. **Finish the paid Walls 17 → 18 job after remaining helps.** Its Tavern prerequisite is satisfied; exclude both completed prerequisites and running bills from new costs. Keep this separate branch moving alongside Embassy where queues and resources permit.
 4. **Start TC 19 after Embassy 18 and Walls 18 complete.** Its own resource requirement is 3.8M each wood, food, stone and gold; all unfinished prerequisite purchases and recovery are additional.
 
 |Build first|Then unlock|Target|
@@ -49,7 +49,7 @@ Use the available queues on different branches. The longest unfinished branch co
 #### TC 20 — after TC 19 completes
 
 1. Finish Tavern 19, then Walls 19.
-2. Keep the paid House 14 → 15 job, then finish 16 → 17 → 18 → 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
+2. Check the House’s resulting level, then finish each missing step through 16 → 17 → 18 → 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
 3. Start TC 20 after Walls 19 and University 19 complete. Keep House, University, Tavern and Walls costs in the route budget; the TC bill alone does not fund the milestone.
 
 #### Market branches — include their own prerequisites
@@ -95,7 +95,7 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 1. **Keep the full Mulan/Josephine/Attila Advanced Archer formation ready.** Its editor allocation is full; no extra batch is needed merely to complete this milestone. Leave Auto Replenish enabled; filling the formation is automatic. Maintain available healthy Archer stock and affordable recovery while keeping gathering productive.
 2. **Produce troops only for an actual stock shortage.** Auto Replenish handles march filling; compare a live training or promotion quote only when available healthy stock cannot support the planned activity; do not promote other classes or interrupt gathering merely to inflate power.
 3. **Finish the running Research Speed 1 job after remaining help.** Use research speedups if useful, collect and check its rank, then complete Building Speed 1 to 5. Archers’ Health 1 is already complete.
-4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Keep the paid House upgrade; continue its later University route when funding permits.
+4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Use the free construction slot for missing House prerequisites only when the next Embassy/TC 19 purchase and recovery remain funded; check its current level first.
 5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
 
 **Move on when:** the main march can use its available Advanced troops at its actual capacity, and construction plus recovery stay funded. Broader troop unlocks and a fifth march wait for a justified expansion.
@@ -298,7 +298,7 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Equipment and talents — build one useful Archer set across the trio
 
-1. **Forge Eagle Eye Forehead Protector for Mulan first.** Finish the occupied forge job, then craft the named Epic Archer headpiece. Equip it at a normal editing opportunity and permanently pass Mulan’s freed Buckskin Hat to Attila, replacing his mismatched Cavalry hood. Keep Josephine’s complete Archer set and preserve productive trips; no forced recall or borrowing. Retain the removed Cavalry hood for compatible use.
+1. **Finish the paid Eagle Eye Forehead Protector forge for Mulan.** Do not forge another copy for basic coverage. Equip it at a normal editing opportunity and permanently pass Mulan’s freed Buckskin Hat to Attila, replacing his mismatched Cavalry hood. Keep Josephine’s complete Archer set and preserve productive trips; no forced recall or borrowing. Retain the removed Cavalry hood for compatible use.
 2. **Use accessible Epic Archer pieces as the working upgrade path.** Keep compatible Rare pieces useful in the meantime; equip a worthwhile earned Legendary when its active benefit and cost justify it. Build coverage across the trio before heavily developing one hero, and keep the next city prerequisite and recovery funded.
 3. **Choose offense or survival deliberately.** For a damage shortage, compare Josephine's hand/boot upgrades and applicable offensive lines. For repeated wounds, bring head/chest coverage and relevant health/defense effects forward. Match Might to Mulan's follow-ups and Josephine's Warcry; do not choose Armor merely because she recovers units or assume Might increases Attila's support activation chance.
 4. **Buy one useful equipment milestone.** For Mulan offense, compare Hunter Gauntlets and Hare Boots by the next cost and usable socket; no replacement chest is needed for basic coverage. First consider level 10 on a chosen piece when its socket can accept an owned useful gem. Inspect later socket locks and the next rank's actual price; do not automatically max every item. Advance only for a relevant newly unlocked line, preserving the required duplicate and materials. Extra capacity is useful only when you can field and heal the additional troops.
@@ -313,11 +313,11 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Forge the matching Epic headpieces
 
-1. Finish the existing forge job; keep its resulting item until its name and useful recipient are checked. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
-2. Forge **Eagle Eye Forehead Protector → Mulan**. Move her freed Buckskin Hat permanently to Attila, correcting his Archer head coverage.
+1. Finish the paid Eagle Eye Forehead Protector job; reserve the result for Mulan. Its recipe is already paid. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
+2. Collect and equip **Eagle Eye Forehead Protector → Mulan** when finished. Move her freed Buckskin Hat permanently to Attila, correcting his Archer head coverage.
 3. Forge **Lion Helmet → Darius**, replacing his mismatched Pikemen headpiece in the Cavalry team.
 4. Forge **Laurel Crown → Joan**, replacing her mismatched Pikemen headpiece in the Swordsmen team.
-5. Each recipe costs its named blueprint and 400 Iron Meteorite: budget 1,200 for the three. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
+5. Each recipe costs its named blueprint and 400 Iron Meteorite. Eagle Eye is already paid; budget 800 for the remaining Lion Helmet and Laurel Crown recipes after checking inventory. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
 6. Prioritize Mulan’s new headpiece toward a useful first socket; keep Josephine’s healing-chest project next. Health, capacity and counter-damage reduction require their displayed star unlocks; forging alone does not activate those locked lines. Make permanent equipment edits at normal opportunities without interrupting productive trips.
 
 **Move on when:** all three crafted pieces have useful permanent recipients, Attila has the freed Archer hat, and the next enhancement or gem purchase unlocks a useful effect at an acceptable cost.
@@ -558,7 +558,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
 |Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
-|Before the next large city purchase|Remaining unpaid Embassy 15 → 18 and Walls 17 → 18 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
+|Before the next large city purchase|Remaining unpaid Embassy 16 → 18 and TC 19 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
 |Before the next troop-tier push|Advanced Archers completion and the first useful promotion batch quote.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|
