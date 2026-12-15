@@ -75,7 +75,7 @@ For a Market target, bring Warehouse to that same level first; Warehouse’s rev
 
 ### Use the resource and speedup reserves now
 
-1. Finish the paid Research Speed 1 job after remaining alliance help, then collect and check the rank before funding Building Speed 1 to 5. Archers’ Health 1 needs no further purchase. Continue the ordered research plan, with useful promotions running separately.
+1. Finish the paid Building Speed 1 final rank after available alliance help, then collect and start Stone Gathering 1 to 2. Research Speed 1 is complete. Archers’ Health 1 needs no further purchase. Continue the ordered research plan, with useful promotions running separately.
 2. Fund the remaining Embassy/Tavern/Walls route from fixed items and shared choice chests, preserving any real Archer shortfall and a healing reserve. Check each building’s target and current quote; do not wait solely for the open bank to refill.
 3. Use building speedups on the prerequisite branch delaying TC 19, after help and useful villager reductions. Queue the next funded step when it completes; then work toward TC 20 through the full House/University and Tavern/Walls chain. Do not assume this update completed any construction.
 4. Keep fixed packs and choice chests closed until the immediate purchase needs them. Allocate choice resources once across the route; use category-specific speedups before universal items. Keep healing items for recovery and training items for useful promotions/production.
@@ -94,7 +94,7 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 1. **Keep the full Mulan/Josephine/Attila Advanced Archer formation ready.** Its editor allocation is full; no extra batch is needed merely to complete this milestone. Leave Auto Replenish enabled; filling the formation is automatic. Maintain available healthy Archer stock and affordable recovery while keeping gathering productive.
 2. **Produce troops only for an actual stock shortage.** Auto Replenish handles march filling; compare a live training or promotion quote only when available healthy stock cannot support the planned activity; do not promote other classes or interrupt gathering merely to inflate power.
-3. **Finish the running Research Speed 1 job after remaining help.** Use research speedups if useful, collect and check its rank, then complete Building Speed 1 to 5. Archers’ Health 1 is already complete.
+3. **Finish the running Building Speed 1 final rank after available help.** Use research speedups if useful, collect, then start the stone/gold gathering foundation. Research Speed 1 is complete. Archers’ Health 1 is already complete.
 4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Use the free construction slot for missing House prerequisites only when the next Embassy/TC 19 purchase and recovery remain funded; check its current level first.
 5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
 
@@ -102,11 +102,11 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 ## Research development — economy and military
 
-Use one ordered University queue. Finish the already-paid Research Speed 1 job after remaining alliance help first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, any justified troop-production need and recovery affordable.
+Use one ordered University queue. Finish the already-paid Building Speed 1 final rank after available alliance help first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, any justified troop-production need and recovery affordable.
 
 ### Economy — finish the foundation, then improve gathering
 
-1. **Finish Research Speed 1 to 5, then Building Speed 1 to 5**, skipping completed ranks. These improve the continuing development programme. Inspect the current quote; do not assume a new bonus shortens a timer already running.
+1. **Finish the paid Building Speed 1 final rank.** Research Speed 1 is already 5; do not repeat it. These improve the continuing development programme. Inspect the current quote; do not assume a new bonus shortens a timer already running.
 2. **Bring Stone Gathering 1 and Gold Gathering 1 to 3.** Default order: Stone 2 → Gold 2 → Stone 3 → Gold 3. Move the shortage resource first if the priced city/research bill makes gold more urgent. Each can proceed through its own ranks once both Speed 1 prerequisites meet rank 3.
 3. **Finish Wood Gathering 1 to 5** when the city route or promotion programme is wood-limited; otherwise take the next Archer military step first. Food Gathering 1 needs no repeat purchase once complete.
 4. **Checkpoint:** both Speed 1 technologies complete and stone/gold gathering at least 3. Then compare the actual recurring shortage and the next military quote before buying more economy ranks. Gathering 3 is a review point, not a permanent cap.
@@ -122,8 +122,8 @@ Use one ordered University queue. Finish the already-paid Research Speed 1 job a
 
 ### Default queue — what to research next
 
-1. Finish paid Research Speed 1 after remaining alliance help. Collect and inspect its rank, using research speedups if useful; retain universal items for later.
-2. Research Speed 1 to 5 → Building Speed 1 to 5.
+1. Finish paid Building Speed 1 rank 5 after available help, using research speedups if useful; retain universal items for later. Research Speed 1 is complete.
+2. Collect Building Speed 1 when complete; do not assume it shortens construction timers already running.
 3. Stone Gathering 1 to 2 → Gold Gathering 1 to 2.
 4. Archers’ Health 1 is complete; skip it and continue the gathering route.
 5. Stone Gathering 1 to 3 → Gold Gathering 1 to 3.
@@ -324,7 +324,7 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 ### Forge the matching Epic headpieces
 
 1. Keep Mulan’s equipped Eagle Eye Forehead Protector and Attila’s matching Buckskin Hat. No second Eagle Eye is needed for basic coverage. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
-2. Inspect Mulan’s Eagle Eye enhancement price and first socket lock for the owned defense gem; take one useful milestone without automatically maxing it.
+2. After Blacksmith 18 unlocks gem work, inspect Mulan’s Eagle Eye enhancement price and first socket lock for the owned defense gem; take one useful milestone without automatically maxing it.
 3. Forge **Lion Helmet → Darius**, replacing his mismatched Pikemen headpiece in the Cavalry team.
 4. Forge **Laurel Crown → Joan**, replacing her mismatched Pikemen headpiece in the Swordsmen team.
 5. Each recipe costs its named blueprint and 400 Iron Meteorite. Eagle Eye is already paid; budget 800 for the remaining Lion Helmet and Laurel Crown recipes after checking inventory. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
@@ -333,6 +333,10 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 **Move on when:** the remaining two headpieces have useful permanent recipients, and the next enhancement or gem purchase unlocks a useful effect at an acceptable cost.
 
 ### Gems — use the owned effects on the main team
+
+**Unlock first: Blacksmith level 18.** Keep gem inlay and fusion on hold until this building gate is complete. Inspect the current Blacksmith level, every missing upgrade and any building prerequisites; price the whole remaining route before starting. Fund the next Embassy/TC 19 purchase, early speed research and recovery first. Use an available construction slot for Blacksmith 18 only when that higher-priority funding remains protected.
+
+After Blacksmith 18, inspect the equipment’s own level/socket-family gate and enhancement cost; the building unlock does not itself unlock every item socket. Keep the owned gems for the planned recipients below. Do not level gear solely to create a gem socket while gem work is still locked; modest improvements to an item’s active base stats remain a separate decision.
 
 1. **First defensive socket:** keep Eagle Eye Forehead Protector equipped on Mulan and inspect its level 10 socket gate and upgrade price for Strategy – Unit Defense. Attila already wears Buckskin Hat; develop that matching Archer helmet for an attack gem later. Keep her new Epic head as the defensive enhancement project.
 2. **First healing socket:** inspect Josephine’s Grizzly Chest Armor; develop its compatible Tactics socket toward level 10 and inlay Tactic – Healing. This improves her recovery effect; it does not shorten Hospital healing queues.
@@ -571,6 +575,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Before the next large city purchase|Remaining unpaid Embassy 16 → 18 and TC 19 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
 |Before the next troop-tier push|Advanced Archers completion and the first useful promotion batch quote.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
+|Before funding gem work|Current Blacksmith level, missing upgrades/prerequisites through 18 and their costs.|Price the building gate before item socket upgrades; preserve the next city gate and recovery.|
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|
 |Before a VIP purchase|Labeled coin balance, XP purchase quote and VIP 8 reward/threshold.|Affordable milestone while preserving 6,000.|
 |When a mode remains blocked|Actual stage, allowed lineup, cards and first failure point.|Placement or skill solution before more spending.|

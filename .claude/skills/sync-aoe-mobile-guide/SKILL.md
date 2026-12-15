@@ -104,6 +104,8 @@ Do not freeze active heroes at25/38/40 merely because an early gathering unlock 
 
 ## Recursive building prerequisites
 
+User confirms Blacksmith level 18 is required for gem work. Keep inlay/fusion behind this building gate as well as each item’s own socket level/family gate. Do not recommend immediate socket-only enhancement while gem work is locked. Current Blacksmith level and full missing building chain must be checked and priced; protect higher-priority city gates, early speed research and recovery before allocating construction resources. Do not infer this gate is complete from equipped Epic gear or the ability to forge it.
+
 For Town Center advancement, trace every required building recursively to already-satisfied gates. Name each building, target level, missing intermediate levels and ordered branches; never stop at the TC panel's direct requirements. Include resource buildings, Tavern/House/Warehouse and other indirect gates when relevant. Keep current observed levels separate from researched prerequisites; unknown levels stay unknown. Deduplicate shared dependencies, exclude completed and already-paid steps, and budget the entire unfinished route before recommending acceleration. Show actionable chains in the visible guide and keep sources and raw levels privately in Markdown. Do not assume every copy of a resource building must be upgraded. Expand the next milestone before promoting it as an affordable route.
 
 ## Island Tactics and dual-use heroes

@@ -1604,3 +1604,13 @@ Opened https://aoemdb.com/en/heroes/darius-the-great/ on2026-12-14, communitydat
 8155 Mulan Enhance EagleEyeForeheadProtector, EpicArcher1/60,0completedstars,defense1.5% active; health/capacity/counterreductionlocked. Redminus andequippedbottomrowconfirmwearing. OtherthreeArcherRarethumbnailslevel1, no newprices/gems/skills/heroXP. 8156 AttilaBuckskinHat,RareArcher1/40,0stars,defense1% active;health/capacitylocked; otherthreeCavalryRarethumbnailslevel1consistentNorthland/Chamois/Furry. Replacementconfirmed; exactidentity/provenanceoftransferredhatnotunique, no refund/materialstockinferred.
 
 EagleEyeforgecompletion/collectionestablishedbyowned-equippedpanel, notelapsedtimer. Currentforgeoccupancyunknown. Remove runningEagleEyeandpendingpass instructions, preserveLion→Darius/Laurel→Joan next andMulanfirstdefensegem/Josephinehealingchest. Attilaheadnowmatches; remainingCavalryhands/chest/bootsstillmismatch. No inlay/advancement/enhancement/capacityrefreshinferred, no aggregatebonusesadded.
+
+## Gem building gate — user report, 2026-12-14
+
+User explicitly states gem work requires upgrading forge/Blacksmith to18. Adopt as account-reported gate; not a new directly inspected level/unlock panel or independently verified universal version rule. Currentlevel/missingsteps/nestedprereqs/quotes remainunknown. Inlay/fusionplanblockeduntil18, itemlevel/familygatesseparateafterbuildingunlock. Prior advice to pursue gems immediately lacked this building gate; gate now added to master, priorities, cheat sheets, equipment/account and skill. No assumed Blacksmith17,currentupgrade, paidbill or completedunlock. Preserve nextTC19gate, earlyspeedresearch, recovery; pricefullbranchbeforeoptionalidlequeueallocation. Existing forgingpossible≠gemunlock.
+
+## Speed foundation update — 2026-12-14, IMG_8157
+
+Direct economy13/41: ResearchSpeed1=5/5complete. BuildingSpeed1=4/5withpaidnext-rankjobrunning05:15:27 (rank5targetfromvisible4andmax5); FoodGather5,WoodGather4; Quarry/Mineproduction1andStone/GoldGather1remain1/5. Partlyvisiblegatheringcombatcontinuations0/5. Newjobhelpcountunshown; do notcarryResearchSpeed10/12toBuildingSpeed. Resourceheader265Kwood82.5Kfood81.1Kstone155Kgold, unidentifieditem0. Supersedeslastbank, no newpack/speedup/materialstocks, preciseconsumption, aggregatebonus or constructioncompletioninferred.
+
+Centralpriorities nowBuildingSpeed5paidfinish→Stone2→Gold2→Stone3→Gold3→ArcherDefense/Attack, Health5skip. ResearchSpeedcompletionexplicitfromnode, notelapsedtimer. Existingbuildingjobsretainlast-observedstate; no assumedretroactivetimerspeedchange. GemgateBlacksmith18unchanged.

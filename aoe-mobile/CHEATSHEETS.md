@@ -63,7 +63,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |System|Default next action|
 |---|---|
 |Construction|Finish paid Embassy 15 → 16 and Walls 17 → 18 after helps; then Embassy 17 → 18 → TC 19. Use the free slot for missing House prerequisites only after protecting the next city gate and recovery; inspect its current level first.|
-|Research|Archers’ Health 1 is complete. Finish paid Research Speed 1 after remaining helps, inspect the result, then Building Speed 1 to 5.|
+|Research|Research Speed 1 and Archers’ Health 1 are complete. Finish paid Building Speed 1 rank 5 after available help, then Stone Gathering 1 to 2 → Gold Gathering 1 to 2.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
@@ -163,7 +163,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Research Speed 1 → Building Speed 1 completion → stone/gold gathering foundation → Archer Defense/Attack consolidation.|
+|University queue|Paid Building Speed 1 completion → stone/gold gathering foundation → Archer Defense/Attack consolidation.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
 |Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
@@ -172,6 +172,8 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 
 ## Owned gems — allocation reference
+
+**Gem work requires Blacksmith 18 first.** Price every missing building step and prerequisite; fund the next city gate, early speed research and recovery before this optional construction branch. Keep gems banked until the unlock, then check each item’s socket level and allowed family.
 
 |Gem|Next use|
 |---|---|

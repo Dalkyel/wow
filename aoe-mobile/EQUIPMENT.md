@@ -200,6 +200,8 @@ Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Y
 
 ## Current gems — next allocation
 
+User confirms gem work requires Blacksmith level 18. Current Blacksmith level, missing intermediate upgrades, recursive prerequisites, costs and unlock completion are unconfirmed. Gem inlay/fusion remains on hold until that gate is complete; item level/socket-family gates still apply afterward. Price this construction branch separately and preserve the next city gate, early speed research and recovery. Do not infer a building upgrade or material spend from this report.
+
 |Owned gem|Quantity / visible effect|Recommended use|
 |---|---|---|
 |Strategy – Unit Defense, blue|1; all unit types’ defense +0.9%|Mulan’s Eagle Eye Forehead Protector first compatible socket; Attila already has Buckskin Hat.|
