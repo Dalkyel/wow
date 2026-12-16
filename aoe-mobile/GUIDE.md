@@ -1,6 +1,6 @@
 # Dalkyel’s Governor strategy
 
-**Your next phase goal: Town Center 21 with sustainable recovery and stronger Advanced Archers.** TC 20 and the basic speed foundation are complete. Keep Mulan → Josephine → Attila together, Auto Replenish enabled, and three permanent economy teams productive. Preserve 6,000 Empire Coins and develop the same intact teams for Island.
+**Your next phase goal: stronger Advanced Archers and sustainable development, with Town Center 21 as the next construction checkpoint.** TC 20 and the basic speed foundation are complete. Keep Mulan → Josephine → Attila together, Auto Replenish enabled, and three permanent economy teams productive. Preserve 6,000 Empire Coins and develop the same intact teams for Island.
 
 ## Next goal — TC 21 and sustainable Archer strength
 
@@ -9,7 +9,7 @@
 3. **Maintain the established Advanced Archer army.** Auto Replenish fills it automatically; maintain healthy stock and affordable healing. Produce more troops only for a real stock shortage or defined useful objective.
 4. **Continue useful hero and Island development alongside the city.** Keep earned XP moving toward Mulan’s level-50 review and targeted secondary-team gains. Advance the currently available Island stage with intact teams and a specific placement/card adjustment when blocked.
 
-**Phase finish line:** TC 21 complete, the selected Archer research milestones complete, and gathering plus recovery sustain the activities you actually play. No automatic broader-tier or fifth-march rush.
+**Phase finish line:** TC 21 complete, the selected Archer research milestones complete, and gathering plus recovery sustain the activities you actually play. Reassess the next useful unlock before assigning TC 22 or a broader troop-tier target.
 
 ## Start here — your next session
 
@@ -27,6 +27,20 @@ Keep useful funded queues and gathering active. Earned hero XP, forging material
 6. **Start TC 21 after Hospital 20 and Walls 20 finish.** Keep Egyptians and the permanent teams; keep Blacksmith 18 as a separately priced gem gate after higher city/recovery funding is protected.
 
 **Move on when:** both prerequisite branches are complete and TC 21 plus recovery are funded.
+
+### Decide whether the next city level earns its budget
+
+Keep TC 21 as the construction target while useful research, heroes and gathering advance. Its immediate benefits are higher city troop capacity and higher building limits; it does not itself purchase a new Archer tier or complete any technology. The next city number alone is not the account’s success condition.
+
+|Decision|Action now|
+|---|---|
+|Hospital/Walls work and the next Archer research bill both fit with recovery|Advance them in parallel; use each queue’s dedicated speedups after available help.|
+|The city purchase would leave the University idle for lack of resources|Fund the selected useful Archer research and recovery first, then resume the city branch.|
+|University level blocks the selected technology, or its next speed gain merits the cost|Inspect its current level, effect and quote; include any missing House and TC gates. Compare the full useful upgrade with the next city purchase before accelerating either.|
+|A confirmed alliance objective requires healthier or stronger Archers now|Fund the defined attainable combat improvement and recovery, then resume the city route.|
+|TC 21 finishes|Compare the next useful research/building unlock, capacity need and full prerequisite bill before choosing TC 22.|
+
+**Advance the city when:** its full unfinished route is priced and leaves recovery plus the next selected research purchase funded. Continue normal useful construction while waiting; reserve major acceleration for a route whose benefit you will use. Keep earned hero XP moving independently.
 
 ### Town Center building chains — build prerequisites first
 
@@ -566,7 +580,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |---|---|---|
 |Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
 |Before the next large city purchase|Current jobs, Hospital 17–20, current Tavern level/Tavern 20, Walls 20 quotes and actual recovery needs.|Price the complete unfinished TC 21 route; exclude completed gates and paid jobs.|
-|Before the next troop-tier push|Complete next-tier dependencies, building gates, usable troop demand and full route quotes.|Field the paid tier without buying the unlock again.|
+|Before major city acceleration or the next troop-tier push|Current University level and next upgrade effect/quote, any missing House gate, selected technology dependencies, building gates and usable troop demand.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
 |Before pursuing a development hero|Current permanent-effect tooltips for Mulan, Musashi and Leonidas.|Check owned benefits and whether rank spending offers value before chasing another unlock.|
 |Before funding gem work|Current Blacksmith level, missing upgrades/prerequisites through 18 and their costs.|Price the building gate before item socket upgrades; preserve the next city gate and recovery.|

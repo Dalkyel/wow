@@ -9,7 +9,7 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 |Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 20 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|Use after available help to finish a funded TC 21 prerequisite or another useful construction.|
+|Building speedups|Use after available help on a priced useful TC 21 route or a justified University gate, leaving the next selected research and recovery funded. Reassess before another TC target.|
 |Research speedups|Finish paid Gold Gathering after available help, then funded Archer Defense 1 and Attack 2; preserve universals while specialized stock suffices.|
 |Training speedups|Release for a useful eligible combat batch at a real deadline; avoid troops trained only for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
