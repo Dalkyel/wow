@@ -1,88 +1,75 @@
 # Dalkyel’s Governor strategy
 
-**Your next phase goal: reach Town Center 20 with a field-ready Advanced Archer march.** Use Mulan → Josephine → Attila as the main army, keep the other three permanent teams gathering, and develop three intact teams for Island. TC 19 is the next construction step; TC 20 is the review checkpoint. Stay free-to-play and preserve 6,000 Empire Coins.
+**Your next phase goal: Town Center 21 with sustainable recovery and stronger Advanced Archers.** TC 20 and the basic speed foundation are complete. Keep Mulan → Josephine → Attila together, Auto Replenish enabled, and three permanent economy teams productive. Preserve 6,000 Empire Coins and develop the same intact teams for Island.
 
-## Next goal — TC 20 and a usable Advanced Archer army
+## Next goal — TC 21 and sustainable Archer strength
 
-Complete these four conditions to finish this phase:
+1. **Complete the full TC 21 building route.** Hospital 17 → 18 → 19 → 20 and Tavern 20 → Walls 20 must be ready before TC 21. Skip satisfied gates and include every remaining purchase in the budget.
+2. **Finish the paid Gold Gathering job, then consolidate Archer research.** Both Speed 1 technologies, Food/Wood Gathering 1 and Archers’ Health 1 need no repeat purchase. Strengthen Archers’ Defense 1, then Attack 2 toward 5 while preserving city and recovery funding.
+3. **Maintain the established Advanced Archer army.** Auto Replenish fills it automatically; maintain healthy stock and affordable healing. Produce more troops only for a real stock shortage or defined useful objective.
+4. **Continue useful hero and Island development alongside the city.** Keep earned XP moving toward Mulan’s level-50 review and targeted secondary-team gains. Advance the currently available Island stage with intact teams and a specific placement/card adjustment when blocked.
 
-1. **Town Center 20 is complete.** Build the full TC 19 route first, then the House/University and Tavern/Walls branches for TC 20. Skip completed and already-paid steps; do not equalize unrelated buildings.
-2. **Mulan/Josephine/Attila can field a full healthy Advanced Archer march.** The main formation editor is full with Advanced Archers. Preserve its readiness; add troops only for later losses or a genuine capacity increase. Keep the other teams’ gathering loads and a real healing reserve funded. An unlocked tier alone does not complete this goal.
-3. **The economy supports the army.** The other three permanent marches keep gathering, useful construction/research can continue, and an ordinary combat/healing cycle does not repeatedly force the city queues idle. Do not spend the recovery reserve merely to fill the troop bar sooner.
-4. **Hero development has a clear next checkpoint.** Use earned XP toward Mulan 50, then review connected talents and the next useful skill option; continue Josephine/Attila and targeted secondary-team growth alongside her. Level 50 is a planning checkpoint, not a new skill-unlock claim or a stopping cap. Keep the three complete Island teams progressing without changing their gathering loadouts.
-
-**Army milestone reached in the formation editor:** the main Advanced Archer formation is full. Keep it ready while completing the city route, preserving other teams’ gathering loads and affordable recovery. **Phase finish line:** TC 20 plus a full healthy Advanced Archer main march and an economy that can maintain it. Review the next city/research expansion then; do not automatically start every troop class or a fifth march.
+**Phase finish line:** TC 21 complete, the selected Archer research milestones complete, and gathering plus recovery sustain the activities you actually play. No automatic broader-tier or fifth-march rush.
 
 ## Start here — your next session
 
-Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before spending. It is the single order for competing city, army, research, hero, Alliance and PvE purchases, with budgets, completion conditions and deadline exceptions. The development sections below explain each route after that order selects the next action.
+Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before spending. It is the single order for competing city, army, research, hero, Alliance and PvE purchases, with budgets, completion conditions and deadline exceptions.
 
-Keep gathering and useful funded queues active while following it. Earned hero XP, compatible helmet forging and free activities can advance alongside the shared-resource plan; check any resource component before committing. Preserve all permanent teams and the recovery budget.
+Keep useful funded queues and gathering active. Earned hero XP, forging materials and free activities can progress alongside construction; check shared resource costs before committing.
 
-## Civilization — advance from Town Center 18
+## Civilization — advance from Town Center 20
 
-1. **Work toward TC 20 through TC 19.** The TC 18 milestone is finished; skip its Quarry/Stable prerequisite work. Keep the third-hero teams intact and productive.
-2. **Finish the paid Embassy 15 → 16 step.** Receive available alliance help first; use building speedups when the next Embassy purchase is funded. Do not buy the running step again.
-3. **Continue Embassy through every missing level to 18.** Follow the detailed sequence below. In parallel, finish the paid Walls 18 job after remaining helps.
-4. **Fund TC 19 as a complete route.** Include missing Embassy, Tavern and Walls levels plus 3.8M each resource for TC itself and recovery. Recheck packs before claiming affordability.
-5. **Keep Egyptians and support useful research/production.** Upgrade Archery Range or Hospital when a relevant production, recovery or city gate requires it; avoid equalizing every building first.
-6. **Start TC 19 when both branches and its resource bill are ready.** Keep construction and Advanced Archer preparation moving in parallel. Hero XP remains its own budget.
+1. **Work toward TC 21.** TC 19/20 prerequisites are finished; do not restart Embassy, House or University work merely to repeat the previous phase.
+2. **Upgrade Hospital from 16 through 17 → 18 → 19 → 20.** Each step must finish before the next; check the live quote and exclude a running step once paid.
+3. **Finish Tavern 20, then Walls 19 → 20.** Inspect Tavern’s actual level; the completed Walls 19 gate establishes Tavern at least 19. Skip Tavern 20 if already complete.
+4. **Fund the whole unfinished route before major acceleration.** Add Hospital’s remaining levels, any missing Tavern 20, Walls 20, TC 21’s own 6.3M each resource, and recovery. Recheck packs and allocate the shared choice pool once. The TC bill alone is not the route budget.
+5. **Use separate construction queues for independent branches when funded.** Current occupied queues are not refreshed; check which steps are already running before starting or pricing another job. Do not cancel paid useful work.
+6. **Start TC 21 after Hospital 20 and Walls 20 finish.** Keep Egyptians and the permanent teams; keep Blacksmith 18 as a separately priced gem gate after higher city/recovery funding is protected.
 
-**Move on when:** Embassy 18 and Walls 18 are complete, the TC 19 purchase is funded and useful troops/recovery remain affordable.
+**Move on when:** both prerequisite branches are complete and TC 21 plus recovery are funded.
 
 ### Town Center building chains — build prerequisites first
 
-#### TC 19 — your active construction route
+#### TC 21 — active construction route
 
-1. **Finish the paid Embassy 15 → 16 job after available help.** Then fund 16 → 17; do not budget the running job again.
-2. **After Embassy 16 completes, finish 17, then 18.** Each target needs the corresponding TC level; the active city stage permits all these targets. Embassy has no further building branch in the reviewed requirements.
-3. **Finish the paid Walls 17 → 18 job after remaining helps.** Its Tavern prerequisite is satisfied; exclude both completed prerequisites and running bills from new costs. Keep this separate branch moving alongside Embassy where queues and resources permit.
-4. **Start TC 19 after Embassy 18 and Walls 18 complete.** Its own resource requirement is 3.8M each wood, food, stone and gold; all unfinished prerequisite purchases and recovery are additional.
-
-|Build first|Then unlock|Target|
+|Branch|Ordered missing work|Already-satisfied gate / next check|
 |---|---|---|
-|Each missing Embassy level in sequence|Town Center|Embassy 18 before TC 19.|
-|Tavern 18|Walls 18|Then Walls 18 before TC 19.|
+|Hospital|16 → 17 → 18 → 19 → 20|Corresponding TC levels are satisfied by TC 20; check each live upgrade quote.|
+|Walls|Tavern 20 → Walls 19 → 20|Walls 19 implies Tavern at least 19; inspect whether 20 is already complete. Tavern 20 needs TC 20.|
+|Town Center|Hospital 20 + Walls 20 → TC 21|TC alone costs 6.3M each wood, food, stone and gold; prerequisites and recovery are additional.|
 
-Use the available queues on different branches. The longest unfinished branch controls the earliest TC start; accelerating the other branch may merely create idle waiting. Completed TC 18 prerequisite work is excluded from this route.
+1. Start the next funded Hospital step and the missing Tavern/Walls branch in parallel when queues permit.
+2. Receive available alliance help, then use building speedups on the unfinished branch that is delaying TC 21, with the next useful purchase funded.
+3. Before each purchase, follow any additional prerequisite shown in the client down to a completed building. Do not assume every copy of a resource building must be upgraded.
 
-#### TC 20 — after TC 19 completes
+#### Other building branches
 
-1. Finish Tavern 19, then Walls 19.
-2. Check the House’s resulting level, then finish each missing step through 16 → 17 → 18 → 19; House upgrades require the corresponding TC level. Then finish University through every missing level to 19: each University target needs a House at that same level. Skip House or University steps already complete.
-3. Start TC 20 after Walls 19 and University 19 complete. Keep House, University, Tavern and Walls costs in the route budget; the TC bill alone does not fund the milestone.
-
-#### Market branches — include their own prerequisites
-
-For a Market target, bring Warehouse to that same level first; Warehouse’s reviewed gate is the corresponding TC level. Keep completed Market work excluded from the active route. Market and Quarry are not new prerequisites for the immediate TC 19 route. Follow any different requirement shown by the current client before spending.
-
-**Completion rule:** a route is ready only when every dependency down to an already-satisfied building is accounted for. For a future TC target beyond this roadmap, expand its branches before setting a budget or recommending acceleration.
-
+For Market upgrades, include Warehouse at the corresponding level and its TC gate. For gem work, inspect every missing Blacksmith level through 18 and its own prerequisites. Neither branch automatically displaces Hospital/Walls and recovery. Completed House/University gates for TC 20 are excluded from new costs; exact current levels above those satisfied gates remain unrefreshed.
 
 ## Economy development
 
 ### Resources and gathering — fund your next unlock
 
-1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 18 is excluded because it is complete.
+1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 20 is complete and excluded from new costs.
 2. **Use the three gathering teams continuously.** Use Cleopatra/Nino/Joan, Darius/Narses/Diao Chan and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone. Assign returning trips by the next priced purchase and inventory allocation; use fixed stone items for immediate stone costs before treating the low open balance as an overall shortage.
 3. **Upgrade march 4 economically.** Derrick is 25 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Level the established heroes for their combined gathering and Island roles; the gathering unlock is not a level cap.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
-5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct gatherers to the actual deficit after pricing the remaining Embassy/Tavern/Walls route, recovery and remaining packs. Open only that shortage.
+5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct gatherers to the actual deficit after pricing the remaining Hospital/Tavern/Walls route, recovery and remaining packs. Open only that shortage.
 6. **Keep villagers productive.** Keep productive villagers working. Reassign only when the next purchase’s resource shortage or recovery need justifies lost production. Add Market workers only for needed exchange capacity; Warehouse workers add protection when that benefit justifies lost production.
 7. **Use available codes around useful queues.** Task Mobilization reduces all current building queues by 2h; use it when ready with useful long queues active. Excess Gathering gives 12h of city production. Medical Security is published: free six eligible workers for a worthwhile running healing queue to reduce it by 5h, then restore production when permitted. Check availability rather than assuming timers have expired.
 
 **Move on when:** three economy marches can work while the combat march is busy, the next two purchases are funded, and packs and coins remain protected from routine upkeep.
 
-### Use the resource and speedup reserves now
+### Use resources and speedups for the current route
 
-1. Finish the paid Building Speed 1 final rank after available alliance help, then collect and start Stone Gathering 1 to 2. Research Speed 1 is complete. Archers’ Health 1 needs no further purchase. Continue the ordered research plan, with useful promotions running separately.
-2. Fund the remaining Embassy/Tavern/Walls route from fixed items and shared choice chests, preserving any real Archer shortfall and a healing reserve. Check each building’s target and current quote; do not wait solely for the open bank to refill.
-3. Use building speedups on the prerequisite branch delaying TC 19, after help and useful villager reductions. Queue the next funded step when it completes; then work toward TC 20 through the full House/University and Tavern/Walls chain. Do not assume this update completed any construction.
-4. Keep fixed packs and choice chests closed until the immediate purchase needs them. Allocate choice resources once across the route; use category-specific speedups before universal items. Keep healing items for recovery and training items for useful promotions/production.
+1. Finish the paid Gold Gathering 1 next rank after available help; do not buy its running resource bill again. Preserve universal speedups while specialized research items suffice.
+2. Price the next Hospital step, remaining Tavern/Walls branch and the next Archer research purchase, leaving recovery funded. Allocate owned fixed packs first and the shared choice pool only to remaining shortages; check all missing building quotes before claiming the full route is affordable.
+3. Open only the immediate shortage; the low open bank does not describe the unopened inventory. Allocate each choice pack once.
+4. Accelerate useful paid jobs after help when the next useful step can start; no new construction completion is inferred from elapsed timers.
 
 ### Coins, events and shops — protect the next milestone
 
-1. Preserve 6,000 Empire Coins. VIP 6 is complete; save toward a useful VIP 8 purchase after checking its current reward and full remaining XP cost. Do not buy partial VIP levels automatically.
+1. Preserve 6,000 Empire Coins. VIP 6 remains current. The quoted VIP 7 purchase costs 30,000; preserve the reserve and compare its reward against saving for a fully priced VIP 8 milestone before confirming. The preview alone is not a completed upgrade. Do not buy partial VIP levels automatically.
 2. Claim the free daily VIP chest when available; a login streak does not require keeping the app open. Skip paid exclusive chests. Avoid coins for basic resources, routine timers, generic XP or extra PvE attempts. Claim earned free recruitment and daily VIP rewards; do not chase a hero preview that is unavailable or requires payment.
 3. Choose an attainable event reward before spending. Align wanted construction, research, training or hero upgrades with the current scoring rules; do not buy unnecessary work for ranking.
 4. Use each shop’s own currency. Prioritize a needed protection/relocation item and a defined main-formation material gap. Buy speedups only for a real category-specific shortage, not while equivalent items sit unused.
@@ -94,47 +81,43 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 1. **Keep the full Mulan/Josephine/Attila Advanced Archer formation ready.** Its editor allocation is full; no extra batch is needed merely to complete this milestone. Leave Auto Replenish enabled; filling the formation is automatic. Maintain available healthy Archer stock and affordable recovery while keeping gathering productive.
 2. **Produce troops only for an actual stock shortage.** Auto Replenish handles march filling; compare a live training or promotion quote only when available healthy stock cannot support the planned activity; do not promote other classes or interrupt gathering merely to inflate power.
-3. **Finish the running Building Speed 1 final rank after available help.** Use research speedups if useful, collect, then start the stone/gold gathering foundation. Research Speed 1 is complete. Archers’ Health 1 is already complete.
-4. **Advance the city alongside the army.** Finish paid Embassy and Tavern work, then the remaining Embassy levels and Walls for TC 19. Use the free construction slot for missing House prerequisites only when the next Embassy/TC 19 purchase and recovery remain funded; check its current level first.
+3. **Finish paid Gold Gathering 1 after help, then Archer Defense 1 to 5 → Archer Attack 2 to 5.** Health and both early speed researches are complete; no repeat purchases.
+4. **Advance Hospital and the Tavern/Walls branch toward TC 21 alongside research.** Use owned packs against the full remaining building budget before acceleration; maintain recovery.
 5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
 
 **Move on when:** the main march can use its available Advanced troops at its actual capacity, and construction plus recovery stay funded. Broader troop unlocks and a fifth march wait for a justified expansion.
 
 ## Research development — economy and military
 
-Use one ordered University queue. Finish the already-paid Building Speed 1 final rank after available alliance help first; do not interrupt useful paid work or buy it twice. Construction can proceed alongside research, while each new purchase must leave the next city step, any justified troop-production need and recovery affordable.
+Use one ordered University queue. Finish the paid Gold Gathering 1 next rank first, then choose new research from the current economy/combat need. Leave the next city prerequisite and recovery funded.
 
-### Economy — finish the foundation, then improve gathering
+### Economy — use the completed foundation
 
-1. **Finish the paid Building Speed 1 final rank.** Research Speed 1 is already 5; do not repeat it. These improve the continuing development programme. Inspect the current quote; do not assume a new bonus shortens a timer already running.
-2. **Bring Stone Gathering 1 and Gold Gathering 1 to 3.** Default order: Stone 2 → Gold 2 → Stone 3 → Gold 3. Move the shortage resource first if the priced city/research bill makes gold more urgent. Each can proceed through its own ranks once both Speed 1 prerequisites meet rank 3.
-3. **Finish Wood Gathering 1 to 5** when the city route or promotion programme is wood-limited; otherwise take the next Archer military step first. Food Gathering 1 needs no repeat purchase once complete.
-4. **Checkpoint:** both Speed 1 technologies complete and stone/gold gathering at least 3. Then compare the actual recurring shortage and the next military quote before buying more economy ranks. Gathering 3 is a review point, not a permanent cap.
-5. **Later economy expansion:** bring Production of Quarries 1 and Production of Gold Mines 1 to 3 alongside Stone/Gold Gathering 1 at 3; then Gathering Troops’ Attack and Defense to 3; then all four Production 2 nodes to 3; then unlock Research Speed 2 / Building Speed 2. Include every missing dependency, University gate and full cost before funding this longer route. Gathering-combat prerequisites are a route cost, not a general Island damage solution. Do not treat Speed 2 as the next immediate purchase or max every economy node first.
+1. **Finish the paid Gold Gathering 1 job.** Its completed rank is 3 and the next rank is running. Receive available help, use specialized research speedups if useful and collect the result; do not budget it twice.
+2. **Skip completed foundation ranks.** Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are all complete. Stone Gathering 1 is already beyond the initial rank-3 target; no need to buy that target again.
+3. **Choose additional Stone/Gold Gathering ranks by recurring shortage.** Reaching 5 is optional after the paid job; compare the actual benefit and cost against Archer consolidation and Hospital/Walls funding.
+4. **Later Speed 2 route:** bring Production of Quarries 1 and Production of Gold Mines 1 through 2 → 3; include Gathering Troops’ Attack/Defense to 3, all four Production 2 nodes to 3, and every additional dependency and University gate before Research Speed 2 / Building Speed 2. Inspect the complete route before funding it; do not max the whole economy tree automatically.
 
-### Military — field Advanced Archers, then strengthen that army
+### Military — strengthen the existing Advanced Archer army
 
-1. **Maintain the already-full Advanced Archer formation.** Price only a later real shortfall in the training building while economy research runs. Keep gathering loads and healing funded.
-2. **Keep completed Archers’ Health 1.** After the early economy foundation, finish Archers’ Defense 1 to 5, one missing rank at a time. These are the default survivability purchases after the initial economy block. If a specific time-limited damage objective is the blocker, compare the next Archer Attack gain first.
-3. **Finish Archers’ Attack 2 to 5** after that, checking each price. Its rank-3 tier prerequisite is already satisfied; ranks 4 and 5 improve attack rather than unlock Advanced Archers again.
-4. **Checkpoint:** Advanced Archers usable, the three named Archer technologies complete, and healing sustainable. Keep the other classes’ existing useful tiers and three-hero formations; broaden research only for a defined demand.
-5. **Longer military route:** other classes’ Attack 2 to 3 → their Advanced unlocks → all four Advanced unlocks → Deployable Troops 2 → Archer Defense 2 to 3 → Archer Health 2 to 3 → Veteran Archers. This is the broader future tier route, not part of the immediate TC 20 bill. Price every prerequisite and building gate before adopting it; a fifth march alone does not supply a useful fifth team or its troops.
+1. Keep Advanced Archers and completed Archers’ Health 1; Auto Replenish handles march filling. Train only for an actual stock need.
+2. **Archers’ Defense 1: finish 4, then 5.** Prioritize survival if ordinary combat wounds are the blocker; keep recovery and the next city step funded.
+3. **Archers’ Attack 2: finish 4, then 5.** Its tier-unlock prerequisite is already satisfied; these ranks strengthen the current army.
+4. Leave other classes’ Attack 2/Advanced unlocks for a defined useful expansion. Their existing Skilled tiers continue supporting gathering and Island; no broad upgrade solely for power.
+5. For a later Veteran Archer/fifth-march route, trace other Attack 2 ranks to 3 → their Advanced unlocks → all four Advanced classes → Deployable Troops 2 → Archer Defense 2 and Health 2 to required ranks → Veteran Archers, including building gates and recovery. Price the whole route before adopting it.
 
 ### Default queue — what to research next
 
-1. Finish paid Building Speed 1 rank 5 after available help, using research speedups if useful; retain universal items for later. Research Speed 1 is complete.
-2. Collect Building Speed 1 when complete; do not assume it shortens construction timers already running.
-3. Stone Gathering 1 to 2 → Gold Gathering 1 to 2.
-4. Archers’ Health 1 is complete; skip it and continue the gathering route.
-5. Stone Gathering 1 to 3 → Gold Gathering 1 to 3.
-6. Archers’ Defense 1 to 5 → Archers’ Attack 2 to 5; insert Wood Gathering 1 to 5 first when wood is the recurring funding blocker.
-7. Review TC 20, field readiness and the next complete research route before committing to Speed 2 or broader Advanced tiers. Skip any step already finished; a real alliance deadline may move one relevant military purchase forward.
+1. Finish paid Gold Gathering 1’s next rank after help and collect it.
+2. Archers’ Defense 1: 4 → 5.
+3. Archers’ Attack 2: 4 → 5.
+4. Review the recurring resource shortage before optional Stone/Gold Gathering 5 or the complete Production/Speed 2 route. A confirmed alliance deadline may temporarily move a relevant purchase forward.
 
-**Finish this research phase when:** both Speed 1 nodes are complete, Stone/Gold Gathering 1 reach 3, and the Advanced Archer force has completed its first Health/Defense/Attack consolidation. Keep useful queues moving rather than saving every research speedup for an unspecified season.
+**Finish this research phase when:** Archer Defense 1 and Attack 2 reach 5, with city growth and healing sustainable. Skip all completed speed, health and basic gathering milestones.
 
 ## Season transition — prepare for the server’s actual next content
 
-No season notice is available yet. Keep the TC 20 and Advanced Archer programme running while preparing for the next season. Use the server’s season notice and event eligibility to choose the next content; a global update or hero-release label does not establish the next season, transition date or rewards for this empire.
+No season notice is available yet. Keep the TC 21 and Archer consolidation programme running while preparing for the next season. Use the server’s season notice and event eligibility to choose the next content; a global update or hero-release label does not establish the next season, transition date or rewards for this empire.
 
 ### Before the transition
 
@@ -181,7 +164,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 ### Hero spending — the next useful upgrades
 
-1. **Spend earned hero XP on the established marches.** XP tomes are a separate budget from wood, food, stone and gold. Do not freeze the main trio or the active secondary heroes at their current levels to save for TC 19. There is no named replacement hero currently worth banking all their XP for. Keep natural tribe XP flowing to the heroes you use.
+1. **Spend earned hero XP on the established marches.** XP tomes are a separate budget from wood, food, stone and gold. Do not freeze the main trio or the active secondary heroes at their current levels to save for TC 21. There is no named replacement hero currently worth banking all their XP for. Keep natural tribe XP flowing to the heroes you use.
 2. **Improve Josephine’s equipped Infuriation next.** Buy one useful ordinary rank using its current quote, then compare the next gain with Warcry’s damage/recovery improvement. Keep Sunder and Infuriation equipped; both slots are configured. Skill points and any skill acquisition requirements are a separate budget; leveling does not require maxing the new skill immediately. Continue the main Archer trio and strengthen the weakest secondary Island march, keeping Joan and the established gathering cores in place. Choose the next affordable level, useful talent or skill unlock; ordinary attribute and capacity growth also count. Do not automatically level every hero equally or stop all progress until a distant milestone is fully funded.
 3. **Use shared skill points on active effects.** Hold Diao Chan’s current gathering investment; consider useful ordinary gathering ranks on the established teams, then prioritize Annihilator’s team support and Josephine’s Warcry damage/recovery for the trio. Mulan’s Starchaser and both equipped follow-ups are already developed; compare the next actually available effect and cost rather than repeating an earlier skill-level target. Keep Armor Piercer and Infuriation equipped. Buy one useful step and reassess.
 4. **Keep scroll Advances optional.** Cleopatra and Darius both have Efficient Harvest developed; inspect each current effect, Advance gain and scroll quote, then check shared stock. Favor the active bottleneck march when the gains and costs are comparable. Keep their gathering skills equipped; no automatic further ordinary-level target or assumed old Advance price.
@@ -190,6 +173,15 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 7. **Keep later pools on hold.** Check the chosen hero’s cap before planning another unlock. Level 56 choices are later options; their cost is a reason to prioritize, not to stop ordinary levels. No blanket level 56 rush, gatherer awakening, new legendary project or talent reset is part of this phase.
 
 **Stop spending when:** the next rank is not useful in the active formation, a required unlock is unavailable, or the specific material purchase competes with a higher-priority use of that same material. Earned XP books do not consume the city resource budget. No universal skill level 5, 10 or 15 target applies.
+
+### Development heroes — use owned benefits before chasing an unlock
+
+**No new hero unlock is currently a funded development priority.** Keep free recruitment and attainable free event rewards moving, but preserve the coin reserve and universal medals until a specific missing hero has a verified useful effect and affordable acquisition route.
+
+1. Inspect the permanent-effect text on **Mulan, Miyamoto Musashi and Leonidas I**, all already owned. Check Mulan’s building-speed, Musashi’s research-speed and Leonidas’s training-speed ownership effects in the current client. Keep any confirmed ownership benefit separate from march skills and aggregate bonuses; do not add a bonus again if already included in the displayed speed.
+2. If the tooltip grants its base benefit simply for ownership, retain the hero without starting an XP project or replacing an established support to activate it. Compare any higher-rank benefit against the complete remaining medal bill before spending; a passive is not a reason to rush all three to higher stars.
+3. For gathering, develop Darius/Cleopatra and the established teams below. Diao Chan is already owned and deployed; Léo is also owned but has no necessary new permanent role now. Another gatherer alone does not create an extra march.
+4. Revisit new acquisition when a locally available free path supplies a specific missing benefit or a useful permanent team upgrade. A locked portrait, rarity or global release alone is not a spending target.
 
 ### Gathering march leveling — develop the permanent teams
 
@@ -205,7 +197,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 #### First — continue levels and finish the next mapped damage node
 
-1. **Continue Mulan from 41 toward 50 as the next planning checkpoint with earned XP**. Josephine and Attila are also 41; keep useful support growth moving. Use existing tomes and affordable tribe XP; XP is separate from the TC 19 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
+1. **Continue Mulan from 41 toward 50 as the next planning checkpoint with earned XP**. Josephine and Attila are also 41; keep useful support growth moving. Use existing tomes and affordable tribe XP; XP is separate from the TC 21 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
 2. **Keep Military Tactics Mastery and Intrepid Warrior.** With the next available talent point, finish **Normal Attack Damage 1/2 → 2/2 on the lower-left connector above Intrepid Warrior**. This is the node below Mastery, not the already-activated upper-left Normal Attack Damage node. Read the offered next-rank effect and activate once; a new hero level does not itself prove a point was awarded.
 3. **Use subsequent points toward the next connected offensive milestone.** Prefer applicable Might, hero or skill damage along the actual route; use only the connecting ranks needed for its gate. At the level-50 checkpoint inspect the lower continuation and any offered **Strength in Numbers** node before committing a route to it. Its availability, exact connections and spent-point gate must come from the current tree; do not spend all points filling optional side nodes first. Continue leveling while that route is being resolved.
 4. **Keep Field Battle XP as the alternative, not the default next point.** Finish its right-side 1/2 → 2/2 only if frequent tribe XP farming is your chosen priority over immediate combat growth. It serves world tribes, not Island damage. Keep the same talent build between Island and gathering; no routine reset.
@@ -308,6 +300,8 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Equipment and talents — build one useful Archer set across the trio
 
+**Match both specialty and troop where possible.** Archer gear on Mulan/Attila and Cavalry gear on Darius satisfy both. Keep troop-stat lines separate from hero attributes and skill effects. For Joan in the Swordsmen team, hold the paid Laurel Crown replacement until its effect on this off-specialty support is checked in the formation Bonuses panel; retain her current gear. At a normal editing opportunity, compare only a useful owned spare piece with all other formation settings unchanged. Do not recall productive teams, borrow their gear or buy an upgrade solely to run the comparison.
+
 1. **Keep Eagle Eye on Mulan and Buckskin Hat on Attila.** This headgear allocation is complete. Retain Josephine’s Archer set and correct Attila’s remaining Cavalry hands/chest/boots using useful spare Archer pieces at normal editing opportunities. Keep all permanent teams intact; no forced recalls or borrowing.
 2. **Use accessible Epic Archer pieces as the working upgrade path.** Keep compatible Rare pieces useful in the meantime; equip a worthwhile earned Legendary when its active benefit and cost justify it. Build coverage across the trio before heavily developing one hero, and keep the next city prerequisite and recovery funded.
 3. **Choose offense or survival deliberately.** For a damage shortage, compare Josephine's hand/boot upgrades and applicable offensive lines. For repeated wounds, bring head/chest coverage and relevant health/defense effects forward. Match Might to Mulan's follow-ups and Josephine's Warcry; do not choose Armor merely because she recovers units or assume Might increases Attila's support activation chance.
@@ -326,7 +320,7 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 1. Keep Mulan’s equipped Eagle Eye Forehead Protector and Attila’s matching Buckskin Hat. No second Eagle Eye is needed for basic coverage. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
 2. After Blacksmith 18 unlocks gem work, inspect Mulan’s Eagle Eye enhancement price and first socket lock for the owned defense gem; take one useful milestone without automatically maxing it.
 3. Forge **Lion Helmet → Darius**, replacing his mismatched Pikemen headpiece in the Cavalry team.
-4. Forge **Laurel Crown → Joan**, replacing her mismatched Pikemen headpiece in the Swordsmen team.
+4. **Hold Laurel Crown for Joan.** Her Pikemen specialty differs from this Swordsmen march; verify the equipment’s actual contribution in the formation Bonuses panel before spending on this replacement. Keep her present gear meanwhile.
 5. Each recipe costs its named blueprint and 400 Iron Meteorite. Eagle Eye is already paid; budget 800 for the remaining Lion Helmet and Laurel Crown recipes after checking inventory. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
 6. Prioritize Mulan’s new headpiece toward a useful first socket; keep Josephine’s healing-chest project next. Health, capacity and counter-damage reduction require their displayed star unlocks; forging alone does not activate those locked lines. Make permanent equipment edits at normal opportunities without interrupting productive trips.
 
@@ -334,7 +328,7 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 ### Gems — use the owned effects on the main team
 
-**Unlock first: Blacksmith level 18.** Keep gem inlay and fusion on hold until this building gate is complete. Inspect the current Blacksmith level, every missing upgrade and any building prerequisites; price the whole remaining route before starting. Fund the next Embassy/TC 19 purchase, early speed research and recovery first. Use an available construction slot for Blacksmith 18 only when that higher-priority funding remains protected.
+**Unlock first: Blacksmith level 18.** Keep gem inlay and fusion on hold until this building gate is complete. Inspect the current Blacksmith level, every missing upgrade and any building prerequisites; price the whole remaining route before starting. Fund the next Hospital/Walls purchase, early speed research and recovery first. Use an available construction slot for Blacksmith 18 only when that higher-priority funding remains protected.
 
 After Blacksmith 18, inspect the equipment’s own level/socket-family gate and enhancement cost; the building unlock does not itself unlock every item socket. Keep the owned gems for the planned recipients below. Do not level gear solely to create a gem socket while gem work is still locked; modest improvements to an item’s active base stats remain a separate decision.
 
@@ -395,7 +389,7 @@ The alliance reports its initial level-1 research pass complete and all four res
 
 ### Alliance contribution — become a dependable MajorLeague member
 
-Keep building trust through useful work. Contributions are separate from Merits and Honor; no automatic promotion threshold is established. Your best role at TC 18 is a dependable contributor: quick assists, regular resource donations, achievable alliance quests, and an eligible archer march at the agreed time. Promotion and trust come from the officers’ judgment; no single points total guarantees them.
+Keep building trust through useful work. Contributions are separate from Merits and Honor; no automatic promotion threshold is established. Your current alliance role is a dependable contributor: quick assists, regular resource donations, achievable alliance quests, and an eligible archer march at the agreed time. Promotion and trust come from the officers’ judgment; no single points total guarantees them.
 
 1. **Every login: Help/Assist first.** Clear available ally requests, return to them while online, and request help on your own useful queues. Keep assisting even when a personal coin reward cap is reached if the game still allows useful helps.
 2. **Donate to Purification Mission, the current alliance priority.** Open the alliance’s technology menu, follow the recommended/leadership target and use affordable resource donations. Check available donations and their refill/reset display before leaving. This is separate from your University research; do not choose an archer-only alliance project merely because your own army uses archers.
@@ -508,7 +502,7 @@ No local-time conversion, task completion or personal commitment is implied by t
 
 1. Use Mulan, Josephine and Joan as the starting Bloodnight defense grid. Keep this separate from both world marches and Walls Garrison; an available hero in one mode does not prove eligibility in another.
 2. Retry Bloodnight 6 with a purposeful change to placement or timing based on the first failure point. Use eligible developed heroes before buying a new hero project.
-3. For Island Tactics, use three full three-hero formations. Follow the dedicated Island plan below and read the actual stage; 40/50 is not proof of stage 40 or 41 access.
+3. For Island Tactics, use three full three-hero formations. Follow the dedicated Island plan below and read the actual stage; stage 194 is currently available; stage 195 remains locked, so do not plan it as an already-unlocked fight.
 4. Keep Mulan/Josephine/Attila together; do not split the developed core into pairs. Fill the other selected formations with useful third heroes before retrying. Put the damage formation behind a suitable intercepting frontline. At a wall, watch the first failure, adjust one placement and manually time a useful control card when auto wastes it; use the imprisonment card only if available and its tooltip suits the target.
 5. Claim available mode idle rewards and use offered free arena or Military Exercise attempts. In Lost Borderland, collect useful buffs before difficult fights; in Survivor, prioritize movement and ability choices.
 6. Stop repeated failures after a few deliberate changes. Do not buy world troop promotions solely for a mode unless its imported stats make them relevant.
@@ -547,7 +541,7 @@ No local-time conversion, task completion or personal commitment is implied by t
 ### Other modes — rewards and mode-specific rules
 
 1. Claim available Island and Survivor idle rewards; use the displayed accumulation cap.
-2. At the Island wall, adjust placement, target focus and skill-card timing before buying hero levels.
+2. At the current Island wall, adjust placement, target focus and skill-card timing before buying hero levels.
 3. In Bloodnight 6, use the eligible defense grid; world-map third-slot advice is a separate system.
 4. Collect Lost Borderland buffs before stronger fights; use movement and appropriate ability choices in Survivor.
 5. Use offered free arena/Military Exercise attempts; avoid routine coin retries. Read each mode’s own reset countdown.
@@ -556,14 +550,13 @@ No local-time conversion, task completion or personal commitment is implied by t
 
 |Phase|Default work|Completion condition|
 |---|---|---|
-|Use the completed city unlock|Keep permanent trios working; use existing Advanced Archers at the main march’s actual capacity.|A usable next troop tier and productive gathering.|
-|Consolidate at TC 18|Derrick/Rani gathering, Mulan/Josephine/Attila, three economy teams, early speed research.|Useful healthy combat force and sustainable resource flow.|
-|Advance the city and archers|Embassy 18 and Tavern 18 → Walls 18 → TC 19; let Auto Replenish maintain the march and fund production only for a stock shortage.|New capacity or tier can be used immediately.|
-|Extend the proven formation|Useful Infuriation/Warcry gains and compatible equipment enhancements; survivability where wounds demand it.|The next improvement pays for the content being played.|
-|Support recurring Island progression now|Three complete compatible trios; useful signatures, combat skills and spare gear on the selected secondary teams.|A relevant secondary-team weakness is improved without draining city/recovery funding.|
-|Expand world armies later|Further TC gates, wider tier research or another full PvP army.|Repeated demand and surplus economy justify the full route.|
+|TC 21 route|Hospital through 20; Tavern 20 → Walls 20; fund the full route and recovery.|TC 21 collected without recovery stalls.|
+|Archer consolidation|Paid Gold job, then Archer Defense 1 and Attack 2 through 5.|Useful combat with affordable wounds.|
+|Recurring Island progression|Push the available stage using intact teams; improve one actual blocker.|New stage/reward unlocked without stripping gathering teams.|
+|Gem access|Price Blacksmith through 18, then useful item socket gates.|Building and item gates complete with useful owned gems ready.|
+|Broader research later|Complete priced Production/Speed 2 or Veteran route for a defined demand.|Economy and actual army use justify the entire dependency chain.|
 
-City and research proceed in parallel. A combat deadline can temporarily move healing and troop readiness ahead of a city purchase; routine PvP does not justify permanently draining development.
+City, hero XP and useful funded research proceed in parallel. Recheck the central Priorities before redirecting shared resources.
 
 ## Missing information — make the next upgrade clearer
 
@@ -572,10 +565,11 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
 |Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
-|Before the next large city purchase|Remaining unpaid Embassy 16 → 18 and TC 19 quotes, plus refreshed packs and recovery budget.|Skip finished steps, price both complete branches and identify the next build.|
-|Before the next troop-tier push|Advanced Archers completion and the first useful promotion batch quote.|Field the paid tier without buying the unlock again.|
+|Before the next large city purchase|Current jobs, Hospital 17–20, current Tavern level/Tavern 20, Walls 20 quotes and actual recovery needs.|Price the complete unfinished TC 21 route; exclude completed gates and paid jobs.|
+|Before the next troop-tier push|Complete next-tier dependencies, building gates, usable troop demand and full route quotes.|Field the paid tier without buying the unlock again.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|
+|Before pursuing a development hero|Current permanent-effect tooltips for Mulan, Musashi and Leonidas.|Check owned benefits and whether rank spending offers value before chasing another unlock.|
 |Before funding gem work|Current Blacksmith level, missing upgrades/prerequisites through 18 and their costs.|Price the building gate before item socket upgrades; preserve the next city gate and recovery.|
 |Before a costly equipment change|The relevant vault item, forge/advance quote, owned gems or reset preview.|Use owned coverage first; choose the next useful milestone without assuming a refund.|
-|Before a VIP purchase|Labeled coin balance, XP purchase quote and VIP 8 reward/threshold.|Affordable milestone while preserving 6,000.|
+|Before a VIP purchase|Current VIP 7/8 reward comparison and a full VIP 8 quote; VIP 7 price is already available.|Affordable milestone while preserving 6,000.|
 |When a mode remains blocked|Actual stage, allowed lineup, cards and first failure point.|Placement or skill solution before more spending.|

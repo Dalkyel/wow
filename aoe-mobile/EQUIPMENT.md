@@ -17,9 +17,17 @@ Evaluate the actual effect gained, the formation that uses it, its complete cost
 |Gatherers|Use spare economy effects after combat essentials|A cheap acquisition demonstrably improves recurring gathering|
 |Coins|Preserve the 6,000 reserve; prioritize earned materials|Only a fully priced useful milestone justifies a later exception|
 
+## Equipment scope — confidence and verification
+
+For a hero whose specialty and selected march both match the item, matching gear is a sound recommendation. Mulan/Attila with Archers and Darius with Cavalry satisfy that condition. Read troop-specific effects separately from wearer attributes, skill-channel bonuses and capacity; they do not all share one scope.
+
+Written references do not settle whether a troop-specific line worn by an off-specialty support applies without a matching hero specialty. Joan is Pikemen in the permanent Swordsmen team; the previous categorical recommendation to replace her Pikemen gear with Swordsmen gear was insufficiently verified. Hold the Laurel Crown-for-Joan purchase and preserve current gear until the client’s formation Bonuses comparison or explicit rules establish this edge case. A compatible alternative recipient such as Cleopatra can be considered on its own value; do not assume Joan must change or dismantle her gear.
+
+At a normal editing opportunity, compare the same formation’s relevant Bonuses with a useful owned spare item equipped versus unequipped on the support. Hold hero order, levels, troop type and other equipment constant; use no borrowed gear, forced recall, paid upgrade or troop-power-only comparison. If the panel does not expose the relevant change, leave the effect unverified rather than claiming a combat result. Supporting source limits and conflicts are in RESEARCH.md.
+
 ## Core systems and materials
 
-Ordinary equipment has head, hands, chest and boots slots. Its unit icon matters: a dual-compatible hero using archers needs the archer bonuses for that job, even if the hero can also lead cavalry or swords. Support heroes remain worth equipping; the leader-only restriction on commander skills is not an instruction to ignore support equipment. Read whether an effect benefits the troop, wearer or commander; no universal stacking multiplier is established here.
+Ordinary equipment has head, hands, chest and boots slots. Its unit icon and actual effect matter: matching both the hero’s specialty and selected troops is supported; off-specialty support cases require verification. Support heroes remain worth equipping; the leader-only restriction on commander skills is not an instruction to ignore support equipment. Read whether an effect benefits the troop, wearer or commander; no universal stacking multiplier is established here.
 
 |Operation|What to inspect before committing|
 |---|---|
@@ -160,7 +168,7 @@ Rare Swordsmen Linen Kerchief and Sennit Bracer equipped1/40,zero completed star
 
 ## Joan current coverage
 
-FourRarePikemenpieces1/40,zero completed stars: Simple Straw Hat/Cotton Top defense+1.0%each, Linen Gloves/Handmade Boots attack+1.0%each; secondaryhealth/capacity or damage/eliminationlineslocked. Allslotsfilled but primaryPikemenbonusesmismatchcurrentSwordsmenformation. Use owned spare Swordsmen replacements at normal editingopportunities,preservingotherteamsandtrips;retainremovedPikeitems.No furtherPikemenenhancementforthisrole,no dismantling or fullsetpurchaseprescribed. Prices,sockets/gems,ring,refundunknown.
+FourRarePikemenpieces1/40,zero completed stars: Simple Straw Hat/Cotton Top defense+1.0%each, Linen Gloves/Handmade Boots attack+1.0%each; secondaryhealth/capacity or damage/eliminationlineslocked. All slots filled. Joan’s Pikemen specialty differs from the selected Swordsmen troops; applicability of her troop-specific gear lines in this off-specialty role is unverified. Retain current gear and hold paid replacement or further enhancement until a formation Bonuses comparison resolves it. Preserve all teams and trips; no dismantling. Prices,sockets/gems,ring,refundunknown.
 
 
 ## Derrick current coverage
@@ -222,4 +230,4 @@ Strategy is a gem category, not a requirement for a Tactician hero; all-unit att
 
 Iron Meteorite 3.63K and three blueprints were last observed before the current forge purchase; remaining inventory is unrefreshed. Eagle Eye is completed and equipped on Mulan; Buckskin Hat is equipped on Attila. Do not charge the Eagle Eye recipe again; current forge occupancy is unknown. Lion Helmet and Laurel Crown each retain their last quoted 400-material cost, 800 total for the two unstarted recipes; actual stock and blueprint availability require a current check. Epic head health/capacity/counter lines remain locked in previews. Old Rare chest is no longer running, but collection/equipping is unconfirmed. Eagle Eye collection/equipping and Attila’s Archer head replacement are confirmed; no enhancement or inlay is shown. Other forge slot locks retain last observation; Blacksmith level and Auto Dismantle settings remain unknown.
 
-Head allocation completed: Eagle Eye on Mulan, Buckskin Hat on Attila. Remaining forge order: Lion Helmet to Darius, then Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Check current forge availability before Lion Helmet; use specialized forging speedups if useful; no coin/universal spending required.
+Head allocation completed: Eagle Eye on Mulan, Buckskin Hat on Attila. Remaining forge order: Lion Helmet to Darius, keep Laurel Crown for Joan on hold pending bonus verification. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Check current forge availability before Lion Helmet; use specialized forging speedups if useful; no coin/universal spending required.

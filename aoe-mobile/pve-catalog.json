@@ -108,21 +108,21 @@
       "id": "island-tactics",
       "name": "Island Tactics",
       "account": {
-        "target_stage": 40,
+        "target_stage": 194,
         "exact_failed_stage": null,
         "previous_stage_cleared": null,
-        "defeat_reported": true,
-        "city_size_objective": {
-          "current": 40,
-          "target": 50,
-          "meaning": "City Size objective counter; not a newly observed battle clear or defeat"
-        },
+        "defeat_reported": false,
+        "city_size_objective": null,
         "formation_count_reported": 3,
         "recommended_heroes_per_formation": 3,
         "saved_lineup_confirmed": false,
         "concurrent_world_gathering_reported": true,
         "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps.",
-        "world_marches_confirmed": "All four established trios gathering; main heroes40/40/40, Darius25/Narses25/Diao38, Cleo25/Nino25/Joan25, Derrick25/Rani25/Kaso25. Island selection unrefreshed."
+        "world_marches_confirmed": "Permanent four teams retained; main41/41/41 and fullAdvancedArchers in last editor. Current secondary assignments and Island lineup unrefreshed.",
+        "available_stage": 194,
+        "next_locked_stage": 195,
+        "income_per_hour": 2002,
+        "reward_accumulator": "03:30:34"
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",

@@ -6,98 +6,88 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 
 |Field|Value|
 |---|---|
-|Governor / civilization / age|Dalkyel / Egyptians / Imperial Age|
+|Governor / civilization / age|Dalkyel / Egyptians / Glorious Age|
 |Alliance / region|[FLG] MajorLeague / Kyuno; leader Ponylover69|
 |Alliance membership / contributions|Senior Ally, rank II; 521K contributions, rounded|
 |Alliance size / land|92/110 members; Land Power 3,380; English language|
-|Town Center|18 complete; TC 19 requires Walls 18 and Embassy 18|
-|Power|1,423,566; component breakdown not refreshed|
-|VIP / XP|6 confirmed; displayed XP 55.5K/90K, rounded; about 34.5K to displayed threshold|
-|Empire Coins|12,060 last confirmed; reserve 6,000, last-confirmed surplus 6,060. TC header shows silver currency 40,490 without its label; identity unconfirmed.|
-|Marches / heroes|4 formation slots last confirmed; 32,047 units deployed; all four hero assignments and gathering jobs confirmed; inventory and march-count observations are separate|
-|Stamina / merits|100 natural inferred from resource summary, 120 in items, total 220; Merits 47 last recorded|
-|Banked wood / food / stone / gold|265K / 82.5K / 81.1K / 155K, rounded; fixed-item/choice-chest totals not reopened after current work|
+|Town Center|20 complete; TC 21 requires Walls 20 and Hospital 20|
+|Power|1,728,047; component breakdown below|
+|VIP / XP|6 confirmed; VIP XP 60,000/90,000; VIP 7 preview costs 30,000 of the displayed silver VIP-purchase currency; no purchase confirmed|
+|Empire Coins / VIP purchase currency|Latest silver VIP-purchase balance 52,935; coin name not labelled in this panel. VIP 7 preview would leave 22,935, exceeding the 6,000 reserve by 16,935. No spending confirmed; do not add this to the superseded coin observation.|
+|Marches / heroes|4 formation slots last confirmed; 61,360 units deployed; all four hero assignments and gathering jobs confirmed; inventory and march-count observations are separate|
+|Stamina / merits|32 natural, calculated from total 142 less 110 in items; Merits 47 last recorded|
+|Banked wood / food / stone / gold|Last header observation: 9.22K / 9 / 9.08K / 7.55K, rounded; later resource summary below does not establish exact current open balances|
 |Shared skill points|68.1K, rounded|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Resource items, combined totals, shared choice chests, stamina and speedups retain their last inventory observations; quantities are not refreshed after the new work. Open-bank amounts retain the latest header observation; the rounded resource summary does not yield exact bank values by subtraction. Combined fixed totals already include fixed items; the Custom Resource Chest is a separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books, medals and other material inventories are not refreshed. TC 18 is complete and excluded from new spending.
+Resource items, combined fixed totals, the shared choice chest and speedups are refreshed below. Open-bank amounts retain the preceding header observation; do not combine them with the later summary as an exact live budget. Combined fixed totals already include fixed items; the Custom Resource Chest is a separate shared pool counted once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded, not refreshed after hero development. XP books, medals and other material inventories are not refreshed. TC 20 and both Speed 1 researches are complete and excluded from new spending.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Embassy 15 → 16|Running; paid|10:31:08|4/13|
-|Walls 17 → 18|Running; paid|22:51:06|4/13|
-|Construction slot 3|Idle; prior House job no longer listed; current House level not reopened|Not applicable|Not applicable|
-|Town Center 18|Complete; TC 19 not confirmed started|Not applicable|Not applicable|
-|Building Speed 1, 4 → 5|Running; paid; completed rank 4/5 visible|05:15:27|Not shown|
-|Archer production|Not reopened; Advanced troops present in inventory|Unknown|Not shown|
-|Forge|Eagle Eye finished and equipped; current queue not reopened|Unknown|Not shown|
+|Gold Gathering 1, 3 → 4|Running; paid; rank 3/5 visible|08:42:55|Not shown|
+|Construction|Current occupied queues/targets unrefreshed; old Embassy/Walls jobs superseded by completed TC 20|Unknown|Unknown|
+|Forge|Eagle Eye completed/equipped; current job unrefreshed|Unknown|Not shown|
+|Archer production|Queue unopened; stock recorded below|Unknown|Not shown|
 
-Construction 2/3 occupied, one slot idle; research 1/1 occupied; current forge queue not reopened after Eagle Eye completion. Embassy 15 confirmed, upgrading to 16; Walls 17 upgrading to 18. Tavern at least 18 follows the running Walls 18 prerequisite; no exact Tavern level panel reopened. Prior House 14→15 no longer listed; completion/collection and resulting level not directly confirmed. Embassy/Walls retain their last 4/13 helps; the new Building Speed job’s help count is not shown. Receive available help before specialized speedups. Exclude all running bills from new costs. Eagle Eye is now complete and equipped on Mulan; current forge job, if any, is unrefreshed; old chest collection/equipping remains unconfirmed. Market 16/Hospital 15 retain last observations, Stable/Quarry at least 17 from completed gates; University/Archery Range exact levels remain unrefreshed. Advanced Archers and Archers’ Health 1 are complete. Research Speed 1 is directly confirmed 5/5; Building Speed 1 is 4/5 with its next rank running. No other timer completion inferred.
+TC 20 is directly complete. Walls 19 and Hospital 16 are directly visible. Tavern at least 19 and House/University at least 19 follow completed building gates; exact current levels above those bounds are unrefreshed. Embassy at least 18 follows completed TC 19, not a new exact panel. Market remains last-observed 16. Research Speed 1 and Building Speed 1 are both 5/5. Old construction, speed-research and forge timers must not be treated as current. The Gold job is already paid; help count is unopened. Blacksmith exact level and gem-gate completion remain unconfirmed.
 
 ## Next construction requirements
 
-|Target|Required path|Planning cost for Town Center alone|State|
+|Target|Required path|Town Center-only cost|State|
 |---|---|---|---|
-|TC 15|Complete|Already paid|Collected|
-|TC 16|Complete|Already paid|Collected|
-|TC 17|Complete; Market 16 and Walls 16 prerequisites satisfied|Already paid|Complete|
-|TC 18|Complete|Already paid|Complete|
-|TC 19|Paid Walls 17→18 and Embassy 15→16; then unpaid Embassy 16→17→18. Tavern 18 prerequisite satisfied|3.8M each wood, food, stone and gold; prerequisite costs and recovery extra|Preview; not started|
-|TC 20|After TC 19: Tavern 19 → Walls 19; one House through 19 → University through 19|Requote when this route becomes active|Later plan|
+|TC 20|Complete; preceding Embassy/Tavern/Walls and House/University gates satisfied|Already paid|Complete|
+|TC 21|Hospital 16→17→18→19→20; any missing Tavern 20→Walls 19→20; TC 20 gates satisfied|6.3M each wood, food, stone, gold; prerequisite costs and recovery extra|Unpaid preview, not confirmed started|
 
-Building speed9% and research speed19% are last recorded, not refreshed. TC18 capacity component12,500 is confirmed; TC19 previews14,000. TC building-power contribution98,773→129,445 is prospective, not total Governor power. Reinforcement limit490,000 is last recorded. Resource inventory is refreshed and substantial; current unfinished building quotes and recovery allocation still determine the exact route budget.
+TC city capacity component 16K current → 18K prospective; Quarry limit 3→4 and TC power contribution168,704→218,957 are preview effects, not new total Governor power or a completed TC 21. Whole-route affordability is unconfirmed until missing building quotes and recovery needs are checked against the refreshed inventory. Hospital rank steps require their corresponding TC levels, already satisfied; Tavern 20 requires TC 20; Walls 20’s Tavern 20 dependency must be checked in the client. No fourth Quarry construction or universal resource-building upgrade requirement inferred.
 
 ## Production and resource stock
 
-|Resource|Latest header bank, rounded|In items, rounded|Combined fixed total, rounded|
+|Resource|Preceding header bank, rounded|In items, rounded|Combined fixed total, rounded|
 |---|---:|---:|---:|
-|Wood|265K|8.34M|9.28M|
-|Food|82.5K|10.3M|11.6M|
-|Stone|81.1K|9.02M|9.04M|
-|Gold|155K|6.88M|7.47M|
-|Custom Resource Chest|Separate shared pool|120M|120M shared displayed value|
-|Stamina|100 natural, calculated from summary|120|220|
+|Wood|9.22K|3.75M|3.77M|
+|Food|9|3.65M|3.66M|
+|Stone|9.08K|3.70M|3.71M|
+|Gold|7.55K|3.75M|3.76M|
+|Custom Resource Chest|Separate shared pool|84.7M|84.7M shared displayed value|
+|Stamina|32 natural, calculated|110|142|
 
-Combined fixed totals and item stocks are last observed before the new work, not recalculated current spendable totals. Do not combine refreshed bank amounts with those older totals as a new exact budget. Combined fixed totals already included unopened fixed items; do not add those items again. The 120M choice pool is separate and must be allocated across resources once, checking the use preview. Gathering cargo is excluded. Rounded summary values cannot recover exact open balances. Stamina 220 total minus 120 in items implies 100 natural; use natural regeneration before consuming items at the cap. No resource opening, consumption or cause of inventory changes inferred.
-
+Combined fixed totals already include unopened fixed items; do not add them again. The 84.7M choice pool is separate and shared across resources, not available in full for each resource. Check the use preview and allocate each chest once. Gathering cargo is excluded. Rounded summary values cannot recover exact open balances, and the preceding header bank is not a simultaneous balance. Natural stamina is calculated from the exact total less items; current cap is not refreshed. Use natural regeneration and price actual fights before consuming items. No resource opening, consumption or cause of inventory changes inferred.
 
 |Production / speed modifier|Current increase|
 |---|---:|
-|Mills|28%|
-|Lumber Camps|23%|
+|Mills|23%|
+|Lumber Camps|28%|
 |Quarries|15%|
 |Gold Mines|15%|
-|Building speed|9%|
-|Research speed|19%|
+|Building speed|10%|
+|Research speed|25%|
 
-These are aggregate account modifiers, not new individual research ranks or current hourly outputs.
+These are aggregate account modifiers, not new individual research ranks or current hourly outputs. Do not add research, VIP or ownership-passive contributions again; the panel does not identify their individual sources.
 
 |Speedup category|Saved stock|Minutes|
 |---|---|---:|
-|Universal|23d 02h 06m|33,246|
-|Building|27d 08h 38m|39,398|
-|Research|25d 02h 29m|36,149|
-|Training|6d 02h 24m|8,784|
-|Healing|2d 22h 29m|4,229|
-|Forging|1d 22h 20m|2,780|
+|Universal|23d 08h 31m|33,631|
+|Building|24d 11h 37m|35,257|
+|Research|28d 09h 49m|40,909|
+|Training|5d 23h 23m|8,603|
+|Healing|3d 02h 58m|4,498|
+|Forging|2d 18h 09m|3,969|
 
-Repeated speedup rows count once. Stocks are last observed, not refreshed after the completed unlock and new jobs; research and building speedups may have changed by unknown amounts. Universal is one shared flexible pool. Use category-specific items before universals; Embassy/Walls retain last 4/13 helps; Building Speed help count is unopened. Receive available help, finish paid Building Speed 1, then start the gathering foundation. Research Speed 1 is complete. No exact remaining stock or consumption is inferred.
-
-TC 19 and TC 20 standalone bills together are 8.7M each resource, excluding prerequisite buildings and recovery. Recheck fixed packs and shared choice stock before assigning a full-route budget; older totals no longer prove the current deficit. Exclude running Embassy 15→16, Walls 17→18 and Building Speed bills already paid; completed Eagle Eye is not a new bill. Price unpaid Embassy 16→17→18 and TC 19; check current House level before funding its remaining route through 19 and University prerequisites. No need to fund another blanket first Archer batch: existing tier IV stock is confirmed; allocation and current main-march capacity decide any shortfall.
+Repeated speedup rows count once. Specialized research stock covers the last saved paid Gold Gathering timer; no completion or spending is implied. Use available help, then specialized speedups before universals. Price the whole unfinished Hospital/Tavern/Walls route plus TC 21 and recovery before major building acceleration. Use fixed resource packs for the selected purchase first, then only its remaining choice-chest shortage. Current building quotes and queue occupancy remain unknown; the inventory alone does not establish full-route affordability.
 
 ## Villagers and codes
 
-69 total: 60 regular and 9 limited-time; 0 idle. Six of 14 codes published. The regular production assignments sum to all 60 regular villagers.
+80 total: 71 regular and 9 limited-time; 0 idle. Six of 14 codes published. Visible production assignments sum to all 71 regular villagers. Limited-time assignment details/cooldowns are not reopened.
 
 |Assignment|Workers / slots|Displayed contribution|
 |---|---|---|
-|Farm|18/18|6,840 food/hour|
-|Mill|12/12|4,560 food/hour|
-|Lumber Camp|13/15|4,940 wood/hour|
-|Quarry|9/11|3,420 stone/hour|
-|Gold Mine|8/8|3,040 gold/hour|
+|Farm|21/21|7,980 food/hour|
+|Mill|15/15|5,700 food/hour|
+|Lumber Camp|16/16|6,080 wood/hour|
+|Quarry|11/11|4,180 stone/hour|
+|Gold Mine|8/11|3,040 gold/hour|
 |Market|0/4|0 added daily exchange capacity|
 |Warehouse|0/4|0 added protected-resource capacity; base protection unknown|
 |Regular Gather Wood / Stone / Berries / Gold|0/3 each|To be gathered; no workers assigned|
@@ -105,7 +95,7 @@ TC 19 and TC 20 standalone bills together are 8.7M each resource, excluding prer
 |Excess Gathering|3 limited-time|Cooling down; saved 16:03:18|
 |Medical Security|6 required; none assigned|Assign option available; required worker count red while idle count is 0|
 
-Displayed production contributions are from these assignments, not whole-city production totals. Food assignments together contribute 11,400/hour. Two Lumber and two Quarry slots are open, but no idle workers are available.
+Displayed production contributions are from these assignments, not whole-city production totals. Food assignments together contribute 13,680/hour. Farm, Mill, Lumber and Quarry are fully staffed; Gold Mine has three open slots, but no idle villagers. More gold workers require a deliberate reassignment; staffing slot counts are not building levels.
 
 |Published code|Effect / fulfilled gate|
 |---|---|
@@ -142,27 +132,25 @@ Military 25/71 displayed. Advanced Archers 1/1 complete; other Advanced unlocks 
 |Deployable Troops 2|0/1, locked|
 |Four Defense 2 branches|0/5 and locked in the visible continuation; full later tree not opened|
 
-Fourth-march research and Advanced Archers are complete; do not budget them again. The displayed 25/71 counts nodes, not purchased ranks. Inventory does not identify hero assignments or gathering jobs. Unidentified technology item balance remains 0. Health 1 is complete. Finish paid Building Speed 1 after available help, then resume stone/gold gathering and Archer Defense/Attack consolidation. Current bank alone does not establish pack affordability; refresh inventory for precise budgets.
+Fourth-march research and Advanced Archers are complete; do not budget them again. The displayed 25/71 counts nodes, not purchased ranks. Inventory does not identify hero assignments or gathering jobs. Unidentified technology item balance remains 0. Health 1 is complete. Finish paid Gold Gathering 1 after available help, then Archer Defense/Attack consolidation; speed foundation complete. Refreshed packs support pricing the next purchase; check its quote and protect recovery before spending.
 
 ## Economy research
 
-Economy 13/41. Food Gathering 1 and Research Speed 1 are 5/5; Wood Gathering 1 is 4/5; Building Speed 1 is 4/5 with paid rank 5 research running. Production of Quarries 1, Production of Gold Mines 1, Stone Gathering 1 and Gold Gathering 1 remain 1/5. Gathering Troops’ Attack/Defense continuation shows 0/5 in the partly visible branches; no completion inferred.
-
-Resource Protection 1, Production of Mills 1, Production of Villagers 1, Production of Lumber Camps 1 and Troop Load are directly confirmed at 5/5. The visible economy branches cover these opening nodes through the four stone/gold production/gathering nodes; later gathering-combat and Production 2 chains are not opened in these views. The displayed 13/41 counter is not a sum of research ranks. No later completion is inferred. Global modifiers do not establish a new individual research rank.
+Economy 13/41. Resource Protection 1, Production of Mills 1, Production of Villagers 1, Production of Lumber Camps 1, Troop Load, Food Gathering 1, Wood Gathering 1, Research Speed 1 and Building Speed 1 are 5/5. Stone Gathering 1 is 4/5; Gold Gathering 1 is 3/5 with its next rank paid/running. Quarry and Gold Mine Production 1 remain 1/5. Earlier nodes outside the new view retain completed observations; no Production 2 or higher speed research inferred. Counter13/41 is distinct nodes, not rank sum. Aggregate bonus percentages are listed separately; they do not establish new research ranks.
 
 ## Troops and formations
 
-Total units **130,210**: **98,163 in Citadel**, **32,047 deployed**. Hospital and individual march assignments are not reopened.
+Total units **134,810**: **73,450 in Citadel**, **61,360 deployed**. Hospital and named march assignments are not reopened.
 
 |Class|In Citadel|Deployed|Total|Visible tier|
 |---|---:|---:|---:|---|
-|Archers|37,561|10,899|48,460|IV|
+|Archers|12,848|40,212|53,060|IV|
 |Swordsmen|15,426|10,574|26,000|III|
 |Pikemen|26,250|0 by complete displayed breakdown|26,250|III|
 |Cavalry|18,926|10,574|29,500|III|
-|All classes|98,163|32,047|130,210|Archers IV; other classes III|
+|All classes|73,450|61,360|134,810|Archers IV; other classes III|
 
-Class and location sums agree. Existing Advanced Archer stock and deployed tier IV Archers are confirmed; exact promotion/training transactions, casualties and current wounded are not shown. A separate main-march editor now confirms its full Advanced Archer allocation; do not infer a new global inventory from it. Check a real shortfall before commissioning more troops; no recall of productive gathering teams solely for this check.
+Class/location sums agree. No exact training transactions, casualties, current wounded or named hero assignments inferred from the inventory. Main trio’s last editor was full with Auto Replenish enabled; current capacity may change with completed TC 20 but is not recalculated without the editor.
 
 |Observed march / ordered heroes|Units / capacity|Tier / unit|Power|Gathering bonus|Matching / compatibility|
 |---|---:|---|---:|---:|---|
@@ -182,33 +170,38 @@ Main formation editor confirms Mulan → Josephine → Attila at level 41 each w
 
 |Class|Attack increase|Defense increase|Health increase|Siege damage increase|Training speed increase|Batch capacity|
 |---|---:|---:|---:|---:|---:|---:|
-|Swordsmen|15%|11.6%|3%|0%|32.5%|770|
-|Pikemen|10%|16.6%|3%|0%|32.5%|870|
-|Cavalry|15%|11.6%|3%|0%|32.5%|820|
-|Archers|13%|11.6%|3%|0%|32.5%|870|
+|Swordsmen|15%|11.6%|3%|0%|36%|770|
+|Pikemen|16%|17.6%|3%|0%|36%|870|
+|Cavalry|15%|11.6%|3%|0%|36%|1,120|
+|Archers|20%|12.6%|5%|0%|38%|920|
 
-Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity component is 12,500, separate from whole-march capacity. Hospital capacity is **135,000**, healing speed increase **25%**, Hero XP bonus **0%**. Hospital level 15 is confirmed, with no wounded units, selected 0 and unselected 0. Auto Healing is checked; no healing queue or paid healing bill is shown. All 135,000 hospital places are unoccupied at this observation; this is not an army troop count. These class bonuses and Hospital details are last recorded and not refreshed by the new inventory. The new technology panels separately confirm Health rank 5; Research Speed 1 is complete at 5/5 and Building Speed 1 is running from 4/5; aggregate speed modifiers are not refreshed.
+Max Troops is 4 formation slots. Marching speed increase is 0%; city troop-capacity component is 16,000, separate from whole-march capacity. Reinforcement limit is 660,000. Hospital capacity is **140,000**, healing speed increase **26%**, Hero XP bonus **0%**. Hospital level 16 remains the last direct building observation; capacity does not confirm an upgrade. Current wounded count, occupied places and healing job are unrefreshed. Auto Healing was last checked; this does not establish a current healing bill. Aggregate class bonuses do not establish new individual research ranks or resolve equipment scope on an off-specialty support hero.
 
 ## Power and city-size goals
 
 |Power field|Current value|
 |---|---:|
-|Total|1,423,566|
-|Component breakdown|Not refreshed|
+|Total|1,728,047|
+|Troop|255,707|
+|Building|566,537|
+|Technology|46,254|
+|Hero|803,549|
+|Castle Facility|0|
+|Theme|56,000|
 
 |City defense statistic|Current value|
 |---|---:|
 |Attack / defense increase when attacking player citadels|0% / 0%|
 |Attack / defense increase when own citadel is attacked|0% / 0%|
-|Wall durability|435,000|
+|Wall durability|525,000|
 |Wall durability recovery per minute|1,000|
 |Guard Tower attack increase|0%|
 
-Current Walls Garrison shows full durability 435,000/435,000. Reinforcement limit is 490,000.
+Wall durability is the account statistic; remaining durability/full condition is unrefreshed. Reinforcement limit is 660,000.
 
-Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current world-march levels are 41 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Wall level17 is separately confirmed by the latest TC19 preview; this older durability view is not a new level18 upgrade.
+Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current world-march levels are 41 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Current Walls 19 is confirmed by the TC 21 preview; the durability statistic does not establish Walls 20 completion or the current damage state.
 
-City Size shows EmpireII preview goals: Population 28/28, Food Production 5,400/5,400, Town Center 10/10, Military 0/4,000, Technology 1/1, Island Tactics 40/50. These are objective counters, not current population 28, TC 10, army 0 or total production 5,400. Island counter 40/50 supports progress toward 50, but is not a stage 41 clear or a new defeat diagnosis. Governor Imperial Age and City Size EmpireII are separate labels.
+City Size objective panel is not reopened. Older Island objective counters are superseded for progression planning by the direct Island map; do not mix that separate counter with current available stage194. Governor is now Glorious Age; City Size label/current objective completion is unrefreshed.
 
 ## Hero roster
 
@@ -319,7 +312,7 @@ Mulan leads Josephine/Attila in the confirmed gathering Archer march; current ed
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
 |Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Last Bloodnight defense selection: Mulan, Josephine and Joan; mode selection is not reopened after the main-march level updates. Darius 25, King Derrick 25, Axel 15 and Leonidas I 1 are also visibly offered without lock overlays. These are offered options, not newly acquired heroes. This is a separate defense grid, not the normal march’s third hero slot.|
-|Island Tactics|City Size Island progress 40/50; defeat around 40 previously reported|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Exact failed stage, enemy lineup, cards, saved lineup, imported stats and defeat condition remain unknown. Do not infer stage 39 cleared.|
+|Island Tactics|Stage 194 available; 195 locked; income 2,002/hour; reward accumulator 03:30:34|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Stage 194 victory/defeat and exact previous clear are not directly shown. Enemy lineup, cards, saved lineup, imported stats and failure condition remain unrefreshed.|
 
 Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island’s three-formation format is user-reported; the actual selected heroes and cards remain unrecorded.
 
@@ -422,7 +415,7 @@ Darius leads Narses/Diao in the established gathering Cavalry march. Current dep
 
 ## VIP policy
 
-VIP 6 is confirmed by its current panel. VIP XP is 55.5K/90K, rounded, leaving about 34.5K to the displayed threshold; this is not the total route to VIP 8 or a coin purchase quote. Nine-day login streak; daily reward chest is Claimed. Saved streak-area countdown 03:13:53; its reset meaning and server offset are unconfirmed. Last confirmed Empire Coins are 12,060: preserve 6,000 and treat the remaining 6,060 as available only for a defined useful milestone. The actual XP purchase cost and VIP 8 threshold/rewards are not reopened; do not infer coin affordability from unlabeled currency or the XP bar. Claim eligible free daily VIP rewards and save toward later milestones without buying partial VIP 7 XP automatically.
+VIP 6 remains current. VIP XP is 60,000/90,000; the 6→7 purchase preview requests 30,000 of the same silver currency displayed at 52,935. It would leave 22,935, or 16,935 above the 6,000 reserve. Preview is not payment and does not establish VIP 7. Currency name is not labelled on that panel; use this functional VIP-purchase balance rather than adding it to the superseded coin field. Current daily reward claim/login streak and next reset are not reopened. VIP 8’s full current purchase quote and rewards remain unrefreshed; save toward a justified milestone rather than buying partial XP automatically.
 
 VIP 6 contributions are building speed 3%, gathering speed 8%, each resource production 8%, training capacity +320 and healing speed 8%. These are VIP contributions, not total account bonuses; do not add them again to aggregate statistics. No VIP research-speed bonus is shown in these rows. The VIP 6 exclusive chest is a paid offer, not an owned or free daily reward; do not purchase it under the free-to-play policy.
 
@@ -515,8 +508,7 @@ Recommendation: keep the working set; prioritize useful compatible coverage on J
 
 ## Building-chain planning gaps
 
-TC 19 requires Walls 18 and Embassy 18. Walls 17→18 and Embassy 15→16 are paid and running; Tavern at least 18 follows the Walls gate. Remaining unpaid Embassy levels are 17 then 18. House’s prior job is absent; inspect the actual resulting level before pricing the optional parallel House branch toward University 19. One construction slot is idle; funding current TC 19/recovery takes precedence over optional House spending. Missing rank-specific quotes and current packs still prevent an exact complete budget.
-
+TC 21 requires Hospital20 and Walls20. Hospital16→17→18→19→20; Tavern at least19→20 (skip20ifcomplete)→Walls19→20. CompletedTC20 suppliesTCgates for these targets; House/University19 and Embassy18 are satisfied lower bounds. Current paid construction jobs and rank-specific quotes unopened. Budget all missing steps plusTC21/recovery, exclude paid jobs when identified. Blacksmith18 separate gem route remains unpriced.
 ## Earned hero XP allocation
 
 XP tomes are separate from wood/food/stone/gold construction budgets. No specific future replacement hero is currently the reason to freeze active levels. Josephine’s Infuriation is equipped; improve useful ordinary ranks and continue main Archer development and the weakest recurring Island team; keep natural tribe XP on the established heroes. Attributes, capacity and reachable talents are valid gains between named unlocks. Levels25/38/40 are milestones, not stopping caps. Do not buy routine XP with reserved Empire Coins or assume leveling requires simultaneous medal, gear or skill spending. Current tome inventory remains unrefreshed; no levels or purchases are inferred.
@@ -535,7 +527,7 @@ Next hero Advance: +2 Might, Joan of Arc Medals 11/18, seven short for this step
 |Chest|Cotton Top|1/40; zero completed stars|Pikemen defense +1.0%|Pikemen health; unit capacity|
 |Boots|Handmade Boots|1/40; zero completed stars|Pikemen attack +1.0%|Pikemen damage; elimination rate|
 
-All slots filled, but active Pikemen bonuses do not serve the established Swordsmen troop type. Use useful owned spare Swordsmen replacements at normal editing opportunities, preserving other teams and productive gathering trips. Joan’s own Pikemen specialization does not turn these item bonuses into Swordsmen bonuses. Keep removed pieces for compatible future use; no dismantling or extra Pikemen enhancement for this role. No socket, gem, ring, price or refund established.
+All slots filled. Whether Joan’s troop-specific gear contributes in her off-specialty Swordsmen march is unverified. Preserve her current gear and hold the paid Swordsmen replacement until a formation Bonuses comparison establishes its benefit; no borrowing, forced recall or dismantling. No socket, gem, ring, price or refund established.
 
 Military Tactics Mastery is 1/1 active, requirement hero25/20 and specialty attribute contributions5%→10%. Left Might Increase active, own Might+3; upper-left Commander Normal Attack Damage active,+1.5% to commander, hence Cleopatra in this formation. Neither small node shows a rank counter. Mastery upper-right/right and two lower branches show0/2, unnamed; top unopened node not identified. Lower central keystone locked, identity unconfirmed. Blue talent currency0. Preserve route; inspect connected names/effects/gates before prescribing the next point. Do not infer Intrepid active or a point-per-level formula.
 
@@ -597,12 +589,12 @@ These are owned unused heroes, separate from the developed reserves Gao/Wu/Axel 
 
 ## Current strategic objective
 
-Recommended phase goal after completed TC 18: TC 20 with a full healthy Advanced Archer Mulan/Josephine/Attila march, three productive permanent gathering teams and sustainable recovery. TC 19 is an intermediate construction step. Advanced Archers is complete with tier IV stock in Citadel and deployed. Main-march editor confirms full Advanced Archers with all three heroes at 41; current dispatch and recovery reserve remain unrefreshed; construction jobs are running, not complete. Mulan 50 is an editorial XP review checkpoint, not a claimed automatic skill unlock. Preserve all four allocations and separate earned XP from city-resource spending.
+TC 20 complete; current goal TC 21 with sustainable Advanced Archer recovery, three productive gathering teams and targeted Archer Defense/Attack consolidation. Both early speeds/Food/WoodGathering complete, Stone4 and Gold3withnextpaidjob. Main trio last confirmed41andfull; capacity/XP/gear unchanged unless separately refreshed. HeroXP separate from city resources. Island194available, no new clear inferred.
 
 
 ## Season planning status
 
-User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 18 and the displayed age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain permanent TC 20/Archer research growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; Building Speed 1 is running.
+User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 20 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain permanent TC 21/Archer research growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is running.
 
 
 ## Luki — newly owned unlevelled reserve
@@ -630,4 +622,4 @@ Recommended allocation: defense to Mulan’s Eagle Eye Forehead Protector at its
 
 Iron Meteorite 3.63K and three blueprints were last observed before the current forge purchase; remaining inventory is unrefreshed. Eagle Eye is completed and equipped on Mulan; Buckskin Hat is equipped on Attila. Do not charge the Eagle Eye recipe again; current forge occupancy is unknown. Lion Helmet and Laurel Crown each retain their last quoted 400-material cost, 800 total for the two unstarted recipes; actual stock and blueprint availability require a current check. Epic head health/capacity/counter lines remain locked in previews. Old Rare chest is no longer running, but collection/equipping is unconfirmed. Eagle Eye collection/equipping and Attila’s Archer head replacement are confirmed; no enhancement or inlay is shown. Other forge slot locks retain last observation; Blacksmith level and Auto Dismantle settings remain unknown.
 
-Head allocation completed: Eagle Eye on Mulan, Buckskin Hat on Attila. Remaining forge order: Lion Helmet to Darius, then Laurel Crown to Joan. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Check the free forge queue before starting Lion Helmet; use specialized forging speedups if useful; no coin/universal spending required.
+Head allocation completed: Eagle Eye on Mulan, Buckskin Hat on Attila. Remaining forge order: Lion Helmet to Darius, keep Laurel Crown for Joan on hold pending bonus verification. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Check the free forge queue before starting Lion Helmet; use specialized forging speedups if useful; no coin/universal spending required.

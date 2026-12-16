@@ -661,6 +661,26 @@ const knownRecipes = [
 
 const cookingRecipes = [
   {
+    recipeId: "cooking:gingerbread-cookie",
+    name: "Gingerbread Cookie",
+    unitsPerCraft: 1,
+    vendorCopper: 10,
+    materials: [["Small Egg", 1, 198], ["Holiday Spices", 1, 2]],
+    stockMaterials: ["Small Egg", "Holiday Spices"],
+    buyIfMissing: ["Holiday Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=21143/gingerbread-cookie",
+  },
+  {
+    recipeId: "cooking:egg-nog",
+    name: "Egg Nog",
+    unitsPerCraft: 1,
+    vendorCopper: 9,
+    materials: [["Small Egg", 1, 198], ["Ice Cold Milk", 1, 25], ["Holiday Spirits", 1, 50], ["Holiday Spices", 1, 2]],
+    stockMaterials: ["Small Egg", "Ice Cold Milk", "Holiday Spirits", "Holiday Spices"],
+    buyIfMissing: ["Ice Cold Milk", "Holiday Spirits", "Holiday Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=21144/egg-nog",
+  },
+  {
     recipeId: "cooking:blood-sausage",
     name: "Blood Sausage",
     unitsPerCraft: 2,

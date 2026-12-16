@@ -76,6 +76,8 @@ Track coverage explicitly: corroborated by community sources, contradictory, out
 
 ## Hero research and material mechanics
 
+Equipment scope: do not state that matching selected march troops universally overrides the wearer’s hero specialty. Matching both (Mulan/Attila Archers, Darius Cavalry) is supported; Joan’s Pikemen specialty in the Swordsmen march is an unresolved edge case. Hold paid gear replacement for that case until explicit client rules or a controlled formation Bonuses comparison establish the effect. Preserve assigned gear, teams and productive trips; no forced recall, borrowed gear or paid test. Distinguish troop stats, hero attributes, skill-channel bonuses and capacity; item catalog text or a demo simulator is not proof of the off-specialty rule.
+
 Use the current claim-level notes in RESEARCH.md rather than treating a past research summary as permanently verified. The individual hero pages and dedicated pool guide support options at levels 25, 38 and 56; do not restore a universal level-45 full-pool claim. Advanced pool options at 56 do not establish a universal level-56 minimum for every gathering talent. Arithmetic agreement does not validate a talent-point earning formula or a connected node route.
 
 Match talents to the signature/equipped effects’ actual Might, Strategy or Armor scaling and the hero’s current job. Style labels alone are insufficient. Support-slot talents contribute, but check role scope and unique-effect restrictions. Do not use the database’s demo rankings, simulator or automatic optimal builds as evidence of a best investment. Keep current acquisition, rank, unlock-item, reset and upgrade quotes distinct from database availability.

@@ -1182,6 +1182,36 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-12-14T15:29:48.000Z",
       "sourceUrl": "https://auctionhouse.tk.gg/api/m/us-2-114/item/1288?hours=1"
+    },
+    "Holiday Spices": {
+      "name": "Holiday Spices",
+      "itemId": 17194,
+      "vendorCopper": 2,
+      "auctionCopper": null,
+      "purchaseCopper": 2,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/holiday-spices-17194",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    "Holiday Spirits": {
+      "name": "Holiday Spirits",
+      "itemId": 17196,
+      "vendorCopper": 50,
+      "auctionCopper": null,
+      "purchaseCopper": 50,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/holiday-spirits-17196",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    "Ice Cold Milk": {
+      "name": "Ice Cold Milk",
+      "itemId": 1179,
+      "vendorCopper": 25,
+      "auctionCopper": null,
+      "purchaseCopper": 25,
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/ice-cold-milk-1179",
+      "status": "error",
+      "error": "fetch failed"
     }
   }
 };

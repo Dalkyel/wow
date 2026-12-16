@@ -6,11 +6,11 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 
 |Item|Recommended policy|
 |---|---|
-|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 18 is not a new bill.|
+|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 20 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|Use after available help to finish a funded TC 19 prerequisite or another useful construction.|
-|Research speedups|Use for permanent speed research or a usable archer unlock after help; do not accelerate toward an unaffordable tier.|
+|Building speedups|Use after available help to finish a funded TC 21 prerequisite or another useful construction.|
+|Research speedups|Finish paid Gold Gathering after available help, then funded Archer Defense 1 and Attack 2; preserve universals while specialized stock suffices.|
 |Training speedups|Release for a useful eligible combat batch at a real deadline; avoid troops trained only for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
@@ -62,8 +62,8 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Finish paid Embassy 15 → 16 and Walls 17 → 18 after helps; then Embassy 17 → 18 → TC 19. Use the free slot for missing House prerequisites only after protecting the next city gate and recovery; inspect its current level first.|
-|Research|Research Speed 1 and Archers’ Health 1 are complete. Finish paid Building Speed 1 rank 5 after available help, then Stone Gathering 1 to 2 → Gold Gathering 1 to 2.|
+|Construction|Hospital 17 → 18 → 19 → 20; missing Tavern 20 → Walls 20 → TC 21. Check current paid jobs and full route quotes first. TC itself costs 6.3M each resource, prerequisites/recovery extra.|
+|Research|Finish paid Gold Gathering next rank, then Archer Defense 1: 4 → 5, Attack 2: 4 → 5. Both early speeds, Food/Wood Gathering and Archer Health are complete.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
@@ -88,7 +88,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
-|Budget only the buildings named on the TC panel.|Trace each required building’s own prerequisites; include Tavern/Walls and every missing Embassy level for TC 19.|
+|Budget only the buildings named on the TC panel.|Trace each required building’s own prerequisites; include Hospital 17–20 and any missing Tavern 20 before Walls 20 for TC 21.|
 |Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
@@ -129,9 +129,8 @@ Named items are alternatives to pursue when available, not a shopping list to bu
 
 |Target|Complete building branches before starting|
 |---|---|
-|TC 18|Complete; exclude its prerequisite purchases from the remaining budget.|
-|TC 19|After TC 18: Tavern 18 → Walls 18; Embassy 18.|
-|TC 20|After TC 19: Tavern 19 → Walls 19; one House 19 → University 19.|
+|TC 20|Complete; exclude its satisfied prerequisites from the remaining budget.|
+|TC 21|After completed TC 20: Hospital through 20; Tavern 20 → Walls 20. Price all missing intermediate steps.|
 |Market target|Warehouse at the same target level first; corresponding TC level also required.|
 
 Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.
@@ -148,22 +147,22 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Forge materials|Hunter Gauntlets toward 10; Hare Boots if better live value.|Other offensive piece next, or head/chest first when survival limits progress.|
 
 
-## After TC 18 — the next finish line
+## After TC 20 — the next finish line
 
 |Priority|Target / completion|
 |---|---|
 |Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
-|City checkpoint|TC 19 through Embassy/Tavern/Walls, then TC 20 through House/University and Tavern/Walls; include all missing prerequisites.|
+|City checkpoint|TC 21 through Hospital 17–20 and missing Tavern 20 → Walls 20; include the complete remaining route.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
 |Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
-|Phase complete|TC 20, field-ready main army and an economy that maintains useful queues plus recovery.|
+|Phase complete|TC 21, selected Archer consolidation and an economy maintaining useful queues plus recovery.|
 
 
 ## Research and season spending
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Building Speed 1 completion → stone/gold gathering foundation → Archer Defense/Attack consolidation.|
+|University queue|Paid Gold Gathering next rank → Archer Defense 1 through 5 → Archer Attack 2 through 5.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
 |Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
@@ -173,7 +172,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 ## Owned gems — allocation reference
 
-**Gem work requires Blacksmith 18 first.** Price every missing building step and prerequisite; fund the next city gate, early speed research and recovery before this optional construction branch. Keep gems banked until the unlock, then check each item’s socket level and allowed family.
+**Gem work requires Blacksmith 18 first.** Price every missing building step and prerequisite; fund the next city gate, Archer research and recovery before this optional construction branch. Keep gems banked until the unlock, then check each item’s socket level and allowed family.
 
 |Gem|Next use|
 |---|---|
@@ -188,6 +187,6 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |---|---|
 |1. Develop equipped Eagle Eye Forehead Protector|Mulan; Attila already wears Buckskin Hat. Prioritize Eagle Eye’s first compatible defense-gem socket.|
 |2. Lion Helmet|Darius; replace the Pikemen hat in the Cavalry formation.|
-|3. Laurel Crown|Joan; replace the Pikemen hat in the Swordsmen formation.|
+|3. Laurel Crown|Hold the Joan replacement until its contribution on an off-specialty support is verified; preserve her current gear.|
 |Forge spending|Eagle Eye is equipped; the two remaining recipes cost 800 Iron Meteorite plus their blueprints. Check current queue availability before Lion Helmet; use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
 |Enhancement|One useful socket milestone first; locked health/capacity/counter lines need star unlocks. Do not buy duplicates or max all three immediately.|

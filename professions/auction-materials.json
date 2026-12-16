@@ -158,6 +158,10 @@
     "itemId": 4655
   },
   {
+    "name": "Gooey Spider Leg",
+    "itemId": 2251
+  },
+  {
     "name": "Gray Dye",
     "itemId": 4340,
     "vendorCopper": 350
@@ -184,17 +188,28 @@
     "itemId": 4235
   },
   {
-    "name": "Gooey Spider Leg",
-    "itemId": 2251
-  },
-  {
     "name": "Heavy Leather",
     "itemId": 4234
+  },
+  {
+    "name": "Holiday Spices",
+    "itemId": 17194,
+    "vendorCopper": 2
+  },
+  {
+    "name": "Holiday Spirits",
+    "itemId": 17196,
+    "vendorCopper": 50
   },
   {
     "name": "Hot Spices",
     "itemId": 2692,
     "vendorCopper": 40
+  },
+  {
+    "name": "Ice Cold Milk",
+    "itemId": 1179,
+    "vendorCopper": 25
   },
   {
     "name": "Iridescent Pearl",
@@ -226,12 +241,12 @@
     "vendorCopper": 40
   },
   {
-    "name": "Lesser Mana Potion",
-    "itemId": 3385
-  },
-  {
     "name": "Lean Wolf Flank",
     "itemId": 1015
+  },
+  {
+    "name": "Lesser Mana Potion",
+    "itemId": 3385
   },
   {
     "name": "Liferoot",

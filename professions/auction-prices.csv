@@ -106,3 +106,6 @@ name,itemId,auctionCopper,vendorCopper,purchaseCopper,quantity,status,scannedAt,
 "Gooey Spider Leg","2251","47","","47","1065","available","2026-12-14T14:29:48.000Z","https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/gooey-spider-leg-2251",""
 "Boar Intestines","3172","18","","18","209","available","2026-12-14T14:29:48.000Z","https://auctionhouse.tk.gg/api/m/us-2-114/item/3172?hours=1",""
 "Large Venom Sac","1288","185","","185","321","available","2026-12-14T15:29:48.000Z","https://auctionhouse.tk.gg/api/m/us-2-114/item/1288?hours=1",""
+"Holiday Spices","17194","","2","2","","error","","https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/holiday-spices-17194","fetch failed"
+"Holiday Spirits","17196","","50","50","","error","","https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/holiday-spirits-17196","fetch failed"
+"Ice Cold Milk","1179","","25","25","","error","","https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/ice-cold-milk-1179","fetch failed"

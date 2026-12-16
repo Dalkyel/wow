@@ -111,6 +111,6 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 ## Follow the whole construction chain
 
 1. Before funding a Town Center target, open each required building's own upgrade requirements. Continue until every branch ends at a completed prerequisite; do not stop at the two buildings on the TC panel.
-2. For TC 19, finish missing Embassy levels through 18 and Tavern 18 before Walls 18. Advance both branches using available queues; every building level must finish before its next level begins. Exclude the already-paid Embassy step.
+2. For TC 21, finish Hospital through 17 → 18 → 19 → 20 and any missing Tavern 20 before Walls 20. Advance independent branches using available funded queues; exclude paid jobs and completed TC 20 work.
 3. Skip paid and completed steps. Use speedups on the branch delaying the next useful start, after available help; finishing the other branch early does not remove that blocker.
 4. Count shared dependencies once and keep recovery funded. Upgrade one qualifying resource building instead of every copy when the gate requires a single building at that level.
