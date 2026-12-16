@@ -179,14 +179,20 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Strategy – Unit Defense|Mulan’s forged Eagle Eye Forehead Protector; inspect the level 10 gate and cost. Attila already wears the matching Buckskin Hat.|
 |Tactic – Healing|Josephine’s Grizzly Chest Armor, compatible Tactics socket; combat recovery, not Hospital speed.|
 |Strategy – Unit Attack|Keep for matching main-team helmets as useful sockets open; correct Attila’s Archer coverage first.|
+|Heroes’ All Attributes|Compare a useful Hero socket on Mulan’s hands/boots after Blacksmith 18; inspect enhancement cost. Flat attributes, not troop percentage.|
+|Heroes’ Siege|Keep for a defined siege task; no gathering-speed benefit established.|
 |Fuse|Prioritize useful coverage; inspect inputs, output and cost before sacrificing copies.|
 
-## Epic headpiece forge order
+## Epic forge choices
 
-|Order / piece|Permanent recipient and next action|
+|Piece / purpose|Permanent recipient and next action|
 |---|---|
-|1. Develop equipped Eagle Eye Forehead Protector|Mulan; Attila already wears Buckskin Hat. Prioritize Eagle Eye’s first compatible defense-gem socket.|
-|2. Lion Helmet|Darius; replace the Pikemen hat in the Cavalry formation.|
-|3. Laurel Crown|Hold the Joan replacement until its contribution on an off-specialty support is verified; preserve her current gear.|
-|Forge spending|Eagle Eye is equipped; the two remaining recipes cost 800 Iron Meteorite plus their blueprints. Check current queue availability before Lion Helmet; use specialized speedups if useful, retain removed equipment and inspect Auto Dismantle filters.|
-|Enhancement|One useful socket milestone first; locked health/capacity/counter lines need star unlocks. Do not buy duplicates or max all three immediately.|
+|Equipped Eagle Eye|Keep on Mulan; compare its defense socket with the useful all-attributes Hero-socket alternative after Blacksmith 18.|
+|Bear Chest Armor / Cavalry survival|Narses; fills an empty matching chest if this team is the recurring blocker.|
+|White Wolf Bracer / Cavalry offense|Darius; replaces mismatched Pikemen hands if damage is the blocker.|
+|Silver Chest Armor / Swordsmen survival|Nino; fills an empty matching chest if this team needs survival.|
+|Lion Helmet|Darius head candidate; refresh blueprint/quote and compare with filling an empty slot.|
+|Laurel Crown for Joan|Hold until its contribution on an off-specialty support is verified; preserve current gear.|
+|Pikemen recipes|Wait for a defined useful permanent recipient; availability alone does not justify forging.|
+|Forge spending|Choose one needed piece, using its named blueprint and 400 Iron Meteorite. Use specialized speedups if useful; retain removed gear and inspect Auto Dismantle.|
+|Enhancement|One useful milestone; star-locked lines remain inactive until their unlocks. Avoid buying every recipe or maxing every piece.|

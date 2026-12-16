@@ -269,7 +269,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 ### Joan — develop the permanent combat support
 
 1. Keep Joan third with Cleopatra and Nino using Swordsmen. Retain Vigilance and the other heroes’ gathering skills; continue useful earned-XP leveling for support growth.
-2. Use useful owned spare Swordsmen replacements for her Pikemen gear when normal editing permits. The item’s troop bonus follows the fielded troops, so avoid further Pikemen enhancement for this job. Preserve other teams, productive trips and removed gear.
+2. Retain her current gear until the effect of troop-specific equipment on this off-specialty Swordsmen support is verified. Hold paid Swordsmen replacement and further Pikemen enhancement; preserve other teams, productive trips and removed gear.
 3. Compare one useful ordinary Vigilance improvement with her next signature improvement if this team blocks Island. Read the actual new effect and cost; the activation header does not guarantee every counterattack or rout.
 4. Preserve Military Tactics Mastery and current combat nodes. Read connected tooltips before the next talent point; no reset. Price a complete useful rank effect before medal spending, and review Mettle only when its actual unlock and acquisition are available.
 
@@ -306,7 +306,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 ### Unlevelled reserves — choose a role before starting a project
 
-Keep newly owned Luki as an Archer reserve while developing the established teams; inspect Long Volley’s actual effect and a useful permanent job before funding him.
+Keep Luki, Leon and Yuan Xia available as Archer reserves while developing the established teams. Before funding one, identify the permanent team need and inspect the relevant signature effect and useful milestone. Leon is distinct from Pikeman Léo and Leonidas I. Do not start both new heroes simply for their Gathering labels; their gathering slots still need unlocking.
 
 1. Continue developing the four established marches. Keep the unused developed heroes and unlevelled reserves available for a defined permanent role.
 2. Before starting a reserve, name the team and problem it will solve, inspect the relevant signature and price the useful level/skill milestone. Rarity or a partially advanced star alone does not establish an improvement over an active support.
@@ -329,27 +329,26 @@ Keep newly owned Luki as an Archer reserve while developing the established team
 
 **Move on when:** the complete combat sets are retained, the next equipment purchase unlocks a usable benefit, and city progression plus healing remain affordable.
 
-### Forge the matching Epic headpieces
+### Forge useful Epic coverage
 
-1. Keep Mulan’s equipped Eagle Eye Forehead Protector and Attila’s matching Buckskin Hat. No second Eagle Eye is needed for basic coverage. Use specialized forging speedups if you want to release the queue sooner; preserve universal speedups and Empire Coins.
-2. After Blacksmith 18 unlocks gem work, inspect Mulan’s Eagle Eye enhancement price and first socket lock for the owned defense gem; take one useful milestone without automatically maxing it.
-3. Forge **Lion Helmet → Darius**, replacing his mismatched Pikemen headpiece in the Cavalry team.
-4. **Hold Laurel Crown for Joan.** Her Pikemen specialty differs from this Swordsmen march; verify the equipment’s actual contribution in the formation Bonuses panel before spending on this replacement. Keep her present gear meanwhile.
-5. Each recipe costs its named blueprint and 400 Iron Meteorite. Eagle Eye is already paid; budget 800 for the remaining Lion Helmet and Laurel Crown recipes after checking inventory. Keep the removed headpieces; do not dismantle useful coverage or buy extra duplicates for stars yet. Inspect Auto Dismantle filters before collection.
-6. Prioritize Mulan’s new headpiece toward a useful first socket; keep Josephine’s healing-chest project next. Health, capacity and counter-damage reduction require their displayed star unlocks; forging alone does not activate those locked lines. Make permanent equipment edits at normal opportunities without interrupting productive trips.
+1. Keep Mulan’s equipped Eagle Eye Forehead Protector and Attila’s Buckskin Hat. Check the forge queue before starting another piece; preserve universal speedups and Empire Coins.
+2. Choose one upgrade for the secondary team that actually limits recurring Island progress. For Cavalry survival, **Bear Chest Armor → Narses** fills an empty matching chest. For Cavalry offense, **White Wolf Bracer → Darius** replaces mismatched Pikemen hands. For the Swordsmen team’s survival, **Silver Chest Armor → Nino** fills an empty matching chest.
+3. Each selected recipe requires its named blueprint and 400 Iron Meteorite. Fund only the item addressing the actual blocker; check any additional resource bill against the central Priorities. Use specialized forging speedups if useful, then equip at a normal editing opportunity.
+4. Keep **Lion Helmet → Darius** as a head replacement candidate after checking its current blueprint and quote. Compare it with filling an empty slot before deciding. Keep **Laurel Crown for Joan on hold** until the off-specialty support effect is resolved. Plume Hat, Legacy Arm Armor and Silk Shirt need a defined useful Pikemen recipient before forging.
+5. Retain displaced useful gear and inspect Auto Dismantle filters. Fresh Epic gear supplies only its active base line; health, capacity, damage and counter-related lines need their displayed star unlocks. Do not forge all available blueprints or buy duplicates simply to raise stars.
 
-**Move on when:** the remaining two headpieces have useful permanent recipients, and the next enhancement or gem purchase unlocks a useful effect at an acceptable cost.
+**Move on when:** the chosen piece is equipped on its permanent recipient and addresses the selected survival or damage need. Reassess before another forge project.
 
 ### Gems — use the owned effects on the main team
 
-**Unlock first: Blacksmith level 18.** Keep gem inlay and fusion on hold until this building gate is complete. Inspect the current Blacksmith level, every missing upgrade and any building prerequisites; price the whole remaining route before starting. Fund the next Hospital/Walls purchase, early speed research and recovery first. Use an available construction slot for Blacksmith 18 only when that higher-priority funding remains protected.
+**Unlock first: Blacksmith level 18.** Keep gem inlay and fusion on hold until this building gate is complete. Inspect the current Blacksmith level, every missing upgrade and any building prerequisites; price the whole remaining route before starting. Protect the next selected city/research purchases and recovery. Use an available construction slot for Blacksmith 18 only when that higher-priority funding remains protected.
 
 After Blacksmith 18, inspect the equipment’s own level/socket-family gate and enhancement cost; the building unlock does not itself unlock every item socket. Keep the owned gems for the planned recipients below. Do not level gear solely to create a gem socket while gem work is still locked; modest improvements to an item’s active base stats remain a separate decision.
 
 1. **First defensive socket:** keep Eagle Eye Forehead Protector equipped on Mulan and inspect its level 10 socket gate and upgrade price for Strategy – Unit Defense. Attila already wears Buckskin Hat; develop that matching Archer helmet for an attack gem later. Keep her new Epic head as the defensive enhancement project.
 2. **First healing socket:** inspect Josephine’s Grizzly Chest Armor; develop its compatible Tactics socket toward level 10 and inlay Tactic – Healing. This improves her recovery effect; it does not shorten Hospital healing queues.
 3. **Keep the attack gems for useful coverage.** Use compatible Strategy sockets on Josephine’s helmet and Attila’s eventual matching Archer helmet as those pieces develop. Preserve remaining copies until another useful socket or a worthwhile fusion is available. Do not upgrade Attila’s Cavalry hood for this purpose.
-4. Open the actual item’s socket panel before leveling: the first helmet socket takes Strategy, chest takes Tactics, while first hands/boots take Hero. For these owned gems, head/chest socket projects take precedence over upgrading hands solely to create an unusable socket. Ordinary hands upgrades still give their own stats.
+4. **Compare the new all-attributes gem as an offensive alternative.** After the building unlock, inspect Mulan’s Hunter Gauntlets or Hare Boots and their first Hero socket. Compare one useful socket milestone with her defense-head project using the actual enhancement prices. The attribute effect is flat, not a troop percentage. First helmet sockets take Strategy, chest takes Tactics, and first hands/boots take Hero; verify the actual item before buying. Keep the siege gem for a defined siege task rather than treating it as a gathering-speed upgrade.
 5. Inspect the Fuse preview before consuming any gems. Prefer useful socket coverage first; confirm exact inputs, output and cost. Keep smelting and resonance as later systems, and preserve all four permanent teams and productive trips.
 
 ### Gathering supports — fill slots for a useful bonus

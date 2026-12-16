@@ -228,7 +228,7 @@ Next damage-oriented point candidate: lower-left Normal Attack Damage1/2→2/2 o
 
 ## Dalkyel’s Attila setup
 
-Attila is level 41, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 68.1K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
+Attila is level 41, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 97.7K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
 
 Attila now wears Rare Archer Buckskin Hat at 1/40, zero completed equipment stars, Archer defense +1.0% active; health and unit capacity locked. Head coverage now matches his Archer march. Equipped hands/chest/boots remain Rare level 1 Cavalry Northland Gauntlets, Chamois Shirt and Furry Boots by the thumbnails; retain their last effects but do not invest further in mismatched Cavalry lines. Use future useful spare Archer replacements without borrowing from established teams. Removed Woolen Hood location and any refund are unknown.
 
@@ -330,7 +330,7 @@ Kaso is 25/75, XP 8,500/86,500, capacity 5,200, zero completed stars with partia
 
 Rare Cavalry Woolen Hood 1/40 equipped, zero completed gear stars; hands/chest/boots empty. Its Cavalry defense bonus mismatches the permanent Archer team. Use useful owned spare Archer coverage at normal editing opportunities without borrowing, forced recalls or dismantling removed gear. Detailed effects in EQUIPMENT.md. Talent allocation and blue-star balance remain unshown; inspect the connected tree before directing future points, without a reset.
 
-Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. XP to 26 is 78,000, tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 68.1K. Current deployment remains in ACCOUNT.md. Léo remains 1/75 with gathering slot locked and is an optional later economy candidate.
+Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. XP to 26 is 78,000, tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 97.7K. Current deployment remains in ACCOUNT.md. Léo remains 1/75 with gathering slot locked and is an optional later economy candidate.
 
 ## Diao Chan — gathering addition before another reserve
 
@@ -398,7 +398,7 @@ Keep him available alongside Gao while reviewing reserves, without changing the 
 
 ## Axel — unused developed reserve
 
-Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 68.1K.
+Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 97.7K.
 
 User identifies Axel in the unused-reserve review, alongside Gao and Wu. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all four established teams; Bloodnight availability does not establish selection, participation or a normal march role.
 
@@ -411,3 +411,8 @@ Keep these twelve separate from developed unused Gao/Wu/Axel and the twelve hero
 
 
 Luki is newly owned, unassigned and included in the level-1 reserve group: Epic Archer Marshal, Wilderness Survival 1 / Long Volley 1 / locked / locked, no gear, talents locked until 20, zero completed stars. Current signature effect, hero Advance and upgrade costs are unopened. Preserve established marches; inspect a specific useful permanent role before funding a new reserve project.
+
+
+## Leon and Yuan Xia — personal reserve policy
+
+Both are now owned Archer reserves. Keep the established four teams developing; do not replace an active hero solely because a new Archer or Gathering label appears. Leon is separate from Pikeman Léo and Leonidas I. Inspect the relevant signature, actual scope and a useful affordable milestone before selecting either for a permanent job. Their reference Rapid Gathering option requires a later unlock and is not currently equipped. Current levels, caps and inventory stay in ACCOUNT.md.

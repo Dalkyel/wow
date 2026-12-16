@@ -203,31 +203,42 @@ All four gear slots empty. Axel is an unused developed reserve; keep gear on the
 
 ## Unlevelled reserves current coverage
 
-Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan and Luki all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
+Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan, Luki, Leon and Yuan Xia all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
 
 
 ## Current gems — next allocation
 
-User confirms gem work requires Blacksmith level 18. Current Blacksmith level, missing intermediate upgrades, recursive prerequisites, costs and unlock completion are unconfirmed. Gem inlay/fusion remains on hold until that gate is complete; item level/socket-family gates still apply afterward. Price this construction branch separately and preserve the next city gate, early speed research and recovery. Do not infer a building upgrade or material spend from this report.
+Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; exact current Blacksmith level and missing construction costs remain unknown. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
 
-|Owned gem|Quantity / visible effect|Recommended use|
-|---|---|---|
-|Strategy – Unit Defense, blue|1; all unit types’ defense +0.9%|Mulan’s Eagle Eye Forehead Protector first compatible socket; Attila already has Buckskin Hat.|
-|Tactic – Healing, blue|1; hero’s recovery effect +0.7%|Josephine’s matching Grizzly Chest Armor, supporting her active Warcry recovery.|
-|Strategy – Unit Attack, gray|3; all unit types’ attack +0.4% each|Later matching helmets on Josephine and Attila after Archer coverage correction; preserve the third copy until coverage or a useful fusion is priced.|
+Five gem types, **seven individual gems**, counted once across repeated vault panels. No gem levels or labelled rarity names are shown; blue/gray describes the visible appearance.
 
-First gem project: inspect Mulan head and Josephine chest prices/socket gates, then improve one useful piece toward 10 and inlay its compatible gem when normal editing permits. This supersedes a hands-first socket default for these actual owned gems: hands’ first socket is Hero, not Strategy/Tactics. Hands upgrades can still supply their own primary stats. Avoid upgrading every slot; Attila’s matching Buckskin Hat is the future attack-gem candidate. Published socket1 at10 accepts Strategy on helmet, Hero on hands/boots, Tactics on chest; later boots family differs. Client’s actual lock/family is decisive, with rarity-specific later gates unconfirmed.
+|Gem|Quantity|Visible effect|Compatible equipment icons|
+|---|---:|---|---|
+|Strategy – Unit Defense, blue|1|All unit types’ defense +0.9%|Head / boots|
+|Tactic – Healing, blue|1|Wearing hero’s recovery effect +0.7%|Chest / boots|
+|Strategy – Unit Attack, gray|3|All unit types’ attack +0.4% each|Head / boots|
+|Heroes’ All Attributes, gray|1|Hero’s all attributes +0.45, flat|Hands / boots|
+|Heroes’ Siege, gray|1|Hero’s siege +0.9, flat|Hands / boots|
 
-Strategy is a gem category, not a requirement for a Tactician hero; all-unit attack/defense suit the Archer formation. Healing affects the wearing hero’s recovery effect and is appropriate to Josephine’s active recovery, not Hospital speed or Mulan simply because she commands. Preserve scarce usable coverage before fusion; inspect exact input count, output effect/type and costs before consuming gems. Current3graycopies do not establish an offered fusion or guaranteed output. No smelting/Composite/Resonance project, fee or completed inlay inferred.
+These are inventory effects, not active account bonuses. No inlay/fusion executed or removal fee established; fusion inputs/output/cost remain unopened. Gear levels and sockets are not refreshed. Mulan’s Epic Eagle Eye remains last observed at 1/60; other main pieces retain their separate last observations.
 
-## Current Epic headpiece forge recipes
+After Blacksmith 18, default defense allocation remains Mulan’s Eagle Eye and healing remains Josephine’s Grizzly Chest Armor, subject to actual sockets and cost. Attack gems remain for useful Strategy sockets on matching main-team helmets. The new all-attributes gem is an alternative useful Hero-socket project on Mulan’s Hunter Gauntlets or Hare Boots; inspect the first socket and enhancement quote, compare with the defense project and fund one useful milestone. Flat hero attributes are not a percentage increase to troops or a proven superior combat return. Keep the siege gem for a defined siege task; it does not establish a gathering-speed bonus. Preserve usable coverage before any fusion.
 
-|Recipe preview|Base active effect|Blueprint / Meteorite requirement|Duration|
+## Current Epic forge recipes
+
+These are available recipes, not finished or equipped items. Each displayed output is Epic level 1/60 with zero completed stars. Each named blueprint is 1/1; these eight distinct blueprints are not eight finished gear pieces. Iron Meteorite is **6.24K**, one shared rounded balance repeated across the recipe panels. Each recipe costs **400** and displays **04:57:31** prospective forging time, not a running countdown.
+
+|Recipe|Slot / troops|Base effect|Locked lines|
 |---|---|---|---|
-|Eagle Eye Forehead Protector, Epic Archer head, 1/60, zero completed stars|Archers’ defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
-|Lion Helmet, Epic Cavalry head, 1/60, zero completed stars|Cavalry’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
-|Laurel Crown, Epic Swordsmen head, 1/60, zero completed stars|Swordsmen’s defense +1.5%|Named blueprint 1/1; Iron Meteorite 400|05:05:05|
+|Laurel Crown|Head / Swordsmen|Defense +1.5%|Health, capacity, counter damage reduction|
+|Plume Hat|Head / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
+|Star Handguards|Hands / Swordsmen|Attack +1.5%|Damage, base elimination rate during sieges, damage to unit types countered|
+|Legacy Arm Armor|Hands / Pikemen|Attack +1.5%|Damage, base elimination rate during sieges, damage to unit types countered|
+|White Wolf Bracer|Hands / Cavalry|Attack +1.5%|Damage, base elimination rate during sieges, damage to unit types countered|
+|Silver Chest Armor|Chest / Swordsmen|Defense +1.5%|Health, capacity, counter damage reduction|
+|Silk Shirt|Chest / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
+|Bear Chest Armor|Chest / Cavalry|Defense +1.5%|Health, capacity, counter damage reduction|
 
-Iron Meteorite 3.63K and three blueprints were last observed before the current forge purchase; remaining inventory is unrefreshed. Eagle Eye is completed and equipped on Mulan; Buckskin Hat is equipped on Attila. Do not charge the Eagle Eye recipe again; current forge occupancy is unknown. Lion Helmet and Laurel Crown each retain their last quoted 400-material cost, 800 total for the two unstarted recipes; actual stock and blueprint availability require a current check. Epic head health/capacity/counter lines remain locked in previews. Old Rare chest is no longer running, but collection/equipping is unconfirmed. Eagle Eye collection/equipping and Attila’s Archer head replacement are confirmed; no enhancement or inlay is shown. Other forge slot locks retain last observation; Blacksmith level and Auto Dismantle settings remain unknown.
+The first forge slot shows no running job; additional slots are locked at Blacksmith 18, 21 and 24, plus a separate final lock. Blacksmith is below 18; exact current level, full construction route and Auto Dismantle filters remain unknown. No forge start, equipment collection, star advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
-Head allocation completed: Eagle Eye on Mulan, Buckskin Hat on Attila. Remaining forge order: Lion Helmet to Darius, keep Laurel Crown for Joan on hold pending bonus verification. Retain displaced headpieces. This corrects troop-type mismatches without borrowing from other teams. Mulan’s first defense-gem project moves to the Epic head after forging; avoid deeper Rare hat investment before replacement. Josephine’s healing-chest project remains next. Check current forge availability before Lion Helmet; use specialized forging speedups if useful; no coin/universal spending required.
+Recommended conditional recipients: Bear Chest Armor → Narses fills an empty matching Cavalry chest; White Wolf Bracer → Darius replaces mismatched Pikemen hands; Silver Chest Armor → Nino fills an empty matching Swordsmen chest. Choose one according to the recurring secondary-team survival/damage blocker; no automatic three-piece purchase. Existing useful matching coverage has less urgency than these gaps. Hold the Laurel Crown-for-Joan purchase and paid Pikemen projects until a defined recipient and applicable effect justify them. Do not borrow gear or recall productive teams solely for editing.
