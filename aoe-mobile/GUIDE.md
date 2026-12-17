@@ -101,6 +101,10 @@ Advanced Archers are unlocked and available in Citadel and deployed. Move from u
 
 **Move on when:** the main march can use its available Advanced troops at its actual capacity, and construction plus recovery stay funded. Broader troop unlocks and a fifth march wait for a justified expansion.
 
+### Respond to Cavalry and Swordsmen stock warnings
+
+Keep Auto Replenish enabled. Check wounded units and available eligible stock before training; healing existing troops may address the warning. For gathering, match the load to the chosen node rather than filling every capacity bar. If a recurring load or combat objective still needs more troops, fund one useful Skilled Cavalry or Swordsmen batch while preserving recovery and the selected city/research purchases. Do not start broader troop-tier research solely because the editor offers Train More Units. Keep the full main Archer formation ready and avoid diverting its troops merely to fill the fourth march.
+
 ## Research development — economy and military
 
 Use one ordered University queue. Finish the paid Gold Gathering 1 next rank first, then choose new research from the current economy/combat need. Leave the next city prerequisite and recovery funded.
@@ -211,7 +215,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 
 #### First — continue levels and finish the next mapped damage node
 
-1. **Continue Mulan from 41 toward 50 as the next planning checkpoint with earned XP**. Josephine and Attila are also 41; keep useful support growth moving. Use existing tomes and affordable tribe XP; XP is separate from the TC 21 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
+1. **Continue Mulan from 43 toward 50 as the next planning checkpoint with earned XP**. Josephine and Attila are also 43; keep useful support growth moving. Use existing tomes and affordable tribe XP; XP is separate from the TC 21 resource budget. Do not wait for medals, a gear set or a hypothetical replacement hero. Keep Mulan → Josephine → Attila together with Archers while all established gathering teams stay intact.
 2. **Keep Military Tactics Mastery and Intrepid Warrior.** With the next available talent point, finish **Normal Attack Damage 1/2 → 2/2 on the lower-left connector above Intrepid Warrior**. This is the node below Mastery, not the already-activated upper-left Normal Attack Damage node. Read the offered next-rank effect and activate once; a new hero level does not itself prove a point was awarded.
 3. **Use subsequent points toward the next connected offensive milestone.** Prefer applicable Might, hero or skill damage along the actual route; use only the connecting ranks needed for its gate. At the level-50 checkpoint inspect the lower continuation and any offered **Strength in Numbers** node before committing a route to it. Its availability, exact connections and spent-point gate must come from the current tree; do not spend all points filling optional side nodes first. Continue leveling while that route is being resolved.
 4. **Keep Field Battle XP as the alternative, not the default next point.** Finish its right-side 1/2 → 2/2 only if frequent tribe XP farming is your chosen priority over immediate combat growth. It serves world tribes, not Island damage. Keep the same talent build between Island and gathering; no routine reset.
@@ -355,8 +359,8 @@ After Blacksmith 18, inspect the equipment’s own level/socket-family gate and 
 
 Fill useful third slots on the teams used for Island as well as gathering. A support can justify its place through combat skills, compatible troops, talents or capacity; it does not need a gathering skill to be worthwhile.
 
-1. Kaso 25 with Rapid Gathering 10 is selected after Derrick 25 → Rani 25 with archers. His Archer/Warrior compatibility fits both existing partners. His gathering unlock is complete; continue leveling him when this active team is the next useful XP recipient. Do not rush level 56.
-2. Assign troops to the configured gathering trio, save and dispatch. No additional Kaso levels or skill purchase is needed for this step. Use reachable gathering talents when their names and gates are visible.
+1. Kaso 28 with Rapid Gathering 10 is selected after Derrick 28 → Rani 28 with archers. His Archer/Warrior compatibility fits both existing partners. His gathering unlock is complete; continue leveling him when this active team is the next useful XP recipient. Do not rush level 56.
+2. Keep Auto Replenish enabled and use Advanced Archers for the established trio when eligible stock and useful load permit. Preserve main-march readiness; do not train enough to fill every gathering bar by default. Use reachable gathering talents when their names and gates are visible.
 3. Keep **Diao Chan as third support to Darius → Narses, with cavalry**, keeping Darius in command. Use her gathering signature and both equipped gathering skills from that support slot. Keep Joan with Cleopatra/Nino swords and preserve Derrick/Rani/Kaso rather than concentrating every gatherer into one march.
 4. **Keep Diao Chan’s gathering skills while leveling for useful growth.** Her early unlocks are complete; further levels remain available for attributes, capacity and talents. Spend on reachable gathering talents only after reading the actual connected nodes; do not reset or start another reserve merely to spend available materials.
 5. Keep Diao Chan’s current gathering skill investment while she works regularly. Her signature’s bonus yield has a daily allowance; check the remaining allowance and reset rather than expecting unlimited extra resources. Leave level 56 and medal spending pending; recurring Island use is a valid reason to consider useful compatible spare gear and combat improvements now.
