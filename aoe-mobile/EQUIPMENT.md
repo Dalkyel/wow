@@ -25,6 +25,14 @@ Written references do not settle whether a troop-specific line worn by an off-sp
 
 At a normal editing opportunity, compare the same formation’s relevant Bonuses with a useful owned spare item equipped versus unequipped on the support. Hold hero order, levels, troop type and other equipment constant; use no borrowed gear, forced recall, paid upgrade or troop-power-only comparison. If the panel does not expose the relevant change, leave the effect unverified rather than claiming a combat result. Supporting source limits and conflicts are in RESEARCH.md.
 
+### Reading mixed-march equipment effects
+
+Read the class named in each active stat line separately from hero specialty bonuses. A Pikemen-stat line does not describe a Swordsmen-stat increase; untyped wearer attributes, recovery, capacity and other effects need their own scope checks. Do not label an entire mismatched piece useless or assume every untyped line stays active. Being able to equip an item does not by itself prove its bonuses apply.
+
+For Joan in Cleopatra/Nino/Joan Swordsmen, an owned spare Swordsmen defense piece is the useful verification candidate. At a normal permitted editing opportunity, record the Swordsmen defense bonus with it off/on; keep hero order, levels, troop class/count, all other gear, gems and other bonuses unchanged. Use a piece with an already active named defense line; do not buy a socket, star or enhancement to run the comparison. A matching change would support the march-type rule for that tested line; an unchanged or hidden statistic leaves applicability unresolved. Preserve her existing Pikemen gear and productive trips. No recall or gear borrowing is needed for this plan.
+
+The claimed full-team Gear Chain is not an established account mechanic or budget priority. No numerical full-set penalty is used to justify buying twelve replacements. Ring effects remain evaluated individually; no new ring inventory or assignment follows from this equipment review.
+
 ## Core systems and materials
 
 Ordinary equipment has head, hands, chest and boots slots. Its unit icon and actual effect matter: matching both the hero’s specialty and selected troops is supported; off-specialty support cases require verification. Support heroes remain worth equipping; the leader-only restriction on commander skills is not an instruction to ignore support equipment. Read whether an effect benefits the troop, wearer or commander; no universal stacking multiplier is established here.

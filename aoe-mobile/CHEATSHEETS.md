@@ -193,7 +193,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |White Wolf Bracer / Cavalry offense|Darius; replaces mismatched Pikemen hands if damage is the blocker.|
 |Silver Chest Armor / Swordsmen survival|Nino; fills an empty matching chest if this team needs survival.|
 |Lion Helmet|Darius head candidate; refresh blueprint/quote and compare with filling an empty slot.|
-|Laurel Crown for Joan|Hold until its contribution on an off-specialty support is verified; preserve current gear.|
+|Laurel Crown for Joan|Before buying, test an owned spare Swordsmen defense piece off/on her and compare the same march’s Swordsmen defense bonus. Preserve current gear and trips; no twelve-piece purchase based on an assumed set penalty.|
 |Pikemen recipes|Wait for a defined useful permanent recipient; availability alone does not justify forging.|
 |Forge spending|Choose one needed piece, using its named blueprint and 400 Iron Meteorite. Use specialized speedups if useful; retain removed gear and inspect Auto Dismantle.|
 |Enhancement|One useful milestone; star-locked lines remain inactive until their unlocks. Avoid buying every recipe or maxing every piece.|

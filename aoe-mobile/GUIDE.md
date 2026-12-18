@@ -284,7 +284,7 @@ Mulan leads because her level-40 commander milestone is reached and fits the off
 ### Joan — develop the permanent combat support
 
 1. Keep Joan third with Cleopatra and Nino using Swordsmen. Retain Vigilance and the other heroes’ gathering skills; continue useful earned-XP leveling for support growth.
-2. Retain her current gear until the effect of troop-specific equipment on this off-specialty Swordsmen support is verified. Hold paid Swordsmen replacement and further Pikemen enhancement; preserve other teams, productive trips and removed gear.
+2. At a normal editing opportunity, compare the Swordsmen defense bonus with an owned spare Swordsmen defense piece off/on Joan. Keep the same heroes, troop class/count and other equipment; check the named active line rather than total power. Retain current gear and hold paid replacement until this resolves her off-specialty contribution. Preserve teams, trips and removed gear.
 3. Compare one useful ordinary Vigilance improvement with her next signature improvement if this team blocks Island. Read the actual new effect and cost; the activation header does not guarantee every counterattack or rout.
 4. Preserve Military Tactics Mastery and current combat nodes. Read connected tooltips before the next talent point; no reset. Price a complete useful rank effect before medal spending, and review Mettle only when its actual unlock and acquisition are available.
 
