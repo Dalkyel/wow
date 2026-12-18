@@ -203,7 +203,7 @@ All four gear slots empty. Axel is an unused developed reserve; keep gear on the
 
 ## Unlevelled reserves current coverage
 
-Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan, Luki, Leon and Yuan Xia all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
+Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan, Luki, Leon, Yuan Xia, Oda Nobunaga and Thanius all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
 
 
 ## Current gems — next allocation
@@ -242,3 +242,5 @@ These are available recipes, not finished or equipped items. Each displayed outp
 The first forge slot shows no running job; additional slots are locked at Blacksmith 18, 21 and 24, plus a separate final lock. Blacksmith is below 18; exact current level, full construction route and Auto Dismantle filters remain unknown. No forge start, equipment collection, star advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
 Recommended conditional recipients: Bear Chest Armor → Narses fills an empty matching Cavalry chest; White Wolf Bracer → Darius replaces mismatched Pikemen hands; Silver Chest Armor → Nino fills an empty matching Swordsmen chest. Choose one according to the recurring secondary-team survival/damage blocker; no automatic three-piece purchase. Existing useful matching coverage has less urgency than these gaps. Hold the Laurel Crown-for-Joan purchase and paid Pikemen projects until a defined recipient and applicable effect justify them. Do not borrow gear or recall productive teams solely for editing.
+
+Justinian the Great is an owned unassigned reserve with all four gear slots empty. No new gear is forged, equipped or transferred by the latest formation and queue update; existing allocations remain unchanged. Forge is idle, 0/1 occupied.

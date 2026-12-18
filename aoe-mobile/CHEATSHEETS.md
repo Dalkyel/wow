@@ -6,11 +6,11 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 
 |Item|Recommended policy|
 |---|---|
-|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 20 is not a new bill.|
+|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 21 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|Use after available help on a priced useful TC 21 route or a justified University gate, leaving the next selected research and recovery funded. Reassess before another TC target.|
-|Research speedups|Finish paid Gold Gathering after available help, then funded Archer Defense 1 and Attack 2; preserve universals while specialized stock suffices.|
+|Building speedups|Use after help on a useful fully priced Warehouse/Market/Walls route toward TC 22 or justified University gate; exclude paid jobs and preserve research/recovery.|
+|Research speedups|Finish paid Pikemen’s Attack 2 rank 1, then funded Archer Defense 1 if incomplete. Archer Attack 2 and Health 1 are complete; preserve universals.|
 |Training speedups|For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first. Speed only a funded useful batch for a defined load or combat need; avoid filling every gathering bar for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
@@ -24,7 +24,7 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 |Universal medals|Reserve for a chosen long-term active hero; Josephine’s three-medal next-step gap alone does not settle the choice.|
 |Talent currency|Buy reachable named nodes serving the job. Do not infer node names from icons or assume a reset refunds other materials.|
 |Compatible gear and blueprints|Fill useful empty slots on the active trio; inspect stats and requirements before forging or enhancing.|
-|Empire Coins|Preserve 6,000; save toward a fully priced useful VIP milestone after confirmed VIP 6. Avoid resources and routine timer purchases.|
+|Empire Coins|Preserve 6,000; bank toward a useful VIP 8 milestone. Skip the available partial Max purchase: it does not reach VIP 8 and breaks the reserve. Avoid resources and routine timer purchases.|
 |Natural stamina|Use regularly below the cap on efficient reward-producing fights.|
 |Stamina items|Save for worthwhile events and objectives, not repeated losses.|
 |Alliance and event currencies|Use their own balances for protection/relocation needs and a defined useful material gap; read expiry and exchange limits.|
@@ -38,7 +38,7 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 |Main combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
 |Economy cavalry|Darius/Narses/Diao Chan.|Keep Darius leading and gathering skills equipped; continue useful leveling across the stable trio.|
 |Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
-|Economy archers|Derrick/Rani/Kaso.|All 28; Efficient Harvest 10 and Rapid Gathering 10 equipped. Keep Auto Replenish enabled; match load to the node without draining main Archers.|
+|Economy archers|Derrick/Rani/Kaso.|All 33; Efficient Harvest 10 and Rapid Gathering 10 equipped. Keep Auto Replenish enabled; match load to the node without draining main Archers.|
 |Pike reserve|Wu Wei; Joan stays with Cleopatra/Nino.|Do not borrow Joan from her permanent dual-use team for a temporary counter formation.|
 
 Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
@@ -62,12 +62,13 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Hospital 17 → 18 → 19 → 20; missing Tavern 20 → Walls 20 → TC 21. Check current paid jobs and full route quotes first. TC itself costs 6.3M each resource, prerequisites/recovery extra.|
-|Research|Finish paid Gold Gathering next rank, then Archer Defense 1: 4 → 5, Attack 2: 4 → 5. Both early speeds, Food/Wood Gathering and Archer Health are complete.|
+|Construction|Collect paid Market 17 and Tavern 21; matching Warehouse levels → Market 18–21, Tavern 21 → Walls 21 → TC 22. Price all unpaid steps plus TC’s own 8M each resource and recovery.|
+|Research|Finish paid Pike Attack 2 rank 1; check Archer Defense 1 and finish 4 → 5 if incomplete. Then remaining Attack 2 rank 3/Advanced branches → Deployable Troops 2. Both early speeds, Archer Health 1/Attack 2 and Gold Gathering 1 rank 4 are complete.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
-|Fourth march|Already unlocked; Derrick 28 is ready with Efficient Harvest 10.|
+|Fifth march|Next major research goal: all four Advanced unlocks → Deployable Troops 2. Start with an additional gathering team; keep current teams intact.|
+|Fourth march|Already unlocked; Derrick 33 is ready with Efficient Harvest 10.|
 |Third hero per formation|Available with completed TC 17; fill useful thirds on the three Island teams and keep the main Archer core together.|
 |Fifth-march research|Needs all four Advanced troop unlocks; hold the broad route.|
 |Hospital|Check occupancy and price before another fight; upgrade only for an actual blocker.|
@@ -88,7 +89,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
-|Budget only the buildings named on the TC panel.|Trace each required building’s own prerequisites; include Hospital 17–20 and any missing Tavern 20 before Walls 20 for TC 21.|
+|Budget only the buildings named on the TC panel.|Include matching Warehouse levels before each Market target through 21, and Tavern 21 before Walls 21. Exclude paid and completed gates.|
 |Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
@@ -99,7 +100,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Level every reserve equally.|Focus XP on the established marches, with useful growth on the main and secondary Island teams.|
 |Buy both gatherers’ Advances without budgeting shared scroll stock.|Choose one; Rare and Epic stocks are separate.|
 |Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|
-|Buy every class’s Attack 2 for the fifth march immediately.|Focus the archer branch and usable next tier.|
+|Max every class’s Attack 2 or mass-produce all Advanced troops for the fifth slot.|After Archer defense, buy only Attack 2 rank 3 and Advanced unlocks needed for Deployable Troops 2. Research unlocks do not require bulk production.|
 |Open every chest for a large bank balance.|Release the exact shortage when starting a purchase.|
 |Use coins to make up routine resource or timer shortages.|Gather, collect rewards, use category items and protect the reserve.|
 |Repeat costly fights for merits or event ranking.|Choose a reachable reward, lower the target or stop to recover.|
@@ -130,7 +131,7 @@ Named items are alternatives to pursue when available, not a shopping list to bu
 |Target|Complete building branches before starting|
 |---|---|
 |TC 20|Complete; exclude its satisfied prerequisites from the remaining budget.|
-|TC 21|After completed TC 20: Hospital through 20; Tavern 20 → Walls 20. Price all missing intermediate steps.|
+|TC 21|Complete. Next route: paid Market 17, matching Warehouse levels → Market 18–21; paid Tavern 21 → Walls 21, before TC 22. Price every unpaid step.|
 |Market target|Warehouse at the same target level first; corresponding TC level also required.|
 
 Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.
@@ -139,7 +140,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Budget|Next action|Later checkpoint|
 |---|---|---|
-|Earned XP|Main trio 43; continue useful levels toward the next review.|Review talents at 50, skill pool at 56; neither is a permanent cap.|
+|Earned XP|Main trio 47; continue useful levels toward the next review.|Review talents at 50, skill pool at 56; neither is a permanent cap.|
 |Talent points|Lower-left Normal Attack Damage above Intrepid, 1/2 → 2/2.|Inspect the next connected offensive milestone; Field Battle XP is the tribe-farming alternative.|
 |Skill points|One available useful Starchaser improvement.|Keep Armor Piercer/Infuriation; reprice actual next steps.|
 |Skill scrolls|Compare the next applicable equipped-skill Advance.|Keep separate from ordinary skill levels and hero medals.|
@@ -147,22 +148,22 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Forge materials|Hunter Gauntlets toward 10; Hare Boots if better live value.|Other offensive piece next, or head/chest first when survival limits progress.|
 
 
-## After TC 20 — the next finish line
+## After TC 21 — the next finish line
 
 |Priority|Target / completion|
 |---|---|
 |Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
-|City checkpoint|TC 21 through Hospital 17–20 and missing Tavern 20 → Walls 20; include the complete remaining route.|
+|City checkpoint|Price the full unpaid TC 22 route, including Warehouse/Market gates through 21 and Walls 21; keep useful research and recovery funded.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
 |Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
-|Phase complete|TC 21, selected Archer consolidation and an economy maintaining useful queues plus recovery.|
+|Phase complete|Archer defense consolidated, fifth slot unlocked with a productive permanent gathering team, and recovery plus useful city growth funded.|
 
 
 ## Research and season spending
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Gold Gathering next rank → Archer Defense 1 through 5 → Archer Attack 2 through 5.|
+|University queue|Paid Pikemen’s Attack 2 rank 1 → Archer Defense 1 through 5 if incomplete → other classes’ Attack 2 to 3 and remaining Advanced unlocks → Deployable Troops 2. Check University/building gates; Archer Attack 2/Health 1 already complete.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
 |Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
