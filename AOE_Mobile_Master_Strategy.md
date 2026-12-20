@@ -1,13 +1,13 @@
 # Dalkyel’s Governor strategy
 
-**Your next phase goal: consolidate the Advanced Archer army after TC 21, then unlock a productive fifth march while city construction continues.** TC 21, Archers’ Health 1 and Attack 2 are complete. Keep Mulan → Josephine → Attila together, Auto Replenish enabled, and three permanent gathering teams productive. Preserve 6,000 Empire Coins.
+**Your next phase goal: consolidate the Advanced Archer army after TC 22, then unlock a productive fifth march while city construction continues.** TC 22, Archers’ Health 1 and Attack 2 are complete. Keep Mulan → Josephine → Attila together, Auto Replenish enabled, and three permanent gathering teams productive. Preserve 6,000 Empire Coins.
 
-## Next goal — sustainable Archer strength after TC 21
+## Next goal — sustainable Archer strength after TC 22
 
-1. **Finish useful paid work.** Collect Pikemen’s Attack 2 rank 1 when ready; let the paid Market 17, Tavern 21 and Watch Tower 14 jobs finish. Their resource bills are already paid.
+1. **Finish useful paid work.** Collect paid Swordsmen’s Attack 2 rank 3 when ready; finish University 20, Archery Range 14 and Tavern 22 after available help. Their resource bills are already paid.
 2. **Consolidate Archer defense.** Check Archers’ Defense 1 and finish 4 → 5 if still incomplete. Health 1 and Attack 2 need no repeat purchases.
-3. **Make the fifth march the next major research project.** After remaining Archer defense, follow Attack 2 to rank 3 for the other classes → their Advanced unlocks → Deployable Troops 2. Check the complete resource and University/building gates before acceleration.
-4. **Price the TC 22 route before committing acceleration.** Include missing Warehouse/Market levels through 21, Walls 21 after Tavern 21, TC 22 and recovery. Fund useful research alongside affordable construction.
+3. **Make the fifth march the next major research project.** After remaining Archer defense, collect Sword Attack 2 rank 3, then remaining Advanced unlocks → Deployable Troops 2. Cavalry and Pike rank-3 prerequisites are complete. Check the complete resource and University/building gates before acceleration.
+4. **Price the TC 23 route before committing acceleration.** Include missing Gold Mine/Archery Range levels through 22, Walls 22 after Tavern 22, TC 23 and recovery. Fund useful research alongside affordable construction.
 5. **Continue useful hero and Island development.** Main heroes can move from 47 toward the level-50 talent review with earned XP. Improve a permanent secondary team for a recurring blocker while gathering continues.
 
 **Phase finish line:** useful paid queues collected, Archer defense consolidated, sustainable recovery, and a fifth productive march unlocked, with useful city construction and recovery funded.
@@ -18,48 +18,48 @@ Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-
 
 Keep useful funded queues and gathering active. Earned hero XP, forging materials and free activities can progress alongside construction; check shared resource costs before committing.
 
-## Civilization — advance from Town Center 21
+## Civilization — advance from Town Center 22
 
-TC 21 is complete. TC 22 is the next city route to price, not an automatic reason to exhaust resources or accelerate every building.
+TC 22 is complete. Keep fifth-march research and recovery funded before optional TC 23 acceleration.
 
-1. **Collect the paid Market 17 and Tavern 21 upgrades when ready.** Watch Tower 14 is also paid; let it finish without treating it as a TC gate. Do not pay these resource bills again.
-2. **Inspect Warehouse and price every missing level through 21.** Each Market target needs Warehouse at the same level; Warehouse needs the corresponding TC level, already covered through 21. Skip completed levels.
-3. **After Market 17, advance Market 18 → 19 → 20 → 21**, satisfying the matching Warehouse gate before each purchase. Independent Warehouse work can proceed when a queue becomes free and funding permits.
-4. **After Tavern 21 completes, upgrade Walls 20 → 21.** Tavern’s running bill is excluded; Walls 21 remains a new purchase.
-5. **Budget TC 22’s own 8M each wood, food, stone and gold**, plus every unpaid Warehouse/Market step, Walls 21 and recovery. Allocate the shared choice pool once and include all prerequisite quotes before claiming affordability.
-6. **Accelerate only a useful, fully priced route.** Keep the next Archer defense bill and recovery funded. If University blocks useful research, inspect its House/TC dependencies and price that upgrade separately. Blacksmith 18 remains a separate gem-access project.
+1. **Finish useful paid construction.** University 20 supports research development; Archery Range 14 and Tavern 22 are also paid. Receive available help before dedicated acceleration, and do not pay their bills again.
+2. **Inspect the qualifying Gold Mine and price its missing levels through 22.** Archery Range upgrades require the corresponding Gold Mine level; the mine’s TC gates through 22 are already met. Skip completed levels and verify client requirements.
+3. **After the paid Archery Range 14, advance 15 → 16 → 17 → 18 → 19 → 20 → 21 → 22**, satisfying the matching mine gate before each step. Price all remaining steps rather than treating the first cheap upgrade as the full route.
+4. **After Tavern 22 completes, fund Walls 21 → 22.** Work independent funded branches in parallel when queues permit.
+5. **Budget TC 23’s own 10M each wood, food, stone and gold**, plus every unpaid Gold Mine/Archery Range level, Walls 22, selected research and recovery. Refresh items and allocate shared choice chests once. Exclude all completed and paid jobs.
+6. **Start TC 23 only after both direct gates finish and its bill is funded.** University requirements for the fifth slot take precedence over optional city acceleration. Blacksmith 18 remains a separate gem-access route.
 
-**Move on when:** Market 21 and Walls 21 are complete, and TC 22 plus recovery are funded without starving the selected research.
+**Move on when:** Archery Range 22 and Walls 22 are complete, and TC 23 is funded without starving the fifth-march route or recovery.
 
 ### Town Center building chains — build prerequisites first
 
 |Branch|Ordered remaining work|Satisfied or paid gates|
 |---|---|---|
-|Market|Missing Warehouse levels through 21 → corresponding Market 18 → 19 → 20 → 21|Market 17 is paid/running; verify Warehouse’s current level. TC gates through 21 are satisfied.|
-|Walls|Collect Tavern 21 → Walls 21|Tavern 21 paid/running; Walls 20 complete.|
-|Town Center|Market 21 + Walls 21 → TC 22|TC 21 complete; TC 22 costs 8M each resource before prerequisite costs.|
+|Archery Range|Missing Gold Mine levels through 22 → matching Archery Range 15–22|Archery Range 14 paid; verify current mine level. TC gates through 22 are complete.|
+|Walls|Collect Tavern 22 → Walls 22|Tavern 22 paid; Walls 21 complete.|
+|Town Center|Archery Range 22 + Walls 22 → TC 23|TC 22 complete; TC 23 alone costs 10M each resource.|
 
-Follow any additional client prerequisite down to a completed building. Deduplicate shared gates and exclude paid jobs. Do not assume every resource-building copy needs upgrading.
+Trace any additional client prerequisite to a completed building, count shared gates once and do not upgrade every resource-building copy by default.
 
 ### Decide whether the next city level earns its budget
 
 |Decision|Action now|
 |---|---|
-|Next city step and useful Archer research both fit with recovery|Advance them in parallel as queues become available.|
-|City purchase would leave useful research or healing unfunded|Fund research and recovery first; continue gathering for the priced city step.|
-|University level blocks useful research|Inspect its effect and full House/TC chain before choosing between University and city acceleration.|
-|Confirmed alliance deadline needs stronger or healthier Archers|Fund the defined attainable improvement and recovery, then resume the city route.|
-|TC 22 route is affordable but offers no needed unlock yet|Continue useful normal construction; compare its capacity/building limits with the actual army or research blocker before major acceleration.|
+|University requirement blocks remaining Advanced research or the fifth slot|Finish its paid upgrade; price any further House/TC gates before optional TC 23 acceleration.|
+|Next useful city step fits alongside research and recovery|Advance normal construction in parallel.|
+|City purchase would leave research or healing unfunded|Protect research and recovery; gather for the priced city step.|
+|Confirmed alliance deadline needs stronger or healthier Archers|Fund the attainable improvement and recovery, then resume construction.|
+|No needed city unlock is identified|Continue useful affordable prerequisites; do not accelerate solely for the next TC number.|
 
 ## Economy development
 
 ### Resources and gathering — fund your next unlock
 
-1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 21 is complete and excluded from new costs.
+1. **Choose one construction purchase and one research purchase.** Include their prerequisites and leave enough for the next useful troop batch and healing. TC 22 is complete and excluded from new costs.
 2. **Use the three gathering teams continuously.** Use Cleopatra/Nino/Joan, Darius/Narses/Diao Chan and Derrick/Rani/Kaso on the largest current deficits. Their gathering effects do not fix a team permanently to wood or stone. Assign returning trips by the next priced purchase and inventory allocation; use fixed stone items for immediate stone costs before treating the low open balance as an overall shortage.
 3. **Upgrade march 4 economically.** Derrick is 33 and Efficient Harvest 10 is equipped. Use Derrick/Rani/Kaso archers with enough load for the chosen node; check current assignments before moving combat units. Level the established heroes for their combined gathering and Island roles; the gathering unlock is not a level cap.
 4. **Match load to the node and time away.** Load is carrying capacity, not gathered cargo. Send enough units for the intended collection; avoid occupying scarce combat archers just to fill a gathering capacity bar. Use the actual editor’s load after selecting tier and troop count.
-5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct returning gatherers to the actual deficit after pricing the remaining Warehouse/Market/Walls route, recovery and refreshed remaining packs. Do not recall productive trips merely because a resource summary shows zero; use the active trip list and the next purchase’s shortage. Open only that shortage.
+5. **Open only the resource shortage for the purchase you will start.** Count a choice chest once, allocate it to one resource, and leave unnecessary packs closed. Direct returning gatherers to the actual deficit after pricing the remaining Gold Mine/Archery Range/Walls route, recovery and refreshed remaining packs. Do not recall productive trips merely because a resource summary shows zero; use the active trip list and the next purchase’s shortage. Open only that shortage.
 6. **Keep villagers productive.** Keep productive villagers working. Reassign only when the next purchase’s resource shortage or recovery need justifies lost production. Add Market workers only for needed exchange capacity; Warehouse workers add protection when that benefit justifies lost production.
 7. **Use available codes around useful queues.** Task Mobilization reduces all current building queues by 2h; use it when ready with useful long queues active. Excess Gathering gives 12h of city production. Medical Security is published: free six eligible workers for a worthwhile running healing queue to reduce it by 5h, then restore production when permitted. Check availability rather than assuming timers have expired.
 
@@ -67,8 +67,8 @@ Follow any additional client prerequisite down to a completed building. Deduplic
 
 ### Use resources and speedups for the current route
 
-1. Finish the paid Pikemen’s Attack 2 rank 1 after available help; do not buy its resource bill again. Preserve universal speedups while specialized research items suffice.
-2. Price the missing Warehouse/Market steps, Walls 21 and the next Archer defense purchase, leaving recovery funded. Exclude running jobs and allocate owned fixed packs before shared choice chests.
+1. Finish the paid Swordsmen’s Attack 2 rank 3 after available help; do not buy its resource bill again. Preserve universal speedups while specialized research items suffice.
+2. Price the missing Gold Mine/Archery Range steps, Walls 22 and the next Archer defense purchase, leaving recovery funded. Exclude running jobs and allocate owned fixed packs before shared choice chests.
 3. Open only the immediate shortage; the low open bank does not describe the unopened inventory. Allocate each choice pack once.
 4. Accelerate useful paid jobs after help when the next useful step can start; no new construction completion is inferred from elapsed timers.
 
@@ -84,10 +84,10 @@ Follow any additional client prerequisite down to a completed building. Deduplic
 
 Advanced Archers are unlocked and available in Citadel and deployed. Move from unlocking the tier to using existing troops effectively; do not repeat the unlock or buy a blanket first promotion batch.
 
-1. **Keep the full Mulan/Josephine/Attila Advanced Archer formation ready.** Its editor allocation is full; no extra batch is needed merely to complete this milestone. Leave Auto Replenish enabled; filling the formation is automatic. Maintain available healthy Archer stock and affordable recovery while keeping gathering productive.
+1. **Keep the full Mulan/Josephine/Attila Advanced Archer formation ready.** Check its current editor allocation after the TC upgrade; existing stock alone does not establish a full saved march. Leave Auto Replenish enabled; filling the formation is automatic. Maintain available healthy Archer stock and affordable recovery while keeping gathering productive.
 2. **Produce troops only for an actual stock shortage.** Auto Replenish handles march filling; compare a live training or promotion quote only when available healthy stock cannot support the planned activity; do not promote other classes or interrupt gathering merely to inflate power.
-3. **Finish paid Pikemen’s Attack 2 rank 1, then Archer Defense 1 to 5 if incomplete.** Archer Health 1, Attack 2 and both early speed researches are complete.
-4. **Finish paid construction and price the Warehouse/Market/Walls route toward TC 22 alongside research.** Protect recovery before new purchases or acceleration.
+3. **Finish paid Swordsmen’s Attack 2 rank 3, then Archer Defense 1 to 5 if incomplete.** Archer Health 1, Attack 2 and both early speed researches are complete.
+4. **Finish paid construction and price the Gold Mine/Archery Range/Walls route toward TC 23 alongside research.** Protect recovery before new purchases or acceleration.
 5. **Keep Island teams intact.** Use established teams while gathering continues; no formation dismantling, borrowing or forced recall.
 
 **Move on when:** the main march can use its available Advanced troops at its actual capacity, and construction plus recovery stay funded. The fifth march is the next major research expansion; extra troop production follows useful gathering loads and actual replacement needs.
@@ -98,55 +98,52 @@ Keep Auto Replenish enabled. Check wounded units and available eligible stock be
 
 ## Research development — economy and military
 
-Use one ordered University queue. Finish the paid Pikemen’s Attack 2 rank 1 first, then choose new research from the current economy/combat need. Leave the next city prerequisite and recovery funded.
+Use one ordered University queue. Finish the paid Swordsmen’s Attack 2 rank 3 first, then choose new research from the current economy/combat need. Leave the next city prerequisite and recovery funded.
 
 ### Economy — use the completed foundation
 
-1. **Use Gold Gathering 1 at its completed rank 4.** No Gold research job remains to collect. Finish the paid Pikemen’s Attack 2 job before selecting new University work.
+1. **Use Gold Gathering 1 at its completed rank 4.** No Gold research job remains to collect. Finish the paid Swordsmen’s Attack 2 rank 3 job before selecting new University work.
 2. **Skip completed foundation ranks.** Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are all complete. Stone Gathering 1 is already beyond the initial rank-3 target; no need to buy that target again.
-3. **Choose additional Stone/Gold Gathering ranks by recurring shortage.** Stone and Gold are both rank 4; reaching 5 is optional after the paid military job; compare the actual benefit and cost against Archer consolidation and Warehouse/Market/Walls funding.
+3. **Choose additional Stone/Gold Gathering ranks by recurring shortage.** Stone and Gold are both rank 4; reaching 5 is optional after the paid military job; compare the actual benefit and cost against Archer consolidation and Gold Mine/Archery Range/Walls funding.
 4. **Later Speed 2 route:** bring Production of Quarries 1 and Production of Gold Mines 1 through 2 → 3; include Gathering Troops’ Attack/Defense to 3, all four Production 2 nodes to 3, and every additional dependency and University gate before Research Speed 2 / Building Speed 2. Inspect the complete route before funding it; do not max the whole economy tree automatically.
 
-### Military — strengthen the existing Advanced Archer army
+### Military — complete the fifth-march route
 
-1. Keep Advanced Archers and completed Archers’ Health 1; Auto Replenish handles march filling. Train only for an actual stock need.
-2. **Check Archers’ Defense 1; finish 4, then 5 if incomplete.** Prioritize survival if ordinary combat wounds are the blocker; keep recovery and the next city step funded.
-3. **Skip completed Archers’ Attack 2.** Its rank 5 and Health 1 rank 5 are already complete.
-4. Bring the remaining classes’ Attack 2 to rank 3 and unlock their Advanced tiers for Deployable Troops 2. Researching these tiers does not require mass-producing each class.
-5. After the fifth slot, separately price Archer Defense 2 and Health 2 to required ranks → Veteran Archers. Do not bundle this later troop tier into the fifth-march completion condition.
+1. **Finish paid Swordsmen’s Attack 2 rank 3.** Receive available help, then use dedicated research speedups only after checking current stock and the next useful purchase. Its resource bill is paid.
+2. **Check remaining Archers’ Defense 1.** Finish through 5 if still incomplete; Health 1 and Attack 2 are complete. Do not infer defense completion from the research counter.
+3. **Unlock Advanced Cavalry, Advanced Swordsmen and Advanced Pikemen**, skipping any newly collected result. Cavalry and Pike Attack 2 are already rank 3; Sword reaches its prerequisite when the paid job finishes.
+4. **Research Deployable Troops 2** once all four Advanced unlocks and actual building gates are satisfied. This unlocks the fifth slot; producing all three new tiers in bulk is not a prerequisite.
+5. Later Archer Defense 2/Health 2 and Veteran Archers are a separate priced project after the fifth slot.
 
 ### Default queue — what to research next
 
-1. Finish and collect paid Pikemen’s Attack 2 rank 1; no cancellation or repeat resource bill.
-2. Check Archers’ Defense 1; finish 4 → 5 if incomplete.
-3. Cavalry Attack 2 to 3 → Advanced Cavalry; Swordsmen Attack 2 to 3 → Advanced Swordsmen; Pikemen Attack 2 to 3 → Advanced Pikemen; then Deployable Troops 2. Verify building gates and budget the full remaining route.
-4. Review the recurring resource shortage before optional Stone/Gold Gathering 5 or the complete Production/Speed 2 route. A confirmed alliance deadline may temporarily move a relevant purchase forward.
-
-**Finish this research phase when:** remaining Archer defense is complete and Deployable Troops 2 is collected, with city growth and healing sustainable. Skip completed ranks and paid bills.
+1. Collect paid Sword Attack 2 rank 3.
+2. Check and complete Archer Defense 1 if still needed.
+3. Default: Advanced Cavalry → Advanced Swordsmen → Advanced Pikemen → Deployable Troops 2. Check each client quote and building gate; skip completed ranks, and fund any required dependency when blocked.
+4. Review recurring shortages before optional Gathering 5 or the full Production/Speed 2 route. Keep recovery funded.
 
 ### Fifth march — the next major research goal
 
-Use the fifth slot first for a fourth gathering team while the main Archers fight or reinforce. Unlocking the slot does not require funding five complete PvP armies or producing every Advanced troop class in bulk.
+Use the fifth slot first for a fourth productive gathering team while the main army handles combat or reinforcement. Keep the four permanent teams intact.
 
 |Branch|Remaining research|
 |---|---|
-|Cavalry|Attack 2 rank 1 → 2 → 3, then Advanced Cavalry.|
-|Swordsmen|Attack 2 rank 0 → 1 → 2 → 3, then Advanced Swordsmen.|
-|Pikemen|Collect paid Attack 2 rank 1, then 2 → 3 and Advanced Pikemen.|
+|Cavalry|Attack 2 rank 3 complete → Advanced Cavalry.|
+|Swordsmen|Collect paid Attack 2 rank 3 → Advanced Swordsmen.|
+|Pikemen|Attack 2 rank 3 complete → Advanced Pikemen.|
 |Archers|Advanced Archers complete; skip its bill.|
 |Fifth slot|All four Advanced unlocks → Deployable Troops 2.|
 
-1. After paid research and remaining Archer Defense 1, price the full remaining route and recovery. Check the actual University requirement on Advanced unlocks and Deployable Troops 2; trace any missing House/TC prerequisites. TC 22 alone does not unlock the slot, and current TC 21 is not proof that every building gate is met.
-2. Default University order: Cavalry Attack 2 to 3 → Advanced Cavalry, Swordsmen Attack 2 to 3 → Advanced Swordsmen, Pikemen Attack 2 to 3 → Advanced Pikemen, then Deployable Troops 2. Skip completed ranks; move a required building gate ahead when blocked. This order gives the existing Cavalry and Swordsmen teams useful tier access before the unused Pike branch.
-3. Use dedicated research speedups after help when the next purchase is funded. Prioritize a necessary University/House/TC gate over optional TC 22 acceleration. Continue affordable city prerequisites in parallel; preserve recovery and the coin reserve.
-4. Prepare a permanent gathering trio from unused owned heroes and spare compatible troops. Keep the four established teams intact. Price reachable gathering skills and useful load before funding reserve XP, skills or gear; no permanent fifth lineup is selected yet. Develop one useful gathering team rather than a fifth PvP army immediately.
+1. Price the complete unpaid research route and recovery. University 20 is paid/running, not complete; verify Advanced/Deployable Troops 2 requirements rather than assuming TC 22 meets every gate.
+2. Use dedicated speedups after help when useful; refresh stock after intervening spending. Prioritize required University/House/TC gates over optional TC 23 acceleration. Keep affordable construction moving in parallel.
+3. Prepare a permanent gathering trio from unused owned heroes and spare compatible troops. Price useful gathering skills and load before investing; no fifth lineup is selected yet, and new hero ownership alone is not a funded project.
+4. Produce or promote troops only for a defined useful load or real stock shortage. Unlocking Advanced tiers does not require mass production or five developed PvP armies.
 
-**Complete when:** Deployable Troops 2 is collected and the new permanent team can gather productively without weakening the main march or the three existing gatherers. Later Archer Defense 2/Health 2 and Veteran Archers are a separate priced project.
-
+**Complete when:** Deployable Troops 2 is collected and the fifth team gathers usefully without stripping the established four teams or stalling recovery.
 
 ## Season transition — prepare for the server’s actual next content
 
-No season notice is available yet. Keep the post-TC 21 Archer consolidation programme running while preparing for the next season. Use the server’s season notice and event eligibility to choose the next content; a global update or hero-release label does not establish the next season, transition date or rewards for this empire.
+No season notice is available yet. Keep the post-TC 22 Archer consolidation programme running while preparing for the next season. Use the server’s season notice and event eligibility to choose the next content; a global update or hero-release label does not establish the next season, transition date or rewards for this empire.
 
 ### Before the transition
 
@@ -404,16 +401,12 @@ Your current job is a useful **rally contributor**, not an expensive specialist 
 
 **Success means:** useful participation and rewards with manageable recovery, not maximum merits or power at any cost.
 
-### Alliance operation — prepare for the announced objectives
+### Alliance operation — confirm the current objective
 
-1. December 13, 2026: Trojan Horse at **13:00 server time**. Check the server clock and latest mail; prepare the eligible combat march with travel time to spare.
-2. December 13: a **level 3 target/area** is planned, but no exact location or hour is specified. Follow the new marker and organizer’s troop requirements.
-3. Help the ordered expansion toward **City of Wyvern (1418,303), level 5**. Leadership estimates four flags and roughly two days of route work. Volunteer for a marked flag using the requested troop amount; retain productive gathering elsewhere.
-4. Prepare for the **tentative December 15 or 16 Wyvern attack**. Preserve the main archers and a healing budget; wait for the final hour and role assignment before recalling every gatherer or relocating.
-5. The **crossing** is to be attacked once open; its opening time is unknown. Wait for the officers’ call rather than starting an independent attack.
-
-The announced server time has no verified conversion to Bogotá. Target levels do not establish the required troop tier. These are planned objectives; none is recorded as captured, open or completed.
-
+1. Read current mail and markers before committing troops or moving your city. Ask the organizer to confirm target, server time, troop requirements and your role.
+2. Confirm the status of the Wyvern expansion and crossing before treating either as the next operation. Earlier announced dates are not current marching orders, and no capture or opening is confirmed.
+3. Join approved flag construction, rallies or reinforcement work with the requested useful troops. Maintain productive gathering and the selected research/recovery budget outside the agreed attendance window.
+4. Keep server time separate from local time until its offset is verified. Report inability to attend early; do not spend simply to meet an unconfirmed deadline.
 
 ### Alliance research target — Purification Mission
 
@@ -435,7 +428,7 @@ Keep building trust through useful work. Contributions are separate from Merits 
 2. **Donate to Purification Mission, the current alliance priority.** Open the alliance’s technology menu, follow the recommended/leadership target and use affordable resource donations. Check available donations and their refill/reset display before leaving. This is separate from your University research; do not choose an archer-only alliance project merely because your own army uses archers.
 3. **Reserve participation time.** Read mail, markers and the event calendar; know the target, time and requested troop tier before recalling gatherers. If you commit to an event, arrive with time for travel. Tell the organizer early if you cannot attend.
 4. **Complete useful alliance-event work.** Join eligible Trojan Turmoil, Giant’s Roar or other scheduled boss rallies when available. In Alliance Glory, accept only a task you can finish with planned work; read whether donations, helps, gathering or completion must occur after acceptance. Avoid coin/purchase tasks and unnecessary building upgrades.
-5. **Use the Warrior Archers — Double Attack & Recovery march.** Mulan → Josephine → Attila, with healthy T3 archers, is your main contribution when eligible archers are requested. Check the formation’s actual allocation and availability before committing troops. Follow the rally leader’s composition and send the requested useful amount.
+5. **Use the Warrior Archers — Double Attack & Recovery march.** Mulan → Josephine → Attila, with healthy Advanced Archers, is your main contribution when eligible archers are requested. Check the formation’s actual allocation and availability before committing troops. Follow the rally leader’s composition and send the requested useful amount.
 6. **Earn merits through coordinated eligible PvP.** Fight approved targets with the group, help focus the called enemy and withdraw when targeted or badly depleted. PvE tribe farming, research donations and assists are not interchangeable with normal PvP merits. Do not attack peaceful gatherers or allies merely to inflate a number.
 7. **Take a support job when your troops are below the requirement.** Offer assists, event tasks, approved territory construction, information or a scheduled replacement. Ask the organizer for a suitable job instead of joining with the wrong tier or sending an unsupported solo attack.
 8. **Recover and return.** Check battle rewards, wounds, hospital room and healing cost. Request healing help where available; use healing speedups for the agreed return deadline. Stop discretionary fighting before the next city/research budget or recovery becomes unsustainable.
@@ -445,6 +438,19 @@ Keep building trust through useful work. Contributions are separate from Merits 
 **A practical weekly standard:** make resource donations and useful assists part of each login, finish the event tasks you accept, attend the calls you committed to, and communicate absences. Use MajorLeague’s stated minimums where they exist; do not invent a personal merit quota that encourages bad fights.
 
 **Before pursuing Honor specifically:** read its earning rules and the alliance’s current contribution requirements. If a category is unclear, its named tooltip or a text copy of the rules is enough to identify the right activity. This does not block helping, donating or joining useful events now.
+
+### Legion Leader — confirm the assignment and lead useful participation
+
+Legion Leader is a city position; Elite Ally III is your separate alliance rank. The position’s combat benefit does not establish command permissions or a mandatory rally-leader job. Keep recovery funded; do not treat loss prevention as a shield or guaranteed protection from deaths.
+
+1. **Agree on the job with the alliance leader or City Administrator LordXenz.** Confirm whether they want a combat participant, event coordinator, field group leader or a temporary position holder. Set the target, attendance window, reporting contact and authority before organizing others.
+2. **Check Allies → Permission.** Use the actual rights for your rank. Confirm leadership policy before alliance-wide mail, recruitment approvals or markers. Leave war declarations, diplomacy, technology selection, building changes and city abandonment to authorized leadership unless explicitly delegated and permitted.
+3. **Prepare your established Archer march.** Check its current allocation, healthy troops, hospital room and affordable healing; use Mulan → Josephine → Attila with Advanced Archers for compatible calls. Lead coordination before spending to become a specialist rally captain. Keep other established teams productive outside agreed operations.
+4. **Before a call, make instructions concrete.** Repeat only the approved target/coordinates, server time, rally leader, troop class/tier, staging point and withdrawal signal. Confirm who can attend; ask the organizer about missing requirements rather than inventing them.
+5. **During the operation, follow the assigned role.** Join the named rally, reinforce the called objective or help focus the designated field target. Relay shortages and incoming threats promptly; avoid unsupported solo attacks or chasing enemies away from the objective. The city title is not evidence that your own rally has the best bonuses.
+6. **Afterward, help recovery and report briefly.** Summarize objective status, the useful battle report, losses/wounds and reinforcements needed. Give healing assists and stop optional combat when recovery would derail research or construction. Ask leadership whether to retain or rotate the position when off duty; no automatic expiry or rotation rule is assumed.
+
+**Useful standard:** accurate communication, reliable attendance and affordable troop contribution. A higher merit count alone is not proof of better leadership. These are recommended habits; MajorLeague’s actual assignment and permissions remain authoritative.
 
 ### Announced calls — timing and preparation
 
@@ -590,9 +596,9 @@ No local-time conversion, task completion or personal commitment is implied by t
 
 |Phase|Default work|Completion condition|
 |---|---|---|
-|Next city route|Finish paid gates; price missing Warehouse/Market levels and Walls 21 before TC 22.|Whole unpaid route funded with useful research and recovery protected.|
-|Archer consolidation|Finish paid Pike Attack 2 rank 1, then Archer Defense 1 through 5 if incomplete.|Useful combat with affordable wounds; Attack 2 and Health 1 already complete.|
-|Fifth march|Other classes’ Attack 2 to 3 → remaining Advanced unlocks → Deployable Troops 2, including required building gates.|One additional productive gathering team, four established teams intact.|
+|Next city route|Finish paid gates; price missing Gold Mine/Archery Range levels and Walls 22 before TC 23.|Whole unpaid route funded with useful research and recovery protected.|
+|Archer consolidation|Finish paid Sword Attack 2 rank 3, then Archer Defense 1 through 5 if incomplete.|Useful combat with affordable wounds; Attack 2 and Health 1 already complete.|
+|Fifth march|Collect paid Sword Attack 2 rank 3 → remaining Advanced unlocks → Deployable Troops 2, including required building gates.|One additional productive gathering team, four established teams intact.|
 |Recurring Island progression|Push the available stage using intact teams; improve one actual blocker.|New stage/reward unlocked without stripping gathering teams.|
 |Gem access|Price Blacksmith through 18, then useful item socket gates.|Building and item gates complete with useful owned gems ready.|
 |Broader research later|Complete priced Production/Speed 2 or Veteran route for a defined demand.|Economy and actual army use justify the entire dependency chain.|
@@ -606,7 +612,7 @@ Continue with this plan now. Text updates are sufficient for ordinary completion
 |Priority|Useful update|Decision it resolves|
 |---|---|---|
 |Before season-specific spending|Server season name/countdown, next-content notice and settlement/expiry rules.|Set the actual entry goal, claim deadline and material policy.|
-|Before the next large city purchase|Current Warehouse level, missing Warehouse/Market quotes through 21, Walls 21 quote and recovery needs.|Price the complete unpaid TC 22 route; exclude paid Market 17 and Tavern 21.|
+|Before the next large city purchase|Current Gold Mine level, missing Gold Mine/Archery Range quotes through 22, Walls 22 quote, item stocks and recovery needs.|Price the complete unpaid TC 23 route; exclude paid Archery Range 14 and Tavern 22.|
 |Before the next research purchase|Current Archer Defense 1 rank and its next upgrade quote.|Skip any completed rank and fund the remaining useful defense milestone.|
 |Before fifth-march acceleration|Current University level, Advanced unlock/Deployable Troops 2 requirements and quotes; any missing House/TC gates.|Price the full remaining fifth-slot route and prioritize required buildings over optional TC acceleration.|
 |Before costly PvP|Healthy archer stock, hospital occupancy and one relevant battle report.|Troop batch, healing needs and a disputed leader or matchup.|

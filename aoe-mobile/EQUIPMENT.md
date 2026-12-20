@@ -252,3 +252,5 @@ The first forge slot shows no running job; additional slots are locked at Blacks
 Recommended conditional recipients: Bear Chest Armor → Narses fills an empty matching Cavalry chest; White Wolf Bracer → Darius replaces mismatched Pikemen hands; Silver Chest Armor → Nino fills an empty matching Swordsmen chest. Choose one according to the recurring secondary-team survival/damage blocker; no automatic three-piece purchase. Existing useful matching coverage has less urgency than these gaps. Hold the Laurel Crown-for-Joan purchase and paid Pikemen projects until a defined recipient and applicable effect justify them. Do not borrow gear or recall productive teams solely for editing.
 
 Justinian the Great is an owned unassigned reserve with all four gear slots empty. No new gear is forged, equipped or transferred by the latest formation and queue update; existing allocations remain unchanged. Forge is idle, 0/1 occupied.
+
+Harald III, Yi Seong-gye, Gatos and Clyde each have four empty gear slots. No new equipment, enhancement, forge start or Joan comparison is confirmed. Forge remains idle.

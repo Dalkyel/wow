@@ -6,11 +6,11 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 
 |Item|Recommended policy|
 |---|---|
-|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 21 is not a new bill.|
+|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 22 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|Use after help on a useful fully priced Warehouse/Market/Walls route toward TC 22 or justified University gate; exclude paid jobs and preserve research/recovery.|
-|Research speedups|Finish paid Pikemen’s Attack 2 rank 1, then funded Archer Defense 1 if incomplete. Archer Attack 2 and Health 1 are complete; preserve universals.|
+|Building speedups|After help, finish useful paid University 20/Archery Range 14/Tavern 22; price the Gold Mine/Archery Range/Walls route toward TC 23 before major acceleration. Protect fifth-march research/recovery.|
+|Research speedups|After help, finish paid Sword Attack 2 rank 3; check Archer Defense 1, then remaining Advanced unlocks → Deployable Troops 2. Refresh stock before using dedicated items; preserve universals.|
 |Training speedups|For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first. Speed only a funded useful batch for a defined load or combat need; avoid filling every gathering bar for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
@@ -62,8 +62,8 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Collect paid Market 17 and Tavern 21; matching Warehouse levels → Market 18–21, Tavern 21 → Walls 21 → TC 22. Price all unpaid steps plus TC’s own 8M each resource and recovery.|
-|Research|Finish paid Pike Attack 2 rank 1; check Archer Defense 1 and finish 4 → 5 if incomplete. Then remaining Attack 2 rank 3/Advanced branches → Deployable Troops 2. Both early speeds, Archer Health 1/Attack 2 and Gold Gathering 1 rank 4 are complete.|
+|Construction|Paid University 20, Archery Range 14 and Tavern 22; missing Gold Mine/matching Archery Range levels through 22 + Walls 22 → TC 23. TC alone costs 10M each resource.|
+|Research|Paid Sword Attack 2 rank 3 → remaining Archer Defense 1 if needed → Advanced Cavalry/Swordsmen/Pikemen → Deployable Troops 2. Pike/Cavalry Attack 2 rank 3 complete.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
@@ -89,7 +89,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
-|Budget only the buildings named on the TC panel.|Include matching Warehouse levels before each Market target through 21, and Tavern 21 before Walls 21. Exclude paid and completed gates.|
+|Budget only the buildings named on the TC panel.|For TC 23 include missing Gold Mine levels before matching Archery Range targets through 22, and paid Tavern 22 before Walls 22. Exclude paid/completed steps.|
 |Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
@@ -131,7 +131,7 @@ Named items are alternatives to pursue when available, not a shopping list to bu
 |Target|Complete building branches before starting|
 |---|---|
 |TC 20|Complete; exclude its satisfied prerequisites from the remaining budget.|
-|TC 21|Complete. Next route: paid Market 17, matching Warehouse levels → Market 18–21; paid Tavern 21 → Walls 21, before TC 22. Price every unpaid step.|
+|TC 22|Complete. TC 23 route: Gold Mine/matching Archery Range levels through 22; paid Tavern 22 → Walls 22. Price every unpaid step.|
 |Market target|Warehouse at the same target level first; corresponding TC level also required.|
 
 Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.
@@ -148,12 +148,12 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Forge materials|Hunter Gauntlets toward 10; Hare Boots if better live value.|Other offensive piece next, or head/chest first when survival limits progress.|
 
 
-## After TC 21 — the next finish line
+## After TC 22 — the next finish line
 
 |Priority|Target / completion|
 |---|---|
 |Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
-|City checkpoint|Price the full unpaid TC 22 route, including Warehouse/Market gates through 21 and Walls 21; keep useful research and recovery funded.|
+|City checkpoint|Price complete unpaid TC 23 route; include Gold Mine/Archery Range levels through 22 and Walls 22. Protect fifth-march research and recovery.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
 |Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
 |Phase complete|Archer defense consolidated, fifth slot unlocked with a productive permanent gathering team, and recovery plus useful city growth funded.|
@@ -163,7 +163,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Pikemen’s Attack 2 rank 1 → Archer Defense 1 through 5 if incomplete → other classes’ Attack 2 to 3 and remaining Advanced unlocks → Deployable Troops 2. Check University/building gates; Archer Attack 2/Health 1 already complete.|
+|University queue|Paid Sword Attack 2 rank 3 → remaining Archer Defense 1 if needed → Advanced Cavalry/Swordsmen/Pikemen → Deployable Troops 2. No repeat Pike/Cavalry rank-3 bill.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
 |Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
@@ -197,3 +197,13 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Pikemen recipes|Wait for a defined useful permanent recipient; availability alone does not justify forging.|
 |Forge spending|Choose one needed piece, using its named blueprint and 400 Iron Meteorite. Use specialized speedups if useful; retain removed gear and inspect Auto Dismantle.|
 |Enhancement|One useful milestone; star-locked lines remain inactive until their unlocks. Avoid buying every recipe or maxing every piece.|
+
+## Legion Leader quick routine
+
+|Situation|Action|
+|---|---|
+|Taking the assignment|Confirm the expected job with the alliance leader or City Administrator LordXenz; inspect Allies → Permission. City position and alliance rank are separate.|
+|Before an operation|Confirm approved target, server time, rally leader, troop requirements, staging and withdrawal signal; prepare the established Advanced Archer team and recovery.|
+|During combat|Perform the assigned rally, reinforcement or field role; relay threats and shortages, avoid unsupported solo attacks.|
+|After combat / going offline|Share a short outcome and recovery report; ask whether leadership wants the position retained or rotated.|
+|Loss prevention|Keep hospital room and healing affordable; the title is not a shield or a verified universal casualty reduction.|

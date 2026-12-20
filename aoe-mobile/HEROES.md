@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-All four ordered teams remain intact: Mulan/Josephine/Attila Archers, Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Advanced Archers. Current editor levels and march measures are in ACCOUNT.md; the main march is reinforcing and three named gathering targets are recorded. Preserve these allocations for concurrent Island/gathering.
+All four ordered teams remain intact: Mulan/Josephine/Attila Archers, Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Advanced Archers. Current editor levels and march measures are in ACCOUNT.md; all current troops are in Citadel; editor allocations and new dispatches are unrefreshed. Preserve these allocations for concurrent Island/gathering.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -234,7 +234,7 @@ Next damage-oriented point candidate: lower-left Normal Attack Damage1/2→2/2 o
 Current editor: level 47. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Attila is level 47, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 131K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
+Attila is level 47, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 166K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
 
 Attila now wears Rare Archer Buckskin Hat at 1/40, zero completed equipment stars, Archer defense +1.0% active; health and unit capacity locked. Head coverage now matches his Archer march. Equipped hands/chest/boots remain Rare level 1 Cavalry Northland Gauntlets, Chamois Shirt and Furry Boots by the thumbnails; retain their last effects but do not invest further in mismatched Cavalry lines. Use future useful spare Archer replacements without borrowing from established teams. Removed Woolen Hood location and any refund are unknown.
 
@@ -356,7 +356,7 @@ Kaso is 33/last-observed cap 75, current XP and individual capacity unrefreshed,
 
 Rare Cavalry Woolen Hood 1/40 equipped, zero completed gear stars; hands/chest/boots empty. Its Cavalry defense bonus mismatches the permanent Archer team. Use useful owned spare Archer coverage at normal editing opportunities without borrowing, forced recalls or dismantling removed gear. Detailed effects in EQUIPMENT.md. Talent allocation and blue-star balance remain unshown; inspect the connected tree before directing future points, without a reset.
 
-Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. Current next-level XP requirement unrefreshed tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 131K. Current deployment remains in ACCOUNT.md. Léo remains 1/90 with gathering slot locked and is an optional later economy candidate.
+Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. Current next-level XP requirement unrefreshed tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 166K. Current deployment remains in ACCOUNT.md. Léo remains 1/90 with gathering slot locked and is an optional later economy candidate.
 
 ## Diao Chan — gathering addition before another reserve
 
@@ -427,7 +427,7 @@ Keep him available alongside Gao while reviewing reserves, without changing the 
 
 ## Axel — unused developed reserve
 
-Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 131K.
+Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 166K.
 
 User identifies Axel in the unused-reserve review, alongside Gao and Wu. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all four established teams; Bloodnight availability does not establish selection, participation or a normal march role.
 
@@ -445,3 +445,7 @@ Both are now owned Archer reserves. Keep the established four teams developing; 
 ## Justinian — unassigned reserve
 
 Justinian the Great is owned, Legendary Cavalry Tactician, Recovery/Buff, level 1/90, XP 0/500 and capacity 400. Zero completed stars; partial progress unquantified. Commander/signature 1/1, both customizable slots locked, talents locked until 20, all four gear slots empty. His current effect and upgrade tooltips are unopened. Keep the permanent teams intact; ownership alone does not fund an XP or replacement project. Dido remains the previously selected conditional Swordsmen candidate, with no promotion executed.
+
+## Newly owned reserves — Harald, Yi Seong-gye, Gatos and Clyde
+
+All four are level 1/95, XP 0/500, capacity 400, zero completed stars with partial progress unquantified; commander/signature 1/1, two customizable slots locked, talents locked until 20, four empty gear slots. Harald III: Legendary Sword/Cavalry Warrior, Support/Buff. Yi Seong-gye: Legendary Cavalry Marshal, Attack/Active. Gatos: Epic Pike Tactician, Attack/Secondary Strike. Clyde: Epic Cavalry Tactician, Attack/Secondary Strike. Current skill effect/upgrade and medal tooltips are unopened. No lineup change, sixth-team project or combat spending is inferred; choose a useful permanent role before investment. The fifth march remains locked, and its permanent gathering trio remains unselected.

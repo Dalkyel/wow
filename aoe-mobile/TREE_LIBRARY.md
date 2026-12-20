@@ -8,7 +8,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 |System|Owner / currency|Coverage|Account policy|
 |---|---|---|---|
-|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|Finish paid Pike Attack 2 rank 1 and remaining Archer Defense 1, then pursue other Attack 2 rank 3/Advanced unlocks → Deployable Troops 2. Verify University/building gates and full remaining costs. Continue affordable city construction and preserve recovery; bulk troop production is not required for the fifth slot.|
+|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|Finish paid Sword Attack 2 rank 3 and check remaining Archer Defense 1, then Advanced Cavalry/Swordsmen/Pikemen → Deployable Troops 2. Cavalry/Pike Attack 2 rank 3 and Advanced Archers complete. University 20 is paid/running; verify further gates and quotes. Continue affordable TC 23 prerequisites with recovery protected.|
 |University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.|
 |University — Imperial Strategy|personal; Check current panel|Branch presence confirmed; individual dependencies not imported.|Hold until its current unlock panel and account branch are supplied.|
 |Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies only. Terminology/unlock needs client confirmation.|Later: compare economy/recovery with the active troop class after unlock.|
@@ -21,7 +21,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 ## University — Military
 
-Finish paid Pike Attack 2 rank 1 and remaining Archer Defense 1, then pursue other Attack 2 rank 3/Advanced unlocks → Deployable Troops 2. Verify University/building gates and full remaining costs. Continue affordable city construction and preserve recovery; bulk troop production is not required for the fifth slot.
+Finish paid Sword Attack 2 rank 3 and check remaining Archer Defense 1, then Advanced Cavalry/Swordsmen/Pikemen → Deployable Troops 2. Cavalry/Pike Attack 2 rank 3 and Advanced Archers complete. University 20 is paid/running; verify further gates and quotes. Continue affordable TC 23 prerequisites with recovery protected.
 
 Reference: [University — Military](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 

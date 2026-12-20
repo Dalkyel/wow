@@ -4,7 +4,7 @@ Use Priorities — what to advance next as the single spending order across ever
 
 ## Current phase — Archer consolidation and the fifth march
 
-TC 21, Archer Attack 2 and Health 1 are complete. Finish useful paid work, consolidate Archer Defense 1 if incomplete, then pursue Deployable Troops 2 for an additional productive gathering team. Continue affordable TC 22 prerequisites alongside research; required University/House/TC gates take precedence over optional city acceleration. Keep four permanent teams, Auto Replenish, useful hero XP and affordable recovery moving together.
+TC 22, Archer Attack 2 and Health 1 are complete. Finish useful paid work, consolidate Archer Defense 1 if incomplete, then pursue Deployable Troops 2 for an additional productive gathering team. Continue affordable TC 23 prerequisites alongside research; required University/House/TC gates take precedence over optional city acceleration. Keep four permanent teams, Auto Replenish, useful hero XP and affordable recovery moving together.
 
 Review the next phase when paid work is collected, Archer defense is consolidated and the fifth slot is unlocked with a useful permanent gathering team and recovery remains funded.
 
@@ -12,11 +12,11 @@ Review the next phase when paid work is collected, Archer defense is consolidate
 
 **Start with the first unfinished step whose budget or queue competes with your proposed purchase.** Fund that step before lower-priority work using the same resources. A higher step waiting on its own timer does not stop useful affordable work in another queue. Before spending shared resources, earmark the selected next purchase, its missing prerequisites and recovery; do not promise the same packs to two projects.
 
-1. **Protect productive gathering and recovery.** Keep the three permanent economy teams gathering with useful troop loads. Check healthy troops and the actual healing bill before fighting or committing resources. For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first; train a useful affordable batch only if the intended gathering load or combat role still needs it. Keep Auto Replenish enabled and preserve main Archer readiness. **Budget:** shared wood, food, stone and gold, plus healing items. **Ongoing:** keep the teams productive and recovery affordable. Recheck this condition before each major purchase; reduce optional fighting if it fails.
-2. **Finish the paid Pikemen’s Attack 2 rank 1.** Collect it when ready; available alliance helps are already applied. **Budget:** dedicated research speedups cover the saved remainder; check the live timer before using them. The resource bill is paid. Preserve universals. **Done when:** rank 1 is collected and the University is free. Exclude this paid rank from the remaining fifth-march research budget.
+1. **Protect productive gathering and recovery.** Resume the three permanent economy teams on useful gathering trips when ready; current troops are in Citadel. Check healthy troops and the actual healing bill before fighting or committing resources. For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first; train a useful affordable batch only if the intended gathering load or combat role still needs it. Keep Auto Replenish enabled and preserve main Archer readiness. **Budget:** shared wood, food, stone and gold, plus healing items. **Ongoing:** keep the teams productive and recovery affordable. Recheck this condition before each major purchase; reduce optional fighting if it fails.
+2. **Finish paid Sword Attack 2 rank 3.** Receive available alliance help before dedicated acceleration; check live speedup stock and the next useful purchase first. **Budget:** research speedups only for the paid remainder, with no repeat resource bill. Preserve universals. **Done when:** Sword Attack 2 is rank 3 and the University queue is free.
 3. **Complete remaining Archer defense.** Check Archers’ Defense 1 and finish 4 → 5 if still incomplete; skip completed Attack 2 and Health 1. **Budget:** research resources and specialized speedups, leaving recovery funded. **Done when:** Defense 1 is 5/5 with sustainable recovery.
-4. **Unlock the fifth march.** After remaining Archer defense, bring Cavalry Attack 2 to 3 → Advanced Cavalry; Swordsmen Attack 2 to 3 → Advanced Swordsmen; Pikemen Attack 2 to 3 → Advanced Pikemen; then Deployable Troops 2. Advanced Archers is complete. Check current University requirements and trace any missing House/TC gates. **Budget:** all remaining research resources, dedicated research speedups, required buildings and recovery; skip paid/completed ranks. Favor necessary research gates over optional TC 22 acceleration. **Done when:** Deployable Troops 2 is collected and a useful permanent fourth gathering team can work without stripping the established four teams. No mass troop production or fifth PvP army is required.
-5. **Finish paid city gates and price the next route.** Collect Market 17 and Tavern 21; let Watch Tower 14 finish. Inspect missing Warehouse levels through 21, then Market 18 → 19 → 20 → 21 and Walls 21 after Tavern 21. **Budget:** unpaid building steps, TC 22’s own 8M each resource, building speedups and recovery. Exclude paid jobs, use fixed items first and allocate shared choice chests once. Advance affordable branches alongside research when queues permit. **Done when:** the full unpaid route is priced and the next useful city step is funded with research and recovery protected; start TC 22 only after its gates finish.
+4. **Unlock the fifth march.** Default remaining order: Advanced Cavalry → Advanced Swordsmen → Advanced Pikemen → Deployable Troops 2. Cavalry/Pike Attack 2 rank 3 and Advanced Archers are complete; Sword rank 3 is already paid. University 20 is paid/running; check any further building gates. **Budget:** unpaid research, dedicated speedups, required buildings and recovery, excluding completed/paid bills. Prioritize required research gates over optional TC 23 acceleration. **Done when:** fifth slot is collected and a useful permanent gathering team works without stripping the four established teams. No bulk production of every Advanced class is required.
+5. **Finish paid buildings and price TC 23.** Collect University 20, Archery Range 14 and Tavern 22 when ready after available help. Inspect missing Gold Mine levels and matching Archery Range 15–22, then Walls 22 after Tavern 22. **Budget:** unpaid prerequisites plus TC 23’s own 10M each resource, leaving fifth-march research and recovery funded. Refresh items; count shared chests once. **Done when:** the complete unpaid route is priced and its next useful purchase is funded; start TC 23 only after its direct gates finish.
 6. **Choose one targeted secondary improvement.** Address a recurring Island or alliance blocker using the permanent team. **Budget:** spare hero/equipment materials and resources after the selected higher purchases and recovery. **Done when:** the chosen useful milestone is reached or its next upgrade no longer offers worthwhile value. Dido remains a proposed permanent replacement for Joan when ready; Justinian remains an unassigned reserve. Do not equalize every hero or troop class.
 
 Use fixed packs first and the shared choice pool only for remaining shortages. Dedicated speedups may advance useful paid work; do not accelerate merely to free a queue without a funded next step.
@@ -42,18 +42,18 @@ Without a confirmed season notice, keep permanent growth moving. Check local exp
 
 ## Construction order
 
-1. Collect paid Market 17, Tavern 21 and Watch Tower 14 when ready; their bills are excluded from new spending.
-2. Inspect Warehouse and fund its missing levels through 21, satisfying each matching Market gate; then Market 18 → 19 → 20 → 21. TC requirements through 21 are met.
-3. After Tavern 21 finishes, fund Walls 20 → 21 in parallel when a queue and budget permit.
-4. Price every unpaid step plus TC 22’s own 8M each resource and recovery. Count shared choice chests once and protect the fifth-march research plan and recovery before optional city acceleration.
-5. Start TC 22 only after Market 21 and Walls 21 complete and the full bill plus recovery is funded.
+1. Receive available help and finish paid University 20, Archery Range 14 and Tavern 22 when useful; exclude their bills.
+2. Inspect the qualifying Gold Mine; price missing levels through 22, then matching Archery Range 15 → 16 → 17 → 18 → 19 → 20 → 21 → 22. TC gates through 22 are met.
+3. After Tavern 22 finishes, fund Walls 21 → 22 in parallel when queues and budget permit.
+4. Price every unpaid step plus TC 23’s 10M each resource and recovery. Protect fifth-march research and necessary University gates before optional city acceleration.
+5. Start TC 23 only after Archery Range 22 and Walls 22 finish and its full bill plus recovery is funded.
 
 ## Research order
 
-1. Finish paid Pikemen’s Attack 2 rank 1 and collect it. Skip completed speed foundations, Archer Health 1 and Attack 2, and Gold Gathering 1 rank 4.
-2. Check Archers’ Defense 1; finish 4 → 5 if incomplete.
-3. Cavalry Attack 2 to 3 → Advanced Cavalry; Swordsmen Attack 2 to 3 → Advanced Swordsmen; Pikemen Attack 2 to 3 → Advanced Pikemen; then Deployable Troops 2. Verify University gates and full remaining cost before major acceleration.
-4. Review actual recurring shortages before optional Stone/Gold Gathering 5 or a fully priced Production/Speed 2 route. Preserve the selected city step and recovery; no blanket upgrade of all classes.
+1. Receive available help and finish paid Swordsmen’s Attack 2 rank 3. Pike/Cavalry Attack 2 rank 3 are complete; skip their bills.
+2. Check Archers’ Defense 1 and finish through 5 if incomplete.
+3. Advanced Cavalry → Advanced Swordsmen → Advanced Pikemen → Deployable Troops 2. University 20 is paid/running; check every remaining building gate and quote before acceleration.
+4. Optional Gathering 5 or Production/Speed 2 follows an actual recurring shortage, with fifth-march research and recovery protected.
 
 ## Season preparation
 

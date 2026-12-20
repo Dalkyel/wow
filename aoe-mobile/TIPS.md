@@ -111,6 +111,6 @@ More troops increase carrying capacity, not automatically gathering speed. A nea
 ## Follow the whole construction chain
 
 1. Before funding a Town Center target, open each required building's own upgrade requirements. Continue until every branch ends at a completed prerequisite; do not stop at the two buildings on the TC panel.
-2. For TC 22, collect paid Market 17 and Tavern 21. Include missing matching Warehouse levels before Market 18 → 19 → 20 → 21, and Tavern 21 before Walls 21. Advance independent funded branches when queues free; exclude paid jobs and completed gates.
+2. For TC 23, collect paid Archery Range 14 and Tavern 22. Include missing Gold Mine levels before matching Archery Range 15–22, then Walls 22. Finish the paid University upgrade for useful research; protect the fifth-march budget and recovery before optional city acceleration.
 3. Skip paid and completed steps. Use speedups on the branch delaying the next useful start, after available help; finishing the other branch early does not remove that blocker.
 4. Count shared dependencies once and keep recovery funded. Upgrade one qualifying resource building instead of every copy when the gate requires a single building at that level.
