@@ -14,7 +14,7 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Power|2.39M, rounded; current component breakdown unrefreshed|
 |VIP / XP|7 current; VIP XP 90K/165K displayed; 75,000 XP gap; current purchase quote unrefreshed; no purchase confirmed|
 |Empire Coins / VIP purchase currency|Latest silver currency balance 41,255; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 35,255 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
-|Marches / heroes|4 formation slots; no troops deployed; named formation allocations unrefreshed after TC upgrade|
+|Marches / heroes|4 formation slots; all four established teams gathering; no fifth slot shown|
 |Stamina / merits|6/100 natural stamina; Merits 499; item stamina balance unrefreshed|
 |Banked wood / food / stone / gold|7.87K / 7.46K / 1.68M / 9.75K, rounded header values; current items and chests unrefreshed|
 |Shared skill points|166K, rounded|
@@ -75,7 +75,7 @@ Current bank supersedes prior rounded-subtraction estimates. Old combined fixed 
 
 Sums use rounded displayed values and include Other, whose source and duration are unknown. Do not treat Other as guaranteed permanent income or multiply the world summary into daily returned resources. These production and summary rates are last separate observations, unrefreshed after subsequent development; they do not describe the latest named trips.
 
-No troops are currently deployed. New gathering targets, gathered cargo and return timers are unconfirmed; old node targets are superseded.
+All four formations are gathering at the targets below; resource class, collected cargo and return timers are unshown. No cargo is counted as returned.
 
 |Production contribution|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
@@ -180,18 +180,27 @@ Economy 13/41. Resource Protection 1, Production of Mills 1, Production of Villa
 
 ## Troops and formations
 
-Total units **177,538**, all in Citadel; **0 deployed**.
+Whole-account total and current Citadel stock are unrefreshed. The last separate troop inventory was 177,538 units: 72,336 Archers IV, 34,745 Swordsmen III, 30,600 Pikemen III and 39,857 Cavalry III. Its location split is superseded by the deployed gathering formations below; no current Citadel remainder is derived from the old inventory.
 
-|Class|Citadel / total|Deployed|Tier|
+|March / ordered heroes|Units / capacity|Tier|Power|Gathering bonus|Matching|
+|---|---:|---|---:|---:|---|
+|1: Mulan 51 → Josephine 51 → Attila 51|8,812/51,200|Advanced Archers IV|443,208|14%|180% Glorious|
+|2: Darius 41 → Narses 41 → Diao Chan 41|10,574/45,200|Skilled Cavalry III|205,224|94%|90% Epic|
+|3: Cleopatra 41 → Nino 41 → Joan 41|10,574/45,200|Skilled Swordsmen III|201,947|61%|40% Excellent|
+|4: Derrick 41 → Rani 41 → Kaso 41|8,812/45,200|Advanced Archers IV|155,308|61%|90% Epic|
+
+|March|Load|Siege|Current target / status|
 |---|---:|---:|---|
-|Archers|72,336|0|IV|
-|Swordsmen|34,745|0|III|
-|Pikemen|30,600|0|III|
-|Cavalry|39,857|0|III|
+|1|912,042|184 Max|Resource Point (1276,606); Gathering|
+|2|912,008|124 Max|Resource Point (1288,580); Gathering|
+|3|912,008|113 Max|Resource Point (1293,610); Gathering|
+|4|912,042|175 Max|Resource Point (1285,596); Gathering|
 
-The last named teams remain Mulan/Josephine/Attila Archers, Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Archers; no new lineup or hero levels are shown. Main heroes last observed 47; secondary 33 except Diao 39. Current editor allocations, powers, loads and capacities are unrefreshed after TC 22; remove superseded deployment targets. No fifth slot, new gathering dispatch, combat result, casualties, completed training batch or healing transaction is inferred.
+All four ordered teams remain intact and are gathering; main march is not full at combat capacity. The modest selected loads are gathering allocations, not evidence of troop shortage or a required full-capacity training bill. Auto Activate checked; gray Auto Replenish while deployed does not override user-confirmed automatic filling. Use normal editing/dispatch opportunities and the actual editor to prepare eligible healthy combat troops before an alliance call; no manual-filling priority or forced recall is prescribed.
 
-Resume useful gathering with established teams at the next normal opportunity; automatic filling remains user-confirmed with Auto Replenish. Stock alone does not establish a full saved main formation allocation or justify blanket training to every cap. TC capacity component is 20K, separate from whole-march capacity. Current hospital occupancy, healing bill, aggregate class bonuses and reinforcement limit require refreshed panels after development. Gear, talents and learned skill ranks retain their separate observations.
+Selected deployed units sum 38,772: 17,624 Archers IV, 10,574 Cavalry III and 10,574 Swordsmen III. This is an editor-derived allocation total, not a refreshed whole-account inventory. No troop losses, new training transactions, healing, resource returns or combat damage superiority are inferred. Load is carrying capacity, not collected cargo. Main 180% Glorious is a displayed formation bonus, not a measured 180% damage gain or proof of a specific talent purchase. Current ranks of learned skills, cap/XP/individual capacity, new talent points/allocations, equipment and hospital occupancy are unrefreshed.
+
+TC capacity component remains 20K, separate from whole-march capacities. Research, construction, material stock, currency and fifth-march completion are not reopened by these formation views.
 
 ## Power and city-size goals
 
@@ -207,7 +216,7 @@ Current total power **2.39M, rounded**. Component breakdown is unrefreshed and n
 
 Wall durability is the account statistic; remaining durability/full condition is unrefreshed. Reinforcement limit is 660,000.
 
-Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current world-march levels are 47 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Current Walls 21 is directly confirmed; saved durability and defense modifiers are unrefreshed after the upgrade and do not establish current damage state.
+Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current world-march levels are 51 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Current Walls 21 is directly confirmed; saved durability and defense modifiers are unrefreshed after the upgrade and do not establish current damage state.
 
 City Size objective panel is not reopened. Older Island objective counters are superseded for progression planning by the direct Island map; do not mix that separate counter with current available stage194. Governor is now Glorious Age; City Size label/current objective completion is unrefreshed.
 
@@ -217,15 +226,15 @@ City Size objective panel is not reopened. Older Island objective counters are s
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
-|Hua Mulan|Legendary|47|2|20 / 15 / 10 / 10|Archer Warrior|
-|Rani Durgavati|Legendary|33|0|15 / 10 / 4 / locked|Archer/Cavalry Warrior|
-|Attila the Hun|Legendary|47|0|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
-|Josephine|Legendary|47|3; partial Rank IV|20 / 10 / 10 / 1|Sword/Archer Warrior|
-|Joan of Arc|Legendary|33|2; further partial progress unquantified|15 / 10 / 8 / locked|Pike Warrior|
-|Darius the Great|Legendary|33|2; further partial progress unquantified|15 / 10 / 10 / locked|Pike/Cavalry Warrior|
-|Cleopatra VII|Legendary|33|1; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry/Sword Tactician|
-|Narses|Epic|33|2; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry Warrior|
-|Nino|Epic|33|1|15 / 10 / 10 / locked|Sword Tactician|
+|Hua Mulan|Legendary|51|2|20 / 15 / 10 / 10|Archer Warrior|
+|Rani Durgavati|Legendary|41|0|15 / 10 / 4 / locked|Archer/Cavalry Warrior|
+|Attila the Hun|Legendary|51|0|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
+|Josephine|Legendary|51|3; partial Rank IV|20 / 10 / 10 / 1|Sword/Archer Warrior|
+|Joan of Arc|Legendary|41|2; further partial progress unquantified|15 / 10 / 8 / locked|Pike Warrior|
+|Darius the Great|Legendary|41|2; further partial progress unquantified|15 / 10 / 10 / locked|Pike/Cavalry Warrior|
+|Cleopatra VII|Legendary|41|1; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry/Sword Tactician|
+|Narses|Epic|41|2; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry Warrior|
+|Nino|Epic|41|1|15 / 10 / 10 / locked|Sword Tactician|
 |Wu Wei|Epic|25|0; partial Rank I|15 / 4 / 4 / locked|Pike Warrior|
 |Gao Meng|Epic|25|0; partial Rank I|15 / 1 / 2 / locked|Sword Warrior|
 |Axel|Epic|15|1|10 / 8 / locked / locked|Cavalry/Sword Marshal|
@@ -235,10 +244,10 @@ City Size objective panel is not reopened. Older Island objective counters are s
 |Yi Sun-shin|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Archer Tactician|
 |Sejong the Great|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Cavalry Marshal|
 |Cui Ruyi|Epic|1|0; further partial progress unquantified|1 / 1 / locked / locked|Archer Warrior|
-|Kaso|Epic|33|1; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry/Archer Warrior|
+|Kaso|Epic|41|1; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry/Archer Warrior|
 |Léo|Epic|1|1; further partial progress unquantified|1 / 1 / locked / locked|Pike Marshal|
-|Diao Chan|Legendary|39|0; partial progress unquantified|15 / 10 / 10 / 10|Cavalry/Archer Tactician|
-|King Derrick|Legendary|33|1; further partial progress unquantified|15 / 10 / 10 / locked|Sword/Archer Warrior|
+|Diao Chan|Legendary|41|0; partial progress unquantified|15 / 10 / 10 / 10|Cavalry/Archer Tactician|
+|King Derrick|Legendary|41|1; further partial progress unquantified|15 / 10 / 10 / locked|Sword/Archer Warrior|
 |Leonidas I|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Pike Warrior|
 |Hammurabi|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Sword Warrior|
 |Miyamoto Musashi|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Sword Warrior|
@@ -256,26 +265,26 @@ City Size objective panel is not reopened. Older Island objective counters are s
 
 |Hero|XP toward next level|Individual unit capacity|
 |---|---|---:|
-|Hua Mulan|Current XP unopened at level 47|Current individual capacity unopened|
-|Attila the Hun|Current XP unopened at level 47|Current individual capacity unopened|
-|Josephine|Current XP unopened at level 47|Current individual capacity unopened|
-|Rani Durgavati|Current XP unopened at level 33|Current individual capacity unopened|
-|Joan of Arc|Current XP unopened at level 33|Current individual capacity unopened|
-|Darius the Great|Current XP unopened at level 33|Current individual capacity unopened|
-|Cleopatra VII|Current XP unopened at level 33|Current individual capacity unopened|
-|Narses|Current XP unopened at level 33|Current individual capacity unopened|
-|Nino|Current XP unopened at level 33|Current individual capacity unopened|
+|Hua Mulan|Current XP unopened at level 51|Current individual capacity unopened|
+|Attila the Hun|Current XP unopened at level 51|Current individual capacity unopened|
+|Josephine|Current XP unopened at level 51|Current individual capacity unopened|
+|Rani Durgavati|Current XP unopened at level 41|Current individual capacity unopened|
+|Joan of Arc|Current XP unopened at level 41|Current individual capacity unopened|
+|Darius the Great|Current XP unopened at level 41|Current individual capacity unopened|
+|Cleopatra VII|Current XP unopened at level 41|Current individual capacity unopened|
+|Narses|Current XP unopened at level 41|Current individual capacity unopened|
+|Nino|Current XP unopened at level 41|Current individual capacity unopened|
 |Wu Wei|4,900/86,500|5,200|
 |Gao Meng|21,300/86,500|5,200|
 |Axel|4,000/40,500|3,200|
-|King Derrick|Current XP unopened at level 33|Current individual capacity unopened|
+|King Derrick|Current XP unopened at level 41|Current individual capacity unopened|
 |Twenty-one level-1 reserves|0/500 each; names and ranks in the reserve table below|400 each|
 
 Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. No partner swap is recorded as completed. Check current march assignment, capacity and troop count before fighting or promoting.
 
 ## Mulan’s current talent allocation
 
-Current editor: level 47. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 51. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
 User identifies this tree as Mulan’s. Military Tactics Mastery and Intrepid Warrior are both1/1 activated. Intrepid's requirements show hero40/30 and talent points spent11/5. Blue-star talent balance0; the offered next normal-attack and XP ranks each cost1. No point earning formula, total available lifetime points, automatic next-level point or reset price is inferred.
@@ -297,7 +306,7 @@ Visible unallocated neighbors around Intrepid include the upper-right, right and
 
 Keep this offense route and both keystones. When another point is actually available, the lower-left Normal Attack Damage1/2→2/2 is a concrete damage-oriented option; compare the next connected milestone before filling every optional node. Field Battle XP's next rank is an alternative for frequent tribe farming, not an Island damage upgrade. No reset or premium point purchase recommended. The unseen continuation and exact next keystone route remain unrecorded.
 
-Mulan is level 47; last observed cap 75, current XP and individual capacity unrefreshed. She has two completed stars (RanksI/II); further partial rank progress is unquantified. Current skill levels are commander20, Starchaser15, Armor Piercer10 in slot1 and Infuriation10 in slot2, all confirmed equipped/active positions. Armor Piercer and Infuriation each show20% activation and one red plus three gold rank pips; numeric skill-Advance rank labels are not shown. Do not equate these pips with hero stars or infer a scroll purchase.
+Mulan is level 51; last observed cap 75, current XP and individual capacity unrefreshed. She has two completed stars (RanksI/II); further partial rank progress is unquantified. Last observed skill levels are commander20, Starchaser15, Armor Piercer10 in slot1 and Infuriation10 in slot2, all confirmed equipped/active positions. Armor Piercer and Infuriation each show20% activation and one red plus three gold rank pips; numeric skill-Advance rank labels are not shown. Do not equate these pips with hero stars or infer a scroll purchase.
 
 Armor Piercer triggers after a normal attack, deals Might damage and reduces all enemy heroes' Armor for3s. Infuriation triggers after a normal attack, deals Might damage and raises the wearer's Might for3s. Exact damage/buff/debuff magnitudes, rank-specific next effects and upgrade prices are unshown. Act of Mercy, Weak Spot Attack, Double Attack and Furious Charge remain locked in the visible pool.
 
@@ -305,7 +314,7 @@ Next hero Advance preview gives +3Might and requires16 Hua Mulan Medals; stock0/
 
 Mulan now wears Epic Archer Eagle Eye Forehead Protector at 1/60, zero completed equipment stars, Archer defense +1.5% active; Archer health, unit capacity and counter damage reduction remain locked. Hunter Gauntlets, Grizzly Chest Armor and Hare Boots remain Rare level 1 with zero completed stars by the equipped thumbnails; their last named effects remain unchanged. No socket, inlay, enhancement quote, material stock or current ring is shown.
 
-Attila is level 47, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Current commander/signature/slots are 20/10/10/10: commander 20, Annihilator 10, Armor Piercer 10 in slot 1 and Infuriation 10 in slot 2. Both customizable skills are equipped with four gold pips; numeric Advance rank is unlabelled. Both show 20% activation. Armor Piercer deals Might damage after a normal attack and reduces all enemy heroes’ Armor for 3s; Infuriation deals Might damage after a normal attack and increases Attila’s own Might for 3s. Exact magnitudes, next gains and prices are unshown. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight remain locked. Shared skill points are 166K, not an additional Attila-specific balance.
+Attila is level 51, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Last observed commander/signature/slots are 20/10/10/10: commander 20, Annihilator 10, Armor Piercer 10 in slot 1 and Infuriation 10 in slot 2. Both customizable skills are equipped with four gold pips; numeric Advance rank is unlabelled. Both show 20% activation. Armor Piercer deals Might damage after a normal attack and reduces all enemy heroes’ Armor for 3s; Infuriation deals Might damage after a normal attack and increases Attila’s own Might for 3s. Exact magnitudes, next gains and prices are unshown. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight remain locked. Shared skill points are 166K, not an additional Attila-specific balance.
 
 Attila now wears Rare Archer Buckskin Hat at 1/40, zero completed equipment stars, Archer defense +1.0% active; health and unit capacity locked. Head coverage now matches his Archer march. Equipped hands/chest/boots remain Rare level 1 Cavalry Northland Gauntlets, Chamois Shirt and Furry Boots by the thumbnails; retain their last effects but do not invest further in mismatched Cavalry lines. Use future useful spare Archer replacements without borrowing from established teams. Removed Woolen Hood location and any refund are unknown.
 
@@ -338,10 +347,10 @@ Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 
 
 ## Rani’s current setup
 
-Current editor: level 33. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Rani Durgavati is 33/last-observed cap 75, current XP and individual capacity unrefreshed, zero completed stars; partial advancement not quantified. Commander/signature/customizable levels 15/10/4/locked: Warrior Queen 10, equipped Sunder 4, Armor Piercer/slot 2 locked. Previously confirmed Sunder description: 20% activation, after a normal attack deals Might damage and inflicts rout, dealing Might damage each second for 3 seconds. Exact current damage, next effect and upgrade/Advance prices are unshown. Bloodthirst, Spirited Pursuit, King’s Blade and Warrior’s Hymn remain last recorded locked; the pool is not reopened. Warrior Queen’s next-hero support scope does not establish an all-hero or gathering-speed effect.
+Rani Durgavati is 41/last-observed cap 75, current XP and individual capacity unrefreshed, zero completed stars; partial advancement not quantified. Commander/signature/customizable levels 15/10/4/locked: Warrior Queen 10, equipped Sunder 4, Armor Piercer/slot 2 locked. Previously confirmed Sunder description: 20% activation, after a normal attack deals Might damage and inflicts rout, dealing Might damage each second for 3 seconds. Exact current damage, next effect and upgrade/Advance prices are unshown. Bloodthirst, Spirited Pursuit, King’s Blade and Warrior’s Hymn remain last recorded locked; the pool is not reopened. Warrior Queen’s next-hero support scope does not establish an all-hero or gathering-speed effect.
 
 Military Tactics Mastery 1/1 active; specialty attribute contributions increase from 5% to 10%. Might Increase +3 and Commander Normal Attack Damage +1.5% active; ranks unlabelled. The commander damage talent benefits Derrick in the established support position. Upper-right/right and two lower branch nodes 0/2 unnamed; top lit node unopened, lower central keystone locked. Blue-star balance 0. Keep the route and inspect connected tooltips before a future point, without a reset.
 
@@ -351,10 +360,10 @@ Current hero Advance quote, medals and full-rank cost are unrefreshed. First-sta
 
 ## Josephine’s current setup
 
-Current editor: level 47. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 51. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Josephine is level 47, last observed cap 75; current XP and individual capacity unrefreshed. Three completed stars with partial Rank IV progress unquantified. Current skills20/10/10/1: Steel Rose20, Warcry10, Sunder10 in slot1 and Infuriation1 in slot2. Both customizable skills are confirmed equipped with four gold pips, numeric Advance rank unlabelled. Both show20% activation. Sunder after-normal-attack Might damage also inflicts rout with Might damage every second for3s; Infuriation after-normal-attack Might damage increases her own Might for3s. Exact damage, buff magnitude and next-level effects/prices are unshown. Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack remain locked in the displayed pool. Only Mulan's commander skill is active in the established march; Steel Rose20 is not credited as an active support effect.
+Josephine is level 51, last observed cap 75; current XP and individual capacity unrefreshed. Three completed stars with partial Rank IV progress unquantified. Current skills20/10/10/1: Steel Rose20, Warcry10, Sunder10 in slot1 and Infuriation1 in slot2. Both customizable skills are confirmed equipped with four gold pips, numeric Advance rank unlabelled. Both show20% activation. Sunder after-normal-attack Might damage also inflicts rout with Might damage every second for3s; Infuriation after-normal-attack Might damage increases her own Might for3s. Exact damage, buff magnitude and next-level effects/prices are unshown. Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack remain locked in the displayed pool. Only Mulan's commander skill is active in the established march; Steel Rose20 is not credited as an active support effect.
 
 Next hero Advance preview:+2Might, Josephine Medals18/25, short7 for that step. RankIV's troop damage-taken reduction2.5% remains locked. This is not proof that seven additional medals complete RankIV. Universal medals/full remaining rank cost are unrefreshed. Shared skill points166K remain the same shared pool, not an additional hero-specific balance.
 
@@ -379,10 +388,10 @@ Continue leveling in the stable main trio and preserve her combat talents. Defau
 
 ## Nino’s gathering setup
 
-Current editor: level 33. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Nino is 33/last-observed cap 75, current XP and individual capacity unrefreshed, one completed star; further partial progress unquantified. Skills are commander 15, signature 10, Rapid Gathering 10 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and three gold pips with numeric Advance rank unlabelled. Current speed percentage and next ordinary/Advance quotes are unshown; earlier level-1 price/effect comparison is superseded. Activation is not +100% speed. Surprise Attack is marked for locked slot 2 and is not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver remain locked. Shared skill points 166K are the same account pool.
+Nino is 41/last-observed cap 75, current XP and individual capacity unrefreshed, one completed star; further partial progress unquantified. Skills are commander 15, signature 10, Rapid Gathering 10 equipped in slot 1, second slot locked. Rapid Gathering displays 100% activation and three gold pips with numeric Advance rank unlabelled. Current speed percentage and next ordinary/Advance quotes are unshown; earlier level-1 price/effect comparison is superseded. Activation is not +100% speed. Surprise Attack is marked for locked slot 2 and is not active. Calm in Peril, Deception, Prayer for Harvest and Maneuver remain locked. Shared skill points 166K are the same account pool.
 
 Military Tactics Mastery 1/1 and left Gathering Speed 2/2 are active. Mastery specialty attribute contributions change from 5% to 10%, requirement hero25/20; Gathering Speed displays +5%, not multiplied by rank. Immediately-right and two lower branch nodes show 0/2 but remain unnamed; other unopened nodes not identified. Lower central keystone is locked with identity unconfirmed. Blue talent currency 0. Preserve the route; inspect connected effects and gates before a future point, no reset or extra Gathering Speed point.
 
@@ -394,10 +403,10 @@ Keep Cleopatra → Nino → Joan with Swordsmen and Rapid Gathering equipped for
 
 ## Cleopatra’s gathering setup
 
-Current editor: level 33; 1 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Cleopatra VII is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are commander 15, Mesmerization 10, Efficient Harvest 10 equipped in slot 1, second slot locked. Efficient Harvest shows 100% activation and four gold pips, numeric Advance rank unlabelled. Current gathering-speed percentage and next ordinary/Advance quotes are unshown; discard the earlier level-4 quote. Activation is not +100% gathering speed. Sowing Discord is marked for locked slot 2 and is not active. Windfall, War Tactic, Double Attack and Crushing Impact remain locked. Shared skill points are 166K.
+Cleopatra VII is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are commander 15, Mesmerization 10, Efficient Harvest 10 equipped in slot 1, second slot locked. Efficient Harvest shows 100% activation and four gold pips, numeric Advance rank unlabelled. Current gathering-speed percentage and next ordinary/Advance quotes are unshown; discard the earlier level-4 quote. Activation is not +100% gathering speed. Sowing Discord is marked for locked slot 2 and is not active. Windfall, War Tactic, Double Attack and Crushing Impact remain locked. Shared skill points are 166K.
 
 Military Tactics Mastery is 1/1 active, requirement level 25/20; specialty attribute contributions change from 5% to 10%. Left Gathering Speed is 2/2 active, displaying +5%; do not multiply by rank. Immediately-right and two lower branch nodes remain 0/2 and unnamed. Other unopened small nodes remain unidentified; lower central keystone is locked. Blue talent balance 0. Preserve the economy allocation; inspect connected effects and gates before the next available point, with no reset or extra point in completed Gathering Speed.
 
@@ -416,10 +425,10 @@ Keep Cleopatra → Nino → Joan with Swordsmen, preserving gathering skills and
 
 ## Narses’s gathering setup
 
-Current editor: level 33; 2 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Narses is level 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above progress unquantified. Skills are commander 15, signature 10, Rapid Gathering 10 equipped in slot 1, second slot locked. Rapid Gathering shows 100% activation and three gold pips with numeric Advance rank unlabelled. Its current gathering-speed percentage, next ordinary gain and skill Advance quote are unshown; the earlier level-1 quote is superseded. Activation is not +100% gathering speed. Double Strike is marked for locked slot 2 and is not active; Fast Retreat, Pacifying Strike, Infuriation and Armor Piercer are locked. Shared skill points remain 166K.
+Narses is level 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above progress unquantified. Skills are commander 15, signature 10, Rapid Gathering 10 equipped in slot 1, second slot locked. Rapid Gathering shows 100% activation and three gold pips with numeric Advance rank unlabelled. Its current gathering-speed percentage, next ordinary gain and skill Advance quote are unshown; the earlier level-1 quote is superseded. Activation is not +100% gathering speed. Double Strike is marked for locked slot 2 and is not active; Fast Retreat, Pacifying Strike, Infuriation and Armor Piercer are locked. Shared skill points remain 166K.
 
 Military Tactics Mastery is 1/1 activated, requirement hero level 25/20; specialty attribute contributions change from 5% to 10%. Immediately-left Gathering Speed is 2/2 activated, displaying +5%; do not multiply that tooltip by rank. Immediately-right and two lower branch nodes are 0/2 and unnamed; other unopened small nodes remain unidentified. The lower central keystone is locked, identity unconfirmed. Blue talent currency is 0. Keep the economy route and inspect connected tooltips before the next available point; no further point in completed Gathering Speed and no reset.
 
@@ -431,10 +440,10 @@ Narses supports Darius before Diao in the established Cavalry march. Current dep
 
 ## Darius’s gathering setup
 
-Current editor: level 33; 2 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Darius is level 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above progress unquantified. Skills are commander 15, signature 10, Efficient Harvest 10 equipped in slot 1, second slot locked. Efficient Harvest shows 100% activation and four gold pips with numeric Advance rank unlabelled; its current gathering-speed percentage and next Advance price are unshown. Do not carry the earlier level-5 quote into this setup. Activation is not +100% gathering speed. Sunder, Supplies Transportation, Spirited Pursuit, Roar of Victory and Weak Spot Attack are locked; Sunder is marked for locked slot 2, not active. Shared skill points remain 166K.
+Darius is level 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above progress unquantified. Skills are commander 15, signature 10, Efficient Harvest 10 equipped in slot 1, second slot locked. Efficient Harvest shows 100% activation and four gold pips with numeric Advance rank unlabelled; its current gathering-speed percentage and next Advance price are unshown. Do not carry the earlier level-5 quote into this setup. Activation is not +100% gathering speed. Sunder, Supplies Transportation, Spirited Pursuit, Roar of Victory and Weak Spot Attack are locked; Sunder is marked for locked slot 2, not active. Shared skill points remain 166K.
 
 Military Tactics Mastery is 1/1 activated, hero level 25/20; specialty attribute contributions change from 5% to 10%, not a direct damage multiplier. Immediately-left Gathering Speed is 1/2, next activation costs 1, tooltip displays +5%; current total versus next-rank increment is unconfirmed. Upper-left Might Increase is activated and displays own Might +3; rank unshown. Immediately-right and two lower branch nodes are 0/2 and unnamed; lower central keystone is locked with identity unconfirmed. Blue talent balance is 0. Default next available point: Gathering Speed 1/2 → 2/2 after checking the offered gain. Preserve the economy route for concurrent gathering/Island; no reset.
 
@@ -457,14 +466,14 @@ VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Curre
 
 ## Four-march development policy
 
-King Derrick 33 → Rani 33 → Kaso 33 remains march 4, deployed Advanced Archers with the allocation and target above. Efficient Harvest 10 and Rapid Gathering 10 remain last confirmed equipped. Keep the permanent trio and main Archer readiness; no new skill or gear purchase inferred.
+King Derrick 41 → Rani 41 → Kaso 41 remains march 4, deployed Advanced Archers with the allocation and target above. Efficient Harvest 10 and Rapid Gathering 10 remain last confirmed equipped. Keep the permanent trio and main Archer readiness; no new skill or gear purchase inferred.
 
 ## King Derrick’s current setup
 
-Current editor: level 33; 1 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Level 33/last-observed cap 75; current XP unrefreshed; current individual capacity unrefreshed. completed stars as listed above. Commander/signature/customizable skills 15/10/10/locked: Grace and Blessings 10, Efficient Harvest 10 equipped in slot 1, Sunder marked for locked slot 2. Efficient Harvest has 100% activation and increases resource gathering speed; exact percentage and next ordinary upgrade/Advance prices are unshown. Four gold pips do not establish a numeric Advance rank. Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement remain locked.
+Level 41/last-observed cap 75; current XP unrefreshed; current individual capacity unrefreshed. completed stars as listed above. Commander/signature/customizable skills 15/10/10/locked: Grace and Blessings 10, Efficient Harvest 10 equipped in slot 1, Sunder marked for locked slot 2. Efficient Harvest has 100% activation and increases resource gathering speed; exact percentage and next ordinary upgrade/Advance prices are unshown. Four gold pips do not establish a numeric Advance rank. Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement remain locked.
 
 Military Tactics Mastery 1/1 active; specialty attribute contributions increase from 5% to 10%. Immediately-left Gathering Speed 2/2 active, displayed +5%; do not multiply that tooltip by two. Immediately-right and two lower branch nodes 0/2, names unconfirmed. Upper-left node lit but name/rank unopened; lower central keystone locked. Blue-star balance 0. Keep the economy route and inspect connected tooltips before a future point; no reset.
 
@@ -473,10 +482,10 @@ Four Rare pieces equipped at 1/40, zero completed equipment stars: Linen Kerchie
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Additional gathering candidates
 
-Current editor: level 33; 1 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Kaso is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars refreshed in the current roster. Skills 15/10/10/locked: commander 15, Tempered Blade 10, Rapid Gathering 10 equipped in slot 1, Double Strike marked for locked slot 2. Rapid Gathering has 100% activation, not +100% speed; exact gathering-speed percentage and next ordinary upgrade/Advance quote unshown. Three gold pips do not establish a labelled numeric Advance rank. Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked.
+Kaso is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars refreshed in the current roster. Skills 15/10/10/locked: commander 15, Tempered Blade 10, Rapid Gathering 10 equipped in slot 1, Double Strike marked for locked slot 2. Rapid Gathering has 100% activation, not +100% speed; exact gathering-speed percentage and next ordinary upgrade/Advance quote unshown. Three gold pips do not establish a labelled numeric Advance rank. Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked.
 
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 
@@ -510,7 +519,7 @@ These are the position cards’ named effects, not five simultaneously active pe
 
 ## Diao Chan — owned gathering support
 
-Diao Chan is 39, last-observed cap 75; current XP and individual capacity unrefreshed. Zero completed stars, partial progress unquantified. Support/Gathering specialties, Cavalry/Archer icons and blue Tactician crest. Commander/signature/customizable levels are 15/10/10/10. Rapid Gathering 10 is equipped in slot 1 and Efficient Harvest 10 in slot 2; both show 100% activation and gathering-speed descriptions without exact percentages. Rapid Gathering has three gold pips and Efficient Harvest four; numeric Advance ranks unlabelled. Supplies Transportation, Windfall, Tenacity and Peaceful Haven remain locked. Shared skill points are 166K; next ordinary and scroll Advance quotes unshown.
+Diao Chan is 41, last-observed cap 75; current XP and individual capacity unrefreshed. Zero completed stars, partial progress unquantified. Support/Gathering specialties, Cavalry/Archer icons and blue Tactician crest. Commander/signature/customizable levels are 15/10/10/10. Rapid Gathering 10 is equipped in slot 1 and Efficient Harvest 10 in slot 2; both show 100% activation and gathering-speed descriptions without exact percentages. Rapid Gathering has three gold pips and Efficient Harvest four; numeric Advance ranks unlabelled. Supplies Transportation, Windfall, Tenacity and Peaceful Haven remain locked. Shared skill points are 166K; next ordinary and scroll Advance quotes unshown.
 
 Next hero Advance: +1 Might, Diao Chan Medals 2/3, one short for this step. Rank I troop load +20% remains locked. Do not count that effect as active or claim one additional medal completes the entire rank. Universal medals and full remaining rank cost are unknown.
 
@@ -567,10 +576,10 @@ XP tomes are separate from wood/food/stone/gold construction budgets. No specifi
 
 ## Joan of Arc’s current setup
 
-Current editor: level 33; 2 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
+Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment are unrefreshed; retained skill/gear observations are separate from the new level; do not infer purchases from level or power.
 
 
-Joan is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above progress unquantified. Skills are commander 15, signature 10, Vigilance 8 equipped in slot 1, slot 2 locked. Mettle is marked for locked slot 2 and is not active; Tenacity, Righteous Judgement, King’s Blade and Fearless Retribution remain locked. Vigilance has four gold pips with numeric Advance rank unlabelled and displays 100% activation. Its description separately states a chance to counterattack after being hit by a normal attack, dealing Might damage, and a chance to inflict rout with Might damage each second; duration is clipped. Do not interpret the 100% header as guaranteed counterattacks/rout or invent the clipped duration. Exact probabilities, damage, next gains and prices are unshown. Shared skill points remain 166K.
+Joan is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above progress unquantified. Skills are commander 15, signature 10, Vigilance 8 equipped in slot 1, slot 2 locked. Mettle is marked for locked slot 2 and is not active; Tenacity, Righteous Judgement, King’s Blade and Fearless Retribution remain locked. Vigilance has four gold pips with numeric Advance rank unlabelled and displays 100% activation. Its description separately states a chance to counterattack after being hit by a normal attack, dealing Might damage, and a chance to inflict rout with Might damage each second; duration is clipped. Do not interpret the 100% header as guaranteed counterattacks/rout or invent the clipped duration. Exact probabilities, damage, next gains and prices are unshown. Shared skill points remain 166K.
 
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 
@@ -653,7 +662,7 @@ Keep these reserves separate from Gao/Wu/Axel and the twelve active march heroes
 
 ## Current strategic objective
 
-TC 22 complete; finish paid Sword Attack 2 rank 3, then remaining Advanced Sword/Cavalry/Pike unlocks → Deployable Troops 2. Check Archer Defense 1 and actual research building gates; University 20 is paid/running. Continue affordable TC 23 prerequisites with research/recovery protected. Current troops all in Citadel, no fifth slot or new permanent lineup confirmed. Main/secondary hero levels and Island 194 retain last observations; no new clear. Dido remains proposed, new heroes remain unassigned reserves.
+TC 22 complete; finish paid Sword Attack 2 rank 3, then remaining Advanced Sword/Cavalry/Pike unlocks → Deployable Troops 2. Check Archer Defense 1 and actual research building gates; University 20 is paid/running. Continue affordable TC 23 prerequisites with research/recovery protected. All four established teams gather; main trio 51 and all nine secondary heroes 41. No fifth slot or new permanent lineup confirmed. Island 194 retains its last observation; no new clear. Dido remains proposed, new heroes remain unassigned reserves.
 
 
 ## Season planning status

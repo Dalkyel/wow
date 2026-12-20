@@ -38,7 +38,7 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 |Main combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
 |Economy cavalry|Darius/Narses/Diao Chan.|Keep Darius leading and gathering skills equipped; continue useful leveling across the stable trio.|
 |Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
-|Economy archers|Derrick/Rani/Kaso.|All 33; Efficient Harvest 10 and Rapid Gathering 10 equipped. Keep Auto Replenish enabled; match load to the node without draining main Archers.|
+|Economy archers|Derrick/Rani/Kaso.|All 41; Efficient Harvest 10 and Rapid Gathering 10 equipped. Keep Auto Replenish enabled; match load to the node without draining main Archers.|
 |Pike reserve|Wu Wei; Joan stays with Cleopatra/Nino.|Do not borrow Joan from her permanent dual-use team for a temporary counter formation.|
 
 Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
@@ -68,7 +68,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
 |Fifth march|Next major research goal: all four Advanced unlocks → Deployable Troops 2. Start with an additional gathering team; keep current teams intact.|
-|Fourth march|Already unlocked; Derrick 33 is ready with Efficient Harvest 10.|
+|Fourth march|Already unlocked; Derrick 41 is ready with Efficient Harvest 10.|
 |Third hero per formation|Available with completed TC 17; fill useful thirds on the three Island teams and keep the main Archer core together.|
 |Fifth-march research|Needs all four Advanced troop unlocks; hold the broad route.|
 |Hospital|Check occupancy and price before another fight; upgrade only for an actual blocker.|
@@ -140,7 +140,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 
 |Budget|Next action|Later checkpoint|
 |---|---|---|
-|Earned XP|Main trio 47; continue useful levels toward the next review.|Review talents at 50, skill pool at 56; neither is a permanent cap.|
+|Earned XP|Main trio 51; continue useful levels toward the next review.|Review current talents after 50, skill pool at 56; neither is a permanent cap.|
 |Talent points|Lower-left Normal Attack Damage above Intrepid, 1/2 → 2/2.|Inspect the next connected offensive milestone; Field Battle XP is the tribe-farming alternative.|
 |Skill points|One available useful Starchaser improvement.|Keep Armor Piercer/Infuriation; reprice actual next steps.|
 |Skill scrolls|Compare the next applicable equipped-skill Advance.|Keep separate from ordinary skill levels and hero medals.|
@@ -155,7 +155,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
 |City checkpoint|Price complete unpaid TC 23 route; include Gold Mine/Archery Range levels through 22 and Walls 22. Protect fifth-march research and recovery.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
-|Hero checkpoint|Mulan 50 for review, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
+|Hero checkpoint|Review Mulan’s current talents after 50, then useful XP toward 56, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
 |Phase complete|Archer defense consolidated, fifth slot unlocked with a productive permanent gathering team, and recovery plus useful city growth funded.|
 
 

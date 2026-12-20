@@ -202,7 +202,7 @@ Include hero levels and ranks, equipped skill levels, available talent points, t
 
 ## Choose partners from mechanics before testing
 
-All four ordered teams remain intact: Mulan/Josephine/Attila Archers, Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Advanced Archers. Current editor levels and march measures are in ACCOUNT.md; all current troops are in Citadel; editor allocations and new dispatches are unrefreshed. Preserve these allocations for concurrent Island/gathering.
+All four ordered teams remain intact: Mulan/Josephine/Attila Archers, Darius/Narses/Diao Cavalry, Cleopatra/Nino/Joan Swordsmen and Derrick/Rani/Kaso Advanced Archers. Current editor levels and march measures are in ACCOUNT.md; all four formations are gathering with current allocations in ACCOUNT.md. Preserve these allocations for concurrent Island/gathering.
 
 Distinguish shared unit/style bonuses, learned matching masteries, individual damage and skill-trigger synergy. Annihilator’s all-hero double attack supports normal-attack follow-ups; Warcry adds recovery; Warrior Queen targets the next hero. Only position 1 contributes its commander skill: do not count Nomadic Strength while Mulan leads. An overlap of double-attack sources is not a sum of damage multipliers. Exact damage advantage requires actual skill rates, proc/cooldown rules, stats, uptime and opponent; a talent tree alone supplies none of that ranking. Do not substitute demo simulator scores for validated arithmetic.
 
@@ -214,10 +214,10 @@ Derrick’s refreshed panel shows cap 75; other heroes retain their last recorde
 
 ## Dalkyel’s Mulan setup
 
-Current editor: level 47. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 51. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Mulan is level 47, last observed cap 75; XP and individual capacity unrefreshed, with two completed stars. Current skills20/15/10/10: Flying Swallow20, Starchaser15, Armor Piercer10 and Infuriation10. Both customizable skills are equipped,20% activation, with one red/three gold pips; exact numeric Advance rank unshown. Keep the developed follow-up build; no need to repeat the prior8→9 or Infuriation1→2 work. Compare any next available skill purchase by its actual new effect and cost, including a separate skill Advance quote.
+Mulan is level 51, last observed cap 75; XP and individual capacity unrefreshed, with two completed stars. Last observed skills20/15/10/10: Flying Swallow20, Starchaser15, Armor Piercer10 and Infuriation10. Both customizable skills are equipped,20% activation, with one red/three gold pips; exact numeric Advance rank unshown. Keep the developed follow-up build; no need to repeat the prior8→9 or Infuriation1→2 work. Compare any next available skill purchase by its actual new effect and cost, including a separate skill Advance quote.
 
 Current next-level XP requirement is unrefreshed. Earned XP can continue main-march growth without a city-resource hold. Next hero medal step shows+3Might, stock0/16; RankIII's Starchaser activation+6% is still locked. Full rank cost and the clipped building-speed amount are unknown. Do not spend universal medals as though16 necessarily completes RankIII. Current tree confirms Mastery1/1 and Intrepid1/1, spent11/5 at the latter gate, and balance0; details follow below.
 
@@ -231,10 +231,10 @@ Next damage-oriented point candidate: lower-left Normal Attack Damage1/2→2/2 o
 
 ## Dalkyel’s Attila setup
 
-Current editor: level 47. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 51. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Attila is level 47, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 166K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
+Attila is level 51, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 166K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
 
 Attila now wears Rare Archer Buckskin Hat at 1/40, zero completed equipment stars, Archer defense +1.0% active; health and unit capacity locked. Head coverage now matches his Archer march. Equipped hands/chest/boots remain Rare level 1 Cavalry Northland Gauntlets, Chamois Shirt and Furry Boots by the thumbnails; retain their last effects but do not invest further in mismatched Cavalry lines. Use future useful spare Archer replacements without borrowing from established teams. Removed Woolen Hood location and any refund are unknown.
 
@@ -250,10 +250,10 @@ Keep the route. Inspect the connected Intrepid-ring 0/2 branch tooltips before t
 
 ## Dalkyel’s Darius setup
 
-Current editor: level 33; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Darius is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked; Efficient Harvest 10 is equipped, 100% activation, four gold pips with numeric Advance rank unlabelled. Current speed percentage and Advance quote are unshown; discard the earlier level-5 price/effect comparison. Sunder is marked for locked slot 2; remaining pool skills are locked. Keep Efficient Harvest for concurrent gathering/Island.
+Darius is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked; Efficient Harvest 10 is equipped, 100% activation, four gold pips with numeric Advance rank unlabelled. Current speed percentage and Advance quote are unshown; discard the earlier level-5 price/effect comparison. Sunder is marked for locked slot 2; remaining pool skills are locked. Keep Efficient Harvest for concurrent gathering/Island.
 
 Mastery 1/1 is active. Left Gathering Speed 1/2 offers a next activation for 1 point and displays +5%, without establishing total versus incremental interpretation; upper-left Might Increase is active, own Might +3, rank unshown. Blue talent balance 0. Next available point defaults to Gathering Speed 1/2 → 2/2 after checking the offered gain, then inspect connected nodes. Other unopened nodes remain unnamed; lower central keystone is locked. No reset.
 
@@ -262,10 +262,10 @@ Rare gear is all 1/40 with zero completed equipment stars: Simple Straw Hat, Lin
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Dalkyel’s Narses setup
 
-Current editor: level 33; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Narses is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked. Rapid Gathering 10 is equipped with 100% activation and three gold pips; numeric Advance rank, current speed percentage and next quotes are unshown. Discard the earlier level-1 cost/effect comparison. Double Strike is marked for locked slot 2; other pool skills remain locked. Keep Rapid Gathering while this team gathers and fights in Island.
+Narses is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked. Rapid Gathering 10 is equipped with 100% activation and three gold pips; numeric Advance rank, current speed percentage and next quotes are unshown. Discard the earlier level-1 cost/effect comparison. Double Strike is marked for locked slot 2; other pool skills remain locked. Keep Rapid Gathering while this team gathers and fights in Island.
 
 Mastery 1/1 and left Gathering Speed 2/2 are active; the latter displays +5%, without multiplying it by rank. Blue talent balance 0. Other unopened nodes remain unnamed, including right/two lower branches 0/2; lower keystone locked. Preserve the economy route and inspect the next connected effect before allocating a future point. No reset or extra Gathering Speed purchase.
 
@@ -274,10 +274,10 @@ Woolen Hood is equipped, Rare Cavalry 1/40, completed stars as listed above, Cav
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Dalkyel’s Cleopatra setup
 
-Current editor: level 33; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Cleopatra is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked: Mesmerization 10 and equipped Efficient Harvest 10. Gathering activation 100%, four gold pips with numeric Advance rank unlabelled; current speed percentage and next quote unshown. Remove the earlier level-4 price/effect comparison. Sowing Discord/slot 2 and remaining pool choices are locked. Keep her leading Nino/Joan Swordsmen with the economy skill retained for concurrent gathering/Island.
+Cleopatra is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked: Mesmerization 10 and equipped Efficient Harvest 10. Gathering activation 100%, four gold pips with numeric Advance rank unlabelled; current speed percentage and next quote unshown. Remove the earlier level-4 price/effect comparison. Sowing Discord/slot 2 and remaining pool choices are locked. Keep her leading Nino/Joan Swordsmen with the economy skill retained for concurrent gathering/Island.
 
 Mastery 1/1 and left Gathering Speed 2/2 are active; speed tooltip +5%, no multiplication by rank. Blue talent currency 0; other unopened nodes remain unnamed, including right/two lower branches 0/2; lower keystone locked. Preserve the allocation and inspect connected tooltips before a future purchase. No reset or extra Gathering Speed point.
 
@@ -286,10 +286,10 @@ All four compatible Rare Swordsmen pieces are equipped at 1/40, completed stars 
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Dalkyel’s Nino setup
 
-Current editor: level 33. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Nino is 33/last-observed cap 75, current XP and individual capacity unrefreshed, one completed star, skills15/10/10/locked. Rapid Gathering10 is equipped,100%activation,threegoldpips with numeric Advance rank unlabelled; current speed percentage and next quotes unshown. Remove the obsolete level1 effect/price comparison. Surprise Attack/slot2 and the remaining four pool options stay locked.
+Nino is 41/last-observed cap 75, current XP and individual capacity unrefreshed, one completed star, skills15/10/10/locked. Rapid Gathering10 is equipped,100%activation,threegoldpips with numeric Advance rank unlabelled; current speed percentage and next quotes unshown. Remove the obsolete level1 effect/price comparison. Surprise Attack/slot2 and the remaining four pool options stay locked.
 
 Mastery1/1 and left Gathering Speed2/2 are active, +5% displayed on speed without rank multiplication; blue talent balance0. Right/twolowerbranches0/2 remain unnamed, lowerkeystone locked. Preserve the economy route, inspect the next connected benefit before a future point; no reset or extra completed-node purchase.
 
@@ -305,10 +305,10 @@ For this account, the four current gathering Advance quotes already establish re
 
 ## Dalkyel’s Josephine setup
 
-Current editor: level 47. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 51. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Josephine is level 47, last observed cap 75; current XP and individual capacity unrefreshed; three completed stars and partialIV. Skills20/10/10/1: SteelRose20,Warcry10,Sunder10,Infuriation1; both customizable skills equipped,20% activation,four gold pips with numericAdvancerankunlabelled. Sunder causes Might/rout damage; Infuriation causes Might damage and increases ownMight3s. These are combat effects, not gathering bonuses. The other four pool skills are locked. CommanderSteelRose is inactive while Mulan leads.
+Josephine is level 51, last observed cap 75; current XP and individual capacity unrefreshed; three completed stars and partialIV. Skills20/10/10/1: SteelRose20,Warcry10,Sunder10,Infuriation1; both customizable skills equipped,20% activation,four gold pips with numericAdvancerankunlabelled. Sunder causes Might/rout damage; Infuriation causes Might damage and increases ownMight3s. These are combat effects, not gathering bonuses. The other four pool skills are locked. CommanderSteelRose is inactive while Mulan leads.
 
 All four named RareArcherpieces are equipped1/40,zeroequipmentstars: BuckskinHat,HunterGauntlets,GrizzlyChestArmor,HareBoots. Current primary effects and locked lines are in ACCOUNT.md. No need to forge merely to fill her slots. New gear allocation compares useful enhancements with Mulan's next purchase; no stripping her set for another hero.
 
@@ -324,10 +324,10 @@ Default next available point: top Mastery-ring Commander’s Damage 1/2 → 2/2,
 
 ## Dalkyel’s Rani setup
 
-Current editor: level 33. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Rani is 33/last-observed cap 75, current XP and individual capacity unrefreshed, zero completed stars; skills 15/10/4/locked. Warrior Queen 10 and equipped Sunder 4 remain her combat support package. Sunder’s last confirmed description has 20% activation, after-normal-attack Might damage and rout damage over 3 seconds; exact next gain and prices unshown. Armor Piercer/slot 2 remains locked. Current pool and hero Advance quote/medals are not reopened.
+Rani is 41/last-observed cap 75, current XP and individual capacity unrefreshed, zero completed stars; skills 15/10/4/locked. Warrior Queen 10 and equipped Sunder 4 remain her combat support package. Sunder’s last confirmed description has 20% activation, after-normal-attack Might damage and rout damage over 3 seconds; exact next gain and prices unshown. Armor Piercer/slot 2 remains locked. Current pool and hero Advance quote/medals are not reopened.
 
 Military Tactics Mastery 1/1, Might Increase +3 and Commander Normal Attack Damage +1.5% active; the latter supports Derrick from her assigned slot. Small-node ranks unlabelled; upper-right/right and two lower branches 0/2 unnamed, lower keystone locked, top node unidentified. Blue currency 0. Keep the route; inspect connected names and gates for the next point without a reset. Her own commander skill remains inactive in support.
 
@@ -337,10 +337,10 @@ Continue useful earned XP with permanent Derrick/Rani/Kaso Archers; Current next
 
 ## Dalkyel’s King Derrick setup
 
-Current editor: level 33; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-King Derrick is 33/last-observed cap 75, current XP and individual capacity unrefreshed, with completed stars as listed above. Skills 15/10/10/locked: commander 15, Grace and Blessings 10, equipped Efficient Harvest 10, locked Sunder/slot 2. Efficient Harvest shows 100% activation, not +100% gathering speed; exact percentage and current upgrade/Advance costs remain unknown. Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement remain locked.
+King Derrick is 41/last-observed cap 75, current XP and individual capacity unrefreshed, with completed stars as listed above. Skills 15/10/10/locked: commander 15, Grace and Blessings 10, equipped Efficient Harvest 10, locked Sunder/slot 2. Efficient Harvest shows 100% activation, not +100% gathering speed; exact percentage and current upgrade/Advance costs remain unknown. Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement remain locked.
 
 Military Tactics Mastery 1/1 and Gathering Speed 2/2 are active; Gathering Speed displays +5% total. Immediately-right and two lower branch nodes are 0/2 and unnamed; upper-left lit node is unidentified, lower keystone locked, blue-star balance 0. Keep this economy route and inspect connected tooltips for a future point without resetting. Mastery improves specialty attribute contributions, not a direct damage percentage.
 
@@ -349,10 +349,10 @@ All four Rare pieces are equipped at 1/40, zero completed gear stars. Retain mat
 Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Kaso and Léo — additional gathering support
 
-Current editor: level 33; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Kaso is 33/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills 15/10/10/locked: Tempered Blade 10 and Rapid Gathering 10 equipped, Double Strike/slot 2 locked. Rapid Gathering shows 100% activation, not +100% speed; exact percentage and next ordinary/Advance prices unshown. Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. Current hero Advance quote and completed-rank effect tooltips are unrefreshed.
+Kaso is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills 15/10/10/locked: Tempered Blade 10 and Rapid Gathering 10 equipped, Double Strike/slot 2 locked. Rapid Gathering shows 100% activation, not +100% speed; exact percentage and next ordinary/Advance prices unshown. Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. Current hero Advance quote and completed-rank effect tooltips are unrefreshed.
 
 Rare Cavalry Woolen Hood 1/40 equipped, zero completed gear stars; hands/chest/boots empty. Its Cavalry defense bonus mismatches the permanent Archer team. Use useful owned spare Archer coverage at normal editing opportunities without borrowing, forced recalls or dismantling removed gear. Detailed effects in EQUIPMENT.md. Talent allocation and blue-star balance remain unshown; inspect the connected tree before directing future points, without a reset.
 
@@ -360,7 +360,7 @@ Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; conti
 
 ## Diao Chan — gathering addition before another reserve
 
-Diao Chan is level 39, last-observed cap 75; current XP and individual capacity unrefreshed, zero completed stars with partial Rank I. Skills 15/10/10/10, Rapid Gathering 10 and Efficient Harvest 10 equipped, each 100% activation; exact speed percentages and next quotes unshown. Keep her third under Darius/Narses with Cavalry and preserve both gathering skills for concurrent Island use. Continue useful earned XP; check the current next-level requirement, without an automatic 56 rush.
+Diao Chan is level 41, last-observed cap 75; current XP and individual capacity unrefreshed, zero completed stars with partial Rank I. Skills 15/10/10/10, Rapid Gathering 10 and Efficient Harvest 10 equipped, each 100% activation; exact speed percentages and next quotes unshown. Keep her third under Darius/Narses with Cavalry and preserve both gathering skills for concurrent Island use. Continue useful earned XP; check the current next-level requirement, without an automatic 56 rush.
 
 Next medal step 2/3, +1 Might; one short for a step, not necessarily full Rank I. Rank I load +20% remains locked; full remaining cost and universal medal stock unknown. Current Unit Charge tooltip, daily allowance and reset are still unshown; do not use maximum published values as her current yield.
 
@@ -388,17 +388,17 @@ XP tomes are separate from wood/food/stone/gold construction budgets. No specifi
 
 ## Mulan personal advancement targets
 
-Editorial progression: continue from confirmed 47 toward 50 as a talent-review checkpoint, then 56 for skill-pool review. Later milestones are allocation targets, not confirmed account levels or a promise each level awards a point. Next known one-point choice is lower-left Normal Attack Damage1/2→2/2; continuation/Strength in Numbers exact availability, prerequisites and route remain unobserved. Preserve current keystones and gathering/Island allocations.
+Editorial progression: main trio 51 has passed the level-50 review point; inspect current connected talents and continue useful earned XP toward the level-56 pool review. Later milestones are allocation targets, not confirmed account levels or a promise each level awards a point. Next known one-point choice is lower-left Normal Attack Damage1/2→2/2; continuation/Strength in Numbers exact availability, prerequisites and route remain unobserved. Preserve current keystones and gathering/Island allocations.
 
 One available Starchaser ordinary improvement first if affordable; do not invent15→16 availability. Customizable Advance quotes separate. RankIII with specific medals, full remaining cost before universalmedals. HunterGauntlets10 first gear project if quoted useful, HareBoots alternative by value, survivalpieces when needed; no special gem ownership prerequisite to gain gearlevels. At56 compare FuriousCharge/WeakSpotAttack against developed currentbuild and cost; DoubleAttack overlapwithAttila needs actualscope/uptimecheck. No exclusive acquisition, reset, newlevel, purchase or clear is inferred.
 
 
 ## Dalkyel’s Joan setup
 
-Current editor: level 33; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
 
 
-Joan is33/last-observed cap 75,current XP unrefreshedcurrent individual capacity unrefreshed,completed stars as listed above with partialII; skills15/10/8/locked. Vigilance8 equipped,100%header,fourgoldpipsnumericAdvancerankunlabelled. Tooltip separately describes chance-based Might counterattack after receiving normal attacks and chance-based rout; duration clipped, exact rates/values unknown. Mettle marked for lockedslot2; otherpoolchoiceslocked. Commander skill inactive under Cleopatra. Retain her permanent third position and combat skill in Cleopatra/Nino/Joan Swordsmen; imperfect specialty matching does not displace her developed contribution.
+Joan is41/last-observed cap 75,current XP unrefreshedcurrent individual capacity unrefreshed,completed stars as listed above with partialII; skills15/10/8/locked. Vigilance8 equipped,100%header,fourgoldpipsnumericAdvancerankunlabelled. Tooltip separately describes chance-based Might counterattack after receiving normal attacks and chance-based rout; duration clipped, exact rates/values unknown. Mettle marked for lockedslot2; otherpoolchoiceslocked. Commander skill inactive under Cleopatra. Retain her permanent third position and combat skill in Cleopatra/Nino/Joan Swordsmen; imperfect specialty matching does not displace her developed contribution.
 
 Mastery1/1 active, left MightIncrease+3 and upper-left CommanderNormalAttackDamage+1.5% active with ranks unshown; latter benefits Cleopatra. Other unopened nodes stay unidentified, visible fourbranches0/2 and lowerkeystonelocked; bluecurrency0. Keep route without reset; inspect connected tooltips before the next point.
 
@@ -449,3 +449,5 @@ Justinian the Great is owned, Legendary Cavalry Tactician, Recovery/Buff, level 
 ## Newly owned reserves — Harald, Yi Seong-gye, Gatos and Clyde
 
 All four are level 1/95, XP 0/500, capacity 400, zero completed stars with partial progress unquantified; commander/signature 1/1, two customizable slots locked, talents locked until 20, four empty gear slots. Harald III: Legendary Sword/Cavalry Warrior, Support/Buff. Yi Seong-gye: Legendary Cavalry Marshal, Attack/Active. Gatos: Epic Pike Tactician, Attack/Secondary Strike. Clyde: Epic Cavalry Tactician, Attack/Secondary Strike. Current skill effect/upgrade and medal tooltips are unopened. No lineup change, sixth-team project or combat spending is inferred; choose a useful permanent role before investment. The fifth march remains locked, and its permanent gathering trio remains unselected.
+
+Current main formation displays 180% Glorious with Mulan/Josephine/Attila 51, versus 90% Epic for the two matching secondary teams and 40% Excellent for Cleopatra/Nino/Joan. These are formation-panel observations, not new talent node allocations or measured damage multipliers. All nine secondary heroes are 41; current skill ranks/slots and newly available talent choices need their own panel before updating learned effects.
