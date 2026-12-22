@@ -1,6 +1,6 @@
 {
   "coverage": "Curated mode facts and current account gaps; not a complete game database or solved-stage library",
-  "checked": "2026-12-08",
+  "checked": "2026-12-22",
   "sources": {
     "publisher-special-modes": {
       "url": "https://aoemobile.com/m/detail.html?biz=10002&docid=9ea8d65b-87f6-4e10-9cb3-3f38d754ee66",
@@ -42,6 +42,50 @@
       "type": "direct user report",
       "reported": "2026-12-13",
       "statement": "Island Tactics fights with three strongest marches; plan full three-hero formations rather than pairs."
+    },
+    "account-events-8299": {
+      "type": "user supplied game interfaces",
+      "files": [
+        "IMG_8284.PNG",
+        "IMG_8285.PNG",
+        "IMG_8286.PNG",
+        "IMG_8287.PNG",
+        "IMG_8288.PNG",
+        "IMG_8289.PNG",
+        "IMG_8290.PNG",
+        "IMG_8291.PNG",
+        "IMG_8292.PNG",
+        "IMG_8293.PNG",
+        "IMG_8294.PNG",
+        "IMG_8295.PNG",
+        "IMG_8296.PNG",
+        "IMG_8297.PNG",
+        "IMG_8298.PNG",
+        "IMG_8299.PNG"
+      ],
+      "capture_date": null,
+      "client_version": null,
+      "reviewed": "2026-12-22"
+    },
+    "exercise-community": {
+      "url": "https://gameplay.tips/guides/age-of-empires-mobile-f2p-beginners-guide.html",
+      "type": "historical community walkthrough",
+      "published": "2024-06-04",
+      "checked": "2026-12-22",
+      "scope": "Branching fights, Hero Assist and recovery; no fixed current prices/attempt caps"
+    },
+    "arena-community": {
+      "url": "https://theriagames.com/aoe/guides/apex-arena",
+      "type": "community guide",
+      "published": "2025-02-19",
+      "checked": "2026-12-22",
+      "scope": "Prepared attack/defense and reward categories; verify current slots/clarions"
+    },
+    "survivor-community": {
+      "url": "https://www.bluestacks.com/blog/game-guides/age-of-empires-mobile-game/aem-special-game-modes-en.html",
+      "type": "third-party mode overview",
+      "checked": "2026-12-22",
+      "scope": "Movement, pickups, offered abilities; not a solved stage or exact evolution recipe"
     }
   },
   "modes": [
@@ -108,7 +152,7 @@
       "id": "island-tactics",
       "name": "Island Tactics",
       "account": {
-        "target_stage": 194,
+        "target_stage": 269,
         "exact_failed_stage": null,
         "previous_stage_cleared": null,
         "defeat_reported": false,
@@ -118,11 +162,11 @@
         "saved_lineup_confirmed": false,
         "concurrent_world_gathering_reported": true,
         "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps.",
-        "world_marches_confirmed": "Permanent four teams retained; main41/41/41 and fullAdvancedArchers in last editor. Current secondary assignments and Island lineup unrefreshed.",
-        "available_stage": 194,
-        "next_locked_stage": 195,
-        "income_per_hour": 2002,
-        "reward_accumulator": "03:30:34"
+        "world_marches_confirmed": "Five selected permanent teams; main heroes last 51, secondary 41, fifth 30. Current Island lineup unrefreshed.",
+        "available_stage": 269,
+        "next_locked_stage": 270,
+        "income_per_hour": 2782,
+        "reward_accumulator": "00:16:01"
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",
@@ -138,7 +182,8 @@
       "sources": [
         "publisher-special-modes",
         "island-community",
-        "account-island-format"
+        "account-island-format",
+        "account-events-8299"
       ],
       "recommendation_status": "Improve permanent combat value within established dual-use marches; placement and cards during concurrent world gathering; no verified clear"
     },
@@ -146,7 +191,31 @@
       "id": "battlefield-survivor",
       "name": "Battlefield Survivor",
       "account": {
-        "progress": null
+        "chapter": "II Death Desert",
+        "stages": {
+          "2-1": {
+            "stars": 2
+          },
+          "2-2": {
+            "stars": 3,
+            "green_check": true
+          },
+          "2-3": {
+            "stars": 0,
+            "available": true,
+            "clear_confirmed": false
+          },
+          "2-4": {
+            "locked": true
+          }
+        },
+        "currency_display": 610,
+        "unidentified_star_counter": "0/11",
+        "unidentified_reward_counter": "0/5,000",
+        "reward_accumulator": "00:15:37",
+        "challenge_mode_button_visible": true,
+        "selected_badge": "II",
+        "badge_III_locked": true
       },
       "confirmed": [
         "Publisher describes movement and experience pickups with run ability choices"
@@ -162,7 +231,9 @@
         "Current evolution requirements"
       ],
       "sources": [
-        "publisher-special-modes"
+        "publisher-special-modes",
+        "account-events-8299",
+        "survivor-community"
       ]
     },
     {
@@ -215,16 +286,40 @@
       "id": "military-exercise",
       "name": "Military Exercise",
       "account": {
-        "progress": null
+        "stage": 5,
+        "stage_total": 50,
+        "stage_title": "Training for War",
+        "stage_unit_pool": {
+          "current": 142500,
+          "maximum": 142500
+        },
+        "currency_display": "1.28K",
+        "lineup_sync_enabled": true,
+        "visible_selected": "Hua Mulan led Archers IV, 51,800; full heroes unshown",
+        "accessible_tiles": [
+          "Warm-up Battle",
+          "Hero Assist"
+        ],
+        "reward_display": "01:47:40",
+        "clear_confirmed": false
       },
-      "recommendation_status": "Pending current rules; do not classify from contradictory community mode summaries",
+      "recommendation_status": "Use mode Hero Assist and recovery routes when allowed; keep world teams intact; no verified stage-five solution or fixed daily-attempt quota",
       "unknown": [
-        "Current mode identity and rules",
-        "Deployment format",
-        "Stage",
-        "Imported stats"
+        "Exact imported stats and lineup-sync scope",
+        "Assist limits, costs and available loans",
+        "Reset price and effect",
+        "Reward accumulation cap",
+        "Stage-specific enemy and boss rules"
       ],
-      "sources": []
+      "sources": [
+        "account-events-8299",
+        "exercise-community"
+      ],
+      "confirmed": [
+        "Branching hex map with fights, assist and locked recovery/bonus/reward nodes",
+        "Stage-specific unit pool is not a world troop inventory",
+        "Lineup Sync Enabled displayed"
+      ]
     },
     {
       "id": "warriors-trial",
@@ -242,6 +337,28 @@
         "Remaining help requests",
         "Active event eligibility"
       ]
+    },
+    {
+      "id": "apex-arena",
+      "name": "Apex Arena",
+      "account": {
+        "rank": 105,
+        "rating": 1036,
+        "battle_clarions": "2/10",
+        "restore_message": "in 2h",
+        "settlement_countdown": "5d 01:17:45",
+        "lineups_unopened": true
+      },
+      "unknown": [
+        "Current formation slot count and imported stats",
+        "Current rewards table and store quotes",
+        "Attempt refresh details and purchase price"
+      ],
+      "sources": [
+        "account-events-8299",
+        "arena-community"
+      ],
+      "recommendation_status": "Use naturally available attempts and complete developed teams; no paid rank chase"
     }
   ]
 }

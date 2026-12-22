@@ -35,6 +35,13 @@ A confirmed alliance call or event can temporarily take priority. First name the
 
 If blocked, identify what is missing: a resource, a required building/research level, or a free queue. Gather for it or complete that requirement while independent work continues. Do not buy unrelated upgrades merely to stay busy.
 
+### Current event choices alongside the main plan
+
+- **On ordinary logins:** check Wishing Card free flips, finished Supplies Bounty production, mode reward chests and naturally available Arena attempts. Read the new event guides under Economy, Heroes, Alliance and PvE.
+- **Scheduled alliance call:** Trojan Turmoil is listed for December 24 at 19:00 UTC, then 19:10 and 19:20. Confirm attendance, target and requested troops. Use the established army and affordable healing; no special hero or mass-training purchase is justified merely to attend.
+- **Preview / ended events:** Fallen Frontier needs its actual rules/opening; Marauder Hunt’s combat round says ended. Do not spend to catch up with an assumed running battle.
+- **Event purchases:** inspect the Gleaming Store’s token offers and qualifying free recruitment milestones. Keep Empire Coins and the next city/research/healing budget protected; event reward previews are not extra owned stock.
+
 ## Construction order
 
 1. Check and collect paid Range 19, Blacksmith 17 and Embassy 19 as they finish. Their resource costs are already spent.

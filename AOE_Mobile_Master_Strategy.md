@@ -6,7 +6,7 @@ Town Center 22, all four Advanced troop unlocks and the fifth march slot are com
 
 ## Start here — understand the plan
 
-Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before choosing a purchase. That is the single spending order. The sections below explain how to carry it out.
+Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before choosing a purchase. That is the single spending order. For current activities, open the [Events and modes quick guide](#cheatsheets-events-and-modes-choose-a-useful-activity). The sections below explain how to carry out the plan.
 
 **Work on three things together:** city construction toward Town Center 23, useful University research, and gathering with your existing teams. Continue using earned hero XP books while construction runs; XP books do not spend wood, food, stone or gold.
 
@@ -78,6 +78,44 @@ Blacksmith 18 is needed for gem work. Check its cost after 17 finishes, but fund
 - **Free rewards:** claim daily VIP, recruitment, activity and alliance rewards when available. Skip real-money offers.
 - **Event rewards:** choose an attainable reward before spending. Count work you already need, and stop when the next reward would require unwanted upgrades or costly fighting.
 - **Other currencies:** Alliance Coins and event currencies have their own shops and rules. Check expiry and buy a specific useful item rather than spending because the balance is available.
+
+### Wishing Card — a free daily reward
+
+**Do:** open the event on normal daily logins and use an available free flip. Keep the current Gem Chest choice unless another offered grand prize solves a more useful need.
+
+1. Check the selected grand prize and the remaining event time. Open its item description before deciding it is useful.
+2. Use the free wishing chance when available, then collect any earned milestone reward. Read Lucky Blessings if offered; its extra effect is determined by the current rules.
+3. Read **Switch** before changing the prize. Check whether it changes progress or eligibility; do not switch just to follow a generic build.
+4. Return for later free chances. Do not spend coins to make up missed progress or count a grand-prize preview as an item already owned.
+
+**Stop when:** no free chance remains for the day. Continue ordinary gathering and construction.
+
+### Gleaming Store — spend event tokens deliberately
+
+Gleaming tokens are a separate event currency, not the Empire Coins you keep for VIP. Check the shop’s timer and whether unused tokens carry over before the store closes.
+
+1. Inspect the **1,000 silver-coin reward for 10 tokens**. If its tooltip confirms Empire Coins, this is a strong first choice for your VIP savings; verify the purchase limit before confirming.
+2. For Town Center progress, compare the **60-minute building and research speedups at one token each**, up to their displayed limits. Buy useful stock; there is no need to consume it immediately.
+3. Consider training or forging speedups when those jobs actually need them. Inspect the lower-row medal, skill-point and XP offers before spending the rest; their prices must come from the current shop.
+4. Use resource chests for the remaining mine/range shortage when needed. Check whether the chest lets you choose the output. Do not assume a pictured mixed chest gives its displayed amount of every resource.
+5. Keep Empire Coins out of routine refreshes and extra event purchases. A cheap offer is useful only if its output serves the plan.
+
+### Recruit & Win Rewards — let free recruitment do the work
+
+Only recruitment from the **qualifying event card pool** advances this counter. Ordinary Tavern recruitment is not automatically eligible.
+
+1. Open **Go** and check the eligible pool, ticket type, reward target and deadline.
+2. Use earned free attempts/cards when you would recruit from that pool anyway. Aim for the next reachable milestone, such as the displayed 180-recruit reward, rather than planning around the largest target.
+3. Claim milestones actually reached. Do not count previewed books, medals or scrolls as owned stock.
+4. Keep the coin reserve. Being close to a milestone is not enough reason to buy extra draws without a useful hero goal and a complete cost comparison.
+
+### Bumper Crop and menu-only events
+
+**Bumper Crop:** use normal gathering toward your next building/research costs. Read whether points count while gathering, when cargo returns, or only from designated sources. Arrange suitable returns within the event window if that is the rule; do not buy unrelated upgrades for gathering points.
+
+**Legendary Advent:** inspect the current featured hero and available free attempts. Claim eligible free rewards; keep paid spins on hold until a named hero has a useful permanent job and an affordable complete acquisition plan. A menu entry alone does not establish its current costs or reward guarantees.
+
+**Join Now / community entries:** inspect the task and reward. Claim a straightforward free reward if eligible; external account linking, posting or joining a community is a separate choice, not required for this progression plan.
 
 ### Villager codes — use them on useful work
 
@@ -274,6 +312,25 @@ A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**,
 5. **Fuse** combines gems using the displayed recipe. Check inputs and output before consuming copies; useful coverage across items can be worth more than one higher gem.
 6. Rings are later optional choices. If owned, examine Daisy for Mulan or Clover for support, including every drawback. A penalty affecting normal attacks can weaken this team even when the ring is on a support.
 
+### Gear Materials Gathering — Armament Supplies
+
+This permanent activity is a way to seek gear materials. Its **Gather** button is separate from the forge; it does not mean a finished item is ready.
+
+1. Name the missing ingredient for one planned item, such as Iron Meteorite or the required blueprint.
+2. Open **Gather** and inspect the offered destination, reward description, travel time, required troops/load and any participation limit.
+3. Use an available economy team only when the expected materials are worth delaying its ordinary resource trip. Keep the main combat team available for an agreed call and keep the selected city purchase affordable.
+4. Collect the returned materials, then inspect the forge recipe again. A random blueprint icon does not guarantee a named Archer item, slot or rarity.
+
+**Finish line:** the chosen recipe has useful materials, or you decide that ordinary gathering is better value. Do not stop all four economy trips to farm unspecified gear rewards.
+
+### Hero Reset — keep the working teams
+
+A hero reset returns the hero to level 1 and removes the development described by the event. This is different from equipment Reset and from resetting only talents.
+
+The current event has **no reset use available**. Keep all five teams; do not plan a reset to fund Town Center construction or to replace an Epic solely for rarity.
+
+If a future use becomes available, compare the full confirmation first: hero level, talents and skill development are affected, while hero advancement and awakening progress are retained under the displayed rules. Awakening-skill development is handled separately. Do not assume hero-star medals, equipment or every resource category will be refunded. Choose a useful replacement and enough development to restore the team before resetting anyone.
+
 ### Reserves — when to build another hero
 
 Gao Meng and Axel remain unused developed options. The newly owned legendaries and other reserves are available choices, not a reason to rearrange the five teams now.
@@ -311,6 +368,73 @@ Keep any confirmed ownership-only development benefit separate from march skills
 
 Purification Mission is an activated, limited-duration skill for qualifying structure rallies, not a permanent personal bonus. Let leadership confirm target eligibility and activation time; do not assume it applies to every boss or city.
 
+### Trojan Turmoil — prepare for the scheduled alliance event
+
+**Next scheduled start: December 24 at 19:00 UTC**, with rounds at **19:00, 19:10 and 19:20 UTC**. Confirm the current event panel and MajorLeague’s call before committing; the event schedule can be edited by leadership.
+
+1. Confirm your role, rally leader, requested class/tier and travel time to the Supply Depot area. Request the current location from the event/map rather than relying on an old pin.
+2. Bring **Mulan → Josephine → Attila with Advanced Archers** for an eligible Archer call. Use another intact team only when its class and strength suit the requested target.
+3. Join the designated rallies. Check each target’s class and weaknesses; do not assume the same matchup is best in every round. Stay available for the next ten-minute round rather than sending the team on a long trip between rounds.
+4. Check stamina and loss rules in the event. This event is described as stamina-free, but that does not establish zero wounds or losses. Keep healing affordable and follow withdrawal instructions.
+5. Claim earned personal/alliance rewards and review the report. Grand Blueprints are for War Hall development; they are not ordinary hero-equipment blueprints.
+
+**Budget:** participation with the army you already use and affordable recovery. No new hero, mass training, coin purchase or five-army rebuild is required for this call.
+
+### Fallen Frontier — prepare during the preview
+
+Fallen Frontier involves alliance territory, tribal enemies and their towers. **The current panel is a preview**, so its countdown is not proof that a battle has opened.
+
+1. Open **How to Play** for the actual start, difficulty, loss rules and participation/reward requirements. Confirm the alliance’s chosen time and meeting point.
+2. When active, follow the marked tribal nomad/tower targets near alliance territory. Coordinate targets with the group; difficulty and completion performance affect the event’s reward system.
+3. Use the main Archers for suitable calls, keep healthy troops and healing available, and avoid attacking a tower independently merely because it appears.
+4. Claim earned rewards after the event. Previewed medals, books and cards are not current inventory.
+
+**Hold:** extra stamina items, speedups, troop purchases or a special team until the actual rules and attainable reward justify their cost. Do not infer a new season from this preview.
+
+### Marauder Hunt — the displayed combat round has ended
+
+The panel explicitly says **This event has ended**. Treat that status as the combat instruction even if a broader countdown remains.
+
+1. Check ranking/reward mail for earned claims. A green check does not prove all rewards were collected.
+2. Wait for leadership to announce another opening. Officers choose the difficulty and coordinate defense when the event is available; read the current trait descriptions before preparing.
+3. For the next run, confirm which citadels need defense/reinforcement and the required arrival/withdrawal instructions. Use eligible established teams; do not turn the ended round into a reason for more training now.
+4. During a future run, watch attacks and the actual defense reports. Help the assigned target and stop when the event/rules require it; do not assume offline defense, casualties or automatic behavior from another event.
+
+### Rally against Tribes — check remaining rewards before more stamina
+
+Use **Go** to find the event’s eligible target. Ordinary tribe XP farming and multi-team direct attacks are not automatically the same as a qualifying alliance rally.
+
+1. Check whether this round is still open and which reward counters remain available. The resource rows are already checked; remaining skill-point eligibility needs the current display.
+2. Join the alliance’s suitable rally with the requested class/tier. Check travel and stamina cost before launch.
+3. Judge the next attack by its useful remaining reward, stamina and healing cost. A higher enemy level is not worthwhile if it creates an unaffordable recovery bill.
+4. Check mail for delivered rewards. Checked damage milestones are not a reason to repeat the same work or buy more stamina just for ranking.
+
+### Supplies Bounty — keep production running
+
+This mode combines a challenge ladder with a reward-production timer. The challenge number and production level can differ: a selected higher challenge is not yet a win.
+
+1. Collect finished production rewards when available. If the panel still says **Producing rewards**, let the timer run and follow the next claim/start prompt when ready.
+2. For the next challenge, inspect enemy class/tier, travel/deployment requirements and the current loss rules. Use the main developed team for a suitable attempt; do not infer difficulty from the number alone.
+3. Open **Assistance** to see what help the mode permits. Its meter is not a pool of city soldiers, and it does not prove that every challenge is free or safe.
+4. Try one affordable challenge, review the result and return to gathering. If it fails, use permitted assistance or a relevant improvement before repeating.
+5. Continue production at the useful level already achieved while higher challenges wait. Do not spend coins to rush its reward timer.
+
+### City Clash — follow alliance diplomacy
+
+City Clash concerns control of the selected city/capital. The displayed weekly time is **Saturday 11:00 UTC**; confirm the actual city, upcoming date, access rules and battle window in the current panel.
+
+1. Ask MajorLeague whether it is attacking, defending, supporting an ally or staying out. A city visible in the selector is not an approved target.
+2. Read **Governance Information** for that selected city. Its City Administrator is not automatically the administrator of your alliance’s other city or your own title assignment.
+3. Join only the assigned rally/reinforcement/field task with the requested troops. Keep healing resources and appropriate protection/relocation items ready if leadership calls for them.
+4. Report your availability and withdraw on instruction. Do not solo-attack the capital or assume capture/holding rewards before the rules and outcome establish them.
+
+### Alliance Glory — choose a task you can finish
+
+1. Open the current task list, duration, attempts and scoring rules. Accept a useful task before the counted action if that is required.
+2. Prefer gathering, helps, donations or the mine/range/research work already in your plan when eligible.
+3. Choose the reward you can reach with those actions. A higher-rarity task is not better if its cost or deadline makes it unrealistic.
+4. Claim completed tasks and rewards. Skip purchase tasks and unwanted upgrades; keep recovery and the selected city purchase funded.
+
 ### Your Legion Leader role
 
 Legion Leader is a **city position**, separate from your Elite Ally alliance rank. Its loss-prevention benefit is not a shield and does not establish command permissions.
@@ -337,16 +461,59 @@ PvE means game-controlled enemies. Each mode has its own lineup and rules; world
 6. Use a control card manually if auto wastes it, but read its current target rules. Use an imprisonment card only when available and suitable.
 7. If a team is still too weak, improve one relevant signature, talent, spare equipment piece or hero level. Keep its gathering role intact. Claim available idle rewards within the mode’s storage limit.
 
-Stage 194 is the next available stage in the saved plan; its completion is unconfirmed. Check the current stage before repeating it. Progress is measured by a new clear or a specific weakness identified, not by buying every hero an upgrade.
+Stage 269 is now available; stage 270 is locked, and a stage-269 clear is not yet confirmed. Check the current stage before repeating it. Progress is measured by a new clear or a specific weakness identified, not by buying every hero an upgrade.
+
+### Military Exercise — clear the branching stage
+
+**Current goal: Stage 5, Training for War.** Its map offers different fights, Hero Assist and later recovery/bonus points. “Units for this stage” is the mode’s available force, not your city’s troop inventory.
+
+1. Open **Edit** and check the allowed formations. Start with the developed Mulan-led Archer team. **Lineup Sync Enabled** means you should read what the mode synchronizes before editing; do not assume world heroes, skills or equipment can be rearranged without consequences.
+2. Visit an available **Hero Assist** point and read its loan options, cost and limits. Use a strong compatible ally assist when permitted. A mode-provided assist is not an instruction to dismantle your five world teams or borrow their gear.
+3. Compare reachable enemy classes before choosing a path. Favor manageable fights and useful recovery points; unlock later hexes by completing the required route.
+4. Read each supply/healing or bonus tile before choosing it. Preserve enough stage units for the final fight rather than taking every optional battle.
+5. At a failure, adjust the path, allowed assists, positioning or manual timing. Check the reset button’s effect and cost before using it. Do not buy city soldiers just because this stage’s force is reduced.
+6. Claim available reward production and stage rewards. Check the store for a useful skill-scroll or healing-speedup purchase using its own currency and current quote; do not assume every price from another mode applies.
+
+**Finish line:** complete Stage 5 and unlock the next stage, or identify a specific route/lineup problem. There is no verified automatic clear build for this stage in the current plan.
+
+### Apex Arena — use available attempts, not paid rank chasing
+
+Apex Arena matches your prepared teams against another player’s lineup. **Battle clarions** are its attempt resource; use naturally available attempts and watch the displayed recovery timer.
+
+1. Open **Lineups** and check the permitted team count and attack/defense settings. Use the developed complete teams, starting with the main Archers, Cavalry, Swordsmen and Derrick’s Archers where the mode allows them. Do not assume five world slots means five Arena slots.
+2. Review an opponent’s troops and placement. Choose a realistically beatable matchup, use class counters and protect the main damage team. Opponent power is a clue, not a guaranteed result.
+3. Spend available attempts during convenient sessions. Avoid letting them sit full for long periods; no fixed “six free tries” rule replaces the current clarion display.
+4. Review a loss before another challenge. Change a relevant allowed position or target choice; preserve the world teams and their useful skills.
+5. Open **Rewards** and the store before settlement. Claim what you earn and compare a useful active-hero medal/material purchase. Do not buy attempts solely to force a top-rank finish or spend the Empire Coin reserve.
+
+**Finish line:** useful participation rewards collected with no extra coin spending. This is a separate mode, not evidence of a better world-PvP lineup.
+
+### Battlefield Survivor — Death Desert progression
+
+**Next stage: 2-3.** Stage 2-2 has three stars; 2-1 still has a star to improve later. Read each stage’s star conditions before retrying for full completion.
+
+1. Enter 2-3 and read its objective. Move through safe openings, collect XP pickups when safe and avoid getting surrounded. Defeating enemies and surviving the required objective matter more than chasing every pickup.
+2. Build around the useful abilities actually offered. For crowd control, **Military Domain** can be a starting candidate if available; compare its close-range area damage with another offered skill suited to enemies you cannot safely approach.
+3. Upgrade a small number of useful abilities rather than taking unrelated effects without a plan. Choose movement/recovery when survival is the problem, or more effective damage when the boss outlasts the timer.
+4. Read evolution requirements in the mode before choosing a needed passive. **Evolution** is a stronger in-run ability form, not a world hero’s medal/star advancement. Do not assume an ability combination is owned or an exact recipe is universal.
+5. Use **Talents** for a useful permanent mode improvement after reading the current cost. Open **Gallery** for its actual unlock/achievement conditions; do not infer what a counter means from its icon alone.
+6. Collect the reward chest regularly. After 2-3, check whether 2-4 unlocks. Return to the missing 2-1 star when its condition is attainable; inspect Challenge Mode’s own rules before treating it as the same difficulty.
+
+**Finish line:** a new stage/star or useful reward, with a clear change after a failure. World troop training or a new Legendary hero is not a demonstrated solution to this movement-and-ability mode.
+
+### Story — Chapter 2: Stranger & Ally
+
+1. Open **Go** and read the actual current quest. The chapter description is story context, not an instruction to spend on a particular hero.
+2. Complete the requested useful fight, exploration or development step if affordable. When it overlaps the Town Center/research plan, let one action serve both goals.
+3. Claim completed task/chapter rewards. The chapter’s pictured card, coins and XP books are previews until earned; inspect an unidentified card before assigning it a hero or skill reward.
+4. If a requirement conflicts with the main plan, compare its unlock/reward against what it delays. Avoid coin purchases merely to advance dialogue.
 
 ### Bloodnight Assault and other modes
 
-- **Bloodnight Assault:** use Mulan, Josephine and Joan as the starting eligible defense grid. For the saved stage-6 problem, try a deliberate placement/timing change. Its defense grid is separate from world marches and Walls Garrison.
+- **Bloodnight Assault:** use Mulan, Josephine and Joan as the starting eligible defense grid. For the saved stage-6 problem, try a deliberate placement/timing change. Its grid is separate from world marches and Walls Garrison, the city-defense assignment.
 - **Lost Borderland:** collect useful mode buffs before harder fights. A buff is a temporary beneficial effect; check its duration and scope.
-- **Battlefield Survivor:** prioritize movement and useful ability choices. Keep its rules separate from ordinary marches.
-- **Arena / Military Exercise:** use offered free attempts. Avoid routine Empire Coin retries.
 
-After a few purposeful failed changes, stop and identify what improvement could help. Do not buy troop promotions for a mode until its own rules show that those troops matter.
+After a few purposeful failed changes, stop and identify what improvement could help. Each mode’s allowed roster, rewards and loss rules control its plan.
 
 ### Tribes — earn XP without costly losses
 
@@ -396,5 +563,6 @@ Keep using the plan. A text update is enough for ordinary completions; open or s
 |Gem project|Blacksmith 18 requirements, chosen item socket and compatible gem.|Price all requirements, not just the gem.|
 |Paid Joan gear replacement|Same-march Bonuses comparison with an owned spare defense piece.|Resolve her mixed-specialty gear effect before buying.|
 |VIP purchase|Current benefits and full cost while preserving 6,000 coins.|Buy a useful milestone, not an expensive partial step.|
-|Season spending|Server notice and expiry/reset rules.|Set a real deadline and eligible goal.|
+|Event or season spending|Current event rules/rewards or server season notice and expiry/reset rules.|Set a real deadline and eligible goal.|
+|Event details not yet opened|Fallen Frontier How to Play, material-gathering destination/rewards, Arena lineups, shop lower rows and reset/assist rules.|Avoid spending against an assumed rule.|
 |Repeated mode failure|Current stage, allowed lineup, cards and first failure point.|Choose a relevant change before spending.|

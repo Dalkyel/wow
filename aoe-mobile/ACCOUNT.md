@@ -11,7 +11,7 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Alliance membership / contributions|Elite Ally, rank III; 1.1M Contributions, rounded; City Position: Legion Leader|
 |Alliance size / land|57 members in online denominator; 3/57 online at observation; current member cap and Land Power unrefreshed; English language last recorded|
 |Town Center|22 complete; TC 23 preview: Archery Range 22 remains unmet; Walls 22 gate satisfied|
-|Power|2,750,534; current component breakdown unrefreshed|
+|Power|2,802,929; displayed in Apex Arena personal row; current component breakdown unrefreshed|
 |VIP / XP|7 current; VIP XP 90K/165K displayed; 75,000 XP gap; current purchase quote unrefreshed; no purchase confirmed|
 |Empire Coins / VIP purchase currency|Latest silver currency balance 57,005; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 51,005 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
 |Marches / heroes|5 formation slots unlocked; four established teams last observed gathering; fifth editor selects Léo/Thanius/Wu Wei; save/dispatch unconfirmed|
@@ -208,7 +208,7 @@ TC capacity component remains 20K, separate from whole-march capacities. These f
 
 ## Power and city-size goals
 
-Current total power **2,750,534**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
+Current total power **2,802,929**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
 
 |City defense statistic|Current value|
 |---|---:|
@@ -345,7 +345,7 @@ Mulan leads Josephine/Attila in the confirmed gathering Archer march; current ed
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
 |Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Last Bloodnight defense selection: Mulan, Josephine and Joan; mode selection is not reopened after the main-march level updates. Darius 25, King Derrick 25, Axel 15 and Leonidas I 1 are also visibly offered without lock overlays. These are offered options, not newly acquired heroes. This is a separate defense grid, not the normal march’s third hero slot.|
-|Island Tactics|Stage 194 available; 195 locked; income 2,002/hour; reward accumulator 03:30:34|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Stage 194 victory/defeat and exact previous clear are not directly shown. Enemy lineup, cards, saved lineup, imported stats and failure condition remain unrefreshed.|
+|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour; reward accumulator 00:16:01|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Stage 269 victory/defeat and exact previous clear are not directly shown. Enemy lineup, cards, saved lineup, imported stats and failure condition remain unrefreshed.|
 
 Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island’s three-formation format is user-reported; the actual selected heroes and cards remain unrecorded.
 
@@ -713,3 +713,28 @@ City title Legion Leader and alliance rank Elite Ally III are separately observe
 ## Fifth formation editor
 
 Léo → Thanius → Wu Wei, all level 30, selected in slot 5 with Skilled Pikemen III. Units 27,769/38,600; troop power 252,194; load 2,395,077; siege 133 Max; gathering bonus 44%; formation matching 90% Epic. Auto Activate and Auto Replenish are checked. Commander strip names Seasoned Warrior, Undefeated Array and Wide Arc. Save is gray and no gathering target/status appears: selection is direct, save/dispatch remains unconfirmed. Train More Units warning does not quantify a global shortage or justify filling unused gathering capacity. No new whole-account troop total, returned cargo, item stock or learned gathering skill is inferred. Léo one full star and Wu Wei one full star are clear; Thanius’s completed star count remains unconfirmed from partial gold progress. Roster remains 36 owned: 15 selected formation heroes, two developed unused reserves (Gao/Axel), nineteen unlevelled reserves.
+
+## Current event and mode panels
+
+Capture date/client build unshown. Saved countdowns are observations, not live deadlines; no timer completion or reward collection is inferred.
+
+|Event / mode|Current displayed state|Limits / next check|
+|---|---|---|
+|Marauder Hunt|Difficulty 1 checked; personal counter 2,121, alliance counter 47,917; header ends in 2d 01:55:28, but explicit status says event ended.|Treat combat round as ended; header may refer to broader window/settlement, exact meaning unknown. Rewards and next launch unshown. Trait tooltips unopened.|
+|Fallen Frontier|Preview only, window 2026-12-22 00:02:00 to 2026-12-23 00:02:00 UTC; Coming Soon 01:57:25.|Preview window is not a confirmed battle schedule. How to Play and actual launch/rules unopened. Reward preview not owned.|
+|Rally against Tribes|Level 8; damage 3.54M; visible thresholds 330K, 650K, 1.3M and 2.6M checked. Four resource reward rows each 30/30 checked; skill-point reward counter 1,600/3,250. Ends 00:55:22; rewards sent by mail.|Counters are event rewards, not inventory; receipt/claims unconfirmed. Check remaining eligibility rather than assuming old daily cap.|
+|Supplies Bounty|Reward production level 27, producing 10:27:06; level 28 selected for challenge, 29 locked. Assistance 1,000/1,000. Enemy display tier III 52,400×2, Archer/Sword icons.|Production is not ready to collect; level 28 success unconfirmed. Assistance is mode-specific, not city troop inventory. Current reset/cost rules unshown.|
+|Trojan Turmoil|Explicit next start 2026-12-24 19:00:00 UTC; waves 19:00, 19:10, 19:20. Supply Depot (1287,611), displayed 1d 20:55:12. Earlier December 12 header is not next start.|Reward previews only; exact casualty/attempt rules and current rally assignments unshown.|
+|City Clash|Sat. 11:00 UTC; selected North Kingsland / Capital–City of Sapphire level 9; City Administrator MindfulOne.|This selected capital office is separate from MajorLeague's earlier city positions. No new Dalkyel appointment or battle authorization. Specific next calendar date and rules unshown.|
+|Wishing Card|Gem Chest selected grand prize; 15-card board, four flipped/checked, Available 0; cumulative total 4. Ends 13d 01:54:59; Switch and Lucky Blessings available as controls.|Flipped rewards not added to current stock; Switch effect on progress and blessing rules unopened. Historical fixed Legendary Skill Scroll prize does not override this client.|
+|Hero Reset|Remaining Resets 0; ends 1d 01:54:54. Description resets hero to level 1, talents/customizable unlock status/skill levels and skill ranks; development resources returned. Hero advancement and awakening progress retained; awakening-skill level/rank reset and their development refunded.|No reset available or executed in these panels. Cost and exact confirmation refund not shown; no hero-star/medal refund inferred.|
+|Gleaming Store|Separate gold event currency 1.1K rounded; remaining store timer 5d 01:54:43. 1,000 silver-coin reward costs 10 tokens, limit 1/1; each 60-minute building/research/training/forging speedup costs 1, each limit 5/5; 100K resource chest costs 1, limit 100/100.|Bottom XP/skill/medal costs clipped, no invented quote. Confirm silver reward's item label and resource-chest output. No purchase, refresh cadence, carryover or expiry conversion inferred.|
+|Recruit & Win Rewards|Event-card-pool recruits 147. Visible targets 180, 300, 400; ends 11d 01:54:36.|Next gap 33; further gaps 153/253. Not a universal Tavern recruit counter. No current tickets, purchase costs or guaranteed hero.|
+|Gear Materials Gathering / Armament Supplies|Permanently Available; Gather button, meteorite and blue/purple unidentified blueprint reward icons.|No amount, exact node rules, load, duration, safe access, guaranteed slot/item or collection shown.|
+|Battlefield Survivor|II Death Desert; 2-1 two stars; 2-2 three stars/check; 2-3 available zero stars, 2-4 locked. Currency 610; unlabelled star counter 0/11 and right counter 0/5,000. Reward timer 00:15:37; Challenge Mode visible, badge II selected and III locked.|Do not sum 0/11 with map stars or infer achievement/evolution rules. Talents, Gallery and selected run skills unopened.|
+|Story|Chapter 2: Stranger & Ally in progress; Go available. Rewards preview one gold/purple card, 100 silver coin, two 10K books.|Exact quest and card label unopened; previews not claimed inventory or hero ownership.|
+|Apex Arena|Rank 105, rating 1,036; clarions 2/10, restores in 2h; settlement 5d 01:17:45; Dalkyel displayed power 2,802,929.|Current lineups/reward table/store unshown. No fixed daily quota or direct equivalence to world combat rules inferred.|
+|Military Exercise|Stage 5/50, Training for War; units for stage 142,500/142,500; currency 1.28K; Lineup Sync Enabled; Mulan-led Archers IV 51,800 visible; Warm-up Battle and Hero Assist accessible; reward timer 01:47:40.|Unit pool is stage-specific, not city stock or confirmed deaths. Full team, assist cap, reset consequence and stat carryover unshown; no stage clear inferred.|
+|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour, accumulator 00:16:01.|Stage 269 clear and exact saved teams/cards unconfirmed; no stage 269 outcome recorded.|
+
+Legendary Advent, Alliance Glory, Bumper Crop, Join Now and Account entries are menu-visible only. Their current featured hero, tasks, quotas, deadlines and reward details are unrefreshed. Do not infer a season change from these event panels. City/research/gear completions, coins, bank, skill points, item stocks and world troop allocations retain separate observations; current spending/recovery affordability is not refreshed by these rewards previews.

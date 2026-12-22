@@ -113,3 +113,11 @@ More soldiers can carry more; they do not automatically gather faster. A nearly 
 2. For Town Center 23, finish paid Range 19, then missing matching Gold Mine/Archery Range levels 20, 21 and 22. Skip the satisfied Walls/Tavern branch.
 3. Add all unpaid steps, Town Center’s own bill and healing needs. Count shared requirements and choice chests once.
 4. Use speedups on the requirement actually delaying useful progress. Upgrade one qualifying resource building when the game requires one, rather than every copy.
+
+## Turn event visits into a short routine
+
+1. Check free claims first: Wishing Card chances, earned milestones, event mail and completed reward production.
+2. Open each event’s information button for what actually scores. “Recruit” can mean one named pool; “gather” can mean a designated point or cargo returned during the window.
+3. Check mode-specific controls before spending: Arena clarions, Military Exercise Hero Assist and Survivor talents each follow different rules.
+4. Prepare for the scheduled Trojan rounds with the alliance. Read the active target every round instead of assuming the same troop counter always applies.
+5. Return to normal gathering and the mine/range chain afterward. A preview or ended round is a reason to check rules/rewards, not to buy more troops or draws.

@@ -256,3 +256,5 @@ Justinian the Great is an owned unassigned reserve with all four gear slots empt
 Harald III, Yi Seong-gye, Gatos and Clyde each have four empty gear slots. No equipment collection, enhancement or Joan comparison is confirmed; forge is occupied with unidentified output.
 
 The level-30 fifth editor selects Léo/Thanius/Wu Wei; their current gear is unrefreshed. Use useful spare compatible pieces, preserve active assignments, and avoid a full-set purchase solely for gathering.
+
+Armament Supplies / Gear Materials Gathering is directly available as a permanent activity. The Gather destination and reward details are unopened: do not assign guaranteed blueprint slot, item, count or node level. Compare a useful material trip with the next city-resource need; preserve all five teams and owned gear.

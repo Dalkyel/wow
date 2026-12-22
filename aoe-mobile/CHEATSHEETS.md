@@ -195,6 +195,34 @@ Read availability and the current worker rules in the game. Workers in a cooling
 
 Use current announcements rather than old dates. Alliance Coins, Honor/Contribution, Merits and event points have different earning/spending rules.
 
+## Events and modes — choose a useful activity
+
+Use the event’s current status and rules. A reward preview is not an owned item, and a countdown saved in this guide is not live.
+
+|Activity|Status / next action|Where to read the steps|
+|---|---|---|
+|Trojan Turmoil|Prepare for December 24, 19:00 UTC; confirm MajorLeague’s call and three rounds.|Alliance in Progression guide.|
+|Fallen Frontier|Preview: open How to Play and confirm actual launch before spending.|Alliance.|
+|Marauder Hunt|Combat round says ended; check earned rewards and wait for the next leadership call.|Alliance.|
+|Rally against Tribes|Check whether the round is still open and rewards remain before spending more stamina.|Alliance.|
+|Supplies Bounty|Let current production finish; collect when ready and try an affordable next challenge.|Alliance.|
+|City Clash|Saturday 11:00 UTC is displayed; confirm selected city, upcoming date and alliance role.|Alliance.|
+|Alliance Glory|Choose an achievable task that matches planned gathering, research or building work.|Alliance.|
+|Wishing Card|Use available free daily flips; inspect the selected Gem Chest and Switch rules.|Economy development.|
+|Gleaming Store|Inspect the silver-coin offer, then useful building/research speedups using event tokens.|Economy development.|
+|Recruit & Win Rewards|Use qualifying free event-pool attempts toward the next reachable milestone.|Economy development.|
+|Bumper Crop|Read which gathering action scores and use existing economy trips.|Economy development.|
+|Legendary Advent|Check current hero/free rewards; paid spins remain on hold.|Economy development.|
+|Hero Reset|No reset use available; keep the five working teams.|Heroes development.|
+|Gear Materials Gathering|Inspect Gather destination/rewards for one useful forge ingredient; compare with ordinary gathering.|Heroes development.|
+|Battlefield Survivor|Try Death Desert 2-3; use movement and a focused ability plan.|PvE.|
+|Story|Use Go in Stranger & Ally, complete the actual quest and claim earned rewards.|PvE.|
+|Apex Arena|Use naturally available clarions on suitable opponents; inspect lineups and rewards.|PvE.|
+|Military Exercise|Work through Stage 5 using permitted Hero Assist, manageable fights and recovery points.|PvE.|
+|Island Tactics|Try stage 269; keep whole teams and adjust placement/cards at a failure.|PvE.|
+
+Town Center 23 remains the main resource goal. Free claims, mode attempts and ordinary participation can run alongside it; extra paid draws, ranking pushes or troop losses need a separate cost comparison.
+
 ## PvE and season decisions
 
 |Situation|Next action|
