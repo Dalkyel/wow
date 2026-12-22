@@ -10,13 +10,13 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Alliance / region|[FLG] MajorLeague / Kyuno; leader Ponylover69|
 |Alliance membership / contributions|Elite Ally, rank III; 1.1M Contributions, rounded; City Position: Legion Leader|
 |Alliance size / land|57 members in online denominator; 3/57 online at observation; current member cap and Land Power unrefreshed; English language last recorded|
-|Town Center|22 complete; TC 23 preview requires Walls 22 and Archery Range 22|
-|Power|2.39M, rounded; current component breakdown unrefreshed|
+|Town Center|22 complete; TC 23 preview: Archery Range 22 remains unmet; Walls 22 gate satisfied|
+|Power|2,750,534; current component breakdown unrefreshed|
 |VIP / XP|7 current; VIP XP 90K/165K displayed; 75,000 XP gap; current purchase quote unrefreshed; no purchase confirmed|
-|Empire Coins / VIP purchase currency|Latest silver currency balance 41,255; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 35,255 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
-|Marches / heroes|4 formation slots; all four established teams gathering; no fifth slot shown|
-|Stamina / merits|6/100 natural stamina; Merits 499; item stamina balance unrefreshed|
-|Banked wood / food / stone / gold|7.87K / 7.46K / 1.68M / 9.75K, rounded header values; current items and chests unrefreshed|
+|Empire Coins / VIP purchase currency|Latest silver currency balance 57,005; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 51,005 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
+|Marches / heroes|5 formation slots unlocked; four established teams last observed gathering; fifth editor selects Léo/Thanius/Wu Wei; save/dispatch unconfirmed|
+|Stamina / merits|18/100 natural stamina; Merits 510; item stamina balance unrefreshed|
+|Banked wood / food / stone / gold|47.3K / 26.1K / 979K / 19.8K, rounded header values; current items and chests unrefreshed|
 |Shared skill points|166K, rounded|
 |Warehouse protection / exposed balances|Unconfirmed|
 
@@ -26,43 +26,45 @@ Open-bank balances are refreshed. Fixed items, shared choice chests and speedups
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Archery Range 13 → 14|Paid/running|04:42:19|4/14|
-|Tavern 21 → 22|Paid/running|1d 19:06:31|4/14|
-|University 19 → 20|Paid/running|07:02:33|14/14|
-|Swordsmen’s Attack 2 rank 2 → 3|Paid/running|20:07:44|4/14 in queue view; later help count unshown|
-|Skilled Swordsmen III|Training; quantity unshown|02:45:42|Not shown|
-|Skilled Cavalry III|Training; quantity unshown|04:00:48|Not shown|
-|Advanced Archers IV|Training; quantity unshown|04:55:48|Not shown|
-|Pikemen training|Idle|None|Not applicable|
-|Forge|0/1 occupied; idle|None|Not applicable|
+|Archery Range 18 → 19|Paid/running|15:51:22|6/14|
+|Blacksmith 16 → 17|Paid/running|06:16:27|8/14|
+|Embassy 18 → 19|Paid/running|21:38:10|6/14|
+|University research|0/1 occupied; idle|None|Not applicable|
+|Advanced Swordsmen IV|Training; quantity unshown|03:10:56|Not shown|
+|Advanced Pikemen IV|Training; quantity unshown|03:44:33|Not shown|
+|Advanced Cavalry IV|Training; quantity unshown|05:01:14|Not shown|
+|Advanced Archers IV|Training; quantity unshown|03:34:02|Not shown|
+|Forge|1/1 occupied; output unidentified|Total Time 27:23:36 displayed|Not shown|
 
-Construction 3/3, research 1/1, training 3/4 occupied. All running bills are paid. Timers do not establish completion or remaining speedup stock. Earlier Market/Tavern research jobs are superseded by direct completed milestones; Watch Tower exact level is unrefreshed, with no current running Watch Tower job.
+Construction 3/3 and training 4/4 occupied. All running resource bills are paid. Forge output, rarity, recipe count, material use and recipient are unshown; a question-mark thumbnail does not identify the piece. No forge completion/equipping is inferred. Earlier Sword research and all Advanced/Deployable Troops 2 unlocks are now complete. University 20’s earlier job is no longer in the active construction list; exact current University level is unrefreshed rather than inferred from elapsed time.
 
 ## Next construction requirements
 
 |Target|Required path|Town Center-only cost|State|
 |---|---|---|---|
-|TC 22|Complete; Walls 21 directly visible, Market at least 21 from completed gate|Already paid|Complete|
-|TC 23|Paid Archery Range 14 → missing Gold Mine gates and Archery Range 15–22; paid Tavern 22 → Walls 22|10M each wood, food, stone, gold; prerequisites and recovery extra|Preview only; not started|
+|TC 22|Complete|Already paid|Complete|
+|TC 23|Collect paid Archery Range 19; Gold Mine 20 → Range 20; Mine 21 → Range 21; Mine 22 → Range 22; skip any newly completed gates|10M each wood, food, stone, gold; remaining prerequisite costs and recovery extra|Preview only; not started|
 
-Current Walls 21, Archery Range 13, Tavern 21 and University 19; Archery Range 14, Tavern 22 and University 20 are running, not complete. Market at least 21 and Warehouse at least 21 follow completed TC 22 and researched Market dependencies; exact current levels not reopened. Hospital at least 20, House at least 20 from the paid University 20 researched gate, Embassy at least 18 remain lower bounds. Blacksmith exact level remains unconfirmed below 18.
+Current Archery Range 18, Gold Mine 19, Blacksmith 16 and Embassy 18 are directly shown. Range 19, Blacksmith 17 and Embassy 19 are paid/running. The TC 23 panel now shows only Archery Range as unmet; Walls 22 is a satisfied gate, not an exact newly opened Walls level. Tavern at least 22 follows its researched Walls dependency; prior Tavern 22 job is excluded from new work. Market/Warehouse at least 21 and Hospital at least 20 retain gate-derived bounds. University exact level is not refreshed; last directly 19 with its prior level-20 job no longer active. House at least 20 retains the prior paid-University gate lower bound.
 
-Community building tables list Archery Range targets requiring same-level Gold Mine; inspect that mine’s current level and all missing upgrades through 22, then corresponding Archery Range levels. Gold Mine’s corresponding TC gates through 22 are satisfied; confirm client gates before budget allocation. Running Archery Range 14 suggests a qualifying Gold Mine at least 14 under that rule, not a direct mine panel. Tavern 22 is paid; after collection Walls 21 → 22 is a new bill. Exclude all paid steps, deduplicate shared dependencies, and do not assume every resource-building copy needs upgrading.
+Gold Mine 19’s gate for the current Range 19 job is met directly. For Range 20–22, include corresponding Gold Mine steps and their already-satisfied TC requirements; verify live quotes and skip satisfied gates. No universal upgrade of every mine copy is required. The running Range 19 panel lists 1.2M each resource, already paid; do not budget that 4.8M again.
 
-TC capacity component 20K current → 22K prospective, TC building power 283,280 → 365,613. No TC 23 start or new Governor total is inferred. Prioritize required fifth-march research gates and recovery before optional TC 23 acceleration; full remaining route affordability is unknown.
+Range contribution preview: All Unit Types’ Training Speed 8.5% → 9%, Archer Training Capacity 850 → 900, building power29,632 → 38,833. These are building effects, not whole-account aggregates, and level19 is not complete. TC capacity component20K → 22K and building power283,280 → 365,613 remain TC23 preview effects. Full unpaid route affordability is unknown until item stocks, remaining quotes and recovery are checked.
+
+Blacksmith 17 is paid; gem access at18 remains incomplete. Inspect the level18 gate and quote before the next purchase. Embassy19 is useful paid work but not a missing TC23 direct gate.
 
 ## Production and resource stock
 
 |Resource|Current open bank, rounded|Last item stock, unrefreshed|Current combined fixed total|
 |---|---:|---:|---|
-|Wood|7.87K|4.23M|Unknown|
-|Food|7.46K|4.57M|Unknown|
-|Stone|1.68M|4.2M|Unknown|
-|Gold|9.75K|660K|Unknown|
+|Wood|47.3K|4.23M|Unknown|
+|Food|26.1K|4.57M|Unknown|
+|Stone|979K|4.2M|Unknown|
+|Gold|19.8K|660K|Unknown|
 |Custom Resource Chest|Separate shared pool|77.6M last observed, current unrefreshed|Unknown current shared value|
-|Stamina|6 natural|80 last observed, current unrefreshed|Unknown current total|
+|Stamina|18 natural|80 last observed, current unrefreshed|Unknown current total|
 
-Current bank supersedes prior rounded-subtraction estimates. Old combined fixed totals and hypothetical remaining-choice budgets are invalid after new purchases. Refresh item balances before claiming full fifth-march or TC 23 affordability. Do not count gathering cargo before return or allocate shared chests twice. No exact spending cause or item-use transaction is inferred.
+Current bank supersedes prior rounded-subtraction estimates. Old combined fixed totals and hypothetical remaining-choice budgets are invalid after new purchases. Refresh item balances before claiming fifth-team development or TC 23 affordability. Do not count gathering cargo before return or allocate shared chests twice. No exact spending cause or item-use transaction is inferred.
 
 ### Citadel production and world gathering
 
@@ -115,7 +117,7 @@ Building-production modifiers above are refreshed; building-speed and research-s
 |Healing|3d 14h 37m|5,197|
 |Forging|2d 21h 20m|4,160|
 
-Repeated rows count once. Stock is unrefreshed after intervening work; do not claim the saved balance remains available for the current Sword Attack 2 countdown. Check live stock/timer before acceleration. All category balances are separate; training, healing and forging cannot substitute for construction/research. Receive available help before acceleration. Keep universals for a justified remainder and price all unpaid Gold Mine/Archery Range/Walls steps plus TC 23 and recovery before major building acceleration.
+Repeated rows count once. Stock is unrefreshed after intervening work; do not claim the saved balance remains available for the any new research countdown. Check live stock/timer before acceleration. All category balances are separate; training, healing and forging cannot substitute for construction/research. Receive available help before acceleration. Keep universals for a justified remainder and price all unpaid Gold Mine/Archery Range/Walls steps plus TC 23 and recovery before major building acceleration.
 
 ## Villagers and codes
 
@@ -150,7 +152,7 @@ Medical Security is published and available to assign, not already activated. Fr
 
 ## Military research
 
-Military 28/71 counts nodes, not purchased ranks. Advanced Archers and Deployable Troops 1 are complete. Archer Defense 1 retains last directly observed 3/5; its completion is not inferred from the counter.
+Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployable Troops 1 are complete. Archer Defense 1 retains last directly observed 3/5; its completion is not inferred from the counter.
 
 |Technology|Current rank|
 |---|---|
@@ -164,15 +166,15 @@ Military 28/71 counts nodes, not purchased ranks. Advanced Archers and Deployabl
 |Swordsmen’s / Pikemen’s Health 1|3/5 each|
 |Cavalry’s Health 1|4/5|
 |Deployable Troops 1 / Advanced Archers|1/1 each, complete|
-|Swordsmen’s Attack 2|2/5; rank 3 paid/running|
+|Swordsmen’s Attack 2|3/5|
 |Pikemen’s Attack 2|3/5|
 |Cavalry’s Attack 2|3/5|
-|Advanced Swordsmen|0/1 locked while Sword Attack 2 rank 3 runs|
-|Advanced Pikemen / Cavalry|0/1 each, highlighted available; no completed unlock|
-|Deployable Troops 2|0/1 locked|
+|Advanced Swordsmen|1/1 complete|
+|Advanced Pikemen / Cavalry|1/1 each, complete|
+|Deployable Troops 2|1/1 complete; fifth slot unlocked|
 |Defense 2 branches|Last observed locked, 0/5; unrefreshed|
 
-Finish paid Sword Attack 2 rank 3, then unlock remaining Advanced classes and Deployable Troops 2; check remaining Archer Defense 1 separately. Pike/Cavalry Attack 2 rank-3 prerequisites are complete; no need to repurchase them. Technology-item balance shown is 0. Do not repeat completed Archer Attack 2, Health 1 or tier purchases.
+All four Advanced unlocks and Deployable Troops 2 are complete. Sword/Pike/Cavalry Attack 2 are3/5 and Archer Attack2 is5/5. University queue idle; check remaining Archer Defense 1 before choosing useful new research. No repeat fifth-slot unlock bills. Technology-item balance shown is 0. Do not repeat completed Archer Attack 2, Health 1 or tier purchases.
 
 ## Economy research
 
@@ -188,6 +190,7 @@ Whole-account total and current Citadel stock are unrefreshed. The last separate
 |2: Darius 41 → Narses 41 → Diao Chan 41|10,574/45,200|Skilled Cavalry III|205,224|94%|90% Epic|
 |3: Cleopatra 41 → Nino 41 → Joan 41|10,574/45,200|Skilled Swordsmen III|201,947|61%|40% Excellent|
 |4: Derrick 41 → Rani 41 → Kaso 41|8,812/45,200|Advanced Archers IV|155,308|61%|90% Epic|
+|5: Léo 30 → Thanius 30 → Wu Wei 30|27,769/38,600 selected in editor|Skilled Pikemen III|252,194|44%|90% Epic|
 
 |March|Load|Siege|Current target / status|
 |---|---:|---:|---|
@@ -195,16 +198,17 @@ Whole-account total and current Citadel stock are unrefreshed. The last separate
 |2|912,008|124 Max|Resource Point (1288,580); Gathering|
 |3|912,008|113 Max|Resource Point (1293,610); Gathering|
 |4|912,042|175 Max|Resource Point (1285,596); Gathering|
+|5|2,395,077|133 Max|Editor selected; save/dispatch unconfirmed|
 
 All four ordered teams remain intact and are gathering; main march is not full at combat capacity. The modest selected loads are gathering allocations, not evidence of troop shortage or a required full-capacity training bill. Auto Activate checked; gray Auto Replenish while deployed does not override user-confirmed automatic filling. Use normal editing/dispatch opportunities and the actual editor to prepare eligible healthy combat troops before an alliance call; no manual-filling priority or forced recall is prescribed.
 
-Selected deployed units sum 38,772: 17,624 Archers IV, 10,574 Cavalry III and 10,574 Swordsmen III. This is an editor-derived allocation total, not a refreshed whole-account inventory. No troop losses, new training transactions, healing, resource returns or combat damage superiority are inferred. Load is carrying capacity, not collected cargo. Main 180% Glorious is a displayed formation bonus, not a measured 180% damage gain or proof of a specific talent purchase. Current ranks of learned skills, cap/XP/individual capacity, new talent points/allocations, equipment and hospital occupancy are unrefreshed.
+The four last-observed deployed gathering teams sum 38,772: 17,624 Archers IV, 10,574 Cavalry III and 10,574 Swordsmen III. This is an editor-derived allocation total, not a refreshed whole-account inventory. No troop losses, new training transactions, healing, resource returns or combat damage superiority are inferred. Load is carrying capacity, not collected cargo. Main 180% Glorious is a displayed formation bonus, not a measured 180% damage gain or proof of a specific talent purchase. Current ranks of learned skills, cap/XP/individual capacity, new talent points/allocations, equipment and hospital occupancy are unrefreshed.
 
-TC capacity component remains 20K, separate from whole-march capacities. Research, construction, material stock, currency and fifth-march completion are not reopened by these formation views.
+TC capacity component remains 20K, separate from whole-march capacities. These formation allocations retain their last separate observations; five slots are unlocked; the fifth editor selects Léo/Thanius/Wu Wei with Skilled Pikemen. Save and dispatch remain unconfirmed. Research, construction and currency are refreshed in their sections.
 
 ## Power and city-size goals
 
-Current total power **2.39M, rounded**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
+Current total power **2,750,534**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
 
 |City defense statistic|Current value|
 |---|---:|
@@ -222,7 +226,7 @@ City Size objective panel is not reopened. Older Island objective counters are s
 
 ## Hero roster
 
-36 confirmed owned heroes: twelve in the four permanent marches, three developed unused reserves and twenty-one level-1 reserves. Seventeen prior reserves retain last-observed cap 90; four newly owned reserves directly show cap 95. All level-1 reserves show XP 0/500 and capacity 400 in their respective panels. Shared skill points are **166K**, rounded and counted once. Active heroes retain their last named formation observations; their current caps, XP and skill ranks are not refreshed by reserve panels. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. Locked skills are not active; complete stars remain separate from partial progress.
+36 confirmed owned heroes: fifteen selected across five formation editors, two developed unused reserves (Gao/Axel) and nineteen level-1 reserves. Fifteen prior unlevelled reserves retain last-observed cap 90; four newly owned reserves directly show cap 95. All level-1 reserves show XP 0/500 and capacity 400 in their respective panels. Shared skill points are **166K**, rounded and counted once. Active heroes retain their last named formation observations; their current caps, XP and skill ranks are not refreshed by reserve panels. Skill columns are commander / signature / equipped customizable slot 1 / slot 2. Locked skills are not active; complete stars remain separate from partial progress.
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
@@ -235,7 +239,7 @@ City Size objective panel is not reopened. Older Island objective counters are s
 |Cleopatra VII|Legendary|41|1; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry/Sword Tactician|
 |Narses|Epic|41|2; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry Warrior|
 |Nino|Epic|41|1|15 / 10 / 10 / locked|Sword Tactician|
-|Wu Wei|Epic|25|0; partial Rank I|15 / 4 / 4 / locked|Pike Warrior|
+|Wu Wei|Epic|30|1; further partial progress unquantified|Current ranks/slots unrefreshed|Pike Warrior|
 |Gao Meng|Epic|25|0; partial Rank I|15 / 1 / 2 / locked|Sword Warrior|
 |Axel|Epic|15|1|10 / 8 / locked / locked|Cavalry/Sword Marshal|
 |Tokugawa Ieyasu|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Sword Marshal|
@@ -245,7 +249,7 @@ City Size objective panel is not reopened. Older Island objective counters are s
 |Sejong the Great|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Cavalry Marshal|
 |Cui Ruyi|Epic|1|0; further partial progress unquantified|1 / 1 / locked / locked|Archer Warrior|
 |Kaso|Epic|41|1; further partial progress unquantified|15 / 10 / 10 / locked|Cavalry/Archer Warrior|
-|Léo|Epic|1|1; further partial progress unquantified|1 / 1 / locked / locked|Pike Marshal|
+|Léo|Epic|30|1; further partial progress unquantified|Current ranks/slots unrefreshed|Pike Marshal|
 |Diao Chan|Legendary|41|0; partial progress unquantified|15 / 10 / 10 / 10|Cavalry/Archer Tactician|
 |King Derrick|Legendary|41|1; further partial progress unquantified|15 / 10 / 10 / locked|Sword/Archer Warrior|
 |Leonidas I|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Pike Warrior|
@@ -255,7 +259,7 @@ City Size objective panel is not reopened. Older Island objective counters are s
 |Luki|Epic|1|0; further partial progress unquantified|1 / 1 / locked / locked|Archer Marshal|
 |Leon|Epic|1|0; further partial progress unquantified|1 / 1 / locked / locked|Archer Marshal|
 |Oda Nobunaga|Legendary|1|0; further partial progress unquantified|1 / 1 / locked / locked|Sword Marshal|
-|Thanius|Epic|1|0; further partial progress unquantified|1 / 1 / locked / locked|Pike Marshal|
+|Thanius|Epic|30|Completed stars unconfirmed; partial progress visible|Current ranks/slots unrefreshed|Pike Marshal|
 |Harald III|Legendary|1|0; partial progress unquantified|1 / 1 / locked / locked|Sword/Cavalry Warrior|
 |Yi Seong-gye|Legendary|1|0; partial progress unquantified|1 / 1 / locked / locked|Cavalry Marshal|
 |Gatos|Epic|1|0; partial progress unquantified|1 / 1 / locked / locked|Pike Tactician|
@@ -274,13 +278,13 @@ City Size objective panel is not reopened. Older Island objective counters are s
 |Cleopatra VII|Current XP unopened at level 41|Current individual capacity unopened|
 |Narses|Current XP unopened at level 41|Current individual capacity unopened|
 |Nino|Current XP unopened at level 41|Current individual capacity unopened|
-|Wu Wei|4,900/86,500|5,200|
+|Wu Wei / Léo / Thanius|Current XP unopened at level 30|Current individual capacities unopened|
 |Gao Meng|21,300/86,500|5,200|
 |Axel|4,000/40,500|3,200|
 |King Derrick|Current XP unopened at level 41|Current individual capacity unopened|
-|Twenty-one level-1 reserves|0/500 each; names and ranks in the reserve table below|400 each|
+|Nineteen level-1 reserves|0/500 each; names and ranks in the reserve table below|400 each|
 
-Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. No partner swap is recorded as completed. Check current march assignment, capacity and troop count before fighting or promoting.
+Individual capacity is not the complete march capacity. Recheck troop capacity after changing heroes. The fifth editor now selects Léo/Thanius/Wu Wei; existing four teams retain last assignments. Check current march assignment, capacity and troop count before fighting or promoting.
 
 ## Mulan’s current talent allocation
 
@@ -462,7 +466,7 @@ Darius leads Narses/Diao in the established gathering Cavalry march. Current dep
 
 ## VIP policy
 
-VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Current purchase currency is 41,255; preserving 6,000 leaves 35,255 above reserve. At the last observed 1:1 rate, full VIP 8 plus reserve requires 81,000, a further 39,745 assuming no free XP or other spending. Current full/Max quotes are unrefreshed; the older partial selection is not the new Max. No purchase or VIP 8 completion inferred. Keep saving and collect free VIP progress.
+VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Current purchase currency is 57,005; preserving 6,000 leaves 51,005 above reserve. At the last observed 1:1 rate, full VIP 8 plus reserve requires 81,000, a further 23,995 assuming no free XP or other spending. Current full/Max quotes are unrefreshed; the older partial selection is not the new Max. No purchase or VIP 8 completion inferred. Keep saving and collect free VIP progress.
 
 ## Four-march development policy
 
@@ -491,7 +495,7 @@ Current hero medal balance, next Advance quote and full remaining rank bill are 
 
 Talents are accessible but allocation, node names and blue-star balance are unshown. Inspect the connected tree before directing future points; no reset prescribed. Current next-level XP requirement unrefreshed; shared tome inventory unrefreshed. Shared skill points 166K. Keep Kaso third in permanent Derrick/Rani/Kaso Archers, retain Rapid Gathering and continue useful earned XP. Compare one useful Tempered Blade improvement for a recurring Island blocker against other team needs, checking actual effect/cost. Current deployment remains in the march table; no new dispatch or purchase established.
 
-Léo is 1/90, XP 0/500, capacity 400, skills 1/1/locked/locked, one completed star with partial Rank II, talents locked until 20 and empty gear. He remains an optional later gathering candidate; no new leveling or spending is inferred.
+Léo and Thanius are now level 30 and selected with Wu Wei in the fifth editor. Current individual XP, capacities, caps, equipped customizable skills, skill ranks, talents and gear are unrefreshed. Check Rapid Gathering before further skill spending; the level-25 checkpoint is complete. Save/dispatch is unconfirmed.
 
 ## Current alliance operation
 
@@ -503,7 +507,7 @@ Alliance chat reports the initial level-1 research pass complete and all four re
 
 ## Alliance standing and overview
 
-Dalkyel is an Elite Ally, rank III, with 1.1M rounded Contributions and 2.39M rounded roster power. The current City Position is Legion Leader, displaying PvP Loss Prevention +5%; duration, application formula and current combat effect are unshown. This is not a shield or a confirmed reduction to all wounds. These contributions are not an Empire Coin balance, Alliance Coin balance, Merits or a verified Honor score. No promotion time or automatic promotion threshold is established.
+Dalkyel is an Elite Ally, rank III, with 1.1M rounded Contributions and current Governor power recorded above. The current City Position is Legion Leader, displaying PvP Loss Prevention +5%; duration, application formula and current combat effect are unshown. This is not a shield or a confirmed reduction to all wounds. These contributions are not an Empire Coin balance, Alliance Coin balance, Merits or a verified Honor score. No promotion time or automatic promotion threshold is established.
 
 MajorLeague’s roster shows 3/57 online; 57 is the visible membership denominator, while cap and Land Power are unrefreshed. Leader remains Ponylover69; language/region retain English/Kyuno. No new event attendance or territory capture is inferred.
 
@@ -568,7 +572,7 @@ Recommendation: keep the working set; prioritize useful compatible coverage on J
 
 ## Building-chain planning gaps
 
-TC 22 complete. TC 23 route: collect paid Archery Range 14 and Tavern 22, inspect missing Gold Mine/Archery Range steps through 22, then Walls 22 and TC 23. Finish the paid University 20 job; prioritize needed fifth-march gates over optional city acceleration.
+TC 22 complete. TC 23 route: paid Range19, then Gold Mine/Range20→21→22; Walls22gate is satisfied. Current University research idle. Fifth slot unlocked; put a useful permanent gathering team to work before funding another troop-tier expansion.
 ## Earned hero XP allocation
 
 XP tomes are separate from wood/food/stone/gold construction budgets. No specific future replacement hero is currently the reason to freeze active levels. Josephine’s Infuriation is equipped; improve useful ordinary ranks and continue main Archer development and the weakest recurring Island team; keep natural tribe XP on the established heroes. Attributes, capacity and reachable talents are valid gains between named unlocks. Levels25/38/40 are milestones, not stopping caps. Do not buy routine XP with reserved Empire Coins or assume leveling requires simultaneous medal, gear or skill spending. Current tome inventory remains unrefreshed; no levels or purchases are inferred.
@@ -608,16 +612,9 @@ Military Tactics Mastery 1/1 active, specialty attribute contributions 5% to 10%
 XP to 26 is 65,200, shared tome stock unrefreshed. Current shared skill points 166K. Record as an available developed reserve while the other unused heroes are reviewed; keep the four permanent marches intact. No new XP, skill-point, medal or gear project is assigned merely because Gao is already levelled. His exact current Bulwark protection/support effect and a defined permanent job are needed before directing further investment or proposing a lineup change.
 
 
-## Wu Wei — developed unused reserve
+## Wu Wei — fifth gathering-team support
 
-Wu Wei is unused, outside the four established marches. Level 25/75, XP 4,900/86,500, individual capacity 5,200; zero completed stars with partial Rank I. Skills 15/4/4/locked: Wide Arc 15, Tit for Tat 4, Mighty Strike 4 equipped in slot 1, Double Strike marked for locked slot 2. Mighty Strike has 25% activation and deals Might damage to the enemy troop; exact damage, next ordinary gain and Advance price unshown. Three gold pips do not establish a labelled numeric Advance rank. Counterattack, Vigilance, Mettle and War Drums remain locked. Current commander/signature tooltips unopened.
-
-Next hero Advance step +2 Might, Wu Wei Medals 1/8; seven short for this step, not the full remaining Rank I bill. Rank I Wide Arc damage-rate increase of 25% remains locked; this is a named commander-skill enhancement, not a blanket troop damage bonus. All four gear slots empty. Universal medal stock and full useful rank cost unknown.
-
-Military Tactics Mastery 1/1 active, specialty attribute contributions increase from 5% to 10%. Might Increase +3 and Normal Attack Damage +3% active; small-node ranks unlabelled. Normal Attack Damage targets Wu’s own normal attacks, unlike a commander-targeted talent. Upper-right/right/two lower branch nodes 0/2 unnamed; top lit node unopened, lower central keystone locked. Blue talent currency 0. No exact next click or reset prescribed.
-
-XP to 26 is 81,600; shared tome stock unrefreshed, shared skill points 166K. Retain as a developed reserve alongside Gao while the unused roster is reviewed; keep the four permanent marches intact. Inspect Tit for Tat’s current counterattack effect and scope before choosing a permanent job or further investment. No new XP, gear, medal or skill-point project is assigned solely because he is already levelled.
-
+Wu Wei is level 30 and selected third behind Léo and Thanius in the fifth editor, with one completed star and further partial progress unquantified. Current individual XP, capacity, cap, skill ranks, gear and talents are unrefreshed. Wide Arc is named in the commander strip; its gray support icon does not prove disabled support contributions. Earlier medal shortages and locked Rank I enhancement are superseded by the completed first star; inspect current effect/upgrade panels before spending. Keep his existing development and use spare compatible gear without borrowing from the four established teams.
 
 ## Axel — developed unused reserve
 
@@ -625,12 +622,12 @@ Axel is unused, outside the four permanent marches. Level 15/75, XP 4,000/40,500
 
 Next hero Advance step +1 Might, Axel Medals 6/8; two short for this step, not necessarily completion of Rank II. Rank II troop damage +2.5% remains locked. Full remaining rank bill and universal medal stock unknown. XP to 16 is 36,500; shared tome inventory unrefreshed, shared skill points 166K. Existing Bloodnight eligibility remains separate from a normal march assignment or a new mode selection.
 
-Retain alongside Gao and Wu for the unused-roster review. His signature investment is recorded without assuming he outperforms a developed active support. Check Ferocious Chase’s current effect and role scope before assigning a permanent job or funding talents/customizable unlocks. Keep the four established marches intact; no new XP, skill-point, medal or gear project assigned merely to complete his unlocks.
+Retain alongside Gao for the unused-roster review; Wu is selected in the fifth team. His signature investment is recorded without assuming he outperforms a developed active support. Check Ferocious Chase’s current effect and role scope before assigning a permanent job or funding talents/customizable unlocks. Keep the four established marches intact; no new XP, skill-point, medal or gear project assigned merely to complete his unlocks.
 
 
 ## Unlevelled owned reserves
 
-The seventeen previously recorded unlevelled reserves retain last-observed **1/90**; Harald III, Yi Seong-gye, Gatos and Clyde directly show **1/95**. All twenty-one have XP **0/500**, individual capacity **400**, commander/signature levels **1/1**, both customizable slots locked, talents locked until level 20, and all four gear slots empty. Shared skill points are 166K, one global pool. Red dots do not prove available talent points or a purchase. Exact skill effects, medals, next Advance costs and full remaining rank bills are unopened. Léo has one completed star; other panels show no additional unequivocally complete gold star. Partial star progress is unquantified and does not count as a full star.
+Fifteen previously recorded unlevelled reserves retain last-observed **1/90**; Harald III, Yi Seong-gye, Gatos and Clyde directly show **1/95**. All nineteen have XP **0/500**, individual capacity **400**, commander/signature levels **1/1**, both customizable slots locked, talents locked until level 20, and all four gear slots empty. Shared skill points are 166K, one global pool. Red dots do not prove available talent points or a purchase. Exact skill effects, medals, next Advance costs and full remaining rank bills are unopened. Léo and Thanius are excluded here because both are now level 30 and selected in the fifth editor. Partial star progress is unquantified and does not count as a full star.
 
 |Hero|Completed stars|Troop specialty / school|
 |---|---:|---|
@@ -649,25 +646,23 @@ The seventeen previously recorded unlevelled reserves retain last-observed **1/9
 |Sejong the Great|0|Cavalry Marshal|
 |Oda Nobunaga|0|Sword Marshal|
 |Cui Ruyi|0|Archer Warrior|
-|Léo|1|Pike Marshal|
 |Leon|0|Archer Marshal|
 |Li Daoxuan|0|Sword Marshal|
 |Luki|0|Archer Marshal|
-|Thanius|0|Pike Marshal|
 |Yuan Xia|0|Archer Tactician|
 
-Justinian the Great is an owned Legendary Cavalry Tactician, Recovery/Buff, with no permanent assignment. His current effect and upgrade tooltips are unopened. No XP, skill, talent, medal or gear investment is inferred. Leon, Léo and Leonidas I are three distinct heroes. Caps 90 for prior reserves are unrefreshed; only the four newly opened heroes directly show 95. Do not update every active cap from these reserve panels or treat Tavern 22 as completed.
+Justinian the Great is an owned Legendary Cavalry Tactician, Recovery/Buff, with no permanent assignment. His current effect and upgrade tooltips are unopened. No XP, skill, talent, medal or gear investment is inferred. Leon, Léo and Leonidas I are three distinct heroes. Caps 90 for prior reserves are unrefreshed; only the four newly opened heroes directly show 95. Do not update every active cap from these reserve panels or infer an exact Tavern level from those hero panels. The satisfied Walls gate supplies its separate prerequisite lower bound.
 
-Keep these reserves separate from Gao/Wu/Axel and the twelve active march heroes. No new reserve project is funded simply because a hero is owned or partly ranked. Inspect the actual signature and a useful reachable milestone for a defined permanent job before spending; preserve the established teams, gathering skills and assigned gear. Thanius’s Gathering label is not an equipped gathering skill.
+Keep these reserves separate from Gao/Axel and the fifteen heroes selected across five formation editors. No new reserve project is funded simply because a hero is owned or partly ranked. Inspect the actual signature and a useful reachable milestone for a defined permanent job before spending; preserve the established teams, gathering skills and assigned gear. The fifth team’s bonus does not identify its equipped gathering skills.
 
 ## Current strategic objective
 
-TC 22 complete; finish paid Sword Attack 2 rank 3, then remaining Advanced Sword/Cavalry/Pike unlocks → Deployable Troops 2. Check Archer Defense 1 and actual research building gates; University 20 is paid/running. Continue affordable TC 23 prerequisites with research/recovery protected. All four established teams gather; main trio 51 and all nine secondary heroes 41. No fifth slot or new permanent lineup confirmed. Island 194 retains its last observation; no new clear. Dido remains proposed, new heroes remain unassigned reserves.
+TC 22, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Dispatch the selected Léo/Thanius/Wu Wei gathering team after checking its actual skills, check Archer Defense 1 if incomplete, and price the remaining Mine/Range 20–22 route toward TC 23 while preserving recovery. Range 19, Blacksmith 17, Embassy 19 and four Advanced training jobs are paid/running; the occupied forge output is unidentified. Existing teams were last gathering, main heroes 51 and secondary heroes 41; the fifth editor is selected, but save/dispatch and any new Island clear are unconfirmed.
 
 
 ## Season planning status
 
-User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 22 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and paid Swordsmen’s Attack 2 rank 3 is running.
+User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 22 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is idle.
 
 
 ## Luki — owned unlevelled reserve
@@ -676,7 +671,7 @@ Luki is 1/90, XP 0/500, individual capacity 400; no unequivocally completed full
 
 ## Current unequipped gems
 
-Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; exact current Blacksmith level and missing construction costs remain unknown. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
+Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; current Blacksmith is16withpaid17running; level18gate and costs remain unopened. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
 
 Five gem types, **seven individual gems**, counted once across repeated vault panels. No gem levels or labelled rarity names are shown; blue/gray describes the visible appearance.
 
@@ -707,10 +702,14 @@ These are available recipes, not finished or equipped items. Each displayed outp
 |Silk Shirt|Chest / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
 |Bear Chest Armor|Chest / Cavalry|Defense +1.5%|Health, capacity, counter damage reduction|
 
-The first forge slot shows no running job; additional slots are locked at Blacksmith 18, 21 and 24, plus a separate final lock. Blacksmith is below 18; exact current level, full construction route and Auto Dismantle filters remain unknown. No forge start, equipment collection, star advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
+The first forge slot is occupied with an unidentified job; additional slots retain last observed locks at Blacksmith18,21,24and a separate final lock. Blacksmith16→17is paid/running; level18gate/cost and Auto Dismantle filters remain unknown. No equipment collection, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
 Recommended conditional recipients: Bear Chest Armor → Narses fills an empty matching Cavalry chest; White Wolf Bracer → Darius replaces mismatched Pikemen hands; Silver Chest Armor → Nino fills an empty matching Swordsmen chest. Choose one according to the recurring secondary-team survival/damage blocker; no automatic three-piece purchase. Existing useful matching coverage has less urgency than these gaps. Hold the Laurel Crown-for-Joan purchase and paid Pikemen projects until a defined recipient and applicable effect justify them. Do not borrow gear or recall productive teams solely for editing.
 
 ## Legion Leader assignment and permissions
 
 City title Legion Leader and alliance rank Elite Ally III are separately observed. The title’s displayed personal PvP Loss Prevention effect does not establish alliance command rights, a required rally-leader role or a known casualty formula. Actual Allies → Permission settings, title tenure/expiry, assigned city and MajorLeague’s expectations are unrefreshed. Leadership contact for clarification: alliance leader Ponylover69 or current City Administrator LordXenz. No delegation, message sent, war declaration, recruitment action, new appointment or title rotation is recorded.
+
+## Fifth formation editor
+
+Léo → Thanius → Wu Wei, all level 30, selected in slot 5 with Skilled Pikemen III. Units 27,769/38,600; troop power 252,194; load 2,395,077; siege 133 Max; gathering bonus 44%; formation matching 90% Epic. Auto Activate and Auto Replenish are checked. Commander strip names Seasoned Warrior, Undefeated Array and Wide Arc. Save is gray and no gathering target/status appears: selection is direct, save/dispatch remains unconfirmed. Train More Units warning does not quantify a global shortage or justify filling unused gathering capacity. No new whole-account troop total, returned cargo, item stock or learned gathering skill is inferred. Léo one full star and Wu Wei one full star are clear; Thanius’s completed star count remains unconfirmed from partial gold progress. Roster remains 36 owned: 15 selected formation heroes, two developed unused reserves (Gao/Axel), nineteen unlevelled reserves.

@@ -211,12 +211,12 @@ All four gear slots empty. Axel is an unused developed reserve; keep gear on the
 
 ## Unlevelled reserves current coverage
 
-Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Léo, Li Daoxuan, Luki, Leon, Yuan Xia, Oda Nobunaga and Thanius all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
+Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Li Daoxuan, Luki, Leon, Yuan Xia and Oda Nobunaga all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the four established teams. No prices, material stock, sockets/gems, rings or refunds established.
 
 
 ## Current gems — next allocation
 
-Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; exact current Blacksmith level and missing construction costs remain unknown. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
+Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; Blacksmith16→17is paid/running; level18gate and quote remain unopened. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
 
 Five gem types, **seven individual gems**, counted once across repeated vault panels. No gem levels or labelled rarity names are shown; blue/gray describes the visible appearance.
 
@@ -247,10 +247,12 @@ These are available recipes, not finished or equipped items. Each displayed outp
 |Silk Shirt|Chest / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
 |Bear Chest Armor|Chest / Cavalry|Defense +1.5%|Health, capacity, counter damage reduction|
 
-The first forge slot shows no running job; additional slots are locked at Blacksmith 18, 21 and 24, plus a separate final lock. Blacksmith is below 18; exact current level, full construction route and Auto Dismantle filters remain unknown. No forge start, equipment collection, star advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
+The first forge slot is occupied; its output is unidentified and Total Time27:23:36is displayed. Additional slots retain last-observed locks at18,21,24and a separate final lock. Blacksmith16→17is paid/running;18remains locked for gem work. Level18gate/cost and Auto Dismantle filters unknown. No collection, equipment change, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
 Recommended conditional recipients: Bear Chest Armor → Narses fills an empty matching Cavalry chest; White Wolf Bracer → Darius replaces mismatched Pikemen hands; Silver Chest Armor → Nino fills an empty matching Swordsmen chest. Choose one according to the recurring secondary-team survival/damage blocker; no automatic three-piece purchase. Existing useful matching coverage has less urgency than these gaps. Hold the Laurel Crown-for-Joan purchase and paid Pikemen projects until a defined recipient and applicable effect justify them. Do not borrow gear or recall productive teams solely for editing.
 
-Justinian the Great is an owned unassigned reserve with all four gear slots empty. No new gear is forged, equipped or transferred by the latest formation and queue update; existing allocations remain unchanged. Forge is idle, 0/1 occupied.
+Justinian the Great is an owned unassigned reserve with all four gear slots empty. No new gear is forged, equipped or transferred by the latest formation and queue update; existing allocations remain unchanged. Forge is occupied, 1/1; output unconfirmed.
 
-Harald III, Yi Seong-gye, Gatos and Clyde each have four empty gear slots. No new equipment, enhancement, forge start or Joan comparison is confirmed. Forge remains idle.
+Harald III, Yi Seong-gye, Gatos and Clyde each have four empty gear slots. No equipment collection, enhancement or Joan comparison is confirmed; forge is occupied with unidentified output.
+
+The level-30 fifth editor selects Léo/Thanius/Wu Wei; their current gear is unrefreshed. Use useful spare compatible pieces, preserve active assignments, and avoid a full-set purchase solely for gathering.

@@ -9,8 +9,8 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 |Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 22 is not a new bill.|
 |Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
 |Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|After help, finish useful paid University 20/Archery Range 14/Tavern 22; price the Gold Mine/Archery Range/Walls route toward TC 23 before major acceleration. Protect fifth-march research/recovery.|
-|Research speedups|After help, finish paid Sword Attack 2 rank 3; check Archer Defense 1, then remaining Advanced unlocks → Deployable Troops 2. Refresh stock before using dedicated items; preserve universals.|
+|Building speedups|After help, finish useful paid Range 19/Blacksmith 17/Embassy 19. Price the remaining Mine/Range branch and recovery before optional TC acceleration.|
+|Research speedups|Queue idle: finish Archer Defense 1 if incomplete, then a priced useful next research route. All Advanced and fifth-slot unlocks complete; skip their bills.|
 |Training speedups|For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first. Speed only a funded useful batch for a defined load or combat need; avoid filling every gathering bar for power.|
 |Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
 |Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
@@ -39,7 +39,7 @@ Quick policies for the current Governor plan. Use [Priorities — what to advanc
 |Economy cavalry|Darius/Narses/Diao Chan.|Keep Darius leading and gathering skills equipped; continue useful leveling across the stable trio.|
 |Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
 |Economy archers|Derrick/Rani/Kaso.|All 41; Efficient Harvest 10 and Rapid Gathering 10 equipped. Keep Auto Replenish enabled; match load to the node without draining main Archers.|
-|Pike reserve|Wu Wei; Joan stays with Cleopatra/Nino.|Do not borrow Joan from her permanent dual-use team for a temporary counter formation.|
+|Fifth Pike team|Léo → Thanius → Wu Wei; Joan stays with Cleopatra/Nino.|Keep the five teams intact; use the fifth for gathering.|
 
 Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
 
@@ -62,15 +62,15 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |System|Default next action|
 |---|---|
-|Construction|Paid University 20, Archery Range 14 and Tavern 22; missing Gold Mine/matching Archery Range levels through 22 + Walls 22 → TC 23. TC alone costs 10M each resource.|
-|Research|Paid Sword Attack 2 rank 3 → remaining Archer Defense 1 if needed → Advanced Cavalry/Swordsmen/Pikemen → Deployable Troops 2. Pike/Cavalry Attack 2 rank 3 complete.|
+|Construction|Paid Range 19/Blacksmith 17/Embassy 19. Remaining TC 23 branch: Mine/Range 20–22, then TC’s own 10M each resource; Walls gate satisfied.|
+|Research|Idle: check Archer Defense 1 and finish if needed, then price useful new research. All Advanced tiers and Deployable Troops 2 complete.|
 |Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
 |Archer training|Check current assignment and batch price before using speedups.|
 |City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
-|Fifth march|Next major research goal: all four Advanced unlocks → Deployable Troops 2. Start with an additional gathering team; keep current teams intact.|
+|Fifth march|Selected: Léo → Thanius → Wu Wei, Pikemen. First gathering level gate passed; verify Rapid Gathering slots, save if needed and dispatch. Preserve the four established teams.|
 |Fourth march|Already unlocked; Derrick 41 is ready with Efficient Harvest 10.|
 |Third hero per formation|Available with completed TC 17; fill useful thirds on the three Island teams and keep the main Archer core together.|
-|Fifth-march research|Needs all four Advanced troop unlocks; hold the broad route.|
+|Fifth-march research|Complete. Use the selected gathering team; skip repeat unlock spending.|
 |Hospital|Check occupancy and price before another fight; upgrade only for an actual blocker.|
 |University/Archery Range|Raise for the actual research/production gate; no automatic all-buildings-to-17 rule.|
 
@@ -89,7 +89,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 
 |Mistake|Do this instead|
 |---|---|
-|Budget only the buildings named on the TC panel.|For TC 23 include missing Gold Mine levels before matching Archery Range targets through 22, and paid Tavern 22 before Walls 22. Exclude paid/completed steps.|
+|Budget only the buildings named on the TC panel.|Include Mine 20–22 before matching Range levels; skip satisfied Walls/Tavern and paid Range 19. TC bill alone is not the route budget.|
 |Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
 |Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
 |Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
@@ -100,7 +100,7 @@ Check the confirmation before spending. An unexpectedly different price or lock 
 |Level every reserve equally.|Focus XP on the established marches, with useful growth on the main and secondary Island teams.|
 |Buy both gatherers’ Advances without budgeting shared scroll stock.|Choose one; Rare and Epic stocks are separate.|
 |Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|
-|Max every class’s Attack 2 or mass-produce all Advanced troops for the fifth slot.|After Archer defense, buy only Attack 2 rank 3 and Advanced unlocks needed for Deployable Troops 2. Research unlocks do not require bulk production.|
+|Max every class’s Attack 2 or mass-produce all Advanced troops for the fifth slot.|All Advanced tiers and Deployable Troops 2 are complete. Use the fifth gathering slot; train only for useful load or actual replacement needs.|
 |Open every chest for a large bank balance.|Release the exact shortage when starting a purchase.|
 |Use coins to make up routine resource or timer shortages.|Gather, collect rewards, use category items and protect the reserve.|
 |Repeat costly fights for merits or event ranking.|Choose a reachable reward, lower the target or stop to recover.|
@@ -131,7 +131,7 @@ Named items are alternatives to pursue when available, not a shopping list to bu
 |Target|Complete building branches before starting|
 |---|---|
 |TC 20|Complete; exclude its satisfied prerequisites from the remaining budget.|
-|TC 22|Complete. TC 23 route: Gold Mine/matching Archery Range levels through 22; paid Tavern 22 → Walls 22. Price every unpaid step.|
+|TC 22|TC 22 complete; finish paid Range 19, price Mine/Range 20–22 then TC 23. Walls/Tavern gates satisfied.|
 |Market target|Warehouse at the same target level first; corresponding TC level also required.|
 
 Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.
@@ -153,19 +153,19 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Priority|Target / completion|
 |---|---|
 |Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
-|City checkpoint|Price complete unpaid TC 23 route; include Gold Mine/Archery Range levels through 22 and Walls 22. Protect fifth-march research and recovery.|
+|City checkpoint|TC 22 complete; finish paid Range 19, price Mine/Range 20–22 then TC 23. Walls/Tavern gates satisfied.|
 |Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
 |Hero checkpoint|Review Mulan’s current talents after 50, then useful XP toward 56, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
-|Phase complete|Archer defense consolidated, fifth slot unlocked with a productive permanent gathering team, and recovery plus useful city growth funded.|
+|Phase complete|Fifth team gathering productively, Archer defense consolidated, recovery sustainable and next city step priced.|
 
 
 ## Research and season spending
 
 |Decision|Default policy|
 |---|---|
-|University queue|Paid Sword Attack 2 rank 3 → remaining Archer Defense 1 if needed → Advanced Cavalry/Swordsmen/Pikemen → Deployable Troops 2. No repeat Pike/Cavalry rank-3 bill.|
+|University queue|Idle: check Archer Defense 1 and finish if needed, then price useful new research. All Advanced tiers and Deployable Troops 2 complete.|
 |Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
-|Other Advanced troop classes|Fund for a defined expansion or the complete later deployment/Veteran route, after the main army is usable.|
+|Other Advanced troop classes|All unlocked. Train/promote only for useful march loads or actual stock replacement; no bulk requirement for the already unlocked fifth slot.|
 |Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
 |Season currency|Check expiry/conversion; claim earned rewards and spend confirmed expiring currency usefully before its deadline.|
 |New season heroes/systems|Confirm local eligibility, free acquisition path, useful milestone and permanent role before spending.|
@@ -195,7 +195,7 @@ Upgrade through every missing intermediate level; skip completed or already-paid
 |Lion Helmet|Darius head candidate; refresh blueprint/quote and compare with filling an empty slot.|
 |Laurel Crown for Joan|Before buying, test an owned spare Swordsmen defense piece off/on her and compare the same march’s Swordsmen defense bonus. Preserve current gear and trips; no twelve-piece purchase based on an assumed set penalty.|
 |Pikemen recipes|Wait for a defined useful permanent recipient; availability alone does not justify forging.|
-|Forge spending|Choose one needed piece, using its named blueprint and 400 Iron Meteorite. Use specialized speedups if useful; retain removed gear and inspect Auto Dismantle.|
+|Forge spending|Occupied with unidentified output: collect/identify before choosing another recipe or recipient. Do not pay its material bill again.|
 |Enhancement|One useful milestone; star-locked lines remain inactive until their unlocks. Avoid buying every recipe or maxing every piece.|
 
 ## Legion Leader quick routine

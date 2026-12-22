@@ -210,7 +210,7 @@ Battle comparisons are optional targeted verification for a poor outcome, a spec
 
 ## Current cap and reserve planning
 
-Derrick’s refreshed panel shows cap 75; other heroes retain their last recorded caps. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. Seventeen unlevelled reserves now directly show cap 90; Tokugawa has zero completed stars with partial Rank I, while Léo has one completed star with partial Rank II. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+Derrick’s refreshed panel shows cap 75; other heroes retain their last recorded caps. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. Fifteen unlevelled reserves retain last-observed cap 90; Tokugawa has zero completed stars with partial Rank I. Léo is now level 30 and selected in the fifth editor. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
 
 ## Dalkyel’s Mulan setup
 
@@ -356,7 +356,7 @@ Kaso is 41/last-observed cap 75, current XP and individual capacity unrefreshed,
 
 Rare Cavalry Woolen Hood 1/40 equipped, zero completed gear stars; hands/chest/boots empty. Its Cavalry defense bonus mismatches the permanent Archer team. Use useful owned spare Archer coverage at normal editing opportunities without borrowing, forced recalls or dismantling removed gear. Detailed effects in EQUIPMENT.md. Talent allocation and blue-star balance remain unshown; inspect the connected tree before directing future points, without a reset.
 
-Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. Current next-level XP requirement unrefreshed tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 166K. Current deployment remains in ACCOUNT.md. Léo remains 1/90 with gathering slot locked and is an optional later economy candidate.
+Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. Current next-level XP requirement unrefreshed tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 166K. Current deployment remains in ACCOUNT.md. Léo and Thanius are level 30 and selected with level-30 Wu Wei in the fifth editor. First gathering-pool level gate passed; inspect actual Rapid Gathering slots and current prices before spending. Save/dispatch is unconfirmed; current individual XP, skill ranks, talents and gear are unrefreshed.
 
 ## Diao Chan — gathering addition before another reserve
 
@@ -416,27 +416,22 @@ Mastery 1/1, Commander Normal Attack Damage +1.5% and Commander Skill Damage +0.
 Keep him available while reviewing the other developed reserves; preserve the established four marches. Current Bulwark effects, a specific permanent role and its actual improvement cost should drive any new investment. Do not fund a reserve merely to justify past XP, infer that matching Swordsmen alone makes him stronger than Joan, or move him between gathering/Island attempts. No reset or gear purchase prescribed.
 
 
-## Wu Wei — unused developed reserve
+## Wu Wei — fifth gathering-team support
 
-Wu Wei is unused, level 25/75, XP 4,900/86,500, capacity 5,200, zero completed stars with partial Rank I. Skills Wide Arc 15 / Tit for Tat 4 / equipped Mighty Strike 4 / locked Double Strike slot 2. Mighty Strike shows 25% activation and Might damage to the enemy troop; exact damage/next prices unshown. Counterattack, Vigilance, Mettle and War Drums locked. Current Tit for Tat and Wide Arc tooltips unopened. All four gear slots empty.
-
-Mastery 1/1, Might Increase +3 and Normal Attack Damage +3% active; the latter applies to Wu’s own normal attacks, not a commander’s attacks generally. Small-node ranks unlabelled; upper-right/right/two lower branch nodes 0/2 unnamed, top node unopened, lower keystone locked, blue currency 0. Next hero step +2 Might, medals 1/8; seven short for a step only. Rank I Wide Arc damage-rate +25% remains locked and is not a blanket support damage increase. XP to 26 is 81,600; tome stock unknown.
-
-Keep him available alongside Gao while reviewing reserves, without changing the permanent marches. Check Tit for Tat’s actual effect/scope and define a permanent Pike combat job before assigning further investment. Existing levels do not alone establish superiority over an active support or justify a new project; no reset, borrowed gear or automatic level-56 push.
-
+Wu Wei is level 30, with one completed star, selected third behind Léo and Thanius with Pikemen. Current individual XP, capacity, cap, skill ranks, talents and gear are unrefreshed. Keep his development and inspect current Tit for Tat/Wide Arc effects before new combat spending. The old Rank I medal shortage is superseded; no new enhancement percentage or next medal quote is inferred. Use useful spare matching gear and preserve all four established teams. Save/dispatch remains unconfirmed.
 
 ## Axel — unused developed reserve
 
 Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 166K.
 
-User identifies Axel in the unused-reserve review, alongside Gao and Wu. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all four established teams; Bloodnight availability does not establish selection, participation or a normal march role.
+Axel remains unused alongside Gao; Wu is selected in the fifth gathering team. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all four established teams; Bloodnight availability does not establish selection, participation or a normal march role.
 
 
 ## Unlevelled reserves — current ownership
 
-Sixteen unlevelled heroes are owned, including Oda Nobunaga and Thanius. All are level 1/90, XP 0/500, capacity 400, commander/signature 1/1, customizable slots locked, talents locked until 20 and gear empty. Names, current stars and account inventory stay in ACCOUNT.md. Léo has one completed star; partial gold progress on other heroes is not counted as a full star. Leon, Léo and Leonidas I are distinct heroes.
+Nineteen owned heroes remain unlevelled: fifteen retain last-observed cap 90 and four cap 95. Their individual inventory is in ACCOUNT.md. Léo and Thanius are now level 30 and selected in the fifth editor, outside this reserve group. Leon, Léo and Leonidas I are distinct heroes.
 
-Keep these reserves separate from Gao/Wu/Axel and the twelve active heroes. Oda’s Turn-based and Thanius’s Gathering labels do not establish superiority over developed heroes or an active gathering skill. Name a useful permanent role and inspect the actual signature, unlock and complete milestone cost before funding a reserve. Preserve all four established teams, their gathering skills and assigned gear.
+Keep these reserves separate from Gao/Axel and the fifteen selected formation heroes. Define a useful permanent role before investment; rarity and Gathering labels alone do not establish an equipped skill or justify a replacement.
 
 ## Leon and Yuan Xia — personal reserve policy
 
@@ -448,6 +443,6 @@ Justinian the Great is owned, Legendary Cavalry Tactician, Recovery/Buff, level 
 
 ## Newly owned reserves — Harald, Yi Seong-gye, Gatos and Clyde
 
-All four are level 1/95, XP 0/500, capacity 400, zero completed stars with partial progress unquantified; commander/signature 1/1, two customizable slots locked, talents locked until 20, four empty gear slots. Harald III: Legendary Sword/Cavalry Warrior, Support/Buff. Yi Seong-gye: Legendary Cavalry Marshal, Attack/Active. Gatos: Epic Pike Tactician, Attack/Secondary Strike. Clyde: Epic Cavalry Tactician, Attack/Secondary Strike. Current skill effect/upgrade and medal tooltips are unopened. No lineup change, sixth-team project or combat spending is inferred; choose a useful permanent role before investment. The fifth march remains locked, and its permanent gathering trio remains unselected.
+All four are level 1/95, XP 0/500, capacity 400, zero completed stars with partial progress unquantified; commander/signature 1/1, two customizable slots locked, talents locked until 20, four empty gear slots. Harald III: Legendary Sword/Cavalry Warrior, Support/Buff. Yi Seong-gye: Legendary Cavalry Marshal, Attack/Active. Gatos: Epic Pike Tactician, Attack/Secondary Strike. Clyde: Epic Cavalry Tactician, Attack/Secondary Strike. Current skill effect/upgrade and medal tooltips are unopened. No lineup change, sixth-team project or combat spending is inferred; choose a useful permanent role before investment. The fifth slot is unlocked. Léo → Thanius → Wu Wei with Pikemen is selected in the fifth editor; save/dispatch is unconfirmed.
 
 Current main formation displays 180% Glorious with Mulan/Josephine/Attila 51, versus 90% Epic for the two matching secondary teams and 40% Excellent for Cleopatra/Nino/Joan. These are formation-panel observations, not new talent node allocations or measured damage multipliers. All nine secondary heroes are 41; current skill ranks/slots and newly available talent choices need their own panel before updating learned effects.
