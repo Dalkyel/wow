@@ -110,7 +110,7 @@ More soldiers can carry more; they do not automatically gather faster. A nearly 
 ## Follow the whole building requirement chain
 
 1. Open each required building’s own upgrade panel until the earlier requirements are clear.
-2. For Town Center 23, finish paid Range 19, then missing matching Gold Mine/Archery Range levels 20, 21 and 22. Skip the satisfied Walls/Tavern branch.
+2. For Town Center 23, finish paid Range 20, then missing matching Gold Mine/Archery Range levels 21 and 22. Skip the satisfied Walls/Tavern branch.
 3. Add all unpaid steps, Town Center’s own bill and healing needs. Count shared requirements and choice chests once.
 4. Use speedups on the requirement actually delaying useful progress. Upgrade one qualifying resource building when the game requires one, rather than every copy.
 

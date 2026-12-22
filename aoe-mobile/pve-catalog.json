@@ -86,6 +86,11 @@
       "type": "third-party mode overview",
       "checked": "2026-12-22",
       "scope": "Movement, pickups, offered abilities; not a solved stage or exact evolution recipe"
+    },
+    "account-queues-8331": {
+      "kind": "user screenshots",
+      "files": "IMG_8320.PNG–IMG_8331.PNG",
+      "read": "Research, queues, modes and personal/alliance standings; no new battle clear or reward receipt."
     }
   },
   "modes": [
@@ -166,7 +171,10 @@
         "available_stage": 269,
         "next_locked_stage": 270,
         "income_per_hour": 2782,
-        "reward_accumulator": "00:16:01"
+        "reward_accumulator": "00:28:09",
+        "reward_cap": "12:00:00",
+        "reward_claim_available": true,
+        "queue_level": "269/1,300"
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",
@@ -183,7 +191,8 @@
         "publisher-special-modes",
         "island-community",
         "account-island-format",
-        "account-events-8299"
+        "account-events-8299",
+        "account-queues-8331"
       ],
       "recommendation_status": "Improve permanent combat value within established dual-use marches; placement and cards during concurrent world gathering; no verified clear"
     },
@@ -212,10 +221,13 @@
         "currency_display": 610,
         "unidentified_star_counter": "0/11",
         "unidentified_reward_counter": "0/5,000",
-        "reward_accumulator": "00:15:37",
+        "reward_accumulator": "00:28:12",
         "challenge_mode_button_visible": true,
         "selected_badge": "II",
-        "badge_III_locked": true
+        "badge_III_locked": true,
+        "reward_cap": "12:00:00",
+        "reward_claim_available": true,
+        "ends_display": "9d 01:35:22"
       },
       "confirmed": [
         "Publisher describes movement and experience pickups with run ability choices"
@@ -233,7 +245,8 @@
       "sources": [
         "publisher-special-modes",
         "account-events-8299",
-        "survivor-community"
+        "survivor-community",
+        "account-queues-8331"
       ]
     },
     {
@@ -356,7 +369,8 @@
       ],
       "sources": [
         "account-events-8299",
-        "arena-community"
+        "arena-community",
+        "account-queues-8331"
       ],
       "recommendation_status": "Use naturally available attempts and complete developed teams; no paid rank chase"
     }

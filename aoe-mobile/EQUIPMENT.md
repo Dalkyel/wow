@@ -230,7 +230,7 @@ Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Y
 
 ## Current gems — next allocation
 
-Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; Blacksmith16→17is paid/running; level18gate and quote remain unopened. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
+Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; Blacksmith 17 → 18 is paid/running; gem access waits for completion. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
 
 Five gem types, **seven individual gems**, counted once across repeated vault panels. No gem levels or labelled rarity names are shown; blue/gray describes the visible appearance.
 
@@ -261,7 +261,7 @@ These are available recipes, not finished or equipped items. Each displayed outp
 |Silk Shirt|Chest / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
 |Bear Chest Armor|Chest / Cavalry|Defense +1.5%|Health, capacity, counter damage reduction|
 
-The first forge slot is occupied; its output is unidentified and Total Time27:23:36is displayed. Additional slots retain last-observed locks at18,21,24and a separate final lock. Blacksmith16→17is paid/running;18remains locked for gem work. Level18gate/cost and Auto Dismantle filters unknown. No collection, equipment change, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
+The first forge slot is occupied; its output is unidentified and Total Time 25:05:42 is displayed. Additional slots retain last-observed locks at18,21,24and a separate final lock. Blacksmith 17 → 18 is paid/running; gem work awaits completion. Auto Dismantle filters remain unknown. No collection, equipment change, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
 All proposed recipient slots are filled. Compare Bear Chest Armor, White Wolf Bracer or Silver Chest Armor with the recipient’s actual equipped item and active effects before paying; these are catalog alternatives, not missing owned coverage. Keep Joan’s Epic head while its exact effect and mixed-specialty scope are resolved. Preserve assigned gear and productive trips.
 

@@ -7,16 +7,16 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Field|Value|
 |---|---|
 |Governor / civilization / age|Dalkyel / Egyptians / Glorious Age|
-|Alliance / region|[FLG] MajorLeague / Kyuno; leader Ponylover69|
-|Alliance membership / contributions|Elite Ally, rank III; 1.1M Contributions, rounded; City Position: Legion Leader|
-|Alliance size / land|57 members in online denominator; 3/57 online at observation; current member cap and Land Power unrefreshed; English language last recorded|
+|Alliance / region|[FLG] MajorLeague / current personal region North Kingsland; leader Ponylover69; Kyuno retained only as prior alliance-region observation|
+|Alliance membership / contributions|Core Ally (Officials), rank IV; 1.29M Contributions, rounded; City Position: Legion Leader|
+|Alliance size / land|50 members in online denominator; 4/50 online; Core 3/8, Elite 5, Senior 11, Common 30; member cap and Land Power unrefreshed; English last recorded|
 |Town Center|22 complete; TC 23 preview: Archery Range 22 remains unmet; Walls 22 gate satisfied|
-|Power|2,802,929; displayed in Apex Arena personal row; current component breakdown unrefreshed|
+|Power|2,803,035; personal power ranking: overall 84, regional 4; current component breakdown unrefreshed|
 |VIP / XP|7 current; VIP XP 90K/165K displayed; 75,000 XP gap; current purchase quote unrefreshed; no purchase confirmed|
-|Empire Coins / VIP purchase currency|Latest silver currency balance 57,005; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 51,005 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
+|Empire Coins / VIP purchase currency|Latest silver currency balance 56,675; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 50,675 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
 |Marches / heroes|5 permanent teams deployed gathering; main trio 52, nine secondary heroes 42, fifth trio 30; all fifteen opened caps 100|
 |Stamina / merits|18/100 natural stamina; Merits 510; item stamina balance unrefreshed|
-|Banked wood / food / stone / gold|47.3K / 26.1K / 979K / 19.8K, rounded header values; current items and chests unrefreshed|
+|Banked wood / food / stone / gold|835K / 10.7K / 9.41K / 817K, rounded header values; current items and chests unrefreshed|
 |Shared skill points|172K, rounded|
 |Warehouse protection / exposed balances|Unconfirmed|
 
@@ -26,41 +26,41 @@ Open-bank balances are refreshed. Fixed items, shared choice chests and speedups
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Archery Range 18 → 19|Paid/running|15:51:22|6/14|
-|Blacksmith 16 → 17|Paid/running|06:16:27|8/14|
-|Embassy 18 → 19|Paid/running|21:38:10|6/14|
-|University research|0/1 occupied; idle|None|Not applicable|
-|Advanced Swordsmen IV|Training; quantity unshown|03:10:56|Not shown|
-|Advanced Pikemen IV|Training; quantity unshown|03:44:33|Not shown|
-|Advanced Cavalry IV|Training; quantity unshown|05:01:14|Not shown|
-|Advanced Archers IV|Training; quantity unshown|03:34:02|Not shown|
-|Forge|1/1 occupied; output unidentified|Total Time 27:23:36 displayed|Not shown|
+|Archery Range 19 → 20|Paid/running|1d 00:30:42|4/14|
+|Blacksmith 17 → 18|Paid/running|06:43:05|14/14|
+|Embassy 18 → 19|Paid/running|15:04:13|14/14|
+|Stone Gathering 1, rank 4 → 5|Research 1/1 occupied; paid/running|06:50:18|14/14|
+|Advanced Swordsmen IV|Training; quantity unshown|02:59:44|Not shown|
+|Advanced Pikemen IV|Training; quantity unshown|04:16:29|Not shown|
+|Advanced Cavalry IV|Training; quantity unshown|00:14:20|Not shown|
+|Advanced Archers IV|Training; quantity unshown|05:20:01|Not shown|
+|Forge|1/1 occupied; output unidentified|Total Time 25:05:42 displayed|Not shown|
 
-Construction 3/3 and training 4/4 occupied. All running resource bills are paid. Forge output, rarity, recipe count, material use and recipient are unshown; a question-mark thumbnail does not identify the piece. No forge completion/equipping is inferred. Earlier Sword research and all Advanced/Deployable Troops 2 unlocks are now complete. University 20’s earlier job is no longer in the active construction list; exact current University level is unrefreshed rather than inferred from elapsed time.
+Construction 3/3, research 1/1 and training 4/4 occupied. All running resource bills are paid. Forge output, rarity, recipe count, material use and recipient are unshown; a question-mark thumbnail does not identify the piece. No forge completion/equipping is inferred. Earlier Sword research and all Advanced/Deployable Troops 2 unlocks are now complete. University 20’s earlier job is no longer in the active construction list; exact current University level is unrefreshed rather than inferred from elapsed time.
 
 ## Next construction requirements
 
 |Target|Required path|Town Center-only cost|State|
 |---|---|---|---|
 |TC 22|Complete|Already paid|Complete|
-|TC 23|Collect paid Archery Range 19; Gold Mine 20 → Range 20; Mine 21 → Range 21; Mine 22 → Range 22; skip any newly completed gates|10M each wood, food, stone, gold; remaining prerequisite costs and recovery extra|Preview only; not started|
+|TC 23|Finish paid Archery Range 20; Gold Mine 21 → Range 21; Mine 22 → Range 22; skip completed gates|10M each wood, food, stone, gold; remaining prerequisite costs and recovery extra|Preview only; not started|
 
-Current Archery Range 18, Gold Mine 19, Blacksmith 16 and Embassy 18 are directly shown. Range 19, Blacksmith 17 and Embassy 19 are paid/running. The TC 23 panel now shows only Archery Range as unmet; Walls 22 is a satisfied gate, not an exact newly opened Walls level. Tavern at least 22 follows its researched Walls dependency; prior Tavern 22 job is excluded from new work. Market/Warehouse at least 21 and Hospital at least 20 retain gate-derived bounds. University exact level is not refreshed; last directly 19 with its prior level-20 job no longer active. House at least 20 retains the prior paid-University gate lower bound.
+Current Archery Range 19, Blacksmith 17 and Embassy 18 are directly shown. Range 20, Blacksmith 18 and Embassy 19 are paid/running. Gold Mine at least 20 is a gate-derived lower bound from the running Range 20 under the established prerequisite; its own panel is unopened. Do not budget a repeat Mine 20 purchase. The TC 23 Walls 22 gate is satisfied, not an exact current Walls level. Tavern at least 22 follows the researched Walls dependency; Market/Warehouse at least 21 and Hospital at least 20 retain gate-derived bounds. University exact level remains unrefreshed; last directly 19, with a separate House at least 20 bound from the prior paid University job.
 
-Gold Mine 19’s gate for the current Range 19 job is met directly. For Range 20–22, include corresponding Gold Mine steps and their already-satisfied TC requirements; verify live quotes and skip satisfied gates. No universal upgrade of every mine copy is required. The running Range 19 panel lists 1.2M each resource, already paid; do not budget that 4.8M again.
+After collecting Range 20, include Gold Mine 21 → Range 21 → Gold Mine 22 → Range 22 and Town Center 23 itself. Verify live costs and skip satisfied gates; no universal upgrade of every mine copy. Range 20 and Blacksmith 18 resource bills are already paid; their costs and item-use transactions are unshown. Full remaining route affordability needs current item stocks, unpaid quotes and recovery costs.
 
-Range contribution preview: All Unit Types’ Training Speed 8.5% → 9%, Archer Training Capacity 850 → 900, building power29,632 → 38,833. These are building effects, not whole-account aggregates, and level19 is not complete. TC capacity component20K → 22K and building power283,280 → 365,613 remain TC23 preview effects. Full unpaid route affordability is unknown until item stocks, remaining quotes and recovery are checked.
+Town Center 23 preview retains capacity 20K → 22K and building power 283,280 → 365,613; these are preview effects, not current aggregates. The prior Range 19 preview is superseded by completed level 19; no fresh Range 20 effect preview is available.
 
-Blacksmith 17 is paid; gem access at18 remains incomplete. Inspect the level18 gate and quote before the next purchase. Embassy19 is useful paid work but not a missing TC23 direct gate.
+Gem access still waits for Blacksmith 18 completion and item-specific socket requirements. Embassy 19 is paid useful work, not the missing Town Center 23 direct requirement.
 
 ## Production and resource stock
 
 |Resource|Current open bank, rounded|Last item stock, unrefreshed|Current combined fixed total|
 |---|---:|---:|---|
-|Wood|47.3K|4.23M|Unknown|
-|Food|26.1K|4.57M|Unknown|
-|Stone|979K|4.2M|Unknown|
-|Gold|19.8K|660K|Unknown|
+|Wood|835K|4.23M|Unknown|
+|Food|10.7K|4.57M|Unknown|
+|Stone|9.41K|4.2M|Unknown|
+|Gold|817K|660K|Unknown|
 |Custom Resource Chest|Separate shared pool|77.6M last observed, current unrefreshed|Unknown current shared value|
 |Stamina|18 natural|80 last observed, current unrefreshed|Unknown current total|
 
@@ -152,7 +152,7 @@ Medical Security is published and available to assign, not already activated. Fr
 
 ## Military research
 
-Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployable Troops 1 are complete. Archer Defense 1 retains last directly observed 3/5; its completion is not inferred from the counter.
+Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployable Troops 1 are complete. Archer Defense 1 directly shows 5/5 complete.
 
 |Technology|Current rank|
 |---|---|
@@ -160,7 +160,8 @@ Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployabl
 |All four Attack 1 technologies|5/5 each|
 |All four Trainee unlocks|1/1 each|
 |Hospital Capacity 1|5/5|
-|All four Defense 1 nodes|3/5 each, last direct observations unrefreshed|
+|Swordsmen’s / Pikemen’s / Cavalry’s Defense 1|3/5 each|
+|Archers’ Defense 1|5/5 complete|
 |All four Skilled unlocks|1/1 each|
 |Archers’ Health 1 / Attack 2|5/5 each, complete|
 |Swordsmen’s / Pikemen’s Health 1|3/5 each|
@@ -174,11 +175,11 @@ Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployabl
 |Deployable Troops 2|1/1 complete; fifth slot unlocked|
 |Defense 2 branches|Last observed locked, 0/5; unrefreshed|
 
-All four Advanced unlocks and Deployable Troops 2 are complete. Sword/Pike/Cavalry Attack 2 are3/5 and Archer Attack2 is5/5. University queue idle; check remaining Archer Defense 1 before choosing useful new research. No repeat fifth-slot unlock bills. Technology-item balance shown is 0. Do not repeat completed Archer Attack 2, Health 1 or tier purchases.
+All four Advanced unlocks and Deployable Troops 2 are complete. Sword/Pike/Cavalry Attack 2 are3/5 and Archer Attack2 is5/5. University is running Stone Gathering 1 rank 4 → 5; Archer Defense 1 is complete. No repeat fifth-slot unlock bills. Technology-item balance shown is 0. Do not repeat completed Archer Defense 1, Attack 2, Health 1 or tier purchases.
 
 ## Economy research
 
-Economy 13/41. Resource Protection 1, Production of Mills 1, Production of Villagers 1, Production of Lumber Camps 1, Troop Load, Food Gathering 1, Wood Gathering 1, Research Speed 1 and Building Speed 1 retain completed 5/5 observations. Stone Gathering 1 and Gold Gathering 1 are directly 4/5; Quarry and Gold Mine Production 1 are 1/5. Gathering Troops’ Attack/Defense are 0/5 locked. All four Production 2 branches are 0/5 locked. No higher-speed technology or extra completion inferred.
+Economy 13/41. Resource Protection 1, Production of Mills 1, Production of Villagers 1, Production of Lumber Camps 1, Troop Load, Food Gathering 1, Wood Gathering 1, Research Speed 1 and Building Speed 1 retain completed 5/5 observations. Stone Gathering 1 is 4/5 with rank 5 paid/running; Gold Gathering 1 is 4/5; Quarry and Gold Mine Production 1 are 1/5. Gathering Troops’ Attack/Defense are 0/5 locked. All four Production 2 branches are 0/5 locked. No higher-speed technology or extra completion inferred.
 
 ## Troops and formations
 
@@ -206,7 +207,7 @@ Exact Swordsmen tier split, healthy reserve, wounded troops and global stock are
 
 ## Power and city-size goals
 
-Current total power **2,802,929**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
+Current total power **2,803,035**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
 
 |City defense statistic|Current value|
 |---|---:|
@@ -332,7 +333,7 @@ Commander-targeted talents benefit Mulan while Attila supports; they do not acti
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
 |Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Last Bloodnight defense selection: Mulan, Josephine and Joan; mode selection is not reopened after the main-march level updates. Darius 25, King Derrick 25, Axel 15 and Leonidas I 1 are also visibly offered without lock overlays. These are offered options, not newly acquired heroes. This is a separate defense grid, not the normal march’s third hero slot.|
-|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour; reward accumulator 00:16:01|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Stage 269 victory/defeat and exact previous clear are not directly shown. Enemy lineup, cards, saved lineup, imported stats and failure condition remain unrefreshed.|
+|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour; Idle Time 00:28:09, 12:00:00 cap, Claim available|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Stage 269 victory/defeat and exact previous clear are not directly shown. Enemy lineup, cards, saved lineup, imported stats and failure condition remain unrefreshed.|
 
 Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island’s three-formation format is user-reported; the actual selected heroes and cards remain unrecorded.
 
@@ -411,7 +412,7 @@ Military Tactics Mastery is 1/1 activated, hero level 25/20; specialty attribute
 
 ## VIP policy
 
-VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Current purchase currency is 57,005; preserving 6,000 leaves 51,005 above reserve. At the last observed 1:1 rate, full VIP 8 plus reserve requires 81,000, a further 23,995 assuming no free XP or other spending. Current full/Max quotes are unrefreshed; the older partial selection is not the new Max. No purchase or VIP 8 completion inferred. Keep saving and collect free VIP progress.
+VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Current purchase currency is 56,675; preserving 6,000 leaves 50,675 above reserve. At the last observed 1:1 rate, full VIP 8 plus reserve requires 81,000, a further 24,325 assuming no free XP or other spending. Current full/Max quotes are unrefreshed; the older partial selection is not the new Max. No purchase or VIP 8 completion inferred. Keep saving and collect free VIP progress.
 
 ## Five-march development policy
 
@@ -443,13 +444,15 @@ Leadership announced Trojan Horse on December 13, 2026 at 13:00 server time; ser
 
 ## Current alliance technology priority
 
-Alliance chat reports the initial level-1 research pass complete and all four resource types unlocked. Current funding target is Purification Mission, still being unlocked; a return to Military afterward is tentative. The shared member panel shows the skill’s conditional attack/defense bonus preview and 30-minute duration discussed in chat, not an active permanent account buff. Personal donation attempts, refill time, rewards and current alliance progress are not refreshed from Dalkyel’s own panel. Use resource donations; no premium spending, research completion or activation inferred.
+Alliance chat reports the initial level-1 research pass complete and all four resource types unlocked. Current funding target is Purification Mission, still being unlocked; a return to Military afterward is tentative. The shared member panel shows the skill’s conditional attack/defense bonus preview and 30-minute duration discussed in chat, not an active permanent account buff. Donation attempts are 1/20 with 00:07:15 refill displayed; rewards and exact current alliance technology progress are unrefreshed. Use resource donations; no premium spending, research completion or activation inferred.
 
 ## Alliance standing and overview
 
-Dalkyel is an Elite Ally, rank III, with 1.1M rounded Contributions and current Governor power recorded above. The current City Position is Legion Leader, displaying PvP Loss Prevention +5%; duration, application formula and current combat effect are unshown. This is not a shield or a confirmed reduction to all wounds. These contributions are not an Empire Coin balance, Alliance Coin balance, Merits or a verified Honor score. No promotion time or automatic promotion threshold is established.
+Dalkyel is a Core Ally (Officials), rank IV, with 1.29M rounded Contributions and current Governor power recorded above. The current City Position is Legion Leader, displaying PvP Loss Prevention +5%; duration, application formula and current combat effect are unshown. This is not a shield or a confirmed reduction to all wounds. These contributions are not an Empire Coin balance, Alliance Coin balance, Merits or a verified Honor score. No promotion time or automatic promotion threshold is established.
 
-MajorLeague’s roster shows 3/57 online; 57 is the visible membership denominator, while cap and Land Power are unrefreshed. Leader remains Ponylover69; language/region retain English/Kyuno. No new event attendance or territory capture is inferred.
+MajorLeague’s roster shows 4/50 online. Core Allies (Officials) shows 3/8; visible members are LordXenz, LazyKiD and Dalkyel. Elite 5, Senior 11 and Common 30 are shown; 8 is the Core subgroup capacity, not alliance capacity. Leader remains Ponylover69. Personal rankings identify current region North Kingsland; prior alliance-region label Kyuno is not a current personal region. Land Power and membership cap remain unrefreshed. Officer permissions, promotion time, duties and automatic contribution thresholds are unshown.
+
+Personal power ranking: overall 84, North Kingsland 4, power 2,803,035. Personal Merits: 510, North Kingsland 5; overall shown as “--”, not a numerical rank. Rankings do not establish a battle requirement or justify spending for position. No new event attendance or territory capture is inferred.
 
 |City position|Occupant|Displayed effect|
 |---|---|---|
@@ -492,7 +495,7 @@ Keep the equipped Epic/Legendary coverage. Inspect the exact names, active class
 
 ## Building-chain planning gaps
 
-TC 22 complete. TC 23 route: paid Range19, then Gold Mine/Range20→21→22; Walls22gate is satisfied. Current University research idle. Fifth slot unlocked; put a useful permanent gathering team to work before funding another troop-tier expansion.
+TC 22 complete. TC 23 route: finish paid Range 20, then Gold Mine/Range 21 → 22; Walls 22 gate is satisfied. University is researching Stone Gathering 1’s final rank. All five teams are gathering; Archer Defense 1 is complete.
 ## Earned hero XP allocation
 
 Main trio 52, other established teams 42, fifth team 30. Continue useful main-team XP toward the level-56 pool review and targeted secondary growth; no blanket cap or city-resource XP hold. Fifth gathering setup is complete.
@@ -565,12 +568,12 @@ Keep these reserves separate from Gao/Axel and the fifteen heroes selected acros
 
 ## Current strategic objective
 
-TC 22, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Wu Wei gathering team productive with Rapid Gathering equipped, check Archer Defense 1 if incomplete, and price the remaining Mine/Range 20–22 route toward TC 23 while preserving recovery. Range 19, Blacksmith 17, Embassy 19 and four Advanced training jobs are paid/running; the occupied forge output is unidentified. All five teams are gathering, main heroes 52, other established heroes 42 and fifth heroes 30; no new Island clear is confirmed.
+TC 22, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Wu Wei gathering team productive with Rapid Gathering equipped, finish paid Stone Gathering 1, and price the remaining Mine/Range 21–22 route toward TC 23 while preserving recovery. Range 20, Blacksmith 18, Embassy 19 and four Advanced training jobs are paid/running; the occupied forge output is unidentified. All five teams are gathering, main heroes 52, other established heroes 42 and fifth heroes 30; no new Island clear is confirmed.
 
 
 ## Season planning status
 
-User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 22 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is idle.
+User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 22 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is occupied by Stone Gathering 1 rank 5.
 
 
 ## Luki — owned unlevelled reserve
@@ -579,7 +582,7 @@ Luki is 1/90, XP 0/500, individual capacity 400; no unequivocally completed full
 
 ## Current unequipped gems
 
-Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; current Blacksmith is16withpaid17running; level18gate and costs remain unopened. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
+Gem work requires Blacksmith 18. The extra forge slot remains locked at that level; current Blacksmith is 17 with paid 18 running; completion remains pending. Keep inlay/fusion behind the building gate and each item’s socket level/family. The presence of Inlay/Fuse buttons alone does not establish access or a completed action.
 
 Five gem types, **seven individual gems**, counted once across repeated vault panels. No gem levels or labelled rarity names are shown; blue/gray describes the visible appearance.
 
@@ -610,13 +613,13 @@ These are available recipes, not finished or equipped items. Each displayed outp
 |Silk Shirt|Chest / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
 |Bear Chest Armor|Chest / Cavalry|Defense +1.5%|Health, capacity, counter damage reduction|
 
-The first forge slot is occupied with an unidentified job; additional slots retain last observed locks at Blacksmith18,21,24and a separate final lock. Blacksmith16→17is paid/running; level18gate/cost and Auto Dismantle filters remain unknown. No equipment collection, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
+The first forge slot is occupied with an unidentified job; additional slots retain last observed locks at Blacksmith18,21,24and a separate final lock. Blacksmith 17 → 18 is paid/running; current completion and Auto Dismantle filters remain unknown. No equipment collection, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
 All proposed recipient slots are filled. Compare Bear Chest Armor, White Wolf Bracer or Silver Chest Armor with the recipient’s actual equipped item and active effects before paying; these are catalog alternatives, not missing owned coverage. Keep Joan’s Epic head while its exact effect and mixed-specialty scope are resolved. Preserve assigned gear and productive trips.
 
 ## Legion Leader assignment and permissions
 
-City title Legion Leader and alliance rank Elite Ally III are separately observed. The title’s displayed personal PvP Loss Prevention effect does not establish alliance command rights, a required rally-leader role or a known casualty formula. Actual Allies → Permission settings, title tenure/expiry, assigned city and MajorLeague’s expectations are unrefreshed. Leadership contact for clarification: alliance leader Ponylover69 or current City Administrator LordXenz. No delegation, message sent, war declaration, recruitment action, new appointment or title rotation is recorded.
+City title Legion Leader and alliance rank Core Ally IV are separately observed. The title’s displayed personal PvP Loss Prevention effect is separate from Core Ally IV; exact alliance command rights remain unverified and it does not establish, a required rally-leader role or a known casualty formula. Actual Allies → Permission settings, title tenure/expiry, assigned city and MajorLeague’s expectations are unrefreshed. Leadership contact for clarification: alliance leader Ponylover69 or current City Administrator LordXenz. No delegation, message sent, war declaration, recruitment action, new appointment or title rotation is recorded.
 
 ## Fifth formation editor
 
@@ -631,7 +634,7 @@ Capture date/client build unshown. Saved countdowns are observations, not live d
 |Marauder Hunt|Difficulty 1 checked; personal counter 2,121, alliance counter 47,917; header ends in 2d 01:55:28, but explicit status says event ended.|Treat combat round as ended; header may refer to broader window/settlement, exact meaning unknown. Rewards and next launch unshown. Trait tooltips unopened.|
 |Fallen Frontier|Preview only, window 2026-12-22 00:02:00 to 2026-12-23 00:02:00 UTC; Coming Soon 01:57:25.|Preview window is not a confirmed battle schedule. How to Play and actual launch/rules unopened. Reward preview not owned.|
 |Rally against Tribes|Level 8; damage 3.54M; visible thresholds 330K, 650K, 1.3M and 2.6M checked. Four resource reward rows each 30/30 checked; skill-point reward counter 1,600/3,250. Ends 00:55:22; rewards sent by mail.|Counters are event rewards, not inventory; receipt/claims unconfirmed. Check remaining eligibility rather than assuming old daily cap.|
-|Supplies Bounty|Reward production level 27, producing 10:27:06; level 28 selected for challenge, 29 locked. Assistance 1,000/1,000. Enemy display tier III 52,400×2, Archer/Sword icons.|Production is not ready to collect; level 28 success unconfirmed. Assistance is mode-specific, not city troop inventory. Current reset/cost rules unshown.|
+|Supplies Bounty|Modes list level 28/120; Supply Rewards timer 10:07:03. Last detailed panel separately showed production level 27 and challenge 28; current production level/next unlocked challenge not reopened. Assistance and enemy preview unrefreshed.|Production remains running. The summary counter alone does not establish level 28 victory or a changed production level; assistance remains mode-specific.|
 |Trojan Turmoil|Explicit next start 2026-12-24 19:00:00 UTC; waves 19:00, 19:10, 19:20. Supply Depot (1287,611), displayed 1d 20:55:12. Earlier December 12 header is not next start.|Reward previews only; exact casualty/attempt rules and current rally assignments unshown.|
 |City Clash|Sat. 11:00 UTC; selected North Kingsland / Capital–City of Sapphire level 9; City Administrator MindfulOne.|This selected capital office is separate from MajorLeague's earlier city positions. No new Dalkyel appointment or battle authorization. Specific next calendar date and rules unshown.|
 |Wishing Card|Gem Chest selected grand prize; 15-card board, four flipped/checked, Available 0; cumulative total 4. Ends 13d 01:54:59; Switch and Lucky Blessings available as controls.|Flipped rewards not added to current stock; Switch effect on progress and blessing rules unopened. Historical fixed Legendary Skill Scroll prize does not override this client.|
@@ -639,10 +642,26 @@ Capture date/client build unshown. Saved countdowns are observations, not live d
 |Gleaming Store|Separate gold event currency 1.1K rounded; remaining store timer 5d 01:54:43. 1,000 silver-coin reward costs 10 tokens, limit 1/1; each 60-minute building/research/training/forging speedup costs 1, each limit 5/5; 100K resource chest costs 1, limit 100/100.|Bottom XP/skill/medal costs clipped, no invented quote. Confirm silver reward's item label and resource-chest output. No purchase, refresh cadence, carryover or expiry conversion inferred.|
 |Recruit & Win Rewards|Event-card-pool recruits 147. Visible targets 180, 300, 400; ends 11d 01:54:36.|Next gap 33; further gaps 153/253. Not a universal Tavern recruit counter. No current tickets, purchase costs or guaranteed hero.|
 |Gear Materials Gathering / Armament Supplies|Permanently Available; Gather button, meteorite and blue/purple unidentified blueprint reward icons.|No amount, exact node rules, load, duration, safe access, guaranteed slot/item or collection shown.|
-|Battlefield Survivor|II Death Desert; 2-1 two stars; 2-2 three stars/check; 2-3 available zero stars, 2-4 locked. Currency 610; unlabelled star counter 0/11 and right counter 0/5,000. Reward timer 00:15:37; Challenge Mode visible, badge II selected and III locked.|Do not sum 0/11 with map stars or infer achievement/evolution rules. Talents, Gallery and selected run skills unopened.|
+|Battlefield Survivor|II Death Desert; 2-1 two stars; 2-2 three stars/check; 2-3 available zero stars, 2-4 locked. Currency 610; unlabelled star counter 0/11 and right counter 0/5,000. Playtime 00:28:12, cap 12:00:00, Claim available; Challenge Mode visible, badge II selected and III locked.|Do not sum 0/11 with map stars or infer achievement/evolution rules. Talents, Gallery and selected run skills unopened.|
 |Story|Chapter 2: Stranger & Ally in progress; Go available. Rewards preview one gold/purple card, 100 silver coin, two 10K books.|Exact quest and card label unopened; previews not claimed inventory or hero ownership.|
-|Apex Arena|Rank 105, rating 1,036; clarions 2/10, restores in 2h; settlement 5d 01:17:45; Dalkyel displayed power 2,802,929.|Current lineups/reward table/store unshown. No fixed daily quota or direct equivalence to world combat rules inferred.|
+|Apex Arena|Rank 105, rating 1,036; clarions 2/10, restores in 2h; settlement 5d 01:17:45; last Arena-specific personal power unrefreshed; current Governor power recorded above.|Current lineups/reward table/store unshown. No fixed daily quota or direct equivalence to world combat rules inferred.|
 |Military Exercise|Stage 5/50, Training for War; units for stage 142,500/142,500; currency 1.28K; Lineup Sync Enabled; Mulan-led Archers IV 51,800 visible; Warm-up Battle and Hero Assist accessible; reward timer 01:47:40.|Unit pool is stage-specific, not city stock or confirmed deaths. Full team, assist cap, reset consequence and stat carryover unshown; no stage clear inferred.|
-|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour, accumulator 00:16:01.|Stage 269 clear and exact saved teams/cards unconfirmed; no stage 269 outcome recorded.|
+|Island Tactics|Stage 269 available; 270 locked; income last 2,782/hour; Idle Time 00:28:09, cap 12:00:00, Claim available.|Stage 269 clear and exact saved teams/cards unconfirmed; no stage 269 outcome recorded.|
 
 Legendary Advent, Alliance Glory, Bumper Crop, Join Now and Account entries are menu-visible only. Their current featured hero, tasks, quotas, deadlines and reward details are unrefreshed. Do not infer a season change from these event panels. City/research/gear completions, coins, bank, skill points, item stocks and world troop allocations retain separate observations; current spending/recovery affordability is not refreshed by these rewards previews.
+
+
+## Modes and reward queues
+
+|Activity|Current queue observation|Limit / uncertainty|
+|---|---|---|
+|Battlefield Survivor|Playtime 00:28:12; Claim available; ends 9d 01:35:22|12:00:00 cap; claim not executed, stage progress unchanged|
+|Island Tactics|Level 269/1,300; Idle Time 00:28:09; Claim available|12:00:00 cap; no stage 269 clear inferred|
+|Hero Recruitment — Legendary Arrival|02:54:08 timer; Go|Timer endpoint/output and free-recruit eligibility unshown|
+|Alliance Land|01:35:16 timer; Go|Reward quantity/claim rules unshown|
+|Apex Arena|Attempts 2/10|No new attempt, rank or rating inferred|
+|Supplies Bounty|Level 28/120; Supply Rewards 10:07:03|Production not ready; summary level is not a battle-result screen|
+|Exploration|Gold x6, purple x3, blue x2, green x1; refresh 05:35:14|Visible category counts, not claimed rewards or completed missions|
+|Alliance Donation|1/20; refill 00:07:15|Exact marked technology/rank and rewards unrefreshed|
+
+Timers are saved display values, not live availability. Claim buttons identify available actions, not proof of receipt; no reward or resource balance is increased automatically.

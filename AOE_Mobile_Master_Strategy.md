@@ -34,8 +34,8 @@ Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-
 
 **Do now:** keep the remaining Archery Range requirements moving toward Town Center 23. The Walls/Tavern requirement is already satisfied.
 
-1. **Check the paid upgrades first.** Archery Range 19, Blacksmith 17 and Embassy 19 were started. Collect each result when complete; request available alliance help before using speedups. Do not pay their resource costs again in your planning.
-2. **After Archery Range 19, follow the remaining building order:** Gold Mine 20 → Archery Range 20 → Gold Mine 21 → Archery Range 21 → Gold Mine 22 → Archery Range 22. Gold Mine 19 is already ready. Skip any later step you have completed since then.
+1. **Check the paid upgrades first.** Archery Range 20, Blacksmith 18 and Embassy 19 are running. Collect each result when complete; request available alliance help before using speedups. Do not pay their resource costs again in your planning.
+2. **After Archery Range 20 finishes, follow the remaining building order:** Gold Mine 21 → Archery Range 21 → Gold Mine 22 → Archery Range 22. The Mine 20 requirement for the running Range upgrade is satisfied. Skip any later completed step.
 3. **Check each building’s own requirements.** Open the next upgrade panel before spending. Include any additional requirement it shows. Upgrade one qualifying mine when one is required; do not upgrade every copy automatically.
 4. **Add the whole remaining cost.** Town Center 23 itself costs 10M wood, 10M food, 10M stone and 10M gold. The unfinished mine/range upgrades cost extra. Keep healing resources available too.
 5. **Use speedups when they let useful work continue.** Get available help first. Before shortening a timer, know what you will start next and whether you can afford it. Keep universal speedups for a worthwhile shortage after using the matching building speedups.
@@ -47,15 +47,15 @@ Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-
 
 |Building|What remains|
 |---|---|
-|Gold Mine / Archery Range|Finish paid Range 19, then matching Mine and Range levels 20, 21 and 22.|
+|Gold Mine / Archery Range|Finish paid Range 20, then matching Mine and Range levels 21 and 22.|
 |Walls / Tavern|Already satisfy the current Town Center requirement. No new purchase for this branch.|
 |Town Center|Start level 23 after Range 22; its own bill is 10M of each resource.|
-|Blacksmith|Finish paid 17. Check the requirements and cost of 18 for gem access; this is an optional side project.|
+|Blacksmith|Finish paid 18 for gem access, then check the individual item’s socket requirements.|
 |Embassy|Collect paid 19 when ready. It is not the remaining Town Center 23 requirement.|
 
-### When Blacksmith 18 should wait
+### Blacksmith 18 — finish the paid gem-access upgrade
 
-Blacksmith 18 is needed for gem work. Check its cost after 17 finishes, but fund it only when the next selected city upgrade, useful research and healing remain affordable. The building unlock is only the first requirement: each equipment piece also has its own gem-slot requirements.
+Blacksmith 18 is already running. Collect its result when complete, then compare one useful gem project while keeping the next city purchase and recovery funded. Each equipment piece still has its own socket level and allowed gem family.
 
 ## Economy development
 
@@ -75,7 +75,7 @@ Blacksmith 18 is needed for gem work. Check its cost after 17 finishes, but fund
 
 - **Speedups:** use the matching category first—building, research, training, healing or forging. Universal speedups can cover different categories; save them for a justified remaining need.
 - **Empire Coins:** keep 6,000 saved. VIP 7 is reached; save toward a worthwhile VIP 8 purchase after checking its benefits and full cost. Avoid a Max purchase that empties your reserve without reaching the target.
-- **Free rewards:** claim daily VIP, recruitment, activity and alliance rewards when available. Skip real-money offers.
+- **Free rewards:** collect available Island Idle Time and Survivor Playtime rewards during normal logins, before their 12-hour caps. Check daily VIP, recruitment, activity and alliance rewards too; a displayed Claim button is an action to take, not a receipt. Skip real-money offers.
 - **Event rewards:** choose an attainable reward before spending. Count work you already need, and stop when the next reward would require unwanted upgrades or costly fighting.
 - **Other currencies:** Alliance Coins and event currencies have their own shops and rules. Check expiry and buy a specific useful item rather than spending because the balance is available.
 
@@ -135,7 +135,7 @@ A villager code is a special worker action. Check the game’s current availabil
 1. **Keep Mulan → Josephine → Attila as the main Archer team.** Before a combat call, check the requested class/tier, healthy stock and healing cost. A small gathering trip is not the same as a march prepared for battle.
 2. **Let Auto Replenish handle eligible troop filling.** Keep healthy soldiers available. If the game warns about stock, check wounded troops and eligible soldiers before ordering more.
 3. **Train only for a useful shortage.** Training creates soldiers; promotion upgrades existing soldiers to a higher unlocked tier. Compare the actual cost and time. Neither action is required just to fill unused gathering capacity.
-4. **Improve remaining Archer defense through research.** Health 1, Attack 2 and Advanced Archers are already unlocked. Check Defense 1 before buying anything again.
+4. **Use the completed Archer research.** Defense 1, Health 1 and Attack 2 are complete, along with Advanced Archers. Choose further military research only for a useful combat need and its full prerequisite cost.
 5. **Fight with an affordable return plan.** Check Hospital space and healing resources. Reduce optional fighting if it prevents the next useful city or research purchase.
 
 **Ready for combat when:** the main team has eligible healthy troops, meets the organizer’s requirements and can afford recovery afterward.
@@ -146,16 +146,16 @@ The basic counter order is **Archers → Swordsmen → Pikemen → Cavalry → A
 
 ## Research development — economy and military
 
-**Do now:** check the University. Its last saved state was idle, meaning no research was running. Start useful affordable research alongside construction.
+**Do now:** let the paid final rank of Stone Gathering 1 finish. Keep the next useful University goal ready while city construction continues.
 
-1. **Check Archers’ Defense 1.** If incomplete, finish it through rank 5. Health 1 and Attack 2 are complete; all Advanced troop unlocks and Deployable Troops 2 are complete too.
-2. **After defense, choose one next goal.** For a real main-army need, price the required Archer Defense 2, Health 2 and Veteran Archer route. For repeated resource shortages, compare useful economy research instead. Include all building and research requirements before committing.
+1. **Finish paid Stone Gathering 1.** Its final rank is running. Collect the result before treating it as complete. Archer Defense 1, Health 1 and Attack 2, all Advanced troop unlocks and Deployable Troops 2 need no repeat purchase.
+2. **After Stone Gathering 1, choose one next goal.** For a real main-army need, price the required Archer Defense 2, Health 2 and Veteran Archer route. For repeated resource shortages, compare useful economy research instead. Include all building and research requirements before committing.
 3. **Use research speedups after available help.** Keep the next city purchase and healing affordable. A research timer does not stop independent building or earned-XP progress.
 4. **Review after the chosen goal.** Do not upgrade every branch merely because it is available.
 
 ### Economy research — what can wait
 
-Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are complete. Stone and Gold Gathering 1 can be reviewed for their final rank if those resources repeatedly delay useful purchases.
+Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are complete. Stone Gathering 1’s final rank is already paid and running. Review Gold Gathering 1’s final rank if gold repeatedly delays useful purchases; compare its current cost with the next Archer research goal.
 
 The later Research Speed 2 / Building Speed 2 path needs several earlier technologies. Price the complete route—including Quarry/Gold Mine Production 1, Gathering Troops’ Attack/Defense, the Production 2 branches and building requirements—before starting it. A distant speed bonus is not automatically better value than the next useful city or army improvement.
 
@@ -305,7 +305,7 @@ Keep the equipped Epic and Legendary items. Check current forge status before pa
 
 A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**, then the individual item’s required level and allowed gem family.
 
-1. Finish paid Blacksmith 17. Price 18 and its requirements; keep the selected city/research purchases and healing affordable.
+1. Finish paid Blacksmith 18 and collect the result. Keep new gem spending within the budget left after the selected city/research purchases and healing.
 2. After the building unlock, inspect a useful item’s socket. Do not spend only to create an empty or unusable gem slot.
 3. For Mulan’s defense, check Eagle Eye’s level-10 socket for **Strategy – Unit Defense**. For Josephine’s combat healing, check Grizzly Chest Armor’s compatible **Tactic – Healing** socket. That healing gem does not speed up the Hospital.
 4. For damage, compare a useful Hero-family socket on Mulan’s newly equipped hands/boots for the all-attributes gem, after checking those exact items, or matching main-team helmet sockets for attack gems. Attribute points and troop percentages are different effects; read the item’s allowed family.
@@ -437,7 +437,7 @@ City Clash concerns control of the selected city/capital. The displayed weekly t
 
 ### Your Legion Leader role
 
-Legion Leader is a **city position**, separate from your Elite Ally alliance rank. Its loss-prevention benefit is not a shield and does not establish command permissions.
+Legion Leader is a **city position**, separate from your Core Ally IV alliance rank. Its loss-prevention benefit is not a shield and does not establish command permissions.
 
 1. Agree on the expected job with the alliance leader or City Administrator: combat participation, organizing a group, coordinating an event or holding the position temporarily.
 2. Check **Allies → Permission**. Use only your actual rights and agreed duties. Leave diplomacy, war declarations, technology and city-management decisions with authorized leadership.
@@ -541,7 +541,7 @@ After a few purposeful failed changes, stop and identify what improvement could 
 |Goal|Finish line / review point|
 |---|---|
 |Main city goal|Range 22 complete, Town Center 23 started, healing still affordable.|
-|Archer defense|Defense 1 completed through 5 if still missing; choose one useful next research goal.|
+|Research|Finish paid Stone Gathering 1, then start a useful next economy or Archer goal; Defense 1 is complete.|
 |Five productive teams|Four economy teams working, main team available for combat and extra gathering.|
 |Hero development|One useful level, talent, skill or equipment improvement at a time; review after each.|
 |Optional gems|Blacksmith 18 and a usable item socket complete without delaying the selected city/research purchases.|
@@ -556,11 +556,11 @@ Keep using the plan. A text update is enough for ordinary completions; open or s
 |Before this decision|Check this|Why it matters|
 |---|---|---|
 |Next city purchase|Current building completions, Gold Mine/Range 20–22 costs, resource packs/chests and healing needs.|Skip completed/paid steps and price the remaining Town Center route.|
-|Next research purchase|Current Archer Defense 1 rank and next cost.|Avoid repeating a completed rank.|
+|Next research purchase|Stone Gathering 1 completion, then current Gold Gathering 1 or useful Archer research costs and requirements.|Choose the next useful goal without repeating completed defense or paid research.|
 |Further fifth-team spending|One complete trip’s returned resources, duration and current upgrade costs.|The setup and Rapid Gathering are complete; choose more development only for a useful gain.|
 |Costly fighting|Healthy troops, Hospital room and a relevant report.|Choose a fight and recovery plan you can afford.|
 |New forge recipe or gear enhancement|Tooltips for the new Epic/Legendary items and current forge status/cost.|Identify active class/effects and avoid rebuying already-filled slots.|
-|Gem project|Blacksmith 18 requirements, chosen item socket and compatible gem.|Price all requirements, not just the gem.|
+|Gem project|Blacksmith 18 completion, chosen item socket and compatible gem.|The building is paid; price only remaining item/gem requirements.|
 |Paid Joan gear replacement|Same-march Bonuses comparison with an owned spare defense piece.|Resolve her mixed-specialty gear effect before buying.|
 |VIP purchase|Current benefits and full cost while preserving 6,000 coins.|Buy a useful milestone, not an expensive partial step.|
 |Event or season spending|Current event rules/rewards or server season notice and expiry/reset rules.|Set a real deadline and eligible goal.|

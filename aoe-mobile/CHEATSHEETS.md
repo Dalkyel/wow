@@ -9,8 +9,8 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Wood, food, stone and gold|Fund the selected building/research upgrade and keep healing affordable. Do not budget completed or already-paid upgrades again.|
 |Fixed resource packs|Give a specific resource. Open only the shortage when you are about to buy.|
 |Choice-resource chests|Let you choose the output. Use after fixed packs; count the shared chest stock once.|
-|Building speedups|Use after help on a useful building. Finish paid Range 19, Blacksmith 17 or Embassy 19 when it serves the plan; price the remaining Town Center route before major acceleration.|
-|Research speedups|Use for useful University work after help. Check remaining Archer Defense 1; completed tier/slot unlocks need no repeat spending.|
+|Building speedups|Use after help on a useful building. Finish paid Range 20, Blacksmith 18 or Embassy 19 when it serves the plan; price the remaining Town Center route before major acceleration.|
+|Research speedups|Use for useful University work after help. Finish paid Stone Gathering 1; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
 |Training speedups|Use for a real troop shortage or a defined useful promotion, not to fill unused gathering capacity. Check wounded troops first.|
 |Healing speedups|Use after help when healthy troops are needed for an agreed objective. They reduce time, not the resource bill.|
 |Forging speedups|Use for a useful item with an intended recipient. Identify the current forge output first.|
@@ -66,14 +66,14 @@ Always read which hero, skill or item the purchase affects. The word “Advance�
 
 |System|What to do|
 |---|---|
-|Construction|Check paid Range 19, Blacksmith 17 and Embassy 19; collect completed results.|
-|Town Center 23|After Range 19, finish missing Gold Mine/Range levels 20, 21 and 22. Walls/Tavern already satisfy the requirement.|
-|University|Last saved idle. Check Archer Defense 1 and finish through 5 if incomplete.|
+|Construction|Check paid Range 20, Blacksmith 18 and Embassy 19; collect completed results.|
+|Town Center 23|After paid Range 20, finish missing Gold Mine/Range levels 21 and 22. Walls/Tavern already satisfy the requirement.|
+|University|Stone Gathering 1’s final rank running; Archer Defense 1 complete. Choose useful research afterward.|
 |Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
 |Fifth formation|Léo/Thanius/Wu Wei gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
 |Troop stock warning|Check wounded/eligible healthy troops. Train only if the intended activity still needs more.|
 |Forge|Running output needs identifying before another recipe decision.|
-|Gem access|Finish Blacksmith 17, then price 18 as an optional purchase after higher priorities are protected.|
+|Gem access|Finish paid Blacksmith 18, then check each item’s socket requirements and useful gem cost.|
 
 A running job is already paid, but its result is not available until completed and collected. A saved timer is not a live completion check.
 
@@ -81,8 +81,8 @@ A running job is already paid, but its result is not available until completed a
 
 |Step|Action|
 |---|---|
-|Already started|Finish Archery Range 19. Its resource bill is already paid.|
-|Next pair|Gold Mine 20 → Archery Range 20.|
+|Already started|Finish Archery Range 20. Its resource bill is already paid.|
+|Satisfied gate|Mine 20’s requirement for the running Range 20 is satisfied; no repeat purchase.|
 |Following pair|Gold Mine 21 → Archery Range 21.|
 |Final pair|Gold Mine 22 → Archery Range 22.|
 |Town Center 23|Start after requirements; own cost is 10M of each resource, plus the earlier unpaid building costs and healing reserve.|

@@ -4,7 +4,7 @@ Use this page to choose what gets your resources next. The Progression guide exp
 
 ## Current phase — Town Center 23 with a working economy
 
-The fifth team is gathering with Rapid Gathering equipped on Léo and Thanius. **Town Center 23 is the main construction goal.** Finish Archery Range 19, then the missing Gold Mine/Archery Range levels through 22. Keep useful Archer research running and continue earned hero XP at the same time.
+The fifth team is gathering with Rapid Gathering equipped on Léo and Thanius. **Town Center 23 is the main construction goal.** Finish paid Archery Range 20, then Gold Mine/Archery Range levels 21 and 22. Finish paid Stone Gathering 1 and choose useful research and continue earned hero XP at the same time.
 
 The four economy teams gather while Mulan/Josephine/Attila handles combat or extra gathering. Keep all five teams together. Check actual upgrade results before treating a running job as complete.
 
@@ -13,10 +13,10 @@ The four economy teams gather while Mulan/Josephine/Attila handles combat or ext
 **Choose the first unfinished step that needs the same resources as your proposed purchase.** A timer in one queue does not prevent affordable useful work in another. For example, continue hero XP while a building runs; keep enough wood, food, stone and gold for healing and the selected building/research purchase.
 
 1. **Keep gathering and healing affordable.** Send the four economy teams to useful resource points; the main Archers can gather between combat calls. Keep Auto Replenish enabled. Check wounded troops and healthy stock before training replacements. **Budget:** healing resources and only necessary troop replacement. **Ongoing:** keep teams productive and reduce optional fighting if healing starts delaying progress.
-2. **Check and finish remaining Archer Defense 1.** Open the University; its last saved state was idle. Finish Defense 1 through rank 5 if incomplete. Health 1, Attack 2, all Advanced tiers and the fifth-slot unlock are complete. **Budget:** the actual research cost and matching research speedups after help; leave healing and the selected city purchase funded. **Done when:** Defense 1 is complete and the next useful research goal is chosen.
-3. **Collect useful paid work.** Check Archery Range 19, Blacksmith 17, Embassy 19 and the forge. Collect completed results; identify the forged item before choosing its recipient or another recipe. **Budget:** no repeat resource bills; use matching speedups only when finishing sooner has a useful purpose. **Done when:** those results are collected and the next relevant purchase is checked.
-4. **Build the remaining Town Center 23 requirements.** After Range 19, follow Gold Mine 20 → Archery Range 20 → Gold Mine 21 → Range 21 → Gold Mine 22 → Range 22, skipping completed steps. Then start Town Center 23. Walls/Tavern already satisfy the requirement. **Budget:** every unpaid building step, Town Center’s own 10M of each resource, and healing. Count each choice chest once. **Done when:** Town Center 23 has started and recovery remains affordable.
-5. **Choose one optional improvement for a real problem.** Improve the permanent secondary team that repeatedly fails in Island, or price Blacksmith 18 if useful gem access is affordable. **Budget:** spare materials and resources after the selected city/research purchases and healing. **Done when:** one useful improvement is complete; reassess before another. Queen Dido remains a later Swordsmen-support candidate, not an immediate replacement for Joan.
+2. **Finish and collect useful paid work.** Check Archery Range 20, Blacksmith 18, Embassy 19, Stone Gathering 1’s final rank, the four Advanced training jobs and the forge. Identify the forged item before choosing a recipient or another recipe. **Budget:** their resource bills are already paid; use matching speedups only for a useful timing gain after available help. **Done when:** results are collected and the next relevant purchases are checked.
+3. **Build the remaining Town Center 23 requirements.** After Range 20, follow Gold Mine 21 → Archery Range 21 → Gold Mine 22 → Range 22, skipping completed steps. Then start Town Center 23. Walls/Tavern and the Mine 20 gate are satisfied. **Budget:** unpaid building steps, Town Center’s own 10M of each resource, and healing. Count choice chests once. **Done when:** Town Center 23 has started and recovery remains affordable.
+4. **Choose the next useful research goal.** After Stone Gathering 1 completes, compare Gold Gathering 1’s final rank for recurring gold shortages with a relevant Archer research goal. Defense 1, Health 1, Attack 2, all Advanced tiers and the fifth-slot unlock are complete. **Budget:** full prerequisites and the actual quote, leaving the selected city purchase and healing funded. **Done when:** one useful next research job is running.
+5. **Choose one optional improvement for a real problem.** Improve the permanent secondary team limiting Island, or use gem access after Blacksmith 18 completes. **Budget:** spare materials and resources after city/research purchases and healing. **Done when:** one useful improvement is complete; reassess before another. Queen Dido remains a later Swordsmen-support candidate, not an immediate replacement for Joan.
 
 Fixed resource packs give a specific resource; use them before choice chests. Open only what is needed for the purchase you are starting. A low resource balance at the top of the screen does not include unopened packs.
 
@@ -26,7 +26,7 @@ Fixed resource packs give a specific resource; use them before choice chests. Op
 - **Fifth gathering team:** setup is complete, the march is gathering, and Léo/Thanius Rapid Gathering is equipped. Keep it working; use useful spare gear only when normally editing. No new skill-acquisition or dispatch task.
 - **Skill points and medals:** compare one useful active effect at a time. Keep skill levels, scroll Advances and hero stars as separate decisions. Price the whole desired star bonus before using universal medals.
 - **Equipment:** keep the equipped Epic/Legendary pieces and filled secondary slots. Inspect active item effects and current forge status before another purchase. Keep Joan’s Epic head while checking its effect in the Swordsmen team. Use useful spare gear without taking assigned items from another team.
-- **Gems:** finish Blacksmith 17, then check the cost of 18. Only start this optional branch when the selected city upgrade, research and healing stay funded. Each item still needs a compatible unlocked socket—a gem slot.
+- **Gems:** finish the already-paid Blacksmith 18 upgrade, then compare one useful item/gem project when the selected city upgrade, research and healing stay funded. Each item still needs a compatible unlocked socket—a gem slot.
 - **Free activities:** give helps, claim earned rewards, make affordable marked-tech donations and use natural stamina on useful fights. Donations and battle healing still use resources, so check those costs.
 
 ### When to change the order
@@ -37,21 +37,21 @@ If blocked, identify what is missing: a resource, a required building/research l
 
 ### Current event choices alongside the main plan
 
-- **On ordinary logins:** check Wishing Card free flips, finished Supplies Bounty production, mode reward chests and naturally available Arena attempts. Read the new event guides under Economy, Heroes, Alliance and PvE.
+- **On ordinary logins:** claim available Island Idle Time and Survivor Playtime rewards before their 12-hour caps; check Wishing Card free flips, finished Supplies Bounty production and naturally available Arena attempts. Read the new event guides under Economy, Heroes, Alliance and PvE.
 - **Scheduled alliance call:** Trojan Turmoil is listed for December 24 at 19:00 UTC, then 19:10 and 19:20. Confirm attendance, target and requested troops. Use the established army and affordable healing; no special hero or mass-training purchase is justified merely to attend.
 - **Preview / ended events:** Fallen Frontier needs its actual rules/opening; Marauder Hunt’s combat round says ended. Do not spend to catch up with an assumed running battle.
 - **Event purchases:** inspect the Gleaming Store’s token offers and qualifying free recruitment milestones. Keep Empire Coins and the next city/research/healing budget protected; event reward previews are not extra owned stock.
 
 ## Construction order
 
-1. Check and collect paid Range 19, Blacksmith 17 and Embassy 19 as they finish. Their resource costs are already spent.
-2. Follow matching Gold Mine and Archery Range levels 20, 21 and 22. Check each upgrade panel and skip anything completed since the last update.
+1. Check and collect paid Range 20, Blacksmith 18 and Embassy 19 as they finish. Their resource costs are already spent.
+2. Follow matching Gold Mine and Archery Range levels 21 and 22. Check each upgrade panel and skip anything completed since the last update.
 3. Add all unpaid costs plus Town Center 23’s own 10M each of wood, food, stone and gold. Keep healing resources available; count shared chests once.
-4. Start Town Center 23 after Range 22 and full funding are ready. Optional Blacksmith 18 must leave this plan and useful research affordable.
+4. Start Town Center 23 after Range 22 and full funding are ready. Further gem spending must leave this plan and useful research affordable.
 
 ## Research order
 
-1. Check the University. Complete Archer Defense 1 through rank 5 if still missing.
+1. Finish and collect paid Stone Gathering 1’s final rank. Archer Defense 1 is complete.
 2. Choose one next goal: useful main-Archer research for a combat need, or economy research for repeated resource shortages.
 3. Include all required research ranks and University/House levels in the cost. Keep useful research running alongside construction; do not expand every branch at once.
 
