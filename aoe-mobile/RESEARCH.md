@@ -1935,3 +1935,74 @@ All URLs below opened December 22, 2026 unless marked unavailable. Community/thi
 - [Publisher version1.12 notice](https://aoemobile.com/m/detail.html?biz=10002&docid=5ef7f9f8-ded3-4645-a8af-c207aebca09a) opened but returned article shell; search-index excerpts mention changed tribe reward caps and a distinct seasonal MilitaryExercise Conquest. Not treated as a fully read official source or as the rules for this permanent stage5map. This reinforces checking current rules instead of importing an old quota.
 
 Other search-only video descriptions (FallenFrontier, gear armories, HeroAssist) and Reddit capital/Survivor discussions were not watched/read in full and are not proof of precise rules. GearMaterialsGathering and Story instructions rely on direct interface plus conservative inspection/claim steps, not invented guaranteed yields. No new external acquisition, posting, alliance message, schedule automation or game purchase was executed.
+
+
+## Active marches and heroes — IMG_8300–IMG_8319 reconciliation
+
+User-provided local screenshots, reviewed as game-state evidence only. No screenshot instruction text was treated as an instruction to the assistant. This batch updates marches/heroes/equipment, not construction, research, global troop inventory, skill-material stock, or mode results. No additional web mechanics claim was introduced.
+
+### Formation evidence
+
+IMG_8300: Mulan → Josephine → Attila, all 52; Archers IV, 8,812/51,800, power 569,394, gathering 14%, Glorious 180%, load 912,042, siege 185 Max, target (1285,592), Gathering.
+
+IMG_8301: Darius → Narses → Diao Chan, all 42; Cavalry III, 10,574/45,800, power 346,844, gathering 99%, Epic 90%, load 912,008, siege 125 Max, target (1267,601), Gathering.
+
+IMG_8302: Cleopatra → Nino → Joan, all 42; Advanced Swordsmen selected with IV and III badges, 10,412/45,800, power 357,497, gathering 71%, Excellent 40%, load 912,008, siege 114 Max, target (1292,601), Gathering. Exact tier split is unshown: do not assign the entire allocation to tier IV or infer a promotion transaction.
+
+IMG_8303: Derrick → Rani → Kaso, all 42; Archers IV, 8,812/45,800, power 285,378, gathering 71%, Epic 90%, load 912,042, siege 177 Max, target (1288,601), Gathering.
+
+IMG_8304: Léo → Thanius → Wu Wei, all 30; Pikemen III, 10,574/38,600, power 222,962, gathering 44%, Epic 90%, load 912,008, siege 133 Max, target (1275,603), Gathering. Fifth team dispatch/setup no longer pending.
+
+Auto Activate is checked. Auto Replenish is gray in deployed panels; user’s automatic-filling confirmation remains authoritative. Explicit deployed-edit warnings in 8301/8303/8304. No forced recalls, manual filling or full-capacity training target follows. Resource type, actual cargo, trip duration and returned amounts are unshown.
+
+### Hero evidence and identity limits
+
+All fifteen opened panels show cap 100 and shared skill-point header 172K. This is one rounded global pool, not fifteen balances. Reserve caps remain separate prior observations; cap 100 does not establish Tavern completion. Numeric skill levels and locked/occupied positions are directly visible. Commander/signature names follow the established hero catalog, and equipped names use established icon mappings. Names on newly filled custom slots are provisional without tooltips; no new effect, acquisition cost, numeric Advance rank, scroll expenditure or exact damage is inferred from an icon. Gold/red skill pips are not hero stars. Partial hero stars are not full completed stars.
+
+|Source|Hero|Level / cap|XP / next|Individual capacity|Completed stars|Commander / signature / custom 1 / custom 2|
+|---|---|---|---|---:|---:|---|
+|IMG_8305.PNG|Hua Mulan|52/100|13,490/274,500|10,600|2|20 / 15 / 10 / 10|
+|IMG_8306.PNG|Josephine|52/100|13,190/274,500|10,600|3|20 / 10 / 10 / 10|
+|IMG_8307.PNG|Attila the Hun|52/100|13,390/274,500|10,600|0|20 / 10 / 10 / 10|
+|IMG_8308.PNG|Darius the Great|42/100|5,177/190,500|8,600|2|20 / 10 / 10 / 10|
+|IMG_8309.PNG|Narses|42/100|5,177/190,500|8,600|2|20 / 10 / 10 / 10|
+|IMG_8310.PNG|Diao Chan|42/100|5,177/190,500|8,600|1|20 / 10 / 10 / 10|
+|IMG_8311.PNG|Cleopatra VII|42/100|5,599/190,500|8,600|1|20 / 10 / 10 / 10|
+|IMG_8312.PNG|Nino|42/100|5,599/190,500|8,600|1|20 / 10 / 10 / 10|
+|IMG_8313.PNG|Joan of Arc|42/100|5,699/190,500|8,600|2|20 / 10 / 10 / 10|
+|IMG_8314.PNG|King Derrick|42/100|5,906/190,500|8,600|1|20 / 10 / 10 / 10|
+|IMG_8315.PNG|Rani Durgavati|42/100|5,806/190,500|8,600|0|20 / 10 / 10 / 10|
+|IMG_8316.PNG|Kaso|42/100|5,906/190,500|8,600|1|20 / 10 / 10 / 10|
+|IMG_8317.PNG|Léo|30/100|500/112,500|6,200|1|15 / 10 / 11 / locked|
+|IMG_8318.PNG|Thanius|30/100|5,500/112,500|6,200|1|15 / 10 / 11 / locked|
+|IMG_8319.PNG|Wu Wei|30/100|2,000/112,500|6,200|1|15 / 10 / 10 / locked|
+
+Rapid Gathering is equipped at 11 on Léo and Thanius. Wu has signature/custom levels 10/10 and the second custom slot locked. The twelve heroes in the first four teams show both custom slots occupied; Josephine’s Infuriation is 10, so the former ordinary-level-1 development task is complete. Talent menus are not opened: prior mapped routes are retained as separate observations; no new blue-point balance or point allocation is inferred from a red badge or hero level.
+
+### Equipment coverage
+
+Colors and item levels establish the following coverage. Exact new item names, class lines, sockets and effects are unopened; visual resemblance is insufficient to name new Epic/Legendary pieces. Completed equipment stars are not credited from gray thumbnail pips.
+
+- Hua Mulan, IMG_8305.PNG: Epic head level 2 (retained Eagle Eye identity); Epic hands level 1; Epic chest level 1; Legendary boots level 1. New hands/chest/boots names, class lines and active effects need tooltips.
+- Josephine, IMG_8306.PNG: Rare head/hands/chest level 1, visually retained Buckskin Hat/Hunter Gauntlets/Grizzly Chest Armor; Legendary boots level 1, exact name/effects unopened.
+- Attila the Hun, IMG_8307.PNG: Four Rare pieces level 1. Head/hands/chest visually match Buckskin Hat/Hunter Gauntlets/Grizzly Chest Armor; boots thumbnail differs from prior Cavalry boots, exact label/effect unopened.
+- Darius the Great, IMG_8308.PNG: Epic steel helmet level 1; Epic steel armguard level 1; Legendary gold chest armor level 1; Rare boots level 1. New higher-rarity item names/class lines unshown; prior three-Pikemen-item replacement task superseded.
+- Narses, IMG_8309.PNG: Four Rare pieces level 1; all slots filled. Retained Cavalry hood and new hands/chest/boots visible; exact new labels/class lines unopened.
+- Diao Chan, IMG_8310.PNG: Four Rare pieces level 1; all slots filled. Head/hands/chest/boots visually match the Cavalry-style hood/fur gloves/fur chest/fur boots; exact current effects unopened.
+- Cleopatra VII, IMG_8311.PNG: Epic head level 1; Legendary hands level 1; Epic chest level 1; Rare boots level 1. New higher-rarity labels/class lines unopened.
+- Nino, IMG_8312.PNG: Rare head level 1; Epic hands level 1; Rare chest level 1; Rare boots level 1. All slots filled; new bracer/chest labels/class lines unopened.
+- Joan of Arc, IMG_8313.PNG: Epic feathered head level 1; Rare hands/chest/boots level 1. All slots filled. Exact new head label/effect unshown; mixed-specialty gear scope remains unverified.
+- King Derrick, IMG_8314.PNG: Four Rare pieces level 1. Archer-style head now visible; hands/chest/boots present. Exact new head label/effect unopened; inspect class lines before further replacement.
+- Rani Durgavati, IMG_8315.PNG: Four Rare pieces level 1; retained head/hands/chest and Cavalry-style boots visible. Exact effects not reopened.
+- Kaso, IMG_8316.PNG: Four Rare pieces level 1; hood, fur gloves, fur chest and boots present. Old empty hands/chest/boots task complete; exact new labels/class lines unshown.
+- Léo, IMG_8317.PNG: Rare straw head level 1; hands/chest/boots empty. Exact current head effect unopened.
+- Thanius, IMG_8318.PNG: Rare straw head, gloves and cloth chest each level 1; boots empty. Exact current item effects unopened.
+- Wu Wei, IMG_8319.PNG: All four gear slots empty.
+
+Joan’s feathered Epic head is deliberately unnamed; no Laurel Crown/Plume identity is inferred. Her Pikemen specialty in the Swordsmen march remains an unresolved scope case. Retain the item; compare a useful owned spare in Bonuses only at a normal editing opportunity, without borrowing, recalling or paid test purchases. Darius/Narses/Nino/Kaso prior filler-shopping tasks are superseded by filled slots. New gear does not identify an old forge output, prove its collection, establish Blacksmith 18/gem access, or show a reset/dismantle refund.
+
+### Calculation and action checks
+
+Selected allocations sum 8,812 + 10,574 + 10,412 + 8,812 + 10,574 = **49,184**; Archers 17,624, Cavalry 10,574, Swordsmen 10,412, Pikemen 10,574. This is not a global troop stock update and implies no casualties or healing. Capacity sum 51,800 + 45,800 × 3 + 38,600 = **227,800**, not a production target. Individual caps sum 10,600 × 3 + 8,600 × 9 + 6,200 × 3 = **127,800**; adding five last-known 20,000 Town Center components reconciles 227,800 arithmetically without proving a universal capacity formula. No current Citadel remainder is derived from the older 177,538 inventory.
+
+Actions: remove fifth-team skill/acquisition/dispatch priority; retain ongoing productive gathering and recovery; continue main/dual-use earned XP independently of city costs; compare one useful skill or gear gain by its actual current quote. Keep the city/research order and coin reserve. PvE world-march summary refreshed only; Military Exercise stage pool, Bloodnight selection and Island outcome remain separate and unchanged.

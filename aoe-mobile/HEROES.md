@@ -210,18 +210,15 @@ Battle comparisons are optional targeted verification for a poor outcome, a spec
 
 ## Current cap and reserve planning
 
-Derrick’s refreshed panel shows cap 75; other heroes retain their last recorded caps. Level 56 pools are no longer excluded by the displayed account cap alone; choose and price a useful skill before raising a hero from 38. Fifteen unlevelled reserves retain last-observed cap 90; Tokugawa has zero completed stars with partial Rank I. Léo is now level 30 and selected in the fifth editor. Keep new reserves unfunded unless a specific gathering, pike or other formation needs the unlock. Do not replace developed Joan/WuWei with an unbuilt Leonidas simply because he is legendary.
+All fifteen opened active heroes directly show cap 100. Main heroes are 52, the other established teams 42 and the fifth team 30. Reserve caps are unrefreshed; do not infer a Tavern completion or universal account cap from active panels. Continue useful earned XP and choose useful skill unlocks rather than leveling every reserve equally.
 
 ## Dalkyel’s Mulan setup
 
-Current editor: level 51. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Skill levels and occupied slots are directly visible. Names follow established skill mappings; newly filled custom-slot names need tooltip confirmation. Current effects and upgrade quotes are separate checks.
 
+Hua Mulan: level 52/100, XP 13,490/274,500, individual capacity 10,600; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Flying Swallow 20; Starchaser 15; Armor Piercer 10; Infuriation 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head level 2 (retained Eagle Eye identity); Epic hands level 1; Epic chest level 1; Legendary boots level 1. New hands/chest/boots names, class lines and active effects need tooltips. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-Mulan is level 51, last observed cap 75; XP and individual capacity unrefreshed, with two completed stars. Last observed skills20/15/10/10: Flying Swallow20, Starchaser15, Armor Piercer10 and Infuriation10. Both customizable skills are equipped,20% activation, with one red/three gold pips; exact numeric Advance rank unshown. Keep the developed follow-up build; no need to repeat the prior8→9 or Infuriation1→2 work. Compare any next available skill purchase by its actual new effect and cost, including a separate skill Advance quote.
-
-Current next-level XP requirement is unrefreshed. Earned XP can continue main-march growth without a city-resource hold. Next hero medal step shows+3Might, stock0/16; RankIII's Starchaser activation+6% is still locked. Full rank cost and the clipped building-speed amount are unknown. Do not spend universal medals as though16 necessarily completes RankIII. Current tree confirms Mastery1/1 and Intrepid1/1, spent11/5 at the latter gate, and balance0; details follow below.
-
-Mulan now wears Epic Archer Eagle Eye Forehead Protector at 1/60, zero completed equipment stars, Archer defense +1.5% active; Archer health, unit capacity and counter damage reduction remain locked. Hunter Gauntlets, Grizzly Chest Armor and Hare Boots remain Rare level 1 with zero completed stars by the equipped thumbnails; their last named effects remain unchanged. No socket, inlay, enhancement quote, material stock or current ring is shown.
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ### Mulan’s mapped talent choices
 
@@ -229,16 +226,13 @@ Keep Military Tactics Mastery and Intrepid Warrior. Her activated offense includ
 
 Next damage-oriented point candidate: lower-left Normal Attack Damage1/2→2/2 on the connector above Intrepid. Frequent tribe farming can instead justify the next Field Battle XP rank, whose tooltip is specific to world tribe XP. No claim this increases Island combat damage, skill activation chance or all heroes' XP by an invented stacked amount. Do not reset the useful tree just to switch activities; inspect the next connected milestone as further points and nodes become available.
 
+
+
 ## Dalkyel’s Attila setup
 
-Current editor: level 51. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Attila the Hun: level 52/100, XP 13,390/274,500, individual capacity 10,600; 0 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Nomadic Strength 20; Annihilator 10; Armor Piercer 10; Infuriation 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Head/hands/chest visually match Buckskin Hat/Hunter Gauntlets/Grizzly Chest Armor; boots thumbnail differs from prior Cavalry boots, exact label/effect unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-
-Attila is level 51, last observed cap 75, zero completed stars; current XP and individual capacity unrefreshed. Skills are 20/10/10/10: Annihilator 10 and equipped Armor Piercer 10/Infuriation 10. Both follow-ups show 20% activation and four gold pips with numeric Advance rank unlabelled. They deal Might damage after normal attacks; Armor Piercer reduces all enemy heroes’ Armor for 3s, while Infuriation increases his own Might for 3s. Remaining four pool skills are locked. Shared skill points 166K; next gains/costs unshown. Keep both equipped; compare one available Annihilator support improvement with Josephine’s next useful skill gain rather than repeating the obsolete Armor Piercer 8 → 9 target.
-
-Attila now wears Rare Archer Buckskin Hat at 1/40, zero completed equipment stars, Archer defense +1.0% active; health and unit capacity locked. Head coverage now matches his Archer march. Equipped hands/chest/boots remain Rare level 1 Cavalry Northland Gauntlets, Chamois Shirt and Furry Boots by the thumbnails; retain their last effects but do not invest further in mismatched Cavalry lines. Use future useful spare Archer replacements without borrowing from established teams. Removed Woolen Hood location and any refund are unknown.
-
-Next advance remains last observed 0/3 Attila Medals; the first-star Annihilator commander Might buff is locked. The medal panel is not reopened. Continue earned XP for support attributes, capacity and reachable talents; current XP to 42 is unrefreshed. His commander skill stays inactive while Mulan leads. No purchase, reset or medal change inferred.
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ### Attila’s mapped support talents
 
@@ -248,54 +242,31 @@ The Mastery-ring left and top nodes are distinct Commander Normal Attack Damage 
 
 Keep the route. Inspect the connected Intrepid-ring 0/2 branch tooltips before the next purchase; all four remain unnamed. Compare a useful commander-damage or survival effect with the next reachable milestone. Do not prescribe additional points in completed Commander’s Damage or Field Battle XP, or identify a branch by icon. Full allocation is in ACCOUNT.md.
 
+
+
 ## Dalkyel’s Darius setup
 
-Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Darius the Great: level 42/100, XP 5,177/190,500, individual capacity 8,600; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Ironclad Blitz 20; Conquest 10; Efficient Harvest 10; Sunder 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic steel helmet level 1; Epic steel armguard level 1; Legendary gold chest armor level 1; Rare boots level 1. New higher-rarity item names/class lines unshown; prior three-Pikemen-item replacement task superseded. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
-Darius is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked; Efficient Harvest 10 is equipped, 100% activation, four gold pips with numeric Advance rank unlabelled. Current speed percentage and Advance quote are unshown; discard the earlier level-5 price/effect comparison. Sunder is marked for locked slot 2; remaining pool skills are locked. Keep Efficient Harvest for concurrent gathering/Island.
-
-Mastery 1/1 is active. Left Gathering Speed 1/2 offers a next activation for 1 point and displays +5%, without establishing total versus incremental interpretation; upper-left Might Increase is active, own Might +3, rank unshown. Blue talent balance 0. Next available point defaults to Gathering Speed 1/2 → 2/2 after checking the offered gain, then inspect connected nodes. Other unopened nodes remain unnamed; lower central keystone is locked. No reset.
-
-Rare gear is all 1/40 with zero completed equipment stars: Simple Straw Hat, Linen Gloves and Cotton Top give Pikemen bonuses; Furry Boots give Cavalry attack. Keep the boots for the established Cavalry team; replace the mismatched three slots with useful owned spare Cavalry pieces when editing normally permits. Do not strip other teams or buy a full combat set solely for gathering. No gear price/refund inferred.
-
-Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Dalkyel’s Narses setup
 
-Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Narses: level 42/100, XP 5,177/190,500, individual capacity 8,600; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Rampage 20; Relentless Pursuit 10; Rapid Gathering 10; Double Strike 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1; all slots filled. Retained Cavalry hood and new hands/chest/boots visible; exact new labels/class lines unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
-Narses is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked. Rapid Gathering 10 is equipped with 100% activation and three gold pips; numeric Advance rank, current speed percentage and next quotes are unshown. Discard the earlier level-1 cost/effect comparison. Double Strike is marked for locked slot 2; other pool skills remain locked. Keep Rapid Gathering while this team gathers and fights in Island.
-
-Mastery 1/1 and left Gathering Speed 2/2 are active; the latter displays +5%, without multiplying it by rank. Blue talent balance 0. Other unopened nodes remain unnamed, including right/two lower branches 0/2; lower keystone locked. Preserve the economy route and inspect the next connected effect before allocating a future point. No reset or extra Gathering Speed purchase.
-
-Woolen Hood is equipped, Rare Cavalry 1/40, completed stars as listed above, Cavalry defense +1.0%; health/capacity lines locked. Hands/chest/boots are empty. Use compatible owned spare Cavalry gear for recurring Island use at normal editing opportunities; preserve other established teams and gathering trips. No full combat-set purchase merely for gathering.
-
-Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Dalkyel’s Cleopatra setup
 
-Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Cleopatra VII: level 42/100, XP 5,599/190,500, individual capacity 8,600; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Fatal Allure 20; Mesmerization 10; Efficient Harvest 10; Sowing Discord 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head level 1; Legendary hands level 1; Epic chest level 1; Rare boots level 1. New higher-rarity labels/class lines unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
-Cleopatra is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills are 15/10/10/locked: Mesmerization 10 and equipped Efficient Harvest 10. Gathering activation 100%, four gold pips with numeric Advance rank unlabelled; current speed percentage and next quote unshown. Remove the earlier level-4 price/effect comparison. Sowing Discord/slot 2 and remaining pool choices are locked. Keep her leading Nino/Joan Swordsmen with the economy skill retained for concurrent gathering/Island.
-
-Mastery 1/1 and left Gathering Speed 2/2 are active; speed tooltip +5%, no multiplication by rank. Blue talent currency 0; other unopened nodes remain unnamed, including right/two lower branches 0/2; lower keystone locked. Preserve the allocation and inspect connected tooltips before a future purchase. No reset or extra Gathering Speed point.
-
-All four compatible Rare Swordsmen pieces are equipped at 1/40, completed stars as listed above: Linen Kerchief, Sennit Bracer, Wornout Armor and Wanderer’s Boots. Keep coverage; compare one useful enhancement for a recurring Island weakness without stripping other teams. Exact effects in ACCOUNT.md, no price/socket/refund inferred.
-
-Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Dalkyel’s Nino setup
 
-Current editor: level 41. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Nino: level 42/100, XP 5,599/190,500, individual capacity 8,600; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Intrepidity 20; Combo Strike 10; Rapid Gathering 10; Surprise Attack 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare head level 1; Epic hands level 1; Rare chest level 1; Rare boots level 1. All slots filled; new bracer/chest labels/class lines unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-
-Nino is 41/last-observed cap 75, current XP and individual capacity unrefreshed, one completed star, skills15/10/10/locked. Rapid Gathering10 is equipped,100%activation,threegoldpips with numeric Advance rank unlabelled; current speed percentage and next quotes unshown. Remove the obsolete level1 effect/price comparison. Surprise Attack/slot2 and the remaining four pool options stay locked.
-
-Mastery1/1 and left Gathering Speed2/2 are active, +5% displayed on speed without rank multiplication; blue talent balance0. Right/twolowerbranches0/2 remain unnamed, lowerkeystone locked. Preserve the economy route, inspect the next connected benefit before a future point; no reset or extra completed-node purchase.
-
-Rare Swordsmen Linen Kerchief and Sennit Bracer equipped1/40,zeroequipmentstars,defense/attack+1.0%respectively; secondarylineslocked. Chest/boots empty. Keep compatible coverage and fill gaps with useful owned spare Swordsmen gear when editing normally permits, without stripping teams or forcing recalls.
-
-Next medalstep1/8,+1Strategy; sevenshortforonestep, not completeRankII. RankII troopdamage+2.5%locked. First-rank Combo Strike enhancement not reopened. Continue useful earnedXP with Cleopatra/Nino/Joan Swordsmen;Current next-level XP requirement unrefreshed,no permanent25hold. Keep Rapid Gathering during Island; compare a useful signature improvement for a specific blocker separately from XP, medals and skill Advance. His commander skill stays inactive under Cleopatra.
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ## Current skill planning budgets
 
@@ -305,14 +276,9 @@ For this account, the four current gathering Advance quotes already establish re
 
 ## Dalkyel’s Josephine setup
 
-Current editor: level 51. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Josephine: level 52/100, XP 13,190/274,500, individual capacity 10,600; 3 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Steel Rose 20; Warcry 10; Sunder 10; Infuriation 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare head/hands/chest level 1, visually retained Buckskin Hat/Hunter Gauntlets/Grizzly Chest Armor; Legendary boots level 1, exact name/effects unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-
-Josephine is level 51, last observed cap 75; current XP and individual capacity unrefreshed; three completed stars and partialIV. Skills20/10/10/1: SteelRose20,Warcry10,Sunder10,Infuriation1; both customizable skills equipped,20% activation,four gold pips with numericAdvancerankunlabelled. Sunder causes Might/rout damage; Infuriation causes Might damage and increases ownMight3s. These are combat effects, not gathering bonuses. The other four pool skills are locked. CommanderSteelRose is inactive while Mulan leads.
-
-All four named RareArcherpieces are equipped1/40,zeroequipmentstars: BuckskinHat,HunterGauntlets,GrizzlyChestArmor,HareBoots. Current primary effects and locked lines are in ACCOUNT.md. No need to forge merely to fill her slots. New gear allocation compares useful enhancements with Mulan's next purchase; no stripping her set for another hero.
-
-Next medalstep18/25,+2Might; sevenmedalsmissingforonestep,notverifiedfullRankIVcost. LockedRankIV2.5%troopdamage-taken reduction not active. Practical next skill allocation: one useful ordinary Infuriationrank before another expensive developed-skill increment, comparing actual effect/quote and Warcry needs; no mandatoryallskill10push. EarnedXPcancontinuelevels independently of thosematerials.
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ### Josephine’s mapped support talents
 
@@ -322,53 +288,35 @@ Commander Normal Attack Damage, Commander Skill Damage and Commander’s Damage 
 
 Default next available point: top Mastery-ring Commander’s Damage 1/2 → 2/2, checking the offered gain. Lower-left Intrepid-ring Commander Skill Damage 1/2 → 2/2 is the narrower alternative for skill damage. Prefer the broader damage scope as a practical default, not a measured optimal ranking. Inspect the connected continuation afterward; no reset or extra Field Battle XP purchase.
 
+
+
 ## Dalkyel’s Rani setup
 
-Current editor: level 41. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Rani Durgavati: level 42/100, XP 5,806/190,500, individual capacity 8,600; 0 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Blade of Gondwana 20; Warrior Queen 10; Sunder 10; Armor Piercer 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1; retained head/hands/chest and Cavalry-style boots visible. Exact effects not reopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-
-Rani is 41/last-observed cap 75, current XP and individual capacity unrefreshed, zero completed stars; skills 15/10/4/locked. Warrior Queen 10 and equipped Sunder 4 remain her combat support package. Sunder’s last confirmed description has 20% activation, after-normal-attack Might damage and rout damage over 3 seconds; exact next gain and prices unshown. Armor Piercer/slot 2 remains locked. Current pool and hero Advance quote/medals are not reopened.
-
-Military Tactics Mastery 1/1, Might Increase +3 and Commander Normal Attack Damage +1.5% active; the latter supports Derrick from her assigned slot. Small-node ranks unlabelled; upper-right/right and two lower branches 0/2 unnamed, lower keystone locked, top node unidentified. Blue currency 0. Keep the route; inspect connected names and gates for the next point without a reset. Her own commander skill remains inactive in support.
-
-Four Rare pieces 1/40, zero completed gear stars: matching Archer Buckskin Hat, Hunter Gauntlets and Grizzly Chest Armor; Cavalry Furry Boots mismatch her Archer team. Retain the matching three and use useful owned spare Archer boots at a normal editing opportunity, preserving other teams and removed gear. Detailed effects in EQUIPMENT.md.
-
-Continue useful earned XP with permanent Derrick/Rani/Kaso Archers; Current next-level XP requirement unrefreshed, tome stock unknown. Compare one useful ordinary Sunder gain with a Warrior Queen gain for a recurring Island blocker, checking cost and next-hero target scope. No automatic Sunder-to-10 or level-38 Armor Piercer rush; preserve the team’s gathering skills and productive trips. Deployment remains in ACCOUNT.md.
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ## Dalkyel’s King Derrick setup
 
-Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+King Derrick: level 42/100, XP 5,906/190,500, individual capacity 8,600; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Defensive Slungshot 20; Grace and Blessings 10; Efficient Harvest 10; Sunder 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Archer-style head now visible; hands/chest/boots present. Exact new head label/effect unopened; inspect class lines before further replacement. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
-King Derrick is 41/last-observed cap 75, current XP and individual capacity unrefreshed, with completed stars as listed above. Skills 15/10/10/locked: commander 15, Grace and Blessings 10, equipped Efficient Harvest 10, locked Sunder/slot 2. Efficient Harvest shows 100% activation, not +100% gathering speed; exact percentage and current upgrade/Advance costs remain unknown. Windfall, Fearless Frontrunner, Earth Crush and Righteous Judgement remain locked.
-
-Military Tactics Mastery 1/1 and Gathering Speed 2/2 are active; Gathering Speed displays +5% total. Immediately-right and two lower branch nodes are 0/2 and unnamed; upper-left lit node is unidentified, lower keystone locked, blue-star balance 0. Keep this economy route and inspect connected tooltips for a future point without resetting. Mastery improves specialty attribute contributions, not a direct damage percentage.
-
-All four Rare pieces are equipped at 1/40, zero completed gear stars. Retain matching Archer Grizzly Chest Armor; Linen Kerchief, Sennit Bracer and Wanderer’s Boots give Swordsmen bonuses. Use useful owned spare Archer replacements for those three slots at normal editing opportunities, without borrowing, forced recalls or dismantling removed gear. Detailed effects are in EQUIPMENT.md.
-
-Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
 ## Kaso and Léo — additional gathering support
 
-Current editor: level 41; 1 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Kaso: level 42/100, XP 5,906/190,500, individual capacity 8,600; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Warcry of Glory 20; Tempered Blade 10; Rapid Gathering 10; Double Strike 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1; hood, fur gloves, fur chest and boots present. Old empty hands/chest/boots task complete; exact new labels/class lines unshown. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
+Léo: level 30/100, XP 500/112,500, individual capacity 6,200; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Seasoned Warrior 15; Perseverance 10; Rapid Gathering 11; second customizable slot locked. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare straw head level 1; hands/chest/boots empty. Exact current head effect unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-Kaso is 41/last-observed cap 75, current XP and individual capacity unrefreshed, completed stars as listed above. Skills 15/10/10/locked: Tempered Blade 10 and Rapid Gathering 10 equipped, Double Strike/slot 2 locked. Rapid Gathering shows 100% activation, not +100% speed; exact percentage and next ordinary/Advance prices unshown. Prudent Handling, Armor Piercer, Prayer for Harvest and Sunder remain locked. Current hero Advance quote and completed-rank effect tooltips are unrefreshed.
+Thanius: level 30/100, XP 5,500/112,500, individual capacity 6,200; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Undefeated Array 15; Intimidation 10; Rapid Gathering 11; second customizable slot locked. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare straw head, gloves and cloth chest each level 1; boots empty. Exact current item effects unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-Rare Cavalry Woolen Hood 1/40 equipped, zero completed gear stars; hands/chest/boots empty. Its Cavalry defense bonus mismatches the permanent Archer team. Use useful owned spare Archer coverage at normal editing opportunities without borrowing, forced recalls or dismantling removed gear. Detailed effects in EQUIPMENT.md. Talent allocation and blue-star balance remain unshown; inspect the connected tree before directing future points, without a reset.
-
-Keep Kaso third in Derrick/Rani/Kaso Archers and Rapid Gathering equipped; continue useful earned XP for their combined gathering and Island roles. Current next-level XP requirement unrefreshed tome stock unknown. Compare one useful Tempered Blade gain for a recurring Island blocker, checking actual cost/effect; no automatic level-56 gathering push or all-skills target. Shared skill points 166K. Current deployment remains in ACCOUNT.md. Léo and Thanius are level 30 and selected with level-30 Wu Wei in the fifth editor. First gathering-pool level gate passed; inspect actual Rapid Gathering slots and current prices before spending. Save/dispatch is unconfirmed; current individual XP, skill ranks, talents and gear are unrefreshed.
+Their permanent gathering assignments are working; no missing Rapid Gathering setup remains on the fifth team.
 
 ## Diao Chan — gathering addition before another reserve
 
-Diao Chan is level 41, last-observed cap 75; current XP and individual capacity unrefreshed, zero completed stars with partial Rank I. Skills 15/10/10/10, Rapid Gathering 10 and Efficient Harvest 10 equipped, each 100% activation; exact speed percentages and next quotes unshown. Keep her third under Darius/Narses with Cavalry and preserve both gathering skills for concurrent Island use. Continue useful earned XP; check the current next-level requirement, without an automatic 56 rush.
+Diao Chan: level 42/100, XP 5,177/190,500, individual capacity 8,600; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Graceful Steps 20; Unit Charge 10; Rapid Gathering 10; Efficient Harvest 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1; all slots filled. Head/hands/chest/boots visually match the Cavalry-style hood/fur gloves/fur chest/fur boots; exact current effects unopened. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-Next medal step 2/3, +1 Might; one short for a step, not necessarily full Rank I. Rank I load +20% remains locked; full remaining cost and universal medal stock unknown. Current Unit Charge tooltip, daily allowance and reset are still unshown; do not use maximum published values as her current yield.
-
-All four Rare pieces are 1/40 with zero completed stars. Keep Cavalry Northland Gauntlets and Chamois Shirt. Buckskin Hat/Hare Boots give Archer bonuses: use useful spare Cavalry replacements at normal editing opportunities without stripping another team or recalling for Island. Full effects stay in ACCOUNT.md; no upgrade price or refund inferred.
-
-Mastery and Strategic Preparation are active at 1/1, blue currency 0; latter displays troop Strategy damage +4.5%, gate level38/30 and points spent10/5. Own Might, normal attack, skill and hero-damage nodes are mapped in ACCOUNT.md; upper Hero Damage1/2 and lower-right Skill Damage Reduction1/2 each show next cost1. Damage Reduction is active; Gathering Defense +5% is conditional on gathering. Do not assume either gathering skill gains speed from Skill Damage or that gathering-only defense applies in Island. Current combat effect of her signature remains unverified.
-
-For the next available point, compare Skill Damage Reduction1/2→2/2 for recurring Island survival with a reachable gathering improvement. This practical preference is not a proven optimal build; inspect gain and connected route. Preserve the working allocation and economy skills without a reset. Supplies Transportation, Windfall, Tenacity and Peaceful Haven remain locked.
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ## Equipment reference and personal allocation
 
@@ -378,38 +326,30 @@ Default allocation is useful Archer coverage across Mulan/Josephine/Attila, foll
 
 ## Dual-use gathering and Island formations
 
-Island Tactics needs three full combat formations. One primary world PvP army does not mean only three heroes deserve combat investment. Default starting Island allocation: Mulan/Josephine/Attila archers, Darius/Narses/Diao cavalry, Cleopatra/Nino/Joan swords; Derrick/Rani/Kaso archers are the developed alternative for a favorable matchup. All four world gathering deployments are confirmed; actual Island selection remains unrecorded.
+Island Tactics needs three full combat formations. One primary world PvP army does not mean only three heroes deserve combat investment. Default starting Island allocation: Mulan/Josephine/Attila archers, Darius/Narses/Diao cavalry, Cleopatra/Nino/Joan swords; Derrick/Rani/Kaso archers are the developed alternative for a favorable matchup. All five world gathering deployments are confirmed; actual Island selection remains unrecorded.
 
-Use Joan as Cleopatra/Nino’s permanent third with swords, retaining Cleopatra in command. Her existing rank and combat-skill development and the user-reported higher march power justify preferring her to Gao for the dual-use job. Her Pike specialization loses shared sword compatibility; matching alone does not establish Gao as stronger. Power is a useful composite signal, not a direct prediction of damage, troop capacity or a clear. Keep Joan’s combat skills; preserve Cleopatra/Nino’s economy skills. Review the first failing secondary team for a useful signature, compatible spare equipment or reachable combat-skill improvement; economy-only holds above apply to the gathering job. Diao’s gathering effects are not combat damage. Keep hero allocations, gathering skills and economy talent routes fixed while Island and world gathering run concurrently. Select three whole established marches; do not borrow heroes, gear or slots from another team. Improve permanent signatures, compatible owned spare gear and justified milestones. A combat skill requires a genuinely spare unlocked slot, not displacement of a needed gathering effect. Add permanent missing thirds when normal march editing is available; no routine recall or restoration cycle.
+Use Joan as Cleopatra/Nino’s permanent third with swords, retaining Cleopatra in command. Her existing rank and combat-skill development and the user-reported higher march power justify preferring her to Gao for the dual-use job. Her Pike specialization loses shared sword compatibility; matching alone does not establish Gao as stronger. Power is a useful composite signal, not a direct prediction of damage, troop capacity or a clear. Keep Joan’s combat skills; preserve Cleopatra/Nino’s economy skills. Review the first failing secondary team for a useful signature, compatible spare equipment or reachable combat-skill improvement; economy-only holds above apply to the gathering job. Diao’s gathering effects are not combat damage. Keep hero allocations, gathering skills and economy talent routes fixed while Island and world gathering run concurrently. Select three whole established marches; do not borrow heroes, gear or slots from another team. Improve permanent signatures, compatible owned spare gear and justified milestones. A combat skill requires a genuinely spare unlocked slot, not displacement of a needed gathering effect. All five permanent teams have three heroes; preserve these teams during normal editing.
 
 ## Earned hero XP allocation
 
-XP tomes are separate from wood/food/stone/gold construction budgets. No specific future replacement hero is currently the reason to freeze active levels. Josephine’s Infuriation is equipped; continue its useful ordinary ranks and main Archer development and the weakest recurring Island team; keep natural tribe XP on the established heroes. Attributes, capacity and reachable talents are valid gains between named unlocks. Levels25/38/40 are milestones, not stopping caps. Do not buy routine XP with reserved Empire Coins or assume leveling requires simultaneous medal, gear or skill spending. Current tome inventory remains unrefreshed; no levels or purchases are inferred.
+XP tomes are separate from wood/food/stone/gold construction budgets. No specific future replacement hero is currently the reason to freeze active levels. Josephine’s Infuriation is level 10; continue useful main Archer development and the weakest recurring Island team; keep natural tribe XP on the established heroes. Attributes, capacity and reachable talents are valid gains between named unlocks. Levels25/38/40 are milestones, not stopping caps. Do not buy routine XP with reserved Empire Coins or assume leveling requires simultaneous medal, gear or skill spending. Current tome inventory remains unrefreshed; no levels or purchases are inferred.
 
 ## Mulan personal advancement targets
 
-Editorial progression: main trio 51 has passed the level-50 review point; inspect current connected talents and continue useful earned XP toward the level-56 pool review. Later milestones are allocation targets, not confirmed account levels or a promise each level awards a point. Next known one-point choice is lower-left Normal Attack Damage1/2→2/2; continuation/Strength in Numbers exact availability, prerequisites and route remain unobserved. Preserve current keystones and gathering/Island allocations.
+Editorial progression: main trio 52 has passed the level-50 review point; inspect current connected talents and continue useful earned XP toward the level-56 pool review. Later milestones are allocation targets, not confirmed account levels or a promise each level awards a point. Next known one-point choice is lower-left Normal Attack Damage1/2→2/2; continuation/Strength in Numbers exact availability, prerequisites and route remain unobserved. Preserve current keystones and gathering/Island allocations.
 
-One available Starchaser ordinary improvement first if affordable; do not invent15→16 availability. Customizable Advance quotes separate. RankIII with specific medals, full remaining cost before universalmedals. HunterGauntlets10 first gear project if quoted useful, HareBoots alternative by value, survivalpieces when needed; no special gem ownership prerequisite to gain gearlevels. At56 compare FuriousCharge/WeakSpotAttack against developed currentbuild and cost; DoubleAttack overlapwithAttila needs actualscope/uptimecheck. No exclusive acquisition, reset, newlevel, purchase or clear is inferred.
+Compare an available useful Starchaser, Warcry or Annihilator gain by its actual effect and cost; no 15 → 16 purchase is assumed. Price customizable skill Advance separately. Use specific Mulan medals toward Rank III, checking the full remaining cost before universal medals. Identify Mulan’s equipped Epic hands/chest and Legendary boots before choosing one useful gear enhancement. At level 56, compare Furious Charge and Weak Spot Attack with the developed current skills and their cost; inspect Double Attack overlap with Attila. Preserve earned XP development without buying routine XP with Empire Coins.
 
 
 ## Dalkyel’s Joan setup
 
-Current editor: level 41; 2 completed stars. Individual cap, XP, skills, talents and equipment retain their separate last observations unless explicitly refreshed; do not infer purchases from level or power.
+Joan of Arc: level 42/100, XP 5,699/190,500, individual capacity 8,600; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Will of Steel 20; Victory Banner 10; Vigilance 10; Mettle 10. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic feathered head level 1; Rare hands/chest/boots level 1. All slots filled. Exact new head label/effect unshown; mixed-specialty gear scope remains unverified. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
 
-
-Joan is41/last-observed cap 75,current XP unrefreshedcurrent individual capacity unrefreshed,completed stars as listed above with partialII; skills15/10/8/locked. Vigilance8 equipped,100%header,fourgoldpipsnumericAdvancerankunlabelled. Tooltip separately describes chance-based Might counterattack after receiving normal attacks and chance-based rout; duration clipped, exact rates/values unknown. Mettle marked for lockedslot2; otherpoolchoiceslocked. Commander skill inactive under Cleopatra. Retain her permanent third position and combat skill in Cleopatra/Nino/Joan Swordsmen; imperfect specialty matching does not displace her developed contribution.
-
-Mastery1/1 active, left MightIncrease+3 and upper-left CommanderNormalAttackDamage+1.5% active with ranks unshown; latter benefits Cleopatra. Other unopened nodes stay unidentified, visible fourbranches0/2 and lowerkeystonelocked; bluecurrency0. Keep route without reset; inspect connected tooltips before the next point.
-
-AllfourRarePikemenpieces1/40,zeroequipmentstars: SimpleStrawHat,LinenGloves,CottonTop,HandmadeBoots. The effect of troop-specific gear on this off-specialty Swordsmen support remains unverified. Retain current gear and hold paid replacements or further enhancement until the formation Bonuses comparison resolves it; preserve other teams and trips.
-
-Current hero medal balance, next Advance quote and full remaining rank bill are unrefreshed; inspect them before another medal purchase. Continue useful earned XP and preserve the established team and gathering skills.
-
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ## Gao Meng — unused developed reserve
 
-Gao is user-confirmed unused, separate from the twelve heroes in the four permanent marches. He is 25/75, XP 21,300/86,500, capacity 5,200, zero completed stars with partial Rank I, skills 15/1/2/locked. Shield Bash 15, Bulwark 1 and equipped Mighty Strike 2; Double Strike/slot 2 locked. Mighty Strike shows 25% activation and Might damage to the enemy troop, exact damage and next prices unshown. Shield Slam, Mettle, Prayer for Harvest and Crashing Boulder locked. Current Bulwark tooltip unopened.
+Gao is user-confirmed unused, separate from the fifteen heroes in the five permanent marches. He is 25/75, XP 21,300/86,500, capacity 5,200, zero completed stars with partial Rank I, skills 15/1/2/locked. Shield Bash 15, Bulwark 1 and equipped Mighty Strike 2; Double Strike/slot 2 locked. Mighty Strike shows 25% activation and Might damage to the enemy troop, exact damage and next prices unshown. Shield Slam, Mettle, Prayer for Harvest and Crashing Boulder locked. Current Bulwark tooltip unopened.
 
 Mastery 1/1, Commander Normal Attack Damage +1.5% and Commander Skill Damage +0.75% active; small-node ranks unlabelled, blue currency 0. Commander-targeted talents can apply from support, but no active troop contribution is credited while Gao is unused. Top/right/two lower branches 0/2 unnamed; remaining unopened nodes unknown, lower keystone locked. Four gear slots empty. Next hero step +2 Armor, medals 6/8, two short for a partial step; Rank I Bulwark activation +3% remains locked. XP to 26 is 65,200; tome stock unknown.
 
@@ -418,13 +358,15 @@ Keep him available while reviewing the other developed reserves; preserve the es
 
 ## Wu Wei — fifth gathering-team support
 
-Wu Wei is level 30, with one completed star, selected third behind Léo and Thanius with Pikemen. Current individual XP, capacity, cap, skill ranks, talents and gear are unrefreshed. Keep his development and inspect current Tit for Tat/Wide Arc effects before new combat spending. The old Rank I medal shortage is superseded; no new enhancement percentage or next medal quote is inferred. Use useful spare matching gear and preserve all four established teams. Save/dispatch remains unconfirmed.
+Wu Wei: level 30/100, XP 2,000/112,500, individual capacity 6,200; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Wide Arc 15; Tit for Tat 10; Mighty Strike 10; second customizable slot locked. Shared skill points 172K are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: All four gear slots empty. Equipment stars are unconfirmed from these thumbnails; red dots do not prove affordability.
+
+Keep the permanent team and current skills. Current purchase quotes and talent points must be checked before spending.
 
 ## Axel — unused developed reserve
 
-Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 166K.
+Axel is 15/75, XP 4,000/40,500, capacity 3,200, one completed star, further Rank II progress unquantified. Weaving Strike 10 and Ferocious Chase 8; both customizable slots locked, talents locked until 20, all gear slots empty. Current skill effects and prices unopened. Next hero step +1 Might, medals 6/8; two short for this step only. Rank II troop damage +2.5% remains locked. XP to 16 is 36,500; tome stock unknown, shared skill points 172K.
 
-Axel remains unused alongside Gao; Wu is selected in the fifth gathering team. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all four established teams; Bloodnight availability does not establish selection, participation or a normal march role.
+Axel remains unused alongside Gao; Wu is deployed in the fifth gathering team. Record the developed signature without inferring combat superiority from skill level or a full star alone. Check Ferocious Chase’s actual effect/scope and define a permanent Cavalry/Swordsmen role before choosing further investment. Talent and customizable unlock levels are possible milestones, not automatic spending instructions. Preserve all five permanent teams; Bloodnight availability does not establish selection, participation or a normal march role.
 
 
 ## Unlevelled reserves — current ownership
@@ -443,9 +385,9 @@ Justinian the Great is owned, Legendary Cavalry Tactician, Recovery/Buff, level 
 
 ## Newly owned reserves — Harald, Yi Seong-gye, Gatos and Clyde
 
-All four are level 1/95, XP 0/500, capacity 400, zero completed stars with partial progress unquantified; commander/signature 1/1, two customizable slots locked, talents locked until 20, four empty gear slots. Harald III: Legendary Sword/Cavalry Warrior, Support/Buff. Yi Seong-gye: Legendary Cavalry Marshal, Attack/Active. Gatos: Epic Pike Tactician, Attack/Secondary Strike. Clyde: Epic Cavalry Tactician, Attack/Secondary Strike. Current skill effect/upgrade and medal tooltips are unopened. No lineup change, sixth-team project or combat spending is inferred; choose a useful permanent role before investment. The fifth slot is unlocked. Léo → Thanius → Wu Wei with Pikemen is selected in the fifth editor; save/dispatch is unconfirmed.
+All four are level 1/95, XP 0/500, capacity 400, zero completed stars with partial progress unquantified; commander/signature 1/1, two customizable slots locked, talents locked until 20, four empty gear slots. Harald III: Legendary Sword/Cavalry Warrior, Support/Buff. Yi Seong-gye: Legendary Cavalry Marshal, Attack/Active. Gatos: Epic Pike Tactician, Attack/Secondary Strike. Clyde: Epic Cavalry Tactician, Attack/Secondary Strike. Current skill effect/upgrade and medal tooltips are unopened. No lineup change, sixth-team project or combat spending is inferred; choose a useful permanent role before investment. The fifth slot is unlocked. Léo → Thanius → Wu Wei with Pikemen is deployed and gathering. Rapid Gathering is equipped at level 11 on Léo and Thanius.
 
-Current main formation displays 180% Glorious with Mulan/Josephine/Attila 51, versus 90% Epic for the two matching secondary teams and 40% Excellent for Cleopatra/Nino/Joan. These are formation-panel observations, not new talent node allocations or measured damage multipliers. All nine secondary heroes are 41; current skill ranks/slots and newly available talent choices need their own panel before updating learned effects.
+Current main formation displays 180% Glorious with Mulan/Josephine/Attila 52. Darius/Narses/Diao, Derrick/Rani/Kaso and Léo/Thanius/Wu each display 90% Epic; Cleopatra/Nino/Joan displays 40% Excellent. The nine secondary heroes are level 42; the fifth trio is level 30. Talent allocations and new skill effect/upgrade tooltips remain unrefreshed.
 
 ## Current Hero Reset availability
 

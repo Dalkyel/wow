@@ -36,7 +36,7 @@ More soldiers can carry more; they do not automatically gather faster. A nearly 
 2. Read the next skill’s actual gain and cost. A low-level skill is not automatically the best purchase.
 3. Keep hero level, skill level, skill Advance and hero stars as different decisions.
 4. Use the skill’s wording to choose attributes. Josephine’s recovery uses Might; a healing description does not automatically mean Strategy or Armor is better.
-5. On the fifth team, check actual Rapid Gathering slots before buying more levels. Reaching the unlock level is not the same as equipping the skill.
+5. The fifth team has Rapid Gathering equipped on Léo/Thanius and is already gathering. Judge more investment by useful trip returns rather than repeating its setup.
 
 ## Read a battle report before repeating a costly fight
 

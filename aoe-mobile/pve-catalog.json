@@ -162,7 +162,7 @@
         "saved_lineup_confirmed": false,
         "concurrent_world_gathering_reported": true,
         "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps.",
-        "world_marches_confirmed": "Five selected permanent teams; main heroes last 51, secondary 41, fifth 30. Current Island lineup unrefreshed.",
+        "world_marches_confirmed": "Five permanent teams deployed gathering; main heroes 52, secondary 42, fifth 30, all opened caps 100. Current Island lineup unrefreshed.",
         "available_stage": 269,
         "next_locked_stage": 270,
         "income_per_hour": 2782,

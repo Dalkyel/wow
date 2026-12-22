@@ -163,7 +163,7 @@ The later Research Speed 2 / Building Speed 2 path needs several earlier technol
 
 ## Heroes development
 
-**Do now:** keep the five teams together. Spend earned XP on heroes you use, verify the fifth team’s gathering skills, and make one useful skill or equipment improvement at a time.
+**Do now:** keep the five teams together. Spend earned XP on heroes you use, keep the fifth gathering team productive, and make one useful skill or equipment improvement at a time.
 
 ### Your five permanent teams
 
@@ -179,16 +179,16 @@ The first named hero leads. “Support” means positions two and three, not an 
 
 Epic and Legendary describe rarity. Choose a hero for the job, useful skills, compatibility and development cost. An unbuilt Legendary does not automatically improve an established team. Léo and Thanius have a specific gathering job; their Epic rarity is not a reason to replace them.
 
-### Fifth march — finish the gathering setup
+### Fifth march — keep the gathering setup working
 
-The team is ready and its first level requirement for gathering skills has been passed. Its latest editor uses Skilled Pikemen.
+**Setup complete:** Léo → Thanius → Wu Wei is deployed and gathering with Pikemen. Rapid Gathering is equipped on Léo and Thanius; keep both skills and the team together.
 
-1. Keep **Léo → Thanius → Wu Wei** with Pikemen. Save the intended lineup if needed and send a trip within its carrying capacity.
-2. Open Léo’s and Thanius’s customizable skills. Keep **Rapid Gathering** equipped if present. If missing, check the acquisition/equip requirements and buy an affordable useful step. The displayed gathering bonus does not identify which skills are equipped.
-3. Keep Wu Wei’s development. Give the team useful spare Pikemen equipment without taking pieces from the other four teams.
-4. Judge further investment by actual trips. Improve a useful skill or carrying capacity when it solves a real limitation. Keep main-team XP growth moving; no automatic medal project, complete Epic set or level-56 rush is needed.
+1. Collect completed trips and send the team toward the next city/research shortage. Use enough carrying capacity for the chosen trip; no full soldier bar or Advanced-tier conversion is required.
+2. Keep Wu Wei’s Mighty Strike and Tit for Tat development. His second customizable slot, like Léo’s and Thanius’s, remains locked; do not budget it as an active benefit.
+3. Use useful spare Pikemen gear for Léo’s empty hands/chest/boots, Thanius’s empty boots, or Wu’s empty slots when normally editing. A complete set is not required for gathering; keep other teams’ items assigned.
+4. Consider more XP or a gathering-skill improvement only for a useful reachable gain. Keep main-team XP moving; no new hero, medal project or automatic level-56 rush is needed.
 
-**Finish line:** the fifth team returns useful resources regularly with its intended gathering skills equipped.
+**Ongoing goal:** regular useful resource returns without interrupting the other teams or spending the healing budget.
 
 ### Understand hero upgrades before spending
 
@@ -209,7 +209,7 @@ A **normal attack** is a hero’s regular automatic attack. A **follow-up** is a
 
 1. Keep Mulan leading, Josephine second and Attila third. Their normal-attack plan combines damage and recovery. Keep Josephine’s Sunder/Infuriation and Mulan’s and Attila’s Armor Piercer/Infuriation unless a specific improvement justifies a change.
 2. Continue earned XP toward the next useful review, including the level-56 skill options. That level is a place to check new choices, not a required stopping point or an instruction to buy every skill.
-3. For skill points, compare Josephine’s next Infuriation improvement with Warcry’s damage/recovery gain, Attila’s Annihilator support and Mulan’s next available Starchaser gain. Buy one useful step, then reassess. Keep scroll spending separate.
+3. For skill points, compare a useful available Warcry damage/recovery gain, Attila’s Annihilator support or Mulan’s next available Starchaser gain. Buy one useful step, then reassess. Their equipped combat skills are already developed; compare any further skill Advance separately by its actual gain and cost.
 4. Keep the useful talent routes. For Mulan, check whether the lower-left **Normal Attack Damage** connector above **Intrepid Warrior** still needs its second rank. For Josephine, check **Commander’s Damage** at the top of the Mastery ring. Attila’s completed nodes need no repeat spending. Use current tree labels and available points before clicking.
 5. Keep **Field Battle XP** as a tribe-farming alternative to immediate combat talents. It is not an Island damage bonus. Inspect the connected lower tree before planning **Strength in Numbers**; no reset is needed merely to follow this guide.
 6. Use earned Mulan medals toward a useful Rank III result, checking the complete remaining cost. Keep universal medals until that whole result can be compared with other active needs.
@@ -227,43 +227,43 @@ For later level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** 
 
 1. Keep Efficient Harvest equipped and Darius leading Narses/Diao Chan.
 2. Check whether Gathering Speed still needs its second talent rank; buy it with an available point if the current effect is useful. Keep the existing talent route.
-3. Keep Furry Boots. Replace mismatched Pikemen head/hands/chest pieces with useful spare Cavalry equipment when you normally edit the team.
+3. Keep the equipped Epic head/hands and Legendary chest. Inspect their names, Cavalry stat lines and active effects before buying replacements or upgrading them.
 
 ### Narses — support Cavalry and gathering
 
 1. Keep Rapid Gathering equipped. His completed Gathering Speed node needs no repeat point.
-2. Keep Woolen Hood and review useful spare Cavalry hands/chest/boots for empty slots.
+2. All four Rare slots are filled. Check their active Cavalry effects before choosing one useful upgrade; do not forge pieces merely to fill the earlier gaps.
 3. If this team repeatedly fails in Island, compare one useful signature-skill improvement. Check Rapid Gathering Advance separately; it uses a different purchase decision.
 
 ### Diao Chan — keep the gathering benefits
 
 1. Keep her third in the Cavalry team with Rapid Gathering and Efficient Harvest equipped.
-2. Keep Northland Gauntlets and Chamois Shirt; use useful spare Cavalry head/boots instead of mismatched Archer pieces.
+2. All four Rare slots are filled. Keep the assigned items and check actual class/effect lines before another purchase; the head/boot replacement advice needs no automatic repeat.
 3. Check her bonus-yield signature’s remaining daily allowance. For the next talent, compare a reachable gathering benefit with Skill Damage Reduction when enemy skill damage is the survival problem. Extra carrying capacity matters only when trips are limited by Load.
 
 ### Cleopatra — lead the Swordsmen team
 
 1. Keep Efficient Harvest equipped and Cleopatra leading Nino/Joan.
-2. Keep her matching Swordsmen equipment and completed Gathering Speed talent. Read connected talent requirements before spending another point.
+2. Keep her equipped Epic head/chest, Legendary hands and Rare boots; inspect their exact Swordsmen effects before further gear spending. Preserve the completed Gathering Speed talent. Read connected talent requirements before spending another point.
 3. For an Island weakness, compare one useful Mesmerization improvement or a relevant equipment upgrade. Compare Efficient Harvest Advance separately using its actual gain and cost.
 
 ### Nino — support Swordsmen and gathering
 
 1. Keep Rapid Gathering equipped and Joan as the permanent third hero.
-2. Use useful spare Swordsmen gear for empty slots; preserve other teams’ items.
+2. All four gear slots are filled, including Epic hands. Inspect active Swordsmen effects and the next useful upgrade instead of repeating the empty-slot shopping task.
 3. If this team needs combat help, compare one useful signature improvement. A commander-skill upgrade does not improve that skill’s use from a support position, where it is inactive.
 
 ### Joan — retain the developed third hero
 
 1. Keep Joan with Cleopatra/Nino. Retain her useful counterattack development; do not move her to the fifth march or remove her skills just to change the gathering bonus.
 2. Check the actual next Vigilance or signature gain if she needs a combat improvement. An activation label does not mean every described counterattack happens on every hit.
-3. Keep her current gear until its effect in this mixed-specialty team is resolved. Her Pikemen specialty differs from the selected Swordsmen; follow the owned-spare comparison below before buying replacements.
+3. Keep her new Epic head and remaining gear until their effects in this mixed-specialty team are resolved. Her Pikemen specialty differs from the selected Swordsmen; follow the owned-spare comparison below before buying replacements.
 
 ### Derrick — lead the fourth team
 
 1. Keep Derrick → Rani → Kaso with Archers and Efficient Harvest equipped.
 2. Continue useful XP when this team deserves the next improvement; the first gathering unlock is already complete.
-3. Use useful spare matching Archer gear and check the next relevant signature/talent effect. Do not buy a complete set or rush a later skill just for gathering.
+3. All four Rare slots are filled. Check their Archer effect lines and the next relevant signature/talent effect. Do not buy a complete set or rush a later skill just for gathering.
 
 ### Rani — support Derrick
 
@@ -274,32 +274,32 @@ For later level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** 
 ### Kaso — keep the fourth team gathering
 
 1. Keep Rapid Gathering equipped and Kaso third in Derrick/Rani/Kaso.
-2. Use useful spare Archer gear for empty or mismatched slots without taking pieces from another team.
+2. All four Rare slots are now filled. Check their actual Archer effect lines before replacing a mismatch; do not repeat the old empty-slot task or take pieces from another team.
 3. Compare one Tempered Blade improvement if this team limits Island progress. Price gathering-skill Advance and medals separately; no automatic level-56 rush.
 
 ### Equipment — improve useful coverage first
 
 **Equipment coverage** means useful items in the heroes’ gear slots. A bonus line shown as locked does not help until its requirement is met.
 
-1. Keep **Eagle Eye Forehead Protector on Mulan** and **Buckskin Hat on Attila**. Keep Josephine’s Archer equipment. Use useful owned spare Archer hands/chest/boots for Attila’s remaining mismatched Cavalry pieces when you normally edit the team.
-2. For Mulan’s damage, compare **Hunter Gauntlets** and **Hare Boots** using the next upgrade cost. A modest item-level improvement can help its active stats. Choose head/chest survival instead if repeated damage is the actual problem.
-3. For secondary teams, fill useful empty slots with spare compatible gear first. Darius needs Cavalry-compatible replacements for mismatched Pikemen pieces; Narses has empty slots to review. Do the same for Derrick/Rani/Kaso’s Archer coverage without taking gear from another team.
-4. Keep Joan’s current gear. She specializes in Pikemen while her march uses Swordsmen; the effect of her troop-specific gear in this mixed setup needs checking. At a normal editing opportunity, compare an owned spare Swordsmen defense piece with everything else unchanged. Keep the paid Laurel Crown replacement on hold.
+1. **Keep the new equipped coverage.** Mulan has Epic head/hands/chest and Legendary boots; Josephine also has Legendary boots. Attila has four Rare pieces. Inspect the new item labels and their active Archer effects before choosing another replacement.
+2. **Choose one useful main-team improvement.** Compare the actual next enhancement on Mulan’s equipped hands/boots for damage, or head/chest for survival. A higher rarity does not make all locked lines active.
+3. **Review the filled secondary sets.** Darius has Epic head/hands and a Legendary chest; Cleopatra has Epic head/chest and Legendary hands; Nino has Epic hands. Narses, Diao Chan and Kaso now have all four Rare slots filled. Check class/effect lines and improve one actual weakness rather than buying the former missing pieces.
+4. **Keep Joan’s new Epic head.** She specializes in Pikemen while the march uses Swordsmen; that gear-scope question remains unresolved. At a normal editing opportunity, compare a useful owned spare defense piece with everything else unchanged before further paid replacement. No forced recall or gear borrowing.
 5. Check each equipment operation separately. **Enhance** raises an item’s level; **Advance** raises its stars or unlocks further lines. Read the required materials. Keep useful duplicates until you know whether another hero needs them or they are required for an advancement.
 6. Read **Reset** and **Dismantle** separately. Dismantling destroys an item for the displayed return; do not assume either operation returns every material. Lock useful items against automatic disposal.
 
 Choose bonuses that affect the actual skill. **Might, Strategy and Armor** are hero attributes; their value depends on the effect’s wording. Josephine’s recovery uses Might. A larger formation power number is not proof of more damage or better healing.
 
-### Forge — make one useful item
+### Forge — reassess before another recipe
 
-Forging creates equipment from its recipe and materials. The forge has a running item whose output still needs identifying; collect it before deciding on another recipe.
+Keep the equipped Epic and Legendary items. Check current forge status before paying for the next recipe.
 
-1. Identify the finished item and choose a useful permanent recipient. Do not assume it replaces Mulan’s or Attila’s assigned gear.
-2. If another piece is needed, choose the actual problem: **Bear Chest Armor for Narses** for Cavalry survival, **White Wolf Bracer for Darius** for Cavalry damage, or **Silver Chest Armor for Nino** for Swordsmen survival.
-3. Check the blueprint, Iron Meteorite and any other current costs. These selected recipes previously required 400 Iron Meteorite each; use the current game quote. Buy one item, not the whole list.
-4. Keep **Lion Helmet for Darius** as an alternative after its blueprint/cost check. Leave Laurel Crown for Joan on hold. Pikemen recipes need a useful benefit for the fifth team before they deserve materials.
+1. Check the current forge queue and any completed output. Identify the item and a useful permanent recipient before paying for another recipe.
+2. Inspect the actual equipment on the team that needs help. Darius, Narses and Nino have every slot filled; compare a proposed item’s usable benefit with their current pieces.
+3. Compare one proposed item’s active class/effect and complete recipe cost with keeping or enhancing the current piece. Keep a useful equipped piece until the alternative offers a worthwhile improvement.
+4. Keep duplicates and displaced useful items until their role and advancement use are clear. For the fifth gatherers, use useful spare pieces first; no full Epic set is required.
 
-**Finish line:** the item is equipped on its intended hero and addresses the chosen weakness. Reassess before another recipe.
+**Finish line:** one justified item is equipped on its permanent recipient and improves the chosen weakness. Reassess before another purchase.
 
 ### Gems and rings — optional after the next city purchase is protected
 
@@ -308,7 +308,7 @@ A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**,
 1. Finish paid Blacksmith 17. Price 18 and its requirements; keep the selected city/research purchases and healing affordable.
 2. After the building unlock, inspect a useful item’s socket. Do not spend only to create an empty or unusable gem slot.
 3. For Mulan’s defense, check Eagle Eye’s level-10 socket for **Strategy – Unit Defense**. For Josephine’s combat healing, check Grizzly Chest Armor’s compatible **Tactic – Healing** socket. That healing gem does not speed up the Hospital.
-4. For damage, compare a useful Hero-family socket on Mulan’s hands/boots for the all-attributes gem, or matching main-team helmet sockets for attack gems. Attribute points and troop percentages are different effects; read the item’s allowed family.
+4. For damage, compare a useful Hero-family socket on Mulan’s newly equipped hands/boots for the all-attributes gem, after checking those exact items, or matching main-team helmet sockets for attack gems. Attribute points and troop percentages are different effects; read the item’s allowed family.
 5. **Fuse** combines gems using the displayed recipe. Check inputs and output before consuming copies; useful coverage across items can be worth more than one higher gem.
 6. Rings are later optional choices. If owned, examine Daisy for Mulan or Clover for support, including every drawback. A penalty affecting normal attacks can weaken this team even when the ring is on a support.
 
@@ -557,9 +557,9 @@ Keep using the plan. A text update is enough for ordinary completions; open or s
 |---|---|---|
 |Next city purchase|Current building completions, Gold Mine/Range 20–22 costs, resource packs/chests and healing needs.|Skip completed/paid steps and price the remaining Town Center route.|
 |Next research purchase|Current Archer Defense 1 rank and next cost.|Avoid repeating a completed rank.|
-|Further fifth-team spending|Léo/Thanius equipped gathering skills and one complete trip’s result.|Choose a useful improvement instead of more levels by default.|
+|Further fifth-team spending|One complete trip’s returned resources, duration and current upgrade costs.|The setup and Rapid Gathering are complete; choose more development only for a useful gain.|
 |Costly fighting|Healthy troops, Hospital room and a relevant report.|Choose a fight and recovery plan you can afford.|
-|New forge recipe|Current forge output, recipient and recipe/material cost.|Use the finished item before paying for another.|
+|New forge recipe or gear enhancement|Tooltips for the new Epic/Legendary items and current forge status/cost.|Identify active class/effects and avoid rebuying already-filled slots.|
 |Gem project|Blacksmith 18 requirements, chosen item socket and compatible gem.|Price all requirements, not just the gem.|
 |Paid Joan gear replacement|Same-march Bonuses comparison with an owned spare defense piece.|Resolve her mixed-specialty gear effect before buying.|
 |VIP purchase|Current benefits and full cost while preserving 6,000 coins.|Buy a useful milestone, not an expensive partial step.|
