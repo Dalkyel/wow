@@ -169,13 +169,15 @@ The later Research Speed 2 / Building Speed 2 path needs several earlier technol
 
 The first named hero leads. “Support” means positions two and three, not an inactive hero.
 
-|March|Heroes in order|Main job|
-|---|---|---|
-|1|Mulan → Josephine → Attila — Archers|Main combat team; gathers when free.|
-|2|Darius → Narses → Diao Chan — Cavalry|Gathering and secondary Island combat.|
-|3|Cleopatra → Nino → Joan — Swordsmen|Gathering and secondary Island combat.|
-|4|Derrick → Rani → Kaso — Archers|Gathering; Island alternative when useful.|
-|5|Léo → Thanius → Wu Wei — Pikemen|Additional gathering team.|
+|March|Heroes in order|Combat troop tier|Main job|
+|---|---|---|---|
+|1|Mulan → Josephine → Attila — Archers|IV (4), Advanced — confirmed in Island combat|Main combat team; gathers when free.|
+|2|Darius → Narses → Diao Chan — Cavalry|IV (4), Advanced — confirmed in Island combat|Gathering and secondary Island combat.|
+|3|Cleopatra → Nino → Joan — Swordsmen|IV (4), Advanced — confirmed in Island combat|Gathering and secondary Island combat.|
+|4|Derrick → Rani → Kaso — Archers|IV (4), Advanced selected on the world map; Island combat unconfirmed|Gathering; Island alternative when useful.|
+|5|Léo → Thanius → Wu Wei — Pikemen|III (3), Skilled selected for gathering; combat unconfirmed|Additional gathering team.|
+
+Tier describes the soldiers: III (3) is Skilled and IV (4) is Advanced. The first three teams used tier IV in the supplied Island reports. World gathering selections can differ: Darius last gathered with tier III, and Cleopatra’s world selection showed both IV and III badges. Check the actual combat selection before a world battle.
 
 Epic and Legendary describe rarity. Choose a hero for the job, useful skills, compatibility and development cost. An unbuilt Legendary does not automatically improve an established team. Léo and Thanius have a specific gathering job; their Epic rarity is not a reason to replace them.
 
@@ -357,6 +359,17 @@ Keep any confirmed ownership-only development benefit separate from march skills
 |Merits|Qualifying combat contribution. Use the actual report; do not assume tribe fights or donations award the same counter.|
 |Alliance Coins / Honor / Contribution|Different currencies or counters. Read each panel’s earning rules; one action does not necessarily increase all of them.|
 
+### Alliance Auto Troops — register a dependable army
+
+Keep Mulan → Josephine → Attila as the only registered team for now. Island participation alone does not establish readiness for unattended alliance deployment. Auto registration makes a formation available for deployment; it does not strengthen it.
+
+1. Read the **?** rules and the registered formation’s settings. Check eligible activities, offline requirements, deployment/loss limits and whether gathering troops can be used.
+2. Verify the saved troop quantity and whether it updates with replenishment. Do not assume the main team’s Island capacity is the amount Auto will deploy. Keep Auto Replenish enabled; no manual-filling or mass-training task follows.
+3. Use the second slot only for a defined alliance need and affordable recovery: Darius/Narses/Diao for requested Cavalry, or Cleopatra/Nino/Joan for requested Swordsmen. Keep their permanent trios, skills and gear.
+4. Leave the second slot empty while requirements or recovery limits are unclear. Preserve productive gathering and the current city/research budget.
+
+**Ready for a second Auto team when:** its class/tier meets the alliance’s request, its saved deployment amount is suitable, the client’s rules are understood and recovery is affordable.
+
 ### Daily participation
 
 1. Read current mail/markers, give available helps and claim earned gifts.
@@ -505,6 +518,26 @@ Apex Arena matches your prepared teams against another player’s lineup. **Batt
 5. Open **Rewards** and the store before settlement. Claim what you earn and compare a useful active-hero medal/material purchase. Do not buy attempts solely to force a top-rank finish or spend the Empire Coin reserve.
 
 **Finish line:** useful participation rewards collected with no extra coin spending. This is a separate mode, not evidence of a better world-PvP lineup.
+
+#### Apex formation — keep the four established teams
+
+Use Darius in the shield-marked front position and Mulan in the opposite rear position as the starting arrangement. Keep Cleopatra and Derrick on the two flanks. The frontline assignment is a role to test, not proof that Darius is a dedicated tank or receives a special shield buff.
+
+|Role|Whole team to retain|How to use it|
+|---|---|---|
+|Front / shield-marked position|Darius → Narses → Diao Chan — Cavalry IV|Watch whether it holds long enough for Mulan to contribute.|
+|Rear / opposite frontline|Mulan → Josephine → Attila — Archers IV|Protect the main damage team from early Cavalry focus.|
+|One flank|Cleopatra → Nino → Joan — Swordsmen IV|Adjust the whole team’s position for the opponent.|
+|Other flank|Derrick → Rani → Kaso — Archers IV|Use the developed fourth team; keep the fifth trio gathering.|
+
+On the attack panel, front is right and rear is left. On defense, front is left and rear is right. Keep those roles when comparing the mirrored diagrams. The existing attack has Cleopatra above and Derrick below; defense has Derrick above and Cleopatra below. A flank difference alone is not a reason to change it.
+
+1. Start with this layout and inspect an Arena report: which team falls first, and does enemy Cavalry reach Mulan?
+2. If Darius collapses too early, compare one attempt with Cleopatra’s whole team in front. Her commander damage reduction and Joan’s counterattack development justify a test, not a guarantee she will survive better.
+3. On attack, adapt flanks to the opponent’s classes and placement while protecting Mulan. On defense, favor a repeatable arrangement that performs across opponents.
+4. Read what **Lineup Sync Enabled** synchronizes before assuming an Arena edit is independent. Keep permanent heroes, gathering skills and gear assigned; no borrowing, reset or new hero project is needed for the test.
+
+**Useful result:** improved main-team attack time or a better Arena outcome under comparable conditions. Tier IV selections in Arena do not replace the separately saved world gathering selections.
 
 ### Battlefield Survivor — Death Desert progression
 

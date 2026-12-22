@@ -35,13 +35,13 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 
 The first hero leads. Keep these teams together for their regular jobs.
 
-|March|Heroes and troops|Job|
-|---|---|---|
-|1|Mulan → Josephine → Attila — Archers|Main combat; extra gathering when free.|
-|2|Darius → Narses → Diao Chan — Cavalry|Gathering and secondary Island combat.|
-|3|Cleopatra → Nino → Joan — Swordsmen|Gathering and secondary Island combat.|
-|4|Derrick → Rani → Kaso — Archers|Gathering; Island alternative.|
-|5|Léo → Thanius → Wu Wei — Pikemen|Gathering; retain equipped Rapid Gathering on Léo/Thanius.|
+|March|Heroes and troops|Combat troop tier|Job|
+|---|---|---|---|
+|1|Mulan → Josephine → Attila — Archers|IV (4), Advanced; Island confirmed|Main combat; extra gathering when free.|
+|2|Darius → Narses → Diao Chan — Cavalry|IV (4), Advanced; Island confirmed|Gathering and secondary Island combat.|
+|3|Cleopatra → Nino → Joan — Swordsmen|IV (4), Advanced; Island confirmed|Gathering and secondary Island combat.|
+|4|Derrick → Rani → Kaso — Archers|IV (4), Advanced world selection; Island unconfirmed|Gathering; Island alternative.|
+|5|Léo → Thanius → Wu Wei — Pikemen|III (3), Skilled gathering selection; combat unconfirmed|Gathering; retain equipped Rapid Gathering on Léo/Thanius.|
 
 The commander skill belongs to position one. Supports still contribute their applicable other skills and talents. Epic/Legendary rarity alone does not decide who deserves the next investment.
 

@@ -111,6 +111,11 @@
       "type": "user screenshots",
       "files": "IMG_8350.PNG–IMG_8357.PNG",
       "read": "User identifies only victory report in same match. Mulan/Josephine/Attila; full Units Change summary and three contacts, distinct ID ending 8598; not a stage-clear panel."
+    },
+    "account-apex-lineup-8359": {
+      "type": "user screenshot",
+      "file": "IMG_8359.PNG",
+      "read": "Four commander positions per attack/defense, all IV; Lineup Sync Enabled. Supports unexpanded."
     }
   },
   "modes": [
@@ -675,17 +680,40 @@
         "battle_clarions": "2/10",
         "restore_message": "in 2h",
         "settlement_countdown": "5d 01:17:45",
-        "lineups_unopened": true
+        "lineups_unopened": false,
+        "lineup_sync_enabled": true,
+        "formation_count_per_side": 4,
+        "all_visible_tiers": "IV",
+        "attack_positions": {
+          "top": "Cleopatra",
+          "rear_left": "Mulan",
+          "shield_front_right": "Darius",
+          "bottom": "King Derrick"
+        },
+        "defense_positions": {
+          "top": "King Derrick",
+          "shield_front_left": "Darius",
+          "rear_right": "Mulan",
+          "bottom": "Cleopatra"
+        },
+        "visible_unit_counts": {
+          "Mulan": 51800,
+          "Darius": 45800,
+          "Cleopatra": 45800,
+          "King Derrick": 45800
+        },
+        "support_heroes_unopened": true
       },
       "unknown": [
-        "Current formation slot count and imported stats",
+        "Imported stats, sync scope and unexpanded support heroes",
         "Current rewards table and store quotes",
         "Attempt refresh details and purchase price"
       ],
       "sources": [
         "account-events-8299",
         "arena-community",
-        "account-queues-8331"
+        "account-queues-8331",
+        "account-apex-lineup-8359"
       ],
       "recommendation_status": "Use naturally available attempts and complete developed teams; no paid rank chase"
     }
