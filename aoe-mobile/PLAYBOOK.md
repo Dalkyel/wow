@@ -1,67 +1,61 @@
 # Priorities
 
-Use Priorities — what to advance next as the single spending order across every development path. Construction, research, heroes, Alliance and PvE sections explain how to carry out the selected work; their local lists do not create competing global priorities. Preserve 6,000 Empire Coins.
+Use this page to choose what gets your resources next. The Progression guide explains the steps; Cheat sheets explain individual items. Keep at least 6,000 Empire Coins saved.
 
-## Current phase — advance toward TC 23 and consolidate Archers
+## Current phase — Town Center 23 with a working economy
 
-The fifth gathering lineup is ready. TC 23 is the main construction goal: finish paid Range 19, then advance the missing Mine/Range steps through 22 before starting TC 23. Keep all five marches productive between combat needs, check remaining Archer defense with the free research queue, and continue main-team earned XP. Preserve recovery; optional gem access and secondary upgrades must leave the next city purchase funded.
+The fifth gathering team is ready. **Town Center 23 is the main construction goal.** Finish Archery Range 19, then the missing Gold Mine/Archery Range levels through 22. Keep useful Archer research running and continue earned hero XP at the same time.
 
-Review the next phase when Range 22 is complete and TC 23 can start with recovery funded; continue Archer defense and gathering alongside the city route.
+The four economy teams gather while Mulan/Josephine/Attila handles combat or extra gathering. Keep all five teams together. Check actual upgrade results before treating a running job as complete.
 
 ## Priorities — what to advance next
 
-**Start with the first unfinished step whose budget or queue competes with your proposed purchase.** Fund that step before lower-priority work using the same resources. A higher step waiting on its own timer does not stop useful affordable work in another queue. Before spending shared resources, earmark the selected next purchase, its missing prerequisites and recovery; do not promise the same packs to two projects.
+**Choose the first unfinished step that needs the same resources as your proposed purchase.** A timer in one queue does not prevent affordable useful work in another. For example, continue hero XP while a building runs; keep enough wood, food, stone and gold for healing and the selected building/research purchase.
 
-1. **Protect productive gathering and recovery.** Keep the four economy teams gathering, including the fifth Pike team once dispatched; the main army also gathers until needed for combat. Check its combat allocation before an agreed call. Check healthy troops and the actual healing bill before fighting or committing resources. For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first; train a useful affordable batch only if the intended gathering load or combat role still needs it. Keep Auto Replenish enabled and preserve main Archer readiness. **Budget:** shared wood, food, stone and gold, plus healing items. **Ongoing:** keep the teams productive and recovery affordable. Recheck this condition before each major purchase; reduce optional fighting if it fails.
-2. **Use the idle University queue for remaining Archer defense.** Check Archers’ Defense 1 and finish through 5 if incomplete. Skip completed Advanced/Deployable Troops 2, Health 1 and Attack 2. **Budget:** new research resources and dedicated speedups after help; preserve recovery and universals. **Done when:** Defense 1 is 5/5 and the next useful research objective is selected.
-3. **Dispatch the selected fifth gathering team.** Keep Léo → Thanius → Wu Wei with Pikemen. Save if needed and choose a node within carrying capacity. Their first gathering-pool level gate is passed: inspect actual Rapid Gathering slots and acquire/equip only if missing. Keep all four established teams intact. **Budget:** priced skill materials; preserve research/recovery and main-team XP development. No full gear set, full-capacity training or automatic Advanced conversion required. **Done when:** the fifth team gathers usefully with its intended gathering skills.
-4. **Finish paid work and fund the next useful city step.** Receive help for Range 19, Blacksmith 17 and Embassy 19; identify the occupied forge’s output before choosing its recipient or another recipe. **Budget:** category-specific speedups for already-paid jobs; no repeat resource bills. **Done when:** useful results are collected and the next purchase is priced. Blacksmith 18 is still needed for gem work; inspect its gate/cost before funding it.
-5. **Advance the remaining TC 23 route when funded.** After paid Range 19, price Mine 20 → Range 20, Mine 21 → Range 21, Mine 22 → Range 22, then TC 23. Walls/Tavern gates are satisfied. **Budget:** unpaid branch plus TC’s own 10M each resource and recovery; refresh packs and count shared chests once. **Done when:** Range 22 is complete and TC 23 plus recovery are funded without starving useful research or the fifth gathering project.
-6. **Choose one targeted secondary improvement.** Address a recurring Island or alliance blocker using the permanent team. **Budget:** spare hero/equipment materials and resources after the selected higher purchases and recovery. **Done when:** the chosen useful milestone is reached or its next upgrade no longer offers worthwhile value. Dido remains a proposed permanent replacement for Joan when ready; Justinian remains an unassigned reserve. Do not equalize every hero or troop class.
+1. **Keep gathering and healing affordable.** Send the four economy teams to useful resource points; the main Archers can gather between combat calls. Keep Auto Replenish enabled. Check wounded troops and healthy stock before training replacements. **Budget:** healing resources and only necessary troop replacement. **Ongoing:** keep teams productive and reduce optional fighting if healing starts delaying progress.
+2. **Check and finish remaining Archer Defense 1.** Open the University; its last saved state was idle. Finish Defense 1 through rank 5 if incomplete. Health 1, Attack 2, all Advanced tiers and the fifth-slot unlock are complete. **Budget:** the actual research cost and matching research speedups after help; leave healing and the selected city purchase funded. **Done when:** Defense 1 is complete and the next useful research goal is chosen.
+3. **Check the fifth team’s gathering skills.** Keep Léo → Thanius → Wu Wei with Pikemen. Their first skill level requirement is passed. Keep Rapid Gathering equipped on Léo/Thanius if present; otherwise check acquisition and equip costs. Save if needed and send a suitable trip. **Budget:** useful skill materials; preserve main-team XP growth and city/research resources. **Done when:** the intended gathering skills are equipped and the team returns useful resources. No full soldier bar or complete gear set is needed.
+4. **Collect useful paid work.** Check Archery Range 19, Blacksmith 17, Embassy 19 and the forge. Collect completed results; identify the forged item before choosing its recipient or another recipe. **Budget:** no repeat resource bills; use matching speedups only when finishing sooner has a useful purpose. **Done when:** those results are collected and the next relevant purchase is checked.
+5. **Build the remaining Town Center 23 requirements.** After Range 19, follow Gold Mine 20 → Archery Range 20 → Gold Mine 21 → Range 21 → Gold Mine 22 → Range 22, skipping completed steps. Then start Town Center 23. Walls/Tavern already satisfy the requirement. **Budget:** every unpaid building step, Town Center’s own 10M of each resource, and healing. Count each choice chest once. **Done when:** Town Center 23 has started and recovery remains affordable.
+6. **Choose one optional improvement for a real problem.** Improve the permanent secondary team that repeatedly fails in Island, or price Blacksmith 18 if useful gem access is affordable. **Budget:** spare materials and resources after the selected city/research purchases and healing. **Done when:** one useful improvement is complete; reassess before another. Queen Dido remains a later Swordsmen-support candidate, not an immediate replacement for Joan.
 
-Use fixed packs first and the shared choice pool only for remaining shortages. Dedicated speedups may advance useful paid work; do not accelerate merely to free a queue without a funded next step.
+Fixed resource packs give a specific resource; use them before choice chests. Open only what is needed for the purchase you are starting. A low resource balance at the top of the screen does not include unopened packs.
 
-### Advance alongside the spending order
+### Work that can continue at the same time
 
-- **Earned hero XP:** review main Archer talents after level 50 and continue useful XP toward the level-56 pool review alongside targeted secondary growth. Default secondary order: Darius, then Cleopatra, one useful level at a time with a review of reachable combat talents and useful unlocked pool choices after level 41; then Narses or Nino/Joan according to the secondary Island blocker. Bring Derrick/Rani/Kaso forward sooner if that team is the actual recurring blocker. These are allocation checkpoints, not new gathering-skill unlocks or caps. XP books do not spend the city resource budget; city construction is not a reason to freeze all hero levels.
-- **Owned development benefits:** inspect Mulan’s building-speed, Musashi’s research-speed and Leonidas’s training-speed permanent text. If granted for ownership, no reserve XP project or march replacement is required; compare full medal costs before chasing higher-rank effects. No new hero unlock is a funded development priority now.
-- **Reserve promotion:** Queen Dido is the first named candidate for a permanent Cleopatra/Nino/Dido Swordsmen team. Develop one useful XP/signature/gathering checkpoint while Joan keeps working; replace only when Dido is ready for both gathering and combat. Tokugawa is an alternative survival project, not a second simultaneous build. Keep the main Mulan/Josephine/Attila trio intact.
-- **Fifth-team gathering:** the selected Léo/Thanius/Wu Wei Pike team has passed the first gathering-pool level gate. Check actual equipped skills, save if needed and dispatch without disrupting the four established teams. Continue useful earned XP; no blanket reserve leveling or medal project.
-- **Hero materials:** compare active main-team skill gains before reserves; use hero-specific medals only for useful active steps. Shared skill points, scrolls and universal medals each need their own recipient decision. A resource component in the purchase must still pass the spending order above.
-- **Forge and gems:** Mulan’s Eagle Eye and Attila’s Buckskin Hat are equipped. The forge is occupied with unidentified output; collect and identify it before buying another recipe. Later choose one blocker-driven Epic project: Bear Chest Armor → Narses for Cavalry survival, White Wolf Bracer → Darius for Cavalry offense, or Silver Chest Armor → Nino for Swordsmen survival. Check queue availability and the live quote; Lion Helmet → Darius remains an alternative after its blueprint check. Keep Laurel Crown for Joan on hold pending bonus verification. These compete for forging materials and queue time, not the research queue. Gem work waits for Blacksmith 18: finish paid Blacksmith 17, then inspect the level-18 gate and price before assigning a free construction slot, preserving the next city gate, Archer research and recovery. After that unlock, compare Mulan’s defense socket with a useful Hero socket for the all-attributes gem, and retain Josephine’s healing-chest project; check any enhancement resource bill before spending. Preserve removed useful gear and all permanent teams.
-- **Alliance and PvE:** give helps, claim earned rewards, make affordable marked resource donations, use natural stamina and free attempts, and work on a specific affordable blocker. Donation resources and combat healing still compete with the city and army plan.
-- **Queues and gathering:** keep useful funded construction, research and training working concurrently. Assign returning gatherers to the next purchase’s remaining shortage; use fixed packs before choice chests. Open only the needed amount immediately before purchase.
+- **Hero XP:** continue the main Archer trio, reviewing useful level-56 skill options when reached. For secondary teams, start with a useful next level/talent on Darius, then Cleopatra, or the team limiting Island. XP books do not pay building costs.
+- **Skill points and medals:** compare one useful active effect at a time. Keep skill levels, scroll Advances and hero stars as separate decisions. Price the whole desired star bonus before using universal medals.
+- **Equipment:** use spare compatible pieces without taking gear from another team. Identify the occupied forge’s item before paying for another recipe. Keep Joan’s paid gear replacement on hold until its effect in the Swordsmen team is checked.
+- **Gems:** finish Blacksmith 17, then check the cost of 18. Only start this optional branch when the selected city upgrade, research and healing stay funded. Each item still needs a compatible unlocked socket—a gem slot.
+- **Free activities:** give helps, claim earned rewards, make affordable marked-tech donations and use natural stamina on useful fights. Donations and battle healing still use resources, so check those costs.
 
 ### When to change the order
 
-**A confirmed deadline may temporarily take priority.** Before redirecting resources for an alliance objective or event, name the attainable reward, exact deadline, extra cost and higher-priority purchase it will delay. Proceed only when the reward or alliance need justifies that delay, while retaining recovery and the coin reserve. Stop at the chosen reward; resume the first unfinished normal step afterward.
+A confirmed alliance call or event can temporarily take priority. First name the attainable objective, deadline, extra cost and normal upgrade it delays. Keep healing affordable and preserve the coin reserve. Stop at the chosen reward and return to the first unfinished normal step.
 
-Without a confirmed season notice, keep permanent growth moving. Check local expiry rules before spending seasonal currency, and price an attainable role before funding a new seasonal hero or system. An announcement, red dot or power increase alone does not change this order.
-
-**If blocked:** identify the missing resource, queue or prerequisite; gather, use appropriately allocated items or complete that dependency. Continue independent work above. Do not replace a blocked useful purchase with an unrelated upgrade simply to spend materials.
+If blocked, identify what is missing: a resource, a required building/research level, or a free queue. Gather for it or complete that requirement while independent work continues. Do not buy unrelated upgrades merely to stay busy.
 
 ## Construction order
 
-1. Receive available help and finish paid Range 19, Blacksmith 17 and Embassy 19 when useful; exclude paid bills.
-2. Price Mine 20 → Range 20 → Mine 21 → Range 21 → Mine 22 → Range 22, skipping satisfied mine steps; Gold Mine 19 is complete.
-3. Walls/Tavern gates for TC 23 are satisfied. Add TC’s own 10M each resource and recovery to the unpaid branch, with refreshed items and shared chests counted once.
-4. Inspect Blacksmith 18’s gate/quote after 17 completes; fund useful gem access without starving research, recovery or the selected city purchase.
-5. Start TC 23 only after Range 22 and full funding are ready.
+1. Check and collect paid Range 19, Blacksmith 17 and Embassy 19 as they finish. Their resource costs are already spent.
+2. Follow matching Gold Mine and Archery Range levels 20, 21 and 22. Check each upgrade panel and skip anything completed since the last update.
+3. Add all unpaid costs plus Town Center 23’s own 10M each of wood, food, stone and gold. Keep healing resources available; count shared chests once.
+4. Start Town Center 23 after Range 22 and full funding are ready. Optional Blacksmith 18 must leave this plan and useful research affordable.
 
 ## Research order
 
-1. All four Advanced tiers and Deployable Troops 2 are complete. The queue is idle; check Archer Defense 1 and finish through 5 if incomplete.
-2. Then price a defined next route: Archer Defense 2/Health 2 → Veteran Archers for main combat demand, or an economy route for recurring shortages. Include actual University/House gates; no automatic all-tree expansion.
-3. Put the unlocked fifth slot to work alongside research; extra troop production follows useful load and real replacement demand.
-
-## Season preparation
-
-Keep current development running; identify the server’s actual next season and entry/expiry rules before season-specific spending. Claim earned settlement rewards, use confirmed expiring items on useful rewards and preserve permanent materials for justified upgrades. Keep 6,000 Empire Coins, four intact teams and a healthy main army. Follow the Season transition section for conditional new heroes, Orders, Chaos Rift, Stormlands and new research systems; none is assumed open from global patch notes alone.
+1. Check the University. Complete Archer Defense 1 through rank 5 if still missing.
+2. Choose one next goal: useful main-Archer research for a combat need, or economy research for repeated resource shortages.
+3. Include all required research ranks and University/House levels in the cost. Keep useful research running alongside construction; do not expand every branch at once.
 
 ## Daily routine and stopping rules
 
-1. Login: collect completed queues, production, eligible idle rewards, free VIP/recruitment rewards and alliance gifts; give helps and make affordable donations.
-2. While online: use natural stamina on affordable objectives, join suitable alliance calls and retry one PvE blocker with a specific change.
-3. On return: heal with available help; consider Medical Security for a useful running queue after freeing six eligible villagers. Collect cargo and redirect gatherers to the next purchase’s deficits.
-4. Before leaving: start useful funded construction, research and training; send three gathering teams to suitable safe nodes. Use the combat march for extra gathering only when free of combat duties.
-5. Stop optional fights when healing stalls development; stop event spending at the chosen reachable reward; stop hero spending when the next unlock has no active job.
+1. **On login:** read current alliance instructions, give helps, collect completed jobs and earned free rewards, then restart useful affordable work.
+2. **While playing:** spend natural stamina on manageable targets, join calls you agreed to, and try one purposeful change at a difficult PvE stage.
+3. **After combat:** inspect wounds, Hospital space and healing cost. Ask for available healing help. Use Medical Security only for a worthwhile running healing job with eligible workers.
+4. **Before leaving:** keep useful building/research/training jobs running, send the four economy teams gathering, and use the main team for extra gathering when no call needs it.
+5. **Stop optional spending or fights** when healing blocks progress, an event’s next reward needs unwanted spending, or the next hero upgrade has no useful job.
+
+## Season preparation
+
+Keep permanent progress moving until your server announces its next content. Check what expires, what resets and which teams are eligible. Claim earned rewards, spend confirmed expiring currency usefully, and preserve the five teams and coin reserve. New seasonal systems do not automatically replace the current Town Center and Archer plan.

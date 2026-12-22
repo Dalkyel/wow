@@ -1,209 +1,209 @@
 # Cheat sheets
 
-Quick policies for the current Governor plan. Use [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) to settle competing purchases; these tables explain how to spend each budget after choosing the next action. Every inventory is shared across its eligible heroes or queues; a saved balance is not a promise that it remains unspent.
+Quick answers while playing. Use [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) to choose which purchase comes first. These tables explain how to use its materials.
 
-## Inventory — spend, save and release rules
+## Inventory — what to spend and what to save
 
-|Item|Recommended policy|
+|Item|Recommended use now|
 |---|---|
-|Banked wood, food, stone and gold|Fund the selected construction and research purchase, useful troop batch and recovery; the completed TC 22 is not a new bill.|
-|Resource packs|Open only the exact shortage immediately before starting a useful purchase. Keep bank and items separate.|
-|Choice-resource chests|Allocate the shared stock once to the remaining bottleneck after fixed packs. Verify conversion before use.|
-|Building speedups|After help, finish useful paid Range 19/Blacksmith 17/Embassy 19. Price the remaining Mine/Range branch and recovery before optional TC acceleration.|
-|Research speedups|Queue idle: finish Archer Defense 1 if incomplete, then a priced useful next research route. All Advanced and fifth-slot unlocks complete; skip their bills.|
-|Training speedups|For Cavalry/Swordsmen stock warnings, check wounded and eligible stock first. Speed only a funded useful batch for a defined load or combat need; avoid filling every gathering bar for power.|
-|Healing speedups|Use after available help when healthy troops are needed for an actual objective.|
-|Forging speedups|Use for a compatible item the active formation can equip, not an arbitrary full set.|
-|Universal speedups|Save for a justified gap after category-specific stock; never substitute a different specialized category.|
-|XP tomes|Spend on established teams; Josephine’s milestone is complete; continue main Archers and the weakest secondary Island team, and improve her equipped Infuriation by useful ordinary ranks. Separate from city resources; no blanket level holds or unnamed future-hero reserve.|
-|Skill points|Buy useful active ordinary ranks; do not blanket-level every skill or reserve.|
-|Epic Skill Scrolls|Refresh current Efficient Harvest Advance effects, quotes and shared stock. Favor the bottleneck march when value is comparable.|
-|Rare Skill Scrolls|Refresh Nino’s and Narses’s current Rapid Gathering Advance gains, quotes and shared stock before spending.|
-|Legendary Skill Scrolls|Stock unconfirmed. Save for a selected active skill’s actual unlock/Advance bill.|
-|Hero-specific medals|Use when the active hero’s next step and completed-rank effect justify it; partial progress is not a completed star.|
-|Universal medals|Reserve for a chosen long-term active hero; Josephine’s three-medal next-step gap alone does not settle the choice.|
-|Talent currency|Buy reachable named nodes serving the job. Do not infer node names from icons or assume a reset refunds other materials.|
-|Compatible gear and blueprints|Fill useful empty slots on the active trio; inspect stats and requirements before forging or enhancing.|
-|Empire Coins|Preserve 6,000; bank toward a useful VIP 8 milestone. Skip the available partial Max purchase: it does not reach VIP 8 and breaks the reserve. Avoid resources and routine timer purchases.|
-|Natural stamina|Use regularly below the cap on efficient reward-producing fights.|
-|Stamina items|Save for worthwhile events and objectives, not repeated losses.|
-|Alliance and event currencies|Use their own balances for protection/relocation needs and a defined useful material gap; read expiry and exchange limits.|
-|Free recruitment opportunities|Claim eligible free attempts; ownership or a preview does not justify spending to build another formation.|
-|Protection and relocation items|Keep enough for actual alliance/map needs; check eligibility and destination before use.|
+|Wood, food, stone and gold|Fund the selected building/research upgrade and keep healing affordable. Do not budget completed or already-paid upgrades again.|
+|Fixed resource packs|Give a specific resource. Open only the shortage when you are about to buy.|
+|Choice-resource chests|Let you choose the output. Use after fixed packs; count the shared chest stock once.|
+|Building speedups|Use after help on a useful building. Finish paid Range 19, Blacksmith 17 or Embassy 19 when it serves the plan; price the remaining Town Center route before major acceleration.|
+|Research speedups|Use for useful University work after help. Check remaining Archer Defense 1; completed tier/slot unlocks need no repeat spending.|
+|Training speedups|Use for a real troop shortage or a defined useful promotion, not to fill unused gathering capacity. Check wounded troops first.|
+|Healing speedups|Use after help when healthy troops are needed for an agreed objective. They reduce time, not the resource bill.|
+|Forging speedups|Use for a useful item with an intended recipient. Identify the current forge output first.|
+|Universal speedups|Can cover different job categories. Save for a worthwhile remaining shortage after matching speedups and help.|
+|XP books / tomes|Raise active hero levels. Continue main Archers and targeted secondary-team growth; these books do not spend city resources.|
+|Skill points|Improve one useful skill’s ordinary level. Compare the actual gain before buying several ranks.|
+|Epic Skill Scrolls|Check the next Efficient Harvest Advance gain and required cost; choose a useful recipient rather than spending on both gatherers automatically.|
+|Rare Skill Scrolls|Check Nino/Narses Rapid Gathering Advance gains and shared stock before choosing one.|
+|Legendary Skill Scrolls|Keep for a named active skill’s actual acquisition/Advance cost, not a hypothetical build.|
+|Hero-specific medals|Advance that hero toward a useful complete star bonus. Check the whole remaining requirement.|
+|Universal medals|Can serve different heroes; reserve for a chosen useful long-term result, not just an almost-filled medal step.|
+|Talent points / currency|Use on connected named nodes serving the hero’s actual job. Check the effect before clicking.|
+|Equipment and blueprints|Use useful owned gear first. Forge one needed replacement or fill a useful empty slot without taking gear from another team.|
+|Empire Coins|Keep 6,000 saved. Work toward a useful VIP 8 purchase; avoid routine resources, timers and expensive partial VIP progress.|
+|Natural stamina|Use regenerated stamina on manageable useful fights before it remains at its cap for long periods.|
+|Stamina items|Save for a worthwhile event or objective, rather than repeated failures.|
+|Alliance / event currencies|Check the matching shop, expiry and purchase limit. Buy a specific useful item or protection/relocation need.|
+|Free recruitment|Claim eligible free attempts. A new portrait does not require starting a new hero project.|
+|Protection / relocation items|Keep for actual map/alliance needs. Check destination and eligibility before use.|
 
-## Formation reference
+## Five-team reference
 
-|Job|Default|Investment limit now|
+The first hero leads. Keep these teams together for their regular jobs.
+
+|March|Heroes and troops|Job|
 |---|---|---|
-|Main combat|Mulan → Josephine → Attila, archers.|One developed trio; no claimed damage superiority from pair power.|
-|Economy cavalry|Darius/Narses/Diao Chan.|Keep Darius leading and gathering skills equipped; continue useful leveling across the stable trio.|
-|Economy swords / Island interceptor|Cleopatra/Nino/Joan.|Use developed Joan as the permanent third; mixed troop specialties and styles. Improve relevant combat effects for recurring Island use.|
-|Economy archers|Derrick/Rani/Kaso.|All 41; Efficient Harvest 10 and Rapid Gathering 10 equipped. Keep Auto Replenish enabled; match load to the node without draining main Archers.|
-|Fifth Pike team|Léo → Thanius → Wu Wei; Joan stays with Cleopatra/Nino.|Keep the five teams intact; use the fifth for gathering.|
+|1|Mulan → Josephine → Attila — Archers|Main combat; extra gathering when free.|
+|2|Darius → Narses → Diao Chan — Cavalry|Gathering and secondary Island combat.|
+|3|Cleopatra → Nino → Joan — Swordsmen|Gathering and secondary Island combat.|
+|4|Derrick → Rani → Kaso — Archers|Gathering; Island alternative.|
+|5|Léo → Thanius → Wu Wei — Pikemen|Gathering; check Rapid Gathering on Léo/Thanius.|
 
-Only position 1 contributes the commander skill. All applicable signatures, equipped skills and talents still matter in support. Rani’s next-hero effect is not an all-hero effect. Do not add overlapping double-attack chances as a guaranteed damage multiplier.
+The commander skill belongs to position one. Supports still contribute their applicable other skills and talents. Epic/Legendary rarity alone does not decide who deserves the next investment.
 
-## Ordinary skill budgets versus Advance
+## Similar upgrade names — what is different?
 
-|Purchase|Planning budget and release rule|
+|Name|What it changes|
 |---|---|
-|Cleopatra Efficient Harvest|Keep equipped; compare the next available gain and live quote before further spending.|
-|Darius Efficient Harvest|Keep equipped; compare the next available gain and current quote before further spending.|
-|Nino and Narses Rapid Gathering|Keep equipped; compare the next available gain and actual quote. Ordinary levels are separate from Advance.|
-|A skill still at 8 → 9|580 points as a planning allowance; Mulan’s equipped follow-ups have already passed this step. Recheck the actual recipient and quote.|
-|Current skill 10 → 15|About 5,220 points; no recommendation to buy the whole batch.|
-|Cleopatra Efficient Harvest Advance|Refresh current effect, scroll quote and shared stock before comparing with Darius.|
-|Darius Efficient Harvest Advance|Refresh the current effect, scroll quote and shared stock before comparing with Cleopatra.|
-|Rapid Gathering Advance|Refresh each current effect, scroll quote and shared stock before comparing recipients.|
+|Hero level|Raised with XP; separate from skill level and stars.|
+|Skill level|The ordinary strength of one skill, usually using skill points.|
+|Skill Advance|A separate skill improvement with its required scrolls/materials. Read the actual gain.|
+|Hero Advance / stars|Medal progress toward a hero-rank effect. A partial step is not the complete star.|
+|Equipment Enhance|Raises the item level and its applicable benefits.|
+|Equipment Advance|Raises equipment stars or unlocks more lines under its requirements.|
+|Troop training|Creates more soldiers.|
+|Troop promotion|Upgrades existing soldiers to a higher unlocked tier; does not create extra soldiers.|
+|Forge|Creates equipment from a recipe.|
+|Fuse|Combines gems according to the displayed inputs and output.|
 
-Check the confirmation before spending. An unexpectedly different price or lock merits a review; routine standard upgrades do not require a new screenshot collection. Scroll Advance, ordinary level, hero rank and hero level are different systems.
+Always read which hero, skill or item the purchase affects. The word “Advance” appears in several different menus.
 
-## Queue and unlock reference
+## Current jobs and completed unlocks
 
-|System|Default next action|
+|System|What to do|
 |---|---|
-|Construction|Paid Range 19/Blacksmith 17/Embassy 19. Remaining TC 23 branch: Mine/Range 20–22, then TC’s own 10M each resource; Walls gate satisfied.|
-|Research|Idle: check Archer Defense 1 and finish if needed, then price useful new research. All Advanced tiers and Deployable Troops 2 complete.|
-|Next troop tier|Advanced Archers is unlocked and troops exist; check main-march tier/capacity and use available stock before buying more.|
-|Archer training|Check current assignment and batch price before using speedups.|
-|City speed bonuses|Use the displayed queue quote; do not apply aggregate bonuses a second time.|
-|Fifth march|Selected: Léo → Thanius → Wu Wei, Pikemen. First gathering level gate passed; verify Rapid Gathering slots, save if needed and dispatch. Preserve the four established teams.|
-|Fourth march|Already unlocked; Derrick 41 is ready with Efficient Harvest 10.|
-|Third hero per formation|Available with completed TC 17; fill useful thirds on the three Island teams and keep the main Archer core together.|
-|Fifth-march research|Complete. Use the selected gathering team; skip repeat unlock spending.|
-|Hospital|Check occupancy and price before another fight; upgrade only for an actual blocker.|
-|University/Archery Range|Raise for the actual research/production gate; no automatic all-buildings-to-17 rule.|
+|Construction|Check paid Range 19, Blacksmith 17 and Embassy 19; collect completed results.|
+|Town Center 23|After Range 19, finish missing Gold Mine/Range levels 20, 21 and 22. Walls/Tavern already satisfy the requirement.|
+|University|Last saved idle. Check Archer Defense 1 and finish through 5 if incomplete.|
+|Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
+|Fifth formation|Léo/Thanius/Wu Wei ready. Check intended skills, save if needed and keep useful gathering trips running.|
+|Troop stock warning|Check wounded/eligible healthy troops. Train only if the intended activity still needs more.|
+|Forge|Running output needs identifying before another recipe decision.|
+|Gem access|Finish Blacksmith 17, then price 18 as an optional purchase after higher priorities are protected.|
 
-## Villager codes
+A running job is already paid, but its result is not available until completed and collected. A saved timer is not a live completion check.
 
-|Code|Useful application|
+## Town Center building order
+
+|Step|Action|
 |---|---|
-|Task Mobilization|When ready, 6 workers remove up to 2h from each running construction queue; 3-day cooldown. No research reduction.|
-|Excess Gathering|When ready, 3 workers give the displayed 12h city-production reward; 2-day cooldown. World gathering is separate.|
-|Collective Project|Instant first construction per building type; not every level or copy.|
-|Trading Team|Market exchange-capacity benefit; Add workers only for a useful exchange.|
-|Warehouse Keeper|Published; Adds resource protection; weigh the benefit against lost production.|
-|Medical Security|Published; free 6 eligible villagers to reduce a useful current healing queue by 5h; 2-day cooldown. Restore production when permitted.|
+|Already started|Finish Archery Range 19. Its resource bill is already paid.|
+|Next pair|Gold Mine 20 → Archery Range 20.|
+|Following pair|Gold Mine 21 → Archery Range 21.|
+|Final pair|Gold Mine 22 → Archery Range 22.|
+|Town Center 23|Start after requirements; own cost is 10M of each resource, plus the earlier unpaid building costs and healing reserve.|
+
+Skip any step completed since the last update. Check each building’s own upgrade panel for additional requirements. Price the whole remaining route before spending many speedups.
 
 ## What not to do
 
-|Mistake|Do this instead|
+|Avoid|Do this instead|
 |---|---|
-|Budget only the buildings named on the TC panel.|Include Mine 20–22 before matching Range levels; skip satisfied Walls/Tavern and paid Range 19. TC bill alone is not the route budget.|
-|Treat low bank as an unpaid TC 17 deficit.|TC 17 is complete; budget only new purchases.|
-|Declare Mulan/Attila stronger than Josephine/Rani from a generic build.|Respect current Josephine investment and combine both developed cores at TC 17.|
-|Declare a winner from formation power alone.|Compare relevant combat damage, recovery and wounds with troop counts and target in view.|
-|Move Josephine away and leave the fourth march idle.|Derrick is ready; use Derrick/Rani when moving Josephine to the trio.|
-|Rebuild marches or remove gathering skills for each Island session.|Select three intact established marches while gathering continues; improve permanent combat contributions within those teams.|
-|Leave gathering teams’ third slots empty when they also fight in Island.|Use three full combat-capable trios; keep Joan with Cleopatra/Nino. Spend for relevant weaknesses across the selected nine heroes, without leveling all twelve indiscriminately.|
-|Freeze every active hero at a gathering unlock level.|Continue earned-XP development for attributes, capacity, talents and skill unlocks; prioritize rather than halt.|
-|Level every reserve equally.|Focus XP on the established marches, with useful growth on the main and secondary Island teams.|
-|Buy both gatherers’ Advances without budgeting shared scroll stock.|Choose one; Rare and Epic stocks are separate.|
-|Train a full gathering capacity bar with scarce combat archers.|Send enough load for the chosen node and retain combat readiness.|
-|Max every class’s Attack 2 or mass-produce all Advanced troops for the fifth slot.|All Advanced tiers and Deployable Troops 2 are complete. Use the fifth gathering slot; train only for useful load or actual replacement needs.|
-|Open every chest for a large bank balance.|Release the exact shortage when starting a purchase.|
-|Use coins to make up routine resource or timer shortages.|Gather, collect rewards, use category items and protect the reserve.|
-|Repeat costly fights for merits or event ranking.|Choose a reachable reward, lower the target or stop to recover.|
-|Infer a mode’s stats from world marches.|Use that mode’s editor, allowed heroes and actual failure point.|
-|Assume an old timer completed automatically.|Collect/check the result before treating the unlock as available.|
+|Count only Town Center’s own cost.|Include all unfinished Mine/Range steps and healing. Exclude completed/paid work.|
+|Keep working on the old fourth/fifth unlock goals.|Those slots and all Advanced tiers are unlocked; use the five existing teams.|
+|Rearrange heroes or remove gathering skills for every Island attempt.|Select three whole established teams; improve permanent combat contributions.|
+|Replace an Epic just because a Legendary is owned.|Choose by role, useful skills, current development and cost.|
+|Freeze all active heroes to save for a building.|Use earned XP on active heroes; XP books are a separate budget.|
+|Level every hero equally.|Choose the next useful improvement on the main or a needed secondary team.|
+|Fill every gathering soldier bar.|Send useful carrying capacity and preserve combat stock.|
+|Buy both gatherers’ skill Advances automatically.|Compare gains and shared scroll requirements, then choose one.|
+|Open every resource chest.|Open only the current purchase’s shortage.|
+|Use coins to solve routine shortages.|Gather, collect rewards and use appropriate items while preserving the reserve.|
+|Chase merits through expensive repeated fights.|Join approved objectives, check healing cost and stop when recovery becomes unaffordable.|
+|Assume a timer has finished.|Check and collect the result before planning around the unlock.|
+|Judge a lineup by power alone.|Compare useful damage, recovery and wounds against similar targets with similar troops.|
+|Forge a full set before using a team.|Use spare useful pieces and improve one real weakness.|
 
-## Equipment — your Archer progression plan
+## Main Archer hero spending
 
-|Decision|Recommended action|
+|Budget|Next useful check|
 |---|---|
-|Head candidate|Eagle Eye Forehead Protector; use Buckskin Hat as an interim option; Fiery Sun later when worthwhile.|
-|Hands candidate|Skyshatter Gauntlets; Hunter Gauntlets interim; Embrace of Effulgence later.|
-|Chest candidate|Falcon Armor; Grizzly Chest Armor interim; Eternal Flare later.|
-|Boots candidate|Night Owl Boots; Hare Boots interim; Dawnbreak Boots later.|
-|First allocation|Keep Mulan’s working Archer coverage; prioritize useful Josephine pieces and replace Attila’s Cavalry pieces with owned spare Archer gear.|
-|Next level|For Mulan offense, compare Hunter Gauntlets/Hare Boots. Consider level 10 only with a useful compatible owned gem; compare actual costs.|
-|Next star|Pay for a relevant unlocked effect, not the star icon; retain the required duplicate.|
-|Rarity|Accessible Epic is the working route; compare a Legendary's active benefit rather than assuming every locked line is available.|
-|Materials|Blueprint and Iron Meteorite for the quoted forge; leveling kits and advancement materials serve different operations.|
-|Reset versus dismantle|Read the exact refund or destruction result. Keep useful duplicates and lock pieces before batch disposal.|
-|Rings|Daisy for Mulan offense or Clover for support mitigation if owned; inspect penalties and scope before any replacement.|
-|Gatherers and later systems|Spare economy effects only; defer Mythical and expensive advanced gem projects until their gates and useful budget.|
+|Earned XP|Continue the main trio; review useful level-56 options when reached. No blanket level cap or automatic new-skill purchase.|
+|Skill points|Compare Josephine’s Infuriation/Warcry, Attila’s Annihilator and Mulan’s next available Starchaser gain. Keep the current useful equipped skills.|
+|Mulan talent points|Check the lower-left Normal Attack Damage node above Intrepid Warrior; complete its second rank if still missing and useful.|
+|Josephine talent points|Check Commander’s Damage at the top of the Mastery ring; her commander-targeted talents support Mulan.|
+|Attila talent points|Preserve completed nodes and inspect the next connected useful support/survival effect.|
+|Skill scrolls|Compare the actual equipped-skill Advance gain and cost separately from ordinary levels.|
+|Mulan medals|Work toward useful Rank III with earned specific medals; price all remaining steps before using universal medals.|
 
-Named items are alternatives to pursue when available, not a shopping list to buy in full. Read the active lines and actual recipe before investing.
+A named talent is a clickable node only if the current tree shows that exact label. Read connected requirements before spending; no routine talent reset is part of this plan.
 
-## Town Center prerequisite chains
+## Equipment — one useful change at a time
 
-|Target|Complete building branches before starting|
+|Decision|Action|
 |---|---|
-|TC 20|Complete; exclude its satisfied prerequisites from the remaining budget.|
-|TC 22|TC 22 complete; finish paid Range 19, price Mine/Range 20–22 then TC 23. Walls/Tavern gates satisfied.|
-|Market target|Warehouse at the same target level first; corresponding TC level also required.|
+|Current headgear|Keep Eagle Eye on Mulan and Buckskin Hat on Attila.|
+|Mulan damage|Compare Hunter Gauntlets and Hare Boots by the next useful level and cost.|
+|Main-team survival|Consider useful head/chest defense when repeated wounds are the problem.|
+|Attila coverage|Use spare matching Archer hands/chest/boots instead of remaining mismatched Cavalry pieces.|
+|Secondary teams|Fill useful empty compatible slots or replace a mismatch without taking another team’s gear.|
+|Joan in Swordsmen|Keep current gear; check an owned spare defense piece’s effect before paying for a replacement.|
+|Higher rarity|Compare the active useful benefit and cost; locked bonus lines do not help yet.|
+|Duplicates|Keep useful coverage and items needed for planned advancement.|
+|Reset / Dismantle|Read the exact return. Dismantling destroys the item; never assume a full refund.|
+|Rings|Read benefits, penalties and affected heroes/troops. Daisy/Clover are optional if owned.|
 
-Upgrade through every missing intermediate level; skip completed or already-paid purchases. Budget every branch once and reserve recovery resources. The longest unfinished branch determines which acceleration can actually bring the TC start closer.
+Later Archer item candidates include Skyshatter Gauntlets, Falcon Armor and Night Owl Boots. They are alternatives when available and worthwhile, not a shopping list to buy before the team can work.
 
-## Mulan advancement priorities
+## Forge choices
 
-|Budget|Next action|Later checkpoint|
-|---|---|---|
-|Earned XP|Main trio 51; continue useful levels toward the next review.|Review current talents after 50, skill pool at 56; neither is a permanent cap.|
-|Talent points|Lower-left Normal Attack Damage above Intrepid, 1/2 → 2/2.|Inspect the next connected offensive milestone; Field Battle XP is the tribe-farming alternative.|
-|Skill points|One available useful Starchaser improvement.|Keep Armor Piercer/Infuriation; reprice actual next steps.|
-|Skill scrolls|Compare the next applicable equipped-skill Advance.|Keep separate from ordinary skill levels and hero medals.|
-|Mulan medals|Progress toward Rank III with earned specific medals.|Price the whole remaining rank before assigning universal Legendary medals.|
-|Forge materials|Hunter Gauntlets toward 10; Hare Boots if better live value.|Other offensive piece next, or head/chest first when survival limits progress.|
-
-
-## After TC 22 — the next finish line
-
-|Priority|Target / completion|
+|Need|Candidate and recipient|
 |---|---|
-|Immediate army milestone|Keep Auto Replenish enabled; march filling is automatic. Fund troop production only when available healthy stock is insufficient.|
-|City checkpoint|TC 22 complete; finish paid Range 19, price Mine/Range 20–22 then TC 23. Walls/Tavern gates satisfied.|
-|Army target|A full healthy Advanced Archer main march at its current displayed capacity, with gathering loads and healing funded.|
-|Hero checkpoint|Review Mulan’s current talents after 50, then useful XP toward 56, useful active-support growth and targeted secondary Island improvements; no blanket level freeze.|
-|Phase complete|Fifth team gathering productively, Archer defense consolidated, recovery sustainable and next city step priced.|
+|Existing forge job|Collect and identify its output first; choose a useful permanent recipient.|
+|Cavalry survival|Bear Chest Armor → Narses, if this team needs survival.|
+|Cavalry damage|White Wolf Bracer → Darius, if damage is the limitation.|
+|Swordsmen survival|Silver Chest Armor → Nino, if this team needs survival.|
+|Darius head replacement|Lion Helmet after checking its blueprint/cost; compare with filling an empty slot.|
+|Joan replacement|Laurel Crown remains on hold until its mixed-specialty effect is checked.|
+|Fifth-team gear|Useful spare Pikemen pieces first; no full Epic set just for gathering.|
 
+Check recipe, materials and recipient before paying. Buy one useful item and reassess. The current running job’s bill is already paid.
 
-## Research and season spending
+## Gems — after Blacksmith 18
 
-|Decision|Default policy|
+A socket is a gem slot. Blacksmith 18 unlocks gem work; the item still needs its own required level and matching socket family.
+
+|Gem / operation|Useful planned use|
 |---|---|
-|University queue|Idle: check Archer Defense 1 and finish if needed, then price useful new research. All Advanced tiers and Deployable Troops 2 complete.|
-|Production 2 / Speed 2|Price the full dependency chain after the first foundation; do not assume a direct unlock.|
-|Other Advanced troop classes|All unlocked. Train/promote only for useful march loads or actual stock replacement; no bulk requirement for the already unlocked fifth slot.|
-|Season preparation|Keep permanent growth moving; retain coins and universal medals until a useful attainable target is priced.|
-|Season currency|Check expiry/conversion; claim earned rewards and spend confirmed expiring currency usefully before its deadline.|
-|New season heroes/systems|Confirm local eligibility, free acquisition path, useful milestone and permanent role before spending.|
+|Strategy – Unit Defense|Mulan’s Eagle Eye; check its level-10 socket requirement and cost.|
+|Tactic – Healing|Josephine’s Grizzly Chest Armor; improves combat recovery, not Hospital speed.|
+|Strategy – Unit Attack|Matching main-team helmets when useful compatible sockets open.|
+|Heroes’ All Attributes|Compare a Hero-family socket on Mulan’s hands/boots. Flat attributes are different from troop percentages.|
+|Heroes’ Siege|Keep for a defined siege task; do not treat as gathering speed.|
+|Fuse|Check exact inputs and output before consuming copies. Prefer useful coverage first.|
 
+Do not buy socket-only upgrades while gem work is locked. Ordinary equipment stats can still justify a modest upgrade separately.
 
-## Owned gems — allocation reference
+## Villager codes
 
-**Gem work requires Blacksmith 18 first.** Price every missing building step and prerequisite; fund the next city gate, Archer research and recovery before this optional construction branch. Keep gems banked until the unlock, then check each item’s socket level and allowed family.
-
-|Gem|Next use|
+|Code|What to check before using|
 |---|---|
-|Strategy – Unit Defense|Mulan’s forged Eagle Eye Forehead Protector; inspect the level 10 gate and cost. Attila already wears the matching Buckskin Hat.|
-|Tactic – Healing|Josephine’s Grizzly Chest Armor, compatible Tactics socket; combat recovery, not Hospital speed.|
-|Strategy – Unit Attack|Keep for matching main-team helmets as useful sockets open; correct Attila’s Archer coverage first.|
-|Heroes’ All Attributes|Compare a useful Hero socket on Mulan’s hands/boots after Blacksmith 18; inspect enhancement cost. Flat attributes, not troop percentage.|
-|Heroes’ Siege|Keep for a defined siege task; no gathering-speed benefit established.|
-|Fuse|Prioritize useful coverage; inspect inputs, output and cost before sacrificing copies.|
+|Task Mobilization|Six eligible workers, useful construction running, action ready. Up to two hours off current building queues; not research.|
+|Excess Gathering|Three eligible workers, useful displayed city-production reward, action ready. World gathering is separate.|
+|Medical Security|Six eligible workers and a worthwhile current healing job; five-hour reduction when available.|
+|Collective Project|Applies to the eligible first construction per building type, not every level/copy.|
+|Trading Team|Useful Market exchange-capacity need; it is not a better exchange rate.|
+|Warehouse Keeper|Useful resource protection worth the production given up by moving workers.|
 
-## Epic forge choices
+Read availability and the current worker rules in the game. Workers in a cooling assignment are not automatically free for another code.
 
-|Piece / purpose|Permanent recipient and next action|
-|---|---|
-|Equipped Eagle Eye|Keep on Mulan; compare its defense socket with the useful all-attributes Hero-socket alternative after Blacksmith 18.|
-|Bear Chest Armor / Cavalry survival|Narses; fills an empty matching chest if this team is the recurring blocker.|
-|White Wolf Bracer / Cavalry offense|Darius; replaces mismatched Pikemen hands if damage is the blocker.|
-|Silver Chest Armor / Swordsmen survival|Nino; fills an empty matching chest if this team needs survival.|
-|Lion Helmet|Darius head candidate; refresh blueprint/quote and compare with filling an empty slot.|
-|Laurel Crown for Joan|Before buying, test an owned spare Swordsmen defense piece off/on her and compare the same march’s Swordsmen defense bonus. Preserve current gear and trips; no twelve-piece purchase based on an assumed set penalty.|
-|Pikemen recipes|Wait for a defined useful permanent recipient; availability alone does not justify forging.|
-|Forge spending|Occupied with unidentified output: collect/identify before choosing another recipe or recipient. Do not pay its material bill again.|
-|Enhancement|One useful milestone; star-locked lines remain inactive until their unlocks. Avoid buying every recipe or maxing every piece.|
-
-## Legion Leader quick routine
+## Alliance and Legion Leader routine
 
 |Situation|Action|
 |---|---|
-|Taking the assignment|Confirm the expected job with the alliance leader or City Administrator LordXenz; inspect Allies → Permission. City position and alliance rank are separate.|
-|Before an operation|Confirm approved target, server time, rally leader, troop requirements, staging and withdrawal signal; prepare the established Advanced Archer team and recovery.|
-|During combat|Perform the assigned rally, reinforcement or field role; relay threats and shortages, avoid unsupported solo attacks.|
-|After combat / going offline|Share a short outcome and recovery report; ask whether leadership wants the position retained or rotated.|
-|Loss prevention|Keep hospital room and healing affordable; the title is not a shield or a verified universal casualty reduction.|
+|Each login|Read current mail/markers, give helps, claim earned gifts and make affordable marked-tech resource donations.|
+|Technology|Follow the current officer marker. Purification Mission is the last named project; it is separate from your University.|
+|Taking the Legion Leader job|Agree on expected duties and check Allies → Permission. City position and alliance rank are separate.|
+|Before combat|Confirm target, server time, rally leader, troop requirements, meeting point and withdrawal signal. Prepare main Archers and healing.|
+|During combat|Carry out the assigned role, report threats, stay with the group and avoid unsupported attacks.|
+|Afterward / offline|Report outcome and recovery needs; ask about position rotation if needed.|
+|Loss prevention|Keep Hospital room and healing affordable; the title is not a shield.|
+
+Use current announcements rather than old dates. Alliance Coins, Honor/Contribution, Merits and event points have different earning/spending rules.
+
+## PvE and season decisions
+
+|Situation|Next action|
+|---|---|
+|Island failure|Identify first death or timeout, then change placement or card timing. Keep three whole teams and world gathering running.|
+|Bloodnight failure|Use its eligible defense grid and a purposeful placement/timing change; do not apply world-march rules automatically.|
+|Tribe XP|Use a manageable target, check stamina/XP/wounds after one fight, and preserve valuable gathering trips.|
+|Survivor / Lost Borderland|Use the mode’s own movement, abilities and available buffs.|
+|New season notice|Check local entry, expiry and reset rules before spending.|
+|New hero or system|Confirm free access, useful role and full affordable improvement before funding.|
+
+**Current finish line:** Range 22 complete, Town Center 23 started with healing affordable, useful Archer research progressing, and five teams productive.

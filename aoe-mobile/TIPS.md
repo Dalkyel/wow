@@ -1,116 +1,115 @@
 # Tips and tricks
 
-Practical habits that keep the Governor plan productive without adding new spending projects.
+Simple habits that support Town Center 23, useful hero growth and affordable combat. Use the Priorities page to decide which purchase comes first.
 
-## Login routine — return when there is a useful decision
+## Check in when there is a useful decision
 
-You do not need to keep the app open for construction and research to progress. Use short check-ins around useful work, and reserve longer sessions for combat, alliance events and a chain of short prerequisite upgrades.
+1. Use a few convenient check-ins during your waking day. Save longer sessions for combat, alliance events or a short chain of useful upgrades.
+2. Read current mail/markers, give helps, collect completed jobs and restart useful affordable work.
+3. If an important job will finish soon and the next step is funded, stay to start it. For a long wait, leave and return when there is something useful to do.
+4. Before a long absence, send gathering teams to safe resource points with enough resources left, and start useful longer jobs you can afford.
+5. Keep the game open when you need to control active combat or exposed troops. Being logged in is not a substitute for protection or alliance instructions.
 
-1. Start with three or four convenient check-ins across your waking day, not a mandatory attendance quota. Use one longer session for stamina, daily rewards or an agreed alliance event when needed.
-2. Each login: read mail and markers, give helps, collect completed work, start funded construction/research/training, make affordable marked-tech donations and redispatch returning gatherers.
-3. Stay for a useful short chain: if an important prerequisite finishes within about 5–10 minutes and you can immediately fund its next step, use that time for helps and routine tasks, then restart the queue. These times are a practical suggestion, not a game rule.
-4. For longer waits, start useful work and leave. Return when a meaningful queue completes, gathering teams need reassignment, or a scheduled alliance call requires you. The smallest timer is not automatically the most important one.
-5. Before sleep or a long absence, prefer useful funded long queues and safe resource nodes with enough remaining resources and troop load. Request available help and keep recovery resources protected. Do not wake up just to prevent a little queue idle time.
-6. Keep the game open while actively fighting, controlling exposed troops or carrying out a live alliance task. Follow alliance protection instructions before leaving; being logged in is not a substitute for them.
+You do not need to wake up for every timer or spend coins merely to fit a check-in.
 
-Aim to prevent long avoidable idle periods, not every idle minute. Do not spend coins or speedups merely to make a timer fit a check-in.
+## Make speedups lead to another useful step
 
-## Finish timers into useful work
+1. Request available alliance help when starting an eligible job.
+2. Use that help before spending speedups.
+3. Check the next requirement and cost before shortening the current timer.
+4. Use the matching speedup category first; keep universal ones for a worthwhile remaining shortage.
+5. Collect the result and start useful work. Finishing a timer early is less valuable if the next purchase is still unaffordable.
 
-1. Request alliance help as soon as a useful building or research starts.
-2. Use available help before speedups on each new construction or research.
-3. Have the next purchase funded before accelerating a queue, unless the unlock itself provides an immediate useful benefit.
-4. Spend category-specific items first. Use existing specialized stock before buying more; preserve universal speedups for a justified gap.
-5. Before leaving, choose useful funded queues that will not sit idle through most of the absence.
+## Gather for the resource you actually lack
 
-## Gather for the next purchase
+1. Check the next building/research costs and available packs before assigning returning teams.
+2. Send the best available gathering team toward the largest real shortage, rather than giving each team a permanent resource.
+3. Compare the whole trip: travel, collection and time sitting idle afterward.
+4. Match carrying capacity—Load—to what you intend to collect and how long you will be away.
+5. Keep the four economy teams working. The main Archer team can gather too when it has no combat duty.
 
-1. Direct the fastest gathering teams to the largest actual deficits rather than assigning a permanent resource to every hero.
-2. Match the editor’s load to the intended collection and time away. Load changes with troops and tier; no universal per-unit shortcut is needed.
-3. Compare complete round trips, including travel and idle time, when choosing nodes.
-4. Save combat archers for an upcoming call; use only the load needed on safe economy trips.
-5. Use the combat formation for extra gathering when it has no combat duty; keep its combat talents.
+More soldiers can carry more; they do not automatically gather faster. A nearly empty resource point can be a poor overnight choice even when it is close.
 
-More troops increase carrying capacity, not automatically gathering speed. A nearly empty node may be a poor overnight assignment even if close.
+## Keep hero progress separate from city spending
 
-## Improve one hero effect at a time
+1. Use earned XP books on active heroes while building timers run. Books do not spend the four city resources.
+2. Read the next skill’s actual gain and cost. A low-level skill is not automatically the best purchase.
+3. Keep hero level, skill level, skill Advance and hero stars as different decisions.
+4. Use the skill’s wording to choose attributes. Josephine’s recovery uses Might; a healing description does not automatically mean Strategy or Armor is better.
+5. On the fifth team, check actual Rapid Gathering slots before buying more levels. Reaching the unlock level is not the same as equipping the skill.
 
-1. Use earned XP on active heroes: Josephine’s milestone is complete; continue main-trio and secondary Island growth. Gathering unlocks are not permanent level caps; attributes and capacity are useful too.
-2. Read the next ordinary skill rank’s actual gain; a lower skill level is not automatically the best purchase.
-3. Keep signature, commander, customizable slots, medals and scroll Advances separate.
-4. Preserve useful learned talents. Josephine’s recovery scales with Might; choose stats from the actual effect rather than the recovery label.
-5. Inspect owned gear before forging replacements. Fill useful empty active slots before creating equipment for idle reserves.
+## Read a battle report before repeating a costly fight
 
-## Use reports to resolve the real combat problem
+1. Check target, troop class/tier and healthy troops before comparing power numbers.
+2. Look at damage, recovery, wounds and rewards together. A win can still be too expensive to repeat.
+3. For a specific uncertain matchup, compare similar conditions and change only the relevant choice.
+4. Keep the established teams as your default. You do not need to test every possible partner before using a sound developed team.
+5. Check overlapping double-attack or weakening effects before adding their percentages together.
 
-1. Check troop tier, healthy troop count and target before comparing power numbers.
-2. Look at damage, recovery, wounds and reward together. A successful fight can still be too expensive to repeat.
-3. Change only the relevant leader, partner or skill when investigating a specific result; keep the comparison conditions close.
-4. Do not require every possible partner test before using the compatible TC 17 trio.
-5. For normal-attack teams, inspect overlapping double-attack and debuff effects instead of adding every percentage as damage.
+## Heal with help and a return plan
 
-## Heal with help and an objective
+1. Check wounded troops, Hospital space and the resource bill before another engagement.
+2. Start an affordable healing batch and request help where available.
+3. While allies are active, use manageable batches; before leaving, a useful longer batch may fit better. There is no universal best tiny batch size.
+4. Use healing speedups when an agreed objective needs the troops sooner. Help and speedups reduce time, not the resource bill.
+5. Pause optional player fighting when healing starts delaying your city or research plan.
 
-1. Check wounds, hospital room and resource cost before the next engagement.
-2. Start an affordable healing batch while allies are active and request help if offered.
-3. Use manageable batches while online and a useful longer batch before leaving; no universal tiny batch size applies.
-4. Use healing speedups when a healthy force is needed at a real deadline. Help reduces time, not the resource bill.
-5. Pause optional PvP when recovery starts delaying city or research progress.
+## Earn event rewards from work you already need
 
-## Take event rewards from work already planned
+1. Choose an attainable reward before using materials.
+2. Read the current scoring rules. Starting, completing and collecting an upgrade can count differently.
+3. Fit wanted construction, research, training or hero improvements into the right stage when convenient.
+4. If a task must be accepted first, accept it before the counted action. Check its deadline and exact trigger.
+5. Stop when the next reward requires unwanted upgrades, expensive ranking competition or too much healing.
 
-1. Choose an attainable reward tier before committing materials.
-2. Read the active scoring stage; skill points, skill scrolls, hero medals, promotions and power completion need not score alike.
-3. Align wanted upgrades with the stage when convenient, but keep natural progress moving.
-4. Save stamina items for worthwhile objectives and use natural stamina below its cap.
-5. Stop when the next reward needs an unwanted purchase or an expensive ranking chase.
+## Prepare for an alliance call
 
-## Prepare for events before doing the scoring action
+1. Confirm current target, server time, travel time, requested troop class/tier and leader.
+2. Schedule useful gathering around the call rather than recalling several productive trips at the last minute.
+3. Tell the organizer what you can contribute. If below requirements, ask for a suitable support task.
+4. Follow the meeting point and withdrawal signal. Stay with allied forces instead of chasing targets alone.
+5. Communicate if you cannot attend a committed call. Reliable participation does not require constant availability.
 
-1. If an Alliance Glory task fits a purchase or gathering return you already planned, accept it before the counted action when its rules require that order.
-2. Check task duration and exact trigger: starting versus completing an upgrade, consuming versus earning an item, or returning cargo versus collecting city production.
-3. Coordinate boss-rally times with alliance organizers. Check troop-class requests and the current reward thresholds; no five-march example applies to your four-march account.
-4. Use natural stamina for appropriate content; preserve items for a worthwhile deadline. A stamina-free event, when explicitly labeled so, can be useful without consuming stamina items.
-5. Tell the organizer if you will miss a committed call. Do not promise constant availability or disrupt real-life obligations for attendance.
+## Leave all five teams useful
 
-## Leave the account ready for the next session
+1. Collect earned rewards and returned cargo.
+2. Keep useful funded building, research and training jobs running.
+3. Send the four economy teams to suitable safe resource points. Use the main team for extra gathering when no combat call needs it.
+4. Keep resource packs closed until needed and leave healing affordable.
+5. On return, check actual results before spending again. A text completion update is enough unless a new requirement changes the decision.
 
-1. Collect earned free claims, activity milestones and useful reward mail.
-2. Set useful construction, research and training that the current budget supports.
-3. Send three gathering teams to suitable safe nodes; keep the combat formation ready if an alliance call is planned.
-4. Leave recovery and the next purchase protected; keep unopened packs closed until needed.
-5. On return, check actual completions and battle results before spending again. Text updates are enough unless a new requirement changes the route.
+## Use healthy troops before ordering replacements
 
-## Use the available army before ordering more
+1. Keep Auto Replenish enabled; troop filling is automatic for eligible available stock.
+2. If stock is insufficient, check the Hospital and available class/tier first.
+3. Compare one useful training or promotion batch only if the activity still needs it.
+4. For gathering, unused soldier capacity is not itself a shortage. Use enough carrying capacity for the chosen trip.
 
-1. Keep Auto Replenish enabled on the main march; filling is automatic. Check available healthy Archer stock before training replacements. Preserve productive gathering trips.
-2. Match an archer production batch to the actual shortfall, within the current batch capacity. A higher capacity does not require filling every batch or spending speedups.
-3. Check hospital occupancy and the actual healing price before another costly fight. Total capacity does not establish free beds or an affordable recovery bill.
+## Use villager actions at the right time
 
-## Make published villager codes useful
+1. When Task Mobilization is ready, use it with useful building jobs running rather than an almost-finished job alone.
+2. Use Medical Security for a worthwhile current healing job when six eligible workers can be assigned.
+3. Workers in cooling assignments are not automatically available. Check eligibility before moving productive workers.
+4. Restore productive jobs when allowed. Change normal staffing only for a specific shortage or protection/exchange need.
 
-1. Check whether Task Mobilization is ready at your next login. When ready, have useful building queues running before the 2h reduction rather than spending it on a nearly finished queue.
-2. Use Medical Security for a running healing queue with enough time left to benefit from its 5h reduction. It needs six eligible villagers; there are no idle villagers, and the workers in cooling assignments are not free. Temporarily reassign productive workers only when the recovery benefit is worthwhile, then restore their jobs when permitted.
-3. Keep the current production staffing unless a specific shortage or protection need justifies a move. Market and Warehouse have no workers; staffing them adds exchange capacity or protection while giving up production elsewhere.
+## Promote troops for use, not just for power
 
-## Promote useful troops and score planned work
+1. Training creates soldiers. Promotion upgrades existing soldiers to a higher unlocked tier.
+2. Compare the actual time and resource cost in the matching military building.
+3. Promote for an intended combat role or useful load improvement while keeping healing and the selected city/research purchase funded.
+4. If an event rewards this work, check whether promotion itself, completion or collection is counted before using speedups.
 
-1. After a desired higher tier is unlocked, compare promoting existing lower-tier troops with training fresh ones in the matching military building. Promotions improve existing units; they do not create extra bodies. Use the live resource and time quote.
-2. Read the active event’s scoring table before accelerating promotions, training or research. Check whether starting, finishing, collecting, item consumption or promotion itself scores; an older guide’s event rule may differ.
-3. If gathering points are credited on return, arrange a suitable trip to return during the scoring window. If scoring is credited while gathering or requires designated nodes, follow that rule instead. Avoid leaving exposed troops waiting solely for a reset.
-4. Combine useful work with a compatible accepted alliance task and event stage when the displayed rules allow it. Keep recovery and the next prerequisite funded; do not spend coins on a wheel or train unwanted units just to reach a ranking reward.
+## Get useful equipment benefits first
 
-## Get useful equipment value before more rarity
+1. Read active bonus lines. Locked health, capacity or damage lines do not help merely because you own the item.
+2. Use spare compatible gear before forging a replacement. Preserve other teams and useful duplicates.
+3. Identify the current forge output before choosing another recipe.
+4. Blacksmith 18 comes before gem work; then check the equipment’s own gem-slot requirements and allowed family.
+5. Read ring penalties and the exact Reset/Dismantle return. Keep the old item until the replacement and cost are clear.
 
-1. Compare the active bonus before and after the proposed change. A locked health, capacity or damage line is not a benefit you receive merely by owning the item.
-2. Before consuming a duplicate, check whether another combat support could use it and whether it is needed for the planned advance. Preserve both working coverage and future ingredients.
-3. Unlock a socket only when you can use it; read its family and the gem's wearer/troop scope. Do not spend kits to create an empty socket while a more useful purchase waits.
-4. Before changing rings, read the downside as carefully as the benefit. A whole-formation normal-attack penalty can undermine the combat plan even on a support hero.
-5. Price recovery separately: Reset and Dismantle do different jobs. Keep the old item until the replacement and the exact refund are confirmed.
+## Follow the whole building requirement chain
 
-## Follow the whole construction chain
-
-1. Before funding a Town Center target, open each required building's own upgrade requirements. Continue until every branch ends at a completed prerequisite; do not stop at the two buildings on the TC panel.
-2. For TC 23, collect paid Range 19, then price Mine/Range 20–22; skip satisfied Walls/Tavern. Protect useful research, fifth-team development and recovery before optional city acceleration.
-3. Skip paid and completed steps. Use speedups on the branch delaying the next useful start, after available help; finishing the other branch early does not remove that blocker.
-4. Count shared dependencies once and keep recovery funded. Upgrade one qualifying resource building instead of every copy when the gate requires a single building at that level.
+1. Open each required building’s own upgrade panel until the earlier requirements are clear.
+2. For Town Center 23, finish paid Range 19, then missing matching Gold Mine/Archery Range levels 20, 21 and 22. Skip the satisfied Walls/Tavern branch.
+3. Add all unpaid steps, Town Center’s own bill and healing needs. Count shared requirements and choice chests once.
+4. Use speedups on the requirement actually delaying useful progress. Upgrade one qualifying resource building when the game requires one, rather than every copy.
