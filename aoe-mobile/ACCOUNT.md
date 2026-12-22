@@ -333,9 +333,9 @@ Commander-targeted talents benefit Mulan while Attila supports; they do not acti
 |Mode|Latest recorded state|Current setup and limits|
 |---|---|---|
 |Bloodnight Assault|Bloodnight 6; defeat reported, clear not confirmed|Last Bloodnight defense selection: Mulan, Josephine and Joan; mode selection is not reopened after the main-march level updates. Darius 25, King Derrick 25, Axel 15 and Leonidas I 1 are also visibly offered without lock overlays. These are offered options, not newly acquired heroes. This is a separate defense grid, not the normal march’s third hero slot.|
-|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour; Idle Time 00:28:09, 12:00:00 cap, Claim available|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. Stage 269 victory/defeat and exact previous clear are not directly shown. Enemy lineup, cards, saved lineup, imported stats and failure condition remain unrefreshed.|
+|Island Tactics|Stage 269 available; 270 locked; income 2,782/hour; Idle Time 00:28:09, 12:00:00 cap, Claim available|User reports three strongest marches fight here while those same marches can continue world gathering. Keep established hero allocations and gathering loadouts intact; select complete existing teams. A supplied Island defeat report confirms Cleopatra/Nino/Joan with Advanced Swordsmen IV; exact stage is absent. Mulan’s separate victory report is also confirmed within the same match; no stage clear. Darius/Narses/Diao is also confirmed with Advanced Cavalry IV; Mulan/Josephine/Attila is confirmed with Advanced Archers IV; placements, cards, imported stats and defeat timing remain unshown.|
 
-Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island’s three-formation format is user-reported; the actual selected heroes and cards remain unrecorded.
+Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 6 reward preview shows +200/h each wood and food and four displayed 100K book items. These are mode displays and prospective rewards, not confirmed additions to city production or owned books. No collection or clear is recorded. Bloodnight hero ability effects, upgrade prices, normal-stat carryover, attempt costs and failure condition remain unknown. Island’s three-formation format is user-reported. Cleopatra/Nino/Joan are confirmed in the supplied report; Darius/Narses/Diao is also confirmed; Mulan/Josephine/Attila is also confirmed; cards and full placement remain unrecorded.
 
 ## Rani’s current setup
 
@@ -568,7 +568,7 @@ Keep these reserves separate from Gao/Axel and the fifteen heroes selected acros
 
 ## Current strategic objective
 
-TC 22, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Wu Wei gathering team productive with Rapid Gathering equipped, finish paid Stone Gathering 1, and price the remaining Mine/Range 21–22 route toward TC 23 while preserving recovery. Range 20, Blacksmith 18, Embassy 19 and four Advanced training jobs are paid/running; the occupied forge output is unidentified. All five teams are gathering, main heroes 52, other established heroes 42 and fifth heroes 30; no new Island clear is confirmed.
+TC 22, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Wu Wei gathering team productive with Rapid Gathering equipped, finish paid Stone Gathering 1, and price the remaining Mine/Range 21–22 route toward TC 23 while preserving recovery. Range 20, Blacksmith 18, Embassy 19 and four Advanced training jobs are paid/running; the occupied forge output is unidentified. All five teams are gathering, main heroes 52, other established heroes 42 and fifth heroes 30; Island defeat is confirmed for the supplied Cleopatra/Nino/Joan report, exact stage unshown; no new clear is confirmed.
 
 
 ## Season planning status
@@ -665,3 +665,96 @@ Legendary Advent, Alliance Glory, Bumper Crop, Join Now and Account entries are 
 |Alliance Donation|1/20; refill 00:07:15|Exact marked technology/rank and rewards unrefreshed|
 
 Timers are saved display values, not live availability. Claim buttons identify available actions, not proof of receipt; no reward or resource balance is increased automatically.
+
+
+## Island Tactics — first supplied march report
+
+User’s first supplied march is Cleopatra → Nino → Joan, each level 42, using Advanced Swordsmen IV. This is the Swordsmen team, not world march 1’s Mulan team. Report result: Defeat. Exact stage number unshown; stage 269 remains the separate latest available-stage observation. Header Compatibility 20% has unopened scope and is separate from world formation Excellent 40%.
+
+|Report summary field|Dalkyel|All three enemy troops|
+|---|---:|---:|
+|All Troops|45,800|187,200|
+|Total Power change|−100,758|−87,200|
+|Losses|0|0|
+|Gravely Wounded|45,800|32,926|
+|Lightly Wounded|0|0|
+|Remaining|0|99,891|
+
+Displayed Casualty Ratio is 1.1 : 1; its definition is unopened.
+
+|Opponent panel|Own units displayed|Enemy units displayed|Own / enemy Gravely Wounded|Own / enemy Remaining|Own / enemy Total Power change|
+|---|---:|---:|---|---|---|
+|Elite Pikemen IV; two heroes level 70|45,800|77,500|15,027 / 18,646|0 / 4,471|−33,059 / −54,073|
+|Senior Swordsmen III; two heroes level 60|44,128|33,600|9,679 / 10,355|0 / 23,245|−21,293 / −21,745|
+|Elite Cavalry IV; Darius/Attila portraits level 80|35,147|76,100|21,094 / 3,925|0 / 72,175|−46,406 / −11,382|
+
+All pair panels show zero Losses and Lightly Wounded for both sides. Unit-display, wounded and Remaining columns do not consistently conserve troops; their exact per-contact/shared-report semantics remain unresolved. Do not treat these as three independent fresh-army trials or derive fight order from the scroll order. The Cavalry panel records the largest own wounded count and smallest enemy wounded count; direct targeting, skill damage, healing and timing are unshown. The whole-report exhaustion is confirmed; a pure timeout versus when this team fell is not established.
+
+Keep this mode report separate from world allocations and Hospital inventory. It neither changes the last world gathering allocation nor proves 45,800 new city wounds, permanent deaths or a training shortage. Preserve the team, gathering skills and assigned gear; review full placement/cards, the third-report summary and Comparison breakdown before choosing a permanent combat improvement. No forced recall, hero replacement or paid gear test.
+
+
+## Island Tactics — second supplied march report
+
+Darius → Narses → Diao Chan, each level 42, using Advanced Cavalry IV. User identifies this as the second supplied march in the defeat details; exact stage, report timestamp and placement are unshown. Compatibility header remains 20%, scope unopened. This mode selection does not replace the last world Skilled Cavalry III gathering allocation.
+
+|Summary field|Dalkyel|Two enemy troops|
+|---|---:|---:|
+|All Troops|45,800|148,046|
+|Total Power change|−100,759|−62,102|
+|Losses|0|0|
+|Gravely Wounded|45,800|21,415|
+|Lightly Wounded|0|0|
+|Remaining|0|47,863|
+
+Displayed Casualty Ratio: 1.6 : 1, definition unopened.
+
+|Opponent panel|Own / enemy units displayed|Own / enemy Gravely Wounded|Own / enemy Remaining|Own / enemy Total Power change|
+|---|---|---|---|---|
+|Elite Pikemen IV; enemy heroes level 70|45,800 / 75,871|15,456 / 12,622|27,500 / 0|−34,003 / −36,603|
+|Elite Cavalry IV; Darius/Attila portraits level 80|30,464 / 72,175|30,344 / 8,793|0 / 47,863|−66,756 / −25,499|
+
+All contact Losses and Lightly Wounded are zero. The Cavalry contact accounts for most of this team’s displayed grave wounds; Pikemen Remaining 0 does not prove Darius alone eliminated that enemy. Counter attribution, simultaneous contributions and timing are unresolved. Mulan/Josephine/Attila is confirmed in the third supplied contact; full placement/cards, complete third-report summary and Comparison remain needed before selecting an upgrade. Keep both permanent secondary teams intact; no world wounds, healthy stock, Hospital or training requirement is changed from these mode counters.
+
+
+## Island Tactics — third supplied march defeat
+
+Mulan → Josephine → Attila, each level 52, using Advanced Archers IV against Elite Cavalry IV. User identifies this as the third march defeat. Only a contact panel is supplied; a full summary, timestamp and exact stage are unshown. Compatibility header: 20%, scope unopened.
+
+|Contact field|Mulan’s Archers|Enemy Cavalry|
+|---|---:|---:|
+|Units displayed|42,960|66,681|
+|Total Power change|−94,512|−119,349|
+|Losses|0|0|
+|Gravely Wounded|42,960|41,155|
+|Lightly Wounded|0|0|
+|Remaining|0|22,227|
+
+Enemy established Darius/Attila portraits are level 80. Friendly gear thumbnails match the assigned main-team coverage; no changed item effect, skill purchase or world troop allocation inferred. The contact count is not a complete third-march starting total or evidence that Auto Replenish failed.
+
+All three supplied teams encounter enemy Cavalry and end with no own troops remaining in their supplied defeat details. Mulan’s Cavalry contact has the largest enemy grave-wound count among the three teams’ Cavalry contacts, despite the unfavorable class matchup; these are different contacts and are not controlled performance tests. Keep the established main team. Inspect whether enemy Cavalry reaches it without effective support, then test one whole-team placement or suitable control-card timing change. Exact timing, shared damage attribution, Comparison and Compatibility remain unresolved; no guaranteed clear, hero replacement or spending target follows yet.
+
+
+## Island Tactics — only victory report in the same match
+
+User confirms this is the match’s only victory report. Mulan → Josephine → Attila, each 52, uses Advanced Archers IV. This is a distinct report from the supplied Archer Cavalry defeat. Exact stage and timestamp are unshown; a report victory does not establish an overall stage clear.
+
+|Summary field|Mulan’s team|Enemy troops, 3 displayed|
+|---|---:|---:|
+|All Troops|51,800|124,259|
+|Total Power change|−19,447|−182,886|
+|Losses|0|0|
+|Gravely Wounded|8,840|69,477|
+|Lightly Wounded|0|0|
+|Remaining|42,960|0|
+
+Displayed Casualty Ratio: 1 : 9.4. Compatibility: 20%, scope unopened.
+
+|Contact|Own / enemy units displayed|Own / enemy Gravely Wounded|Own / enemy Remaining|Own / enemy Total Power change|
+|---|---|---|---|---|
+|Elite Pikemen IV; enemy heroes 70|51,800 / 75,269|7,711 / 46,232|43,334 / 0|−16,964 / −134,072|
+|Senior Swordsmen III; enemy heroes 60|45,343 / 25,745|414 / 0|43,850 / 23,943|−910 / 0|
+|Senior Swordsmen III; same enemy portraits 60|43,350 / 23,245|715 / 23,245|42,960 / 0|−1,573 / −48,814|
+
+All contact Losses and Lightly Wounded are zero. Two Sword contact entries show the same enemy hero portraits; three entries do not establish three unique formations. Report counters do not consistently conserve independently; no healing/shared-damage formula inferred. Victory survivors 42,960 match the separate Archer Cavalry-defeat contact’s own unit label, supporting possible carryover within the user-confirmed same match, without independently proving chronology or attack timing.
+
+Keep the main Archer core: its successful report and later supplied Cavalry defeat need different conclusions. Pike and final Sword contacts show zero enemy remaining, while the Cavalry defeat leaves enemies. Focus the next placement/card/Comparison review on keeping the main team effective against the remaining Cavalry; do not replace heroes merely because the overall match was lost. No world troop, Hospital, construction or currency value is changed by this mode report.

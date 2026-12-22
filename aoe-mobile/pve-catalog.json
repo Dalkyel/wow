@@ -91,6 +91,26 @@
       "kind": "user screenshots",
       "files": "IMG_8320.PNG–IMG_8331.PNG",
       "read": "Research, queues, modes and personal/alliance standings; no new battle clear or reward receipt."
+    },
+    "account-island-first-report-8342": {
+      "type": "user screenshots",
+      "files": "IMG_8335.PNG–IMG_8342.PNG",
+      "read": "User identifies Island Tactics defeat details, first march supplied. Report shows Cleopatra/Nino/Joan; stage number absent."
+    },
+    "account-island-second-report-8347": {
+      "type": "user screenshots",
+      "files": "IMG_8343.PNG–IMG_8347.PNG",
+      "read": "User identifies second Island march supplied; Darius/Narses/Diao 42, Advanced Cavalry IV; stage and timestamp absent."
+    },
+    "account-island-third-report-8349": {
+      "type": "user screenshots",
+      "files": "IMG_8348.PNG–IMG_8349.PNG",
+      "read": "User identifies third march defeat; Mulan/Josephine/Attila 52, one Cavalry contact supplied, not a full report summary."
+    },
+    "account-island-victory-8357": {
+      "type": "user screenshots",
+      "files": "IMG_8350.PNG–IMG_8357.PNG",
+      "read": "User identifies only victory report in same match. Mulan/Josephine/Attila; full Units Change summary and three contacts, distinct ID ending 8598; not a stage-clear panel."
     }
   },
   "modes": [
@@ -160,41 +180,336 @@
         "target_stage": 269,
         "exact_failed_stage": null,
         "previous_stage_cleared": null,
-        "defeat_reported": false,
+        "defeat_reported": true,
         "city_size_objective": null,
         "formation_count_reported": 3,
         "recommended_heroes_per_formation": 3,
         "saved_lineup_confirmed": false,
         "concurrent_world_gathering_reported": true,
         "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps.",
-        "world_marches_confirmed": "Five permanent teams deployed gathering; main heroes 52, secondary 42, fifth 30, all opened caps 100. Current Island lineup unrefreshed.",
+        "world_marches_confirmed": "Five permanent teams deployed gathering; main heroes 52, secondary 42, fifth 30, all opened caps 100. Island reports confirm all three established combat teams: Cleopatra/Nino/Joan, Darius/Narses/Diao and Mulan/Josephine/Attila; placement/cards unshown.",
         "available_stage": 269,
         "next_locked_stage": 270,
         "income_per_hour": 2782,
         "reward_accumulator": "00:28:09",
         "reward_cap": "12:00:00",
         "reward_claim_available": true,
-        "queue_level": "269/1,300"
+        "queue_level": "269/1,300",
+        "first_supplied_march_report": {
+          "report_id": "5455070368817068594",
+          "timestamp_utc": "2026-12-22 22:41:05",
+          "stage": null,
+          "result": "Defeat",
+          "user_label": "first march supplied; not world march 1",
+          "heroes": [
+            "Cleopatra VII",
+            "Nino",
+            "Joan of Arc"
+          ],
+          "hero_levels": [
+            42,
+            42,
+            42
+          ],
+          "troop_class": "Advanced Swordsmen",
+          "tier": "IV",
+          "compatibility_display": "20%",
+          "compatibility_scope_unopened": true,
+          "own_units_display": 45800,
+          "enemy_units_display": 187200,
+          "own_power_change": -100758,
+          "enemy_power_change": -87200,
+          "casualty_ratio_display": "1.1 : 1",
+          "own_losses": 0,
+          "enemy_losses": 0,
+          "own_gravely_wounded": 45800,
+          "enemy_gravely_wounded": 32926,
+          "own_lightly_wounded": 0,
+          "enemy_lightly_wounded": 0,
+          "own_remaining": 0,
+          "enemy_remaining": 99891,
+          "opponent_panels": [
+            {
+              "enemy_class": "Elite Pikemen",
+              "tier": "IV",
+              "enemy_units_display": 77500,
+              "own_units_display": 45800,
+              "own_power_change": -33059,
+              "enemy_power_change": -54073,
+              "own_gravely_wounded": 15027,
+              "enemy_gravely_wounded": 18646,
+              "own_remaining": 0,
+              "enemy_remaining": 4471,
+              "enemy_hero_levels": [
+                70,
+                70
+              ]
+            },
+            {
+              "enemy_class": "Senior Swordsmen",
+              "tier": "III",
+              "enemy_units_display": 33600,
+              "own_units_display": 44128,
+              "own_power_change": -21293,
+              "enemy_power_change": -21745,
+              "own_gravely_wounded": 9679,
+              "enemy_gravely_wounded": 10355,
+              "own_remaining": 0,
+              "enemy_remaining": 23245,
+              "enemy_hero_levels": [
+                60,
+                60
+              ]
+            },
+            {
+              "enemy_class": "Elite Cavalry",
+              "tier": "IV",
+              "enemy_units_display": 76100,
+              "own_units_display": 35147,
+              "own_power_change": -46406,
+              "enemy_power_change": -11382,
+              "own_gravely_wounded": 21094,
+              "enemy_gravely_wounded": 3925,
+              "own_remaining": 0,
+              "enemy_remaining": 72175,
+              "enemy_hero_levels": [
+                80,
+                80
+              ]
+            }
+          ],
+          "counter_semantics_unresolved": true,
+          "world_stock_or_hospital_update": false
+        },
+        "second_supplied_march_report": {
+          "report_id": "5455070368817068604",
+          "timestamp_utc": null,
+          "stage": null,
+          "result": "Defeat context supplied by user; own Remaining 0",
+          "heroes": [
+            "Darius the Great",
+            "Narses",
+            "Diao Chan"
+          ],
+          "hero_levels": [
+            42,
+            42,
+            42
+          ],
+          "troop_class": "Advanced Cavalry",
+          "tier": "IV",
+          "compatibility_display": "20%",
+          "own_units_display": 45800,
+          "enemy_units_display": 148046,
+          "enemy_troops_count": 2,
+          "own_power_change": -100759,
+          "enemy_power_change": -62102,
+          "casualty_ratio_display": "1.6 : 1",
+          "own_losses": 0,
+          "enemy_losses": 0,
+          "own_gravely_wounded": 45800,
+          "enemy_gravely_wounded": 21415,
+          "own_lightly_wounded": 0,
+          "enemy_lightly_wounded": 0,
+          "own_remaining": 0,
+          "enemy_remaining": 47863,
+          "counter_semantics_unresolved": true,
+          "world_stock_or_hospital_update": false,
+          "opponent_panels": [
+            {
+              "enemy_class": "Elite Pikemen",
+              "tier": "IV",
+              "own_units_display": 45800,
+              "enemy_units_display": 75871,
+              "own_power_change": -34003,
+              "enemy_power_change": -36603,
+              "own_gravely_wounded": 15456,
+              "enemy_gravely_wounded": 12622,
+              "own_remaining": 27500,
+              "enemy_remaining": 0,
+              "enemy_hero_levels": [
+                70,
+                70
+              ]
+            },
+            {
+              "enemy_class": "Elite Cavalry",
+              "tier": "IV",
+              "own_units_display": 30464,
+              "enemy_units_display": 72175,
+              "own_power_change": -66756,
+              "enemy_power_change": -25499,
+              "own_gravely_wounded": 30344,
+              "enemy_gravely_wounded": 8793,
+              "own_remaining": 0,
+              "enemy_remaining": 47863,
+              "enemy_hero_levels": [
+                80,
+                80
+              ]
+            }
+          ]
+        },
+        "third_supplied_march_report": {
+          "report_id": "5455070368817068611",
+          "timestamp_utc": null,
+          "stage": null,
+          "result": "Defeat reported by user; contact own Remaining 0",
+          "heroes": [
+            "Hua Mulan",
+            "Josephine",
+            "Attila the Hun"
+          ],
+          "hero_levels": [
+            52,
+            52,
+            52
+          ],
+          "troop_class": "Advanced Archers",
+          "tier": "IV",
+          "compatibility_display": "20%",
+          "full_report_summary_supplied": false,
+          "opponent_panels": [
+            {
+              "enemy_class": "Elite Cavalry",
+              "tier": "IV",
+              "own_units_display": 42960,
+              "enemy_units_display": 66681,
+              "own_power_change": -94512,
+              "enemy_power_change": -119349,
+              "own_losses": 0,
+              "enemy_losses": 0,
+              "own_gravely_wounded": 42960,
+              "enemy_gravely_wounded": 41155,
+              "own_lightly_wounded": 0,
+              "enemy_lightly_wounded": 0,
+              "own_remaining": 0,
+              "enemy_remaining": 22227,
+              "enemy_hero_levels": [
+                80,
+                80
+              ]
+            }
+          ],
+          "counter_semantics_unresolved": true,
+          "world_stock_or_hospital_update": false
+        },
+        "reported_friendly_teams_confirmed": true,
+        "victory_report": {
+          "report_id": "5455070368817068598",
+          "result": "Victory reported by user; summary own Remaining 42960, enemy Remaining 0",
+          "same_match_user_confirmed": true,
+          "only_victory_report_user_confirmed": true,
+          "stage_clear_confirmed": false,
+          "stage": null,
+          "timestamp_utc": null,
+          "heroes": [
+            "Hua Mulan",
+            "Josephine",
+            "Attila the Hun"
+          ],
+          "hero_levels": [
+            52,
+            52,
+            52
+          ],
+          "troop_class": "Advanced Archers",
+          "tier": "IV",
+          "compatibility_display": "20%",
+          "own_units_display": 51800,
+          "enemy_units_display": 124259,
+          "enemy_troops_count_display": 3,
+          "own_power_change": -19447,
+          "enemy_power_change": -182886,
+          "casualty_ratio_display": "1 : 9.4",
+          "own_losses": 0,
+          "enemy_losses": 0,
+          "own_gravely_wounded": 8840,
+          "enemy_gravely_wounded": 69477,
+          "own_lightly_wounded": 0,
+          "enemy_lightly_wounded": 0,
+          "own_remaining": 42960,
+          "enemy_remaining": 0,
+          "opponent_panels": [
+            {
+              "enemy_class": "Elite Pikemen",
+              "tier": "IV",
+              "own_units_display": 51800,
+              "enemy_units_display": 75269,
+              "own_power_change": -16964,
+              "enemy_power_change": -134072,
+              "own_gravely_wounded": 7711,
+              "enemy_gravely_wounded": 46232,
+              "own_remaining": 43334,
+              "enemy_remaining": 0,
+              "enemy_hero_levels": [
+                70,
+                70
+              ]
+            },
+            {
+              "enemy_class": "Senior Swordsmen",
+              "tier": "III",
+              "own_units_display": 45343,
+              "enemy_units_display": 25745,
+              "own_power_change": -910,
+              "enemy_power_change": 0,
+              "own_gravely_wounded": 414,
+              "enemy_gravely_wounded": 0,
+              "own_remaining": 43850,
+              "enemy_remaining": 23943,
+              "enemy_hero_levels": [
+                60,
+                60
+              ]
+            },
+            {
+              "enemy_class": "Senior Swordsmen",
+              "tier": "III",
+              "own_units_display": 43350,
+              "enemy_units_display": 23245,
+              "own_power_change": -1573,
+              "enemy_power_change": -48814,
+              "own_gravely_wounded": 715,
+              "enemy_gravely_wounded": 23245,
+              "own_remaining": 42960,
+              "enemy_remaining": 0,
+              "enemy_hero_levels": [
+                60,
+                60
+              ]
+            }
+          ],
+          "counter_semantics_unresolved": true,
+          "world_stock_or_hospital_update": false
+        }
       },
       "confirmed": [
         "Publisher describes automatic unit attacks and hero skills with usable skill cards during combat",
         "Elimination and timeout can both lose the fight"
       ],
       "unknown": [
-        "Account enemy formation",
         "Available cards and descriptions",
         "Current stat carryover rules",
         "Current shop prices and income cap",
-        "Current saved nine-hero lineup and independent versus shared skill/talent/gear settings"
+        "Current saved nine-hero lineup and independent versus shared skill/talent/gear settings",
+        "Exact stage of supplied defeat report",
+        "Full battle placement/target timeline; complete summary of separate Archer Cavalry-defeat report",
+        "Comparison damage/recovery/activation breakdown",
+        "Compatibility 20% tooltip scope and report casualty/remaining counter semantics"
       ],
       "sources": [
         "publisher-special-modes",
         "island-community",
         "account-island-format",
         "account-events-8299",
-        "account-queues-8331"
+        "account-queues-8331",
+        "account-island-first-report-8342",
+        "account-island-second-report-8347",
+        "account-island-third-report-8349",
+        "account-island-victory-8357"
       ],
-      "recommendation_status": "Improve permanent combat value within established dual-use marches; placement and cards during concurrent world gathering; no verified clear"
+      "recommendation_status": "Mulan victory report confirms effective Pike/Sword contacts and 42,960 survivors; separate Cavalry contact defeats main team. Keep Archer core, inspect remaining Cavalry focus/control and support timing; match not cleared, exact stage unknown."
     },
     {
       "id": "battlefield-survivor",

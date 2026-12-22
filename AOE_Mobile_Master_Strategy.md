@@ -463,6 +463,24 @@ PvE means game-controlled enemies. Each mode has its own lineup and rules; world
 
 Stage 269 is now available; stage 270 is locked, and a stage-269 clear is not yet confirmed. Check the current stage before repeating it. Progress is measured by a new clear or a specific weakness identified, not by buying every hero an upgrade.
 
+#### Mulan’s winning report and the Cavalry obstacle
+
+Mulan → Josephine → Attila has the match’s only winning report, with survivors after the Pikemen and Swordsmen contacts. Keep this successful Archer core. A separate Cavalry contact defeats it; the report victory does not establish a stage clear.
+
+The Swordsmen team runs out of troops in its supplied Island report. Its Cavalry opponent is the most concerning matchup shown: Cleopatra’s team takes its largest wounded count there while inflicting its smallest. That identifies a contact to inspect; it does not yet identify a weak skill or prove which enemy attacked first.
+
+1. Keep all three established teams together: Cleopatra → Nino → Joan, Darius → Narses → Diao Chan and Mulan → Josephine → Attila. Review their full placement and target paths before choosing the next improvement.
+2. Check whether this Swordsmen team can engage enemy Pikemen while a suitable established team handles Cavalry. Test one whole-team placement or targeting change; keep world gathering, assigned gear and skills intact.
+3. Open **Comparison** for the Cavalry contact. Check damage sources, recovery and skill activations if provided, then compare with the other two contacts. Read **Compatibility** before treating it as a missing bonus; the report label and world formation bonus may have different scopes.
+4. Protect Mulan’s Archers from direct Cavalry focus where placement allows; Cavalry counters Archers. Check whether another whole team can intercept while the Archers keep attacking. Use an appropriate available control card when that contact begins, after checking its targeting rules. Test one change at a time; do not move individual heroes or gear between teams.
+
+Darius’s Cavalry team also runs out of troops. Its Cavalry contact accounts for most of its recorded wounds; the Pikemen contact shows no enemy troops remaining, but that does not establish a solo kill. Both supplied teams therefore point toward reviewing how the enemy Cavalry is handled, rather than choosing a hero replacement from one report.
+
+Mulan → Josephine → Attila also falls in the supplied Cavalry contact. That panel records the largest enemy wounded count of the three friendly teams’ Cavalry contacts. Keep the developed Archer core; inspect its protection and time spent attacking before treating the lineup itself as the problem. Different contact conditions prevent a direct ranking of the teams.
+
+**Next decision:** use the exact stage, full placement/cards and Comparison to choose between a targeting change, better survival or more effective damage. All three teams and the main team’s winning summary are identified. The separate Cavalry-defeat summary, full battle timing and exact stage remain unshown. Fund one permanent improvement only when its benefit addresses that problem. Island report wounds do not by themselves create a city Hospital or mass-training task.
+
+
 ### Military Exercise — clear the branching stage
 
 **Current goal: Stage 5, Training for War.** Its map offers different fights, Hero Assist and later recovery/bonus points. “Units for this stage” is the mode’s available force, not your city’s troop inventory.
@@ -565,4 +583,4 @@ Keep using the plan. A text update is enough for ordinary completions; open or s
 |VIP purchase|Current benefits and full cost while preserving 6,000 coins.|Buy a useful milestone, not an expensive partial step.|
 |Event or season spending|Current event rules/rewards or server season notice and expiry/reset rules.|Set a real deadline and eligible goal.|
 |Event details not yet opened|Fallen Frontier How to Play, material-gathering destination/rewards, Arena lineups, shop lower rows and reset/assist rules.|Avoid spending against an assumed rule.|
-|Repeated mode failure|Current stage, allowed lineup, cards and first failure point.|Choose a relevant change before spending.|
+|Island defeat diagnosis|Exact stage, full placement/cards, separate Cavalry-defeat summary, Cavalry Comparison and Compatibility tooltip.|All three teams are identified; distinguish targeting, survival and damage before choosing an upgrade.|
