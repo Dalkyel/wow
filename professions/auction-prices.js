@@ -1212,6 +1212,17 @@ const auctionPriceSnapshot = {
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/ice-cold-milk-1179",
       "status": "error",
       "error": "fetch failed"
+    },
+    "Elixir of Lesser Agility": {
+      "name": "Elixir of Lesser Agility",
+      "itemId": 3390,
+      "auctionCopper": 493,
+      "quantity": 1005,
+      "vendorCopper": null,
+      "purchaseCopper": 493,
+      "status": "available",
+      "scannedAt": "2026-12-23T18:15:55.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-lesser-agility-3390"
     }
   }
 };

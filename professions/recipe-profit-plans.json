@@ -2766,6 +2766,31 @@
       "craftInputPricesCopper": {},
       "craftTimeSeconds": 3,
       "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=21143"
+    },
+    "leatherworking:dark-leather-shoulders": {
+      "recipeName": "Dark Leather Shoulders",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Medium Leather": 50,
+        "Elixir of Lesser Agility": 306,
+        "Gray Dye": 350,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Medium Leather": 50,
+        "Elixir of Lesser Agility": 306,
+        "Gray Dye": 350,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Light Leather": 60,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 25,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=3769/dark-leather-shoulders"
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes.",

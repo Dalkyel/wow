@@ -1,5 +1,13 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:dark-leather-shoulders",
+    name: "Dark Leather Shoulders",
+    unitsPerCraft: 1,
+    vendorCopper: 1457,
+    materials: [["Medium Leather", 12, 96], ["Elixir of Lesser Agility", 1, null], ["Gray Dye", 1, 350], ["Fine Thread", 2, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3769/dark-leather-shoulders",
+  },
+  {
     recipeId: "leatherworking:earthen-leather-shoulders",
     name: "Earthen Leather Shoulders",
     unitsPerCraft: 1,

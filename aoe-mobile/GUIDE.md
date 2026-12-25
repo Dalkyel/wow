@@ -53,6 +53,21 @@ Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-
 |Blacksmith|Finish paid 18 for gem access, then check the individual item’s socket requirements.|
 |Embassy|Collect paid 19 when ready. It is not the remaining Town Center 23 requirement.|
 
+### Remaining Town Center route — planning costs
+
+Use these rounded base-cost estimates to plan the unpaid route after Range 20. Compare the confirmation before spending; update the budget for a different client price or any step already completed. Keep paid upgrades outside this bill.
+
+|Upgrade|Wood|Food|Stone|Gold|
+|---|---:|---:|---:|---:|
+|Gold Mine 21|840K|840K|840K|0|
+|Archery Range 21|1.9M|1.9M|1.9M|1.9M|
+|Gold Mine 22|1.1M|1.1M|1.1M|0|
+|Archery Range 22|2.4M|2.4M|2.4M|2.4M|
+|Town Center 23|10M|10M|10M|10M|
+|Remaining base budget|16.24M|16.24M|16.24M|14.3M|
+
+Add useful research and healing reserves. This is the route's estimated requirement, not a claim that your current bank and unopened items can fund it. Only current completions, available packs/chests and recovery needs are needed to calculate your remaining shortage.
+
 ### Blacksmith 18 — finish the paid gem-access upgrade
 
 Blacksmith 18 is already running. Collect its result when complete, then compare one useful gem project while keeping the next city purchase and recovery funded. Each equipment piece still has its own socket level and allowed gem family.
@@ -602,18 +617,16 @@ Follow the [central priorities](#playbook-priorities-what-to-advance-next) whene
 
 ## Missing information — make the next upgrade clearer
 
-Keep using the plan. A text update is enough for ordinary completions; open or share the relevant screen only when its details change the next decision.
+Only account-specific details that change the next decision remain here. Published costs, prerequisites and general mechanics are researched for you. A short text update is enough when it supplies the missing fact.
 
-|Before this decision|Check this|Why it matters|
+|Before this decision|Account detail still needed|Why it matters|
 |---|---|---|
-|Next city purchase|Current building completions, Gold Mine/Range 20–22 costs, resource packs/chests and healing needs.|Skip completed/paid steps and price the remaining Town Center route.|
-|Next research purchase|Stone Gathering 1 completion, then current Gold Gathering 1 or useful Archer research costs and requirements.|Choose the next useful goal without repeating completed defense or paid research.|
-|Further fifth-team spending|One complete trip’s returned resources, duration and current upgrade costs.|The setup and Rapid Gathering are complete; choose more development only for a useful gain.|
-|Costly fighting|Healthy troops, Hospital room and a relevant report.|Choose a fight and recovery plan you can afford.|
-|New forge recipe or gear enhancement|Tooltips for the new Epic/Legendary items and current forge status/cost.|Identify active class/effects and avoid rebuying already-filled slots.|
-|Gem project|Blacksmith 18 completion, chosen item socket and compatible gem.|The building is paid; price only remaining item/gem requirements.|
-|Paid Joan gear replacement|Same-march Bonuses comparison with an owned spare defense piece.|Resolve her mixed-specialty gear effect before buying.|
-|VIP purchase|Current benefits and full cost while preserving 6,000 coins.|Buy a useful milestone, not an expensive partial step.|
-|Event or season spending|Current event rules/rewards or server season notice and expiry/reset rules.|Set a real deadline and eligible goal.|
-|Event details not yet opened|Fallen Frontier How to Play, material-gathering destination/rewards, Arena lineups, shop lower rows and reset/assist rules.|Avoid spending against an assumed rule.|
-|Island defeat diagnosis|Exact stage, full placement/cards, separate Cavalry-defeat summary, Cavalry Comparison and Compatibility tooltip.|All three teams are identified; distinguish targeting, survival and damage before choosing an upgrade.|
+|Fund the next city purchase|Which paid buildings have completed, current resource packs/choice chests and healing needs.|Subtract available resources from the planned route and skip completed work.|
+|Start the next research|Whether Stone Gathering 1 has finished and whether your next goal is a recurring resource shortage or a specific combat weakness.|Choose the next useful purchase without repeating paid work.|
+|Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
+|Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
+|Gear or gem investment|Exact names of the newly equipped items, available materials/gems and whether Blacksmith 18 has completed.|Match researched effects and socket requirements to what you actually own.|
+|Paid Joan gear replacement|Same-march Bonuses comparison with an owned spare defense piece.|Resolve the remaining mixed-specialty equipment-scope question before buying.|
+|VIP purchase|Current VIP XP, available coins and any account-specific discounted offer.|Calculate the remaining target while preserving 6,000 coins; general benefits do not need another screenshot.|
+|Event or season commitment|Your server’s current notice, personal eligibility/progress and actual shop selections or discounts.|Apply researched rules to the offer and deadline available to you.|
+|Island or Arena optimization|Exact stage/opponent, full placement, equipped cards and the relevant Comparison breakdown; synchronization settings if changing a preset.|Select a targeted improvement from your actual battle, retaining the teams already identified.|
