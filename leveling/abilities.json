@@ -1646,8 +1646,8 @@
       "category": "Survival",
       "kind": "active",
       "observedOn": "2026-12-23",
-      "rotationRole": "Bind the stop-and-recall + Feign Death macro within easy reach. Stop movement and attack inputs; check whether combat drops.",
-      "macroAnchor": "macro-feign",
+      "rotationRole": "Normal press on the recovery button in combat stops casts/attacks, recalls the main pet and attempts Feign Death. Wait for enemies to reset and combat to drop before a second normal press for food/drink. Ctrl remains self-bandage; a standalone Feign Death button is also available.",
+      "macroAnchor": "macro-escape-supplies",
       "researchSources": [
         "dec23-feign",
         "dec23-macros",
@@ -1657,7 +1657,7 @@
         "checkedOn": "2026-12-23",
         "status": "mechanics-cross-checked",
         "mechanics": "Feign Death may trick enemies into ignoring you; it can fail. The reference lists 30-second cooldown and no global cooldown. Stop casts/attacks and recall the main pet first; ongoing damage, hawks and incoming attacks are not erased. Do not remain feigned for the full six-minute duration.",
-        "recommendation": "Bind the stop-and-recall + Feign Death macro within easy reach. Stop movement and attack inputs; check whether combat drops.",
+        "recommendation": "Normal press on the recovery button in combat stops casts/attacks, recalls the main pet and attempts Feign Death. Wait for enemies to reset and combat to drop before a second normal press for food/drink. Ctrl remains self-bandage; a standalone Feign Death button is also available.",
         "sourceIds": [
           "dec23-feign",
           "dec23-macros",
