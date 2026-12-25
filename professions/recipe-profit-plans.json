@@ -2791,6 +2791,30 @@
       },
       "craftTimeSeconds": 25,
       "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=3769/dark-leather-shoulders"
+    },
+    "leatherworking:barbaric-leggings": {
+      "recipeName": "Barbaric Leggings",
+      "destination": "vendor",
+      "minimumProfitCopper": 1,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 200,
+        "Fine Thread": 100,
+        "Moss Agate": 950
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 200,
+        "Fine Thread": 100,
+        "Moss Agate": 950
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 109,
+        "Light Leather": 60,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 45,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=7149/barbaric-leggings"
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes.",
@@ -2798,6 +2822,6 @@
     "floorCopper": 15,
     "copperPerCastingMinute": 150,
     "timeSourceFile": "recipe-crafting-times.json",
-    "description": "For researched recipes, use max(15c, ceil(total listed crafting seconds \u00d7 150c / 60)). Includes crafted intermediates in Price Calculator. Purchase prices and conversion assumptions remain unchanged."
+    "description": "For researched recipes, use max(15c, ceil(total listed crafting seconds × 150c / 60)). Includes crafted intermediates in Price Calculator. Purchase prices and conversion assumptions remain unchanged."
   }
 }

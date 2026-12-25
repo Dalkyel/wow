@@ -1,5 +1,13 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:barbaric-leggings",
+    name: "Barbaric Leggings",
+    unitsPerCraft: 1,
+    vendorCopper: 3151,
+    materials: [["Heavy Leather", 10, 204], ["Fine Thread", 2, 100], ["Moss Agate", 1, null]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=7149/barbaric-leggings",
+  },
+  {
     recipeId: "leatherworking:dark-leather-shoulders",
     name: "Dark Leather Shoulders",
     unitsPerCraft: 1,

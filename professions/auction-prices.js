@@ -1223,6 +1223,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-12-23T18:15:55.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/elixir-of-lesser-agility-3390"
+    },
+    "Moss Agate": {
+      "name": "Moss Agate",
+      "itemId": 1206,
+      "auctionCopper": 655,
+      "quantity": 125,
+      "vendorCopper": null,
+      "purchaseCopper": 655,
+      "status": "available",
+      "scannedAt": "2026-12-25T22:15:57.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/moss-agate-1206"
     }
   }
 };
