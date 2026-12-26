@@ -988,7 +988,7 @@
       "category": "Survival",
       "rank": 1,
       "kind": "active",
-      "rotationRole": "Ctrl + 6 for control. Avoid existing damage, cancel attacking hawks if necessary, verify the freeze, then move. Do not immediately shoot the frozen enemy.",
+      "rotationRole": "Ctrl + 6 on the single-target trap macro stops casts/attacks, recalls the main pet and attempts Freezing. Avoid DoTs, hawks and incoming damage; verify the freeze.",
       "macroAnchor": "combined-control",
       "researchSources": [
         "freeze-record",
@@ -1010,7 +1010,7 @@
         "checkedOn": "2026-12-10",
         "status": "mechanics-cross-checked",
         "mechanics": "Rank 1 can stop the triggering enemy for up to ten seconds; damage breaks it. Traps share a 30-second cooldown.",
-        "recommendation": "Ctrl + 6 for control. Avoid existing damage, cancel attacking hawks if necessary, verify the freeze, then move. Do not immediately shoot the frozen enemy.",
+        "recommendation": "Ctrl + 6 on the single-target trap macro stops casts/attacks, recalls the main pet and attempts Freezing. Avoid DoTs, hawks and incoming damage; verify the freeze.",
         "sourceIds": [
           "freeze-record",
           "trap-cooldown",
@@ -1024,7 +1024,7 @@
       "category": "Survival",
       "rank": 2,
       "kind": "active",
-      "rotationRole": "Normal 6 for a safe, worthwhile damage opportunity. Save the trap cooldown when you may need freeze or area slow. Avoid risky melee trips solely to place fire.",
+      "rotationRole": "Normal 6 on the single-target trap macro places fire damage without changing pet orders. Ctrl selects Freezing instead. All traps share 30 seconds.",
       "macroAnchor": "combined-control",
       "researchSources": [
         "fire-record",
@@ -1049,7 +1049,7 @@
         "checkedOn": "2026-12-10",
         "status": "mechanics-cross-checked",
         "mechanics": "Rank 2 burns the triggering enemy over time. It neither immobilizes nor slows; using it spends the shared trap cooldown.",
-        "recommendation": "Normal 6 for a safe, worthwhile damage opportunity. Save the trap cooldown when you may need freeze or area slow. Avoid risky melee trips solely to place fire.",
+        "recommendation": "Normal 6 on the single-target trap macro places fire damage without changing pet orders. Ctrl selects Freezing instead. All traps share 30 seconds.",
         "sourceIds": [
           "fire-record",
           "trap-cooldown"
@@ -1571,9 +1571,9 @@
       "rank": null,
       "kind": "active",
       "observedOn": "2026-12-23",
-      "rotationRole": "Separate ordinary spell button for kiting while dealing damage. Choose before spending the cooldown; it is not a freeze or an interrupt.",
-      "macroAnchor": "macro-frost",
-      "buttonType": "spell",
+      "rotationRole": "Ctrl on the area-trap macro places a slowing zone while preserving attacks and pet orders. Normal selects Explosive. All traps share a 30-second cooldown.",
+      "macroAnchor": "combined-area-traps",
+      "buttonType": "macro",
       "researchSources": [
         "frost-trap",
         "trap-cooldown"
@@ -1582,7 +1582,7 @@
         "checkedOn": "2026-12-10",
         "status": "mechanics-cross-checked",
         "mechanics": "Creates a slowing area, unlike Freezing’s single-target stop. All traps share the thirty-second cooldown.",
-        "recommendation": "Separate ordinary spell button for kiting while dealing damage. Choose before spending the cooldown; it is not a freeze or an interrupt.",
+        "recommendation": "Ctrl on the area-trap macro places a slowing zone while preserving attacks and pet orders. Normal selects Explosive. All traps share a 30-second cooldown.",
         "sourceIds": [
           "frost-trap",
           "trap-cooldown"
@@ -1786,9 +1786,9 @@
       "rank": 1,
       "kind": "active",
       "observedOn": "2026-12-23",
-      "rotationRole": "Separate ordinary spell button for controlled packs. Place at your feet where the pack will cross it; keep away from frozen enemies and unpulled groups. Slot 6 remains Immolation / Ctrl-Freezing.",
-      "macroAnchor": "macro-explosive",
-      "buttonType": "spell",
+      "rotationRole": "Normal press on the area-trap macro places area fire damage; Ctrl selects Frost slow. Preserve pet orders and avoid frozen enemies or unintended packs. All traps share 30 seconds.",
+      "macroAnchor": "combined-area-traps",
+      "buttonType": "macro",
       "researchSources": [
         "level34-explosive",
         "blizzard-hunter",
@@ -1798,7 +1798,7 @@
         "checkedOn": "2026-12-23",
         "status": "mechanics-cross-checked",
         "mechanics": "Rank 1 places an area-damage fire trap at your feet. It triggers when an enemy approaches, dealing initial Fire damage and additional damage over time to nearby enemies. Usable in combat in Forever; traps share the recorded thirty-second cooldown. Area damage can break crowd control and hit additional enemies.",
-        "recommendation": "Separate ordinary spell button for controlled packs. Place at your feet where the pack will cross it; keep away from frozen enemies and unpulled groups. Slot 6 remains Immolation / Ctrl-Freezing.",
+        "recommendation": "Normal press on the area-trap macro places area fire damage; Ctrl selects Frost slow. Preserve pet orders and avoid frozen enemies or unintended packs. All traps share 30 seconds.",
         "sourceIds": [
           "level34-explosive",
           "blizzard-hunter",
@@ -1808,7 +1808,7 @@
     }
   ],
   "observationSummary": "Orken is level 34. The latest upgrades are Disengage rank 2, Explosive Trap rank 1 and Serpent Sting rank 5. There are 45 recorded entries, including the Aspect group and its four known abilities.",
-  "coverageSummary": "Level 34 ranks remain unchanged. Slot 10 now combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during healing channels; the recovery macro retains channel protection. Slots 1–9 retain their tested layout. Trap regrouping and Wing Clip-only retreat are optional variants. Pet training and exact talents remain unconfirmed; new macros still need client checks.",
+  "coverageSummary": "Level 34 ranks remain unchanged. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks.",
   "level": 34,
   "levelConfirmedOn": "2026-12-23",
   "levelEvidence": "Orken is level 34.",
