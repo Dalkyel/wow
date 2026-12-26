@@ -1,5 +1,13 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:green-leather-armor",
+    name: "Green Leather Armor",
+    unitsPerCraft: 1,
+    vendorCopper: 2366,
+    materials: [["Heavy Leather", 9, 204], ["Green Dye", 2, 100], ["Fine Thread", 4, 100]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3772/green-leather-armor",
+  },
+  {
     recipeId: "leatherworking:barbaric-leggings",
     name: "Barbaric Leggings",
     unitsPerCraft: 1,
@@ -676,6 +684,16 @@ const knownRecipes = [
 ];
 
 const cookingRecipes = [
+  {
+    recipeId: "cooking:soothing-turtle-bisque",
+    name: "Soothing Turtle Bisque",
+    unitsPerCraft: 1,
+    vendorCopper: 300,
+    materials: [["Turtle Meat", 1, 263], ["Soothing Spices", 1, 160]],
+    stockMaterials: ["Turtle Meat", "Soothing Spices"],
+    buyIfMissing: ["Soothing Spices"],
+    sourceUrl: "https://www.wowhead.com/forever/spell=3400/soothing-turtle-bisque",
+  },
   {
     recipeId: "cooking:gingerbread-cookie",
     name: "Gingerbread Cookie",

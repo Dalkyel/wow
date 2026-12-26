@@ -809,6 +809,20 @@
       "castTimeSeconds": 3,
       "status": "source-listed",
       "sourceUrl": "https://www.wowhead.com/forever/spell=1244432"
+    },
+    "cooking:soothing-turtle-bisque": {
+      "recipeName": "Soothing Turtle Bisque",
+      "spellId": 3400,
+      "castTimeSeconds": 3,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3400/soothing-turtle-bisque"
+    },
+    "leatherworking:green-leather-armor": {
+      "recipeName": "Green Leather Armor",
+      "spellId": 3772,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=3772/green-leather-armor"
     }
   }
 }

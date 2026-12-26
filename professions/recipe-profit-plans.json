@@ -2815,6 +2815,48 @@
       },
       "craftTimeSeconds": 45,
       "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=7149/barbaric-leggings"
+    },
+    "cooking:soothing-turtle-bisque": {
+      "recipeName": "Soothing Turtle Bisque",
+      "destination": "vendor",
+      "minimumProfitCopper": 15,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Turtle Meat": 125,
+        "Soothing Spices": 160
+      },
+      "maximumBuyCopper": {
+        "Turtle Meat": 125,
+        "Soothing Spices": 160
+      },
+      "craftInputPricesCopper": {},
+      "craftTimeSeconds": 3,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=3400/soothing-turtle-bisque"
+    },
+    "leatherworking:green-leather-armor": {
+      "recipeName": "Green Leather Armor",
+      "destination": "vendor",
+      "minimumProfitCopper": 113,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 183,
+        "Green Dye": 100,
+        "Fine Thread": 100
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 183,
+        "Green Dye": 100,
+        "Fine Thread": 100
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 45,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=3772/green-leather-armor"
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes.",

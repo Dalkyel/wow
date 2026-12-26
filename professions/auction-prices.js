@@ -1234,6 +1234,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-12-25T22:15:57.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/moss-agate-1206"
+    },
+    "Turtle Meat": {
+      "name": "Turtle Meat",
+      "itemId": 3712,
+      "auctionCopper": 263,
+      "quantity": 3840,
+      "vendorCopper": null,
+      "purchaseCopper": 263,
+      "status": "available",
+      "scannedAt": "2026-12-26T15:15:54.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/turtle-meat-3712"
     }
   }
 };
