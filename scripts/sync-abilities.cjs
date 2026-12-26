@@ -22,7 +22,7 @@ function renderAbilities(data) {
 ${data.auditSummary ? `<aside class="callout"><strong>${data.auditSummary.reviewedEntries} / ${data.entries.length} recorded entries audited.</strong> ${escape(data.auditSummary.method)} ${escape(data.auditSummary.numericalLimits)}</aside>` : ''}
 <details><summary>Ability and usage notes</summary><ul>${data.limitations.map(x=>`<li>${escape(x)}</li>`).join('')}</ul></details>
 <div class="table-scroll"><table class="button-reference"><caption>Ability → recorded rank → role and macro</caption><thead><tr><th scope="col">Entry</th><th scope="col">Ability details</th><th scope="col">How to use it</th></tr></thead><tbody>${rows}</tbody></table></div>
-<details><summary>Research checked ${escape(data.researchCheckedOn)}</summary><ul>${data.sources.map(s=>`<li id="ability-source-${escape(s.id)}"><a href="${escape(s.url)}">${escape(s.title)}</a></li>`).join('')}</ul><p>Blizzard supports the Forever cooldown and trap changes. The leveling guide informs practical priorities; community spell references inform situational effects. Classic macro examples support command patterns only. The macros still need an in-game check.</p></details>
+<details><summary>Research checked ${escape(data.researchCheckedOn)}</summary><ul>${data.sources.map(s=>`<li id="ability-source-${escape(s.id)}"><a href="${escape(s.url)}">${escape(s.title)}</a></li>`).join('')}</ul><p>Blizzard supports the Forever cooldown and trap changes. The leveling guide informs practical priorities; community spell references inform situational effects. Classic macro examples support command patterns only. The existing macros are user-tested; new combinations and optional variants still need an in-game check.</p></details>
 </section>`;
 }
 function syncAbilities() {
