@@ -8,7 +8,7 @@
     "Ranks are current as of December 23; the date each ability was trained is unknown.",
     "A null rank means no numeric rank is recorded, not rank 1.",
     "Four Aspect abilities are confirmed. Individual Pet Utilities and Tracking abilities still need confirmation; Track Elementals and Track Demons are known.",
-    "Exact current level, talents, pet levels and live bindings remain unconfirmed. Level 32 or higher is inferred from ordinary training requirements; level 28 was last confirmed December 10.",
+    "Orken is level 34. Exact talents, pet levels and live bindings remain unconfirmed.",
     "Macro combinations still need an in-game test. Spell values can depend on talents and tuning."
   ],
   "sources": [
@@ -298,6 +298,24 @@
       "id": "raptor-five-record",
       "title": "Forever spell record — Raptor Strike rank 5",
       "url": "https://wow-forever.gg/db/spells/14263-raptor-strike/",
+      "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "level34-disengage",
+      "title": "Wowhead Forever — Disengage rank 2",
+      "url": "https://www.wowhead.com/forever/spell=14272/disengage",
+      "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "level34-explosive",
+      "title": "Wowhead Forever — Explosive Trap rank 1",
+      "url": "https://www.wowhead.com/forever/spell=13813/explosive-trap",
+      "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "level34-sting",
+      "title": "Wowhead Forever — Serpent Sting rank 5",
+      "url": "https://www.wowhead.com/forever/spell=13552/serpent-sting",
       "checkedOn": "2026-12-23"
     }
   ],
@@ -898,12 +916,12 @@
       "id": "disengage",
       "name": "Disengage",
       "category": "Survival",
-      "rank": 1,
+      "rank": 2,
       "kind": "active",
-      "rotationRole": "Use when an enemy is on you in melee and the pet can regain attention; stop damage while threat settles. No guaranteed threat transfer.",
+      "rotationRole": "The existing rank-free Disengage macro now uses rank 2. Use in melee when reducing your threat can let the pet regain attention; stop damage while threat settles.",
       "macroAnchor": "macro-disengage",
       "researchSources": [
-        "disengage-record"
+        "level34-disengage"
       ],
       "previousObservations": [
         {
@@ -913,16 +931,20 @@
         {
           "rank": 1,
           "observedOn": "2026-12-10"
+        },
+        {
+          "rank": 1,
+          "observedOn": "2026-12-23"
         }
       ],
       "observedOn": "2026-12-23",
       "audit": {
-        "checkedOn": "2026-12-10",
+        "checkedOn": "2026-12-23",
         "status": "mechanics-cross-checked",
-        "mechanics": "Short-range threat reduction, not a backward jump or guaranteed combat drop.",
-        "recommendation": "Use when an enemy is on you in melee and the pet can regain attention; stop damage while threat settles. No guaranteed threat transfer.",
+        "mechanics": "Rank 2 reduces threat against a target in melee range and disables auto-attack. It is stronger than rank 1, but is not a backward jump or guaranteed combat drop.",
+        "recommendation": "The existing rank-free Disengage macro now uses rank 2. Use in melee when reducing your threat can let the pet regain attention; stop damage while threat settles.",
         "sourceIds": [
-          "disengage-record"
+          "level34-disengage"
         ]
       }
     },
@@ -1406,13 +1428,12 @@
       "id": "serpent-sting",
       "name": "Serpent Sting",
       "category": "Marksmanship",
-      "rank": 4,
+      "rank": 5,
       "kind": "active",
-      "rotationRole": "Apply only when enough duration remains. Do not refresh early or use on a target you intend to keep frozen; no exact kill-time threshold is established.",
+      "rotationRole": "Normal slot 4 automatically uses rank 5. Apply when the target will live long enough for useful ticks; do not refresh early or apply to an enemy you intend to keep frozen.",
       "macroAnchor": "combined-utility",
       "researchSources": [
-        "sting-record",
-        "scorpid"
+        "level34-sting"
       ],
       "previousObservations": [
         {
@@ -1426,17 +1447,20 @@
         {
           "rank": 4,
           "observedOn": "2026-12-10"
+        },
+        {
+          "rank": 4,
+          "observedOn": "2026-12-23"
         }
       ],
       "observedOn": "2026-12-23",
       "audit": {
-        "checkedOn": "2026-12-10",
+        "checkedOn": "2026-12-23",
         "status": "mechanics-cross-checked",
-        "mechanics": "Rank 4 applies Nature damage over fifteen seconds; its benefit accumulates through ticks and it excludes your other Stings.",
-        "recommendation": "Apply only when enough duration remains. Do not refresh early or use on a target you intend to keep frozen; no exact kill-time threshold is established.",
+        "mechanics": "Rank 5 applies Nature damage over fifteen seconds. Only one Sting per Hunter can be active on a target; damage can break Freezing Trap. Exact damage can depend on tuning and talents.",
+        "recommendation": "Normal slot 4 automatically uses rank 5. Apply when the target will live long enough for useful ticks; do not refresh early or apply to an enemy you intend to keep frozen.",
         "sourceIds": [
-          "sting-record",
-          "scorpid"
+          "level34-sting"
         ]
       }
     },
@@ -1714,21 +1738,48 @@
         ]
       },
       "buttonType": "spell"
+    },
+    {
+      "id": "explosive-trap",
+      "name": "Explosive Trap",
+      "category": "Survival",
+      "rank": 1,
+      "kind": "active",
+      "observedOn": "2026-12-23",
+      "rotationRole": "Separate ordinary spell button for controlled packs. Place at your feet where the pack will cross it; keep away from frozen enemies and unpulled groups. Slot 6 remains Immolation / Ctrl-Freezing.",
+      "macroAnchor": "macro-explosive",
+      "buttonType": "spell",
+      "researchSources": [
+        "level34-explosive",
+        "blizzard-hunter",
+        "trap-cooldown"
+      ],
+      "audit": {
+        "checkedOn": "2026-12-23",
+        "status": "mechanics-cross-checked",
+        "mechanics": "Rank 1 places an area-damage fire trap at your feet. It triggers when an enemy approaches, dealing initial Fire damage and additional damage over time to nearby enemies. Usable in combat in Forever; traps share the recorded thirty-second cooldown. Area damage can break crowd control and hit additional enemies.",
+        "recommendation": "Separate ordinary spell button for controlled packs. Place at your feet where the pack will cross it; keep away from frozen enemies and unpulled groups. Slot 6 remains Immolation / Ctrl-Freezing.",
+        "sourceIds": [
+          "level34-explosive",
+          "blizzard-hunter",
+          "trap-cooldown"
+        ]
+      }
     }
   ],
-  "observationSummary": "Known abilities now include Flare, Track Demons and Raptor Strike rank 5, alongside Feign Death and the four aspects. There are 44 recorded entries, including the Aspect group and its four known abilities. Exact current level is unconfirmed; level 32 or higher is inferred from ordinary training requirements.",
-  "coverageSummary": "Keep the ten main slots and their Ctrl choices. Slot 9 uses Raptor Strike rank 5 automatically. Flare is a separate ground-placement spell button. Keep Track Demons with the other tracking choices. Feign Death and Monkey / Ctrl-Beast remain separate utilities. Other Pet Utilities and Tracking children still need confirmation. Macro execution still needs an in-game check.",
-  "level": null,
-  "levelConfirmedOn": null,
-  "levelEvidence": "Exact current level unconfirmed; level 32 or higher inferred from ordinary training requirements.",
+  "observationSummary": "Orken is level 34. The latest upgrades are Disengage rank 2, Explosive Trap rank 1 and Serpent Sting rank 5. There are 45 recorded entries, including the Aspect group and its four known abilities.",
+  "coverageSummary": "Rank-free casts automatically use Disengage 2 and Serpent Sting 5; no recopy is needed for these rank upgrades. Explosive Trap 1 is a separate area-damage spell button, while slot 6 stays Immolation / Ctrl-Freezing. Keep the existing escape, healing and battle-equipment controls. Other Pet Utilities and Tracking abilities still need confirmation; macros still need an in-game check.",
+  "level": 34,
+  "levelConfirmedOn": "2026-12-23",
+  "levelEvidence": "Orken is level 34.",
   "auditSummary": {
     "checkedOn": "2026-12-23",
-    "reviewedEntries": 44,
+    "reviewedEntries": 45,
     "unexpandedGroups": [
       "pet-utilities",
       "tracking"
     ],
-    "method": "All entries have dated mechanics reviews. The latest update covers Flare, Track Demons, Raptor Strike 5 and their macro choices. Earlier mechanics retain their own check dates. Group placeholders are not individual spell confirmations.",
+    "method": "All entries have dated mechanics reviews. The latest update covers Disengage 2, Explosive Trap 1 and Serpent Sting 5 for level 34. Earlier mechanics retain their own check dates. Group placeholders are not individual spell confirmations.",
     "numericalLimits": "Exact heal and damage totals depend on server tuning, gear and talents; conflicting historical tooltip values were not promoted to guaranteed live values.",
     "priorities": [
       "Keep pet alive and establish its threat before burst.",
@@ -1739,9 +1790,14 @@
     ]
   },
   "lastConfirmedLevel": {
-    "level": 28,
-    "confirmedOn": "2026-12-10",
-    "evidence": "User explicitly confirmed Orken is level 28."
+    "level": 34,
+    "confirmedOn": "2026-12-23"
   },
-  "inferredMinimumLevel": 32
+  "previousConfirmedLevels": [
+    {
+      "level": 28,
+      "confirmedOn": "2026-12-10",
+      "evidence": "User explicitly confirmed Orken is level 28."
+    }
+  ]
 }
