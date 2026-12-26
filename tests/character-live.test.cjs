@@ -41,8 +41,9 @@ class Element {
   setAttribute() {}
   addEventListener() {}
 }
-async function loadCard(fetcher, protocol = 'http:') {
+async function loadCard(fetcher, protocol = 'http:', dataset = {}) {
   const profile = new Element();
+  profile.dataset = dataset;
   const context = vm.createContext({
     document: { getElementById: () => profile, createElement: () => new Element() },
     location: { protocol }, fetch: fetcher, AbortSignal,
@@ -78,4 +79,26 @@ test('the browser keeps the saved profile and explains a failed refresh', async 
 test('file visits explain how to enable automatic refresh', async () => {
   const result = await loadCard(() => { throw new Error('should not fetch'); }, 'file:');
   assert.match(result.text, /127\.0\.0\.1:8788/);
+});
+
+
+test('confirmed guide levels suppress older Armory character and pet levels without changing saved stats', async () => {
+  const result = await loadCard(async () => { throw new Error('offline'); }, 'http:', {
+    confirmedLevel: '34', catLevel: '33', bearLevel: '34',
+  });
+  assert.match(result.text, /Older Armory record/);
+  assert.match(result.text, /Companion details superseded/);
+  assert.doesNotMatch(result.text, /Level (24|19)\b/);
+  assert.match(result.text, /Health 713/);
+  assert.match(result.text, /Armory refresh unavailable/);
+});
+
+test('newer Armory levels remain visible after the guide has confirmed earlier levels', async () => {
+  const saved = vm.runInNewContext(readFileSync(require.resolve('../character-data.js'), 'utf8') + '\ncharacterSnapshot');
+  const result = await loadCard(async () => ({ ok: true, json: async () => ({
+    ...saved, level: 35, pet: { name: 'Bear', family: 'Bear', level: 35 },
+  }) }), 'http:', { confirmedLevel: '34', catLevel: '33', bearLevel: '34' });
+  assert.match(result.text, /Level 35 Orc Hunter/);
+  assert.match(result.text, /Companion: Bear · Level 35/);
+  assert.doesNotMatch(result.text, /superseded/);
 });

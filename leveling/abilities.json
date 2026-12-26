@@ -492,7 +492,7 @@
       "category": "General",
       "rank": null,
       "kind": "passive",
-      "rotationRole": "No macro or combat binding. At 28, this entry does not establish mail training or list every permitted armor type.",
+      "rotationRole": "No combat binding. This recorded entry does not establish mail training or list every permitted armor type.",
       "macroAnchor": null,
       "researchSources": [
         "general-spellbook"
@@ -512,7 +512,7 @@
         "checkedOn": "2026-12-10",
         "status": "mechanics-cross-checked",
         "mechanics": "Passive equipment proficiency; this ability is not an active defensive cooldown.",
-        "recommendation": "No macro or combat binding. At 28, this entry does not establish mail training or list every permitted armor type.",
+        "recommendation": "No combat binding. This recorded entry does not establish mail training or list every permitted armor type.",
         "sourceIds": [
           "general-spellbook"
         ]
@@ -1745,7 +1745,7 @@
       "audit": {
         "checkedOn": "2026-12-23",
         "status": "mechanics-cross-checked",
-        "mechanics": "Reveals hidden and invisible enemies in a targeted area. Ground placement remains manual. The spell reference lists level 32, a 10-yard area, 30-second duration and 15-second cooldown.",
+        "mechanics": "Reveals hidden and invisible enemies in a targeted area. Ground placement remains manual. The spell reference lists a 10-yard area, 30-second duration and 15-second cooldown.",
         "recommendation": "Use a separate Flare spell button, then choose the ground location. Keep outside routine attacks.",
         "sourceIds": [
           "flare-record",

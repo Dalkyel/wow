@@ -20,7 +20,9 @@
     const body = document.createElement('div');
     body.className = 'character-body';
     body.append(text('p', 'character-eyebrow', 'World of Warcraft · Forever US'));
-    body.append(text('h2', 'character-heading', `Level ${c.level} ${c.race} ${c.class}`));
+    const confirmedLevel = Number(profile.dataset?.confirmedLevel || 0);
+    const supersededLevel = c.level < confirmedLevel;
+    body.append(text('h2', 'character-heading', supersededLevel ? `${c.race} ${c.class} · Older Armory record` : `Level ${c.level} ${c.race} ${c.class}`));
     body.append(text('p', 'character-affiliation', [c.specialization, c.faction, c.guild && `〈${c.guild}〉`].filter(Boolean).join(' · ')));
     const stats = document.createElement('dl');
     stats.className = 'character-stats';
@@ -39,7 +41,11 @@
       professions.append(item);
     }
     body.append(professions);
-    if (c.pet) body.append(text('p', 'character-pet', `Companion: ${c.pet.name} · Level ${c.pet.level} ${c.pet.family === c.pet.name ? '' : c.pet.family || ''}`));
+    if (c.pet) {
+      const family = (c.pet.family || c.pet.name || '').toLowerCase();
+      const confirmedPetLevel = Number(profile.dataset?.[family === 'bear' ? 'bearLevel' : family === 'cat' ? 'catLevel' : 'unknownPetLevel'] || 0);
+      body.append(text('p', 'character-pet', c.pet.level < confirmedPetLevel ? 'Companion details superseded · See the current pet training plan.' : `Companion: ${c.pet.name} · Level ${c.pet.level} ${c.pet.family === c.pet.name ? '' : c.pet.family || ''}`));
+    }
     const source = document.createElement('a');
     source.href = c.sourceUrl;
     source.target = '_blank';

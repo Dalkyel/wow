@@ -2,7 +2,7 @@
 
 ## Bear — screenshot record saved December 26, 2026
 
-The player identified this companion as the bear. These are observations from the four supplied screenshots, not an Armory refresh or a new mechanics review. The screenshots' capture date is not established.
+The player identified this companion as the bear. These are observations from the four supplied screenshots, not an Armory refresh or a new mechanics review. The first four screenshots' capture date is not established. IMG_8380 and IMG_8381 were supplied afterward; their addon panels display December 25, 2026.
 
 ### Identity and status
 
@@ -13,7 +13,7 @@ The player identified this companion as the bear. These are observations from th
 - Personal name: not confirmed; “Bear” is the displayed family label.
 - Experience: 133 / 15,700.
 
-This supersedes the earlier level-22 bear and Bite/Claw rank-2 snapshot for current gameplay planning. Preserve that earlier observation as history. It does not update Shal'ma's level or training.
+Use this bear record for current gameplay planning. The cat has a separate record below.
 
 ### Learned abilities
 
@@ -64,11 +64,22 @@ These are displayed snapshot values, which can include current buffs, talents or
 - Preserve the existing pet attack, recall and care macros; these screenshots do not establish a need to change them.
 - Before recommending autocast settings, verify how Bite, Claw, Swipe and Growl compete for focus in Forever and distinguish single-target, pack and dungeon use.
 
+### Additional bear addon record — IMG_8380
+
+- Level 34; addon origin Ferocious Grizzled Bear.
+- Happy, 125% damage; Best Friend (6/6).
+- Armor 2,091; attack speed 1.74 seconds, labeled Faster Attack I.
+- Training-point counter: 50 / 170.
+- Diet: Meat, Fish, Cheese, Bread, Fungus, Fruit.
+- Bite 4, Claw 4 and Swipe 2 icons are consistent with the direct spellbook. The Bite icon has the teacher lead “Sparkleshell Snapper”; this is not an ability name.
+- Trainer row shows Growl 4 with a pet-level-40 prompt, Great Stamina 5 and Natural Armor 5 with pet-level-36 prompts, and resistance icons marked 1 with “Learn at trainer” prompts. These prompts do not override the directly confirmed learned ranks.
+- Unknown tiles, green arrows and the Cower-icon “Train now” suggestion do not establish missing skills or autocast. Food stacks are visible, but their item names are not confirmed.
+
 ### Still unconfirmed
 
 - Autocast settings for Bite, Claw, Swipe and Growl.
 - Active stance and any manual pet-action bindings.
-- Available/spent training points and focus regeneration.
+- Spendable-point counter semantics and focus regeneration. IMG_8380 now shows 50 / 170 for the bear; verify the left value in Beast Training.
 - Ability tooltip costs, cooldowns and effects; the screenshots show names and ranks, not expanded tooltips.
 - Orken's exact talent allocation.
 - The current level, skills and stats of Shal'ma or any other companion.
@@ -84,4 +95,29 @@ Original files remain unchanged at their supplied locations.
 | [IMG_8378.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8378.heic>) | Level, loyalty, happiness indicator, experience, general and combat stats; resistance list partially visible. |
 | [IMG_8379.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8379.heic>) | Complementary stats view showing all five resistance values. |
 
-See the [combat and macro guide](beast-mastery.html) and the [Cat & Bear Solo Plan](index.html#pets). This Markdown record contains the latest supplied bear observations; the HTML pet plan still contains older dated snapshots.
+See the [combat and macro guide](beast-mastery.html) and the [Cat & Bear Solo Plan](index.html#pets). The HTML training plan now uses these current observations and omits completed-rank teacher trips.
+
+
+## Cat — addon record saved December 26, 2026
+
+Source: [IMG_8381.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8381.heic>). The stable record is dated December 25, 2026. The game display name is **Sabor**, and the origin label is **Tamed from Shal’ma**. This records the current UI name without changing the roleplaying history or inventing a renaming event.
+
+| Observation | Recorded value |
+|---|---|
+| Family / level | Cat / 33 |
+| Experience | 104 / 14,650; 14,546 XP remains to level 34 |
+| Happiness | Happy, 125% damage |
+| Loyalty | Best Friend (6/6) |
+| Armor | 1,969 |
+| Attack speed | 1.13 seconds |
+| Resistance indicators | Five schools, 30 each |
+| Training-point counter | 37 / 165; verify spendable balance in Beast Training |
+| Diet | Meat, Fish |
+| Attack icons | Bite 4, Claw 4 and Cower 1; two unknown tiles |
+| Trainer row | Growl 4 with pet-40 prompt; Great Stamina 5 and Natural Armor 5 with pet-36 prompts; five resistance icons marked 1 |
+
+Bite 4 is identified by the familiar attack icon and rank; the “Sparkleshell Snapper” text below it is an addon teacher lead. The cat has no direct spellbook screenshots here, so trainer-row ranks are addon observations pending spellbook confirmation. Dash, Prowl, autocast and active stance remain unconfirmed. The addon’s arrows and unknown tiles do not identify missing skills. Health, damage, Attack Power, critical strike and haste are not shown for the cat.
+
+Use this cat record for current training advice. The next level goal is 34. Check eligible higher basic attacks in Beast Training; do not treat rank 4 as necessarily the highest available or send the player on trips for ranks already learned.
+
+Additional source: [IMG_8380.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8380.heic>) supplies the complementary bear addon panel documented above. Original images remain unchanged. Higher-rank teacher details and current mechanics were not newly researched in this screenshot update.

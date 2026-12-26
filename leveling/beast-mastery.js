@@ -10,8 +10,8 @@
   let previewLevel = 34;
   function updateLevel() {
     const requested = Number(levelInput.value);
-    if (!Number.isInteger(requested) || requested < 1 || requested > 60) {
-      document.getElementById('level-status').textContent = 'Enter a whole level from 1 to 60.';
+    if (!Number.isInteger(requested) || requested < 34 || requested > 60) {
+      document.getElementById('level-status').textContent = 'Enter a whole level from 34 to 60.';
       levelInput.setAttribute('aria-invalid', 'true');
       return;
     }
