@@ -1726,7 +1726,7 @@
       "category": "Survival",
       "kind": "active",
       "observedOn": "2026-12-23",
-      "rotationRole": "Use the direct emergency stop/recall binding, including during Mend Pet or bandages. The separate food/drink recovery macro retains its channel guard; it cannot feign while channeling.",
+      "rotationRole": "Use the separate emergency stop/recall binding once and release movement/attack inputs. Food/drink and Ctrl-bandage are on the supplies-only button; do not press it until deliberately ready to end the feign and recover.",
       "macroAnchor": "macro-feign",
       "researchSources": [
         "dec23-feign",
@@ -1737,7 +1737,7 @@
         "checkedOn": "2026-12-26",
         "status": "mechanics-cross-checked",
         "mechanics": "Thirty-second cooldown, off the global cooldown; database flags start cooldown after the aura fades. Can fail; stop movement and verify enemies disengage. Existing DoTs, hawks and projectiles are not removed.",
-        "recommendation": "Use the direct emergency stop/recall binding, including during Mend Pet or bandages. The separate food/drink recovery macro retains its channel guard; it cannot feign while channeling.",
+        "recommendation": "Use the separate emergency stop/recall binding once and release movement/attack inputs. Food/drink and Ctrl-bandage are on the supplies-only button; do not press it until deliberately ready to end the feign and recover.",
         "sourceIds": [
           "dec23-feign",
           "dec23-macros",
@@ -1824,7 +1824,7 @@
     }
   ],
   "observationSummary": "Orken is level 34. The latest upgrades are Disengage rank 2, Explosive Trap rank 1 and Serpent Sting rank 5. There are 45 recorded entries, including the Aspect group and its four known abilities.",
-  "coverageSummary": "Level 34 ranks remain unchanged. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks. Normal Cocoon is independent of Cheetah; use Ctrl + 7 after its stun. Ctrl + the Cocoon button equips the axe and lantern and attempts healing, with another press after weapon swapping if needed.",
+  "coverageSummary": "Level 34 ranks remain unchanged. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks. Normal Cocoon attempts the item without changing aspects. Cheetah remains under manual control; use Ctrl + 7 after the stun only when further hits are unlikely. Ctrl + the Cocoon button equips the axe and lantern and attempts healing, with another press after weapon swapping if needed. Feign Death and supplies are separate buttons: the emergency macro never dispatches food/drink after combat drops; normal supplies is food/drink out of combat, Ctrl supplies is self-bandage.",
   "level": 34,
   "levelConfirmedOn": "2026-12-23",
   "levelEvidence": "Orken is level 34.",
