@@ -264,9 +264,11 @@ test('other purchase options choose the best known recipe for each alternative m
       .map(option=>({name:option.recipe.name,material:option.material,maximum:option.maximum,profit:option.profit,quantity:option.quantity}));
   })())`,catalog));
   for(const [name,material,maximum,profit,quantity] of [
-    ["Dusky Leather Leggings",'Heavy Leather',189,7,10],['Dark Leather Pants','Medium Leather',53,3,12],
+    // Green Leather Armor permits a higher Heavy Leather ceiling than Dusky
+    // Leather Leggings: 2366 payout - 600 supplies - 9 * 196 leather = 2c profit.
+    ['Green Leather Armor','Heavy Leather',196,2,9],['Dark Leather Pants','Medium Leather',53,3,12],
     ['Cured Light Hide','Light Hide',58,2,1],['Kodo Hide Bag','Thin Kodo Leather',32,4,3]]) {
-    assert.deepEqual(result.find(option=>option.name===name),{name,material,maximum,profit,quantity});
+    assert.deepEqual(result.find(option=>option.material===material),{name,material,maximum,profit,quantity});
   }
 });
 test('other options do not invent several unknown prices or override existing purchase prices',()=>{

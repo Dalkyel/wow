@@ -8,7 +8,7 @@
     "Ranks are current as of December 23; the date each ability was trained is unknown.",
     "A null rank means no numeric rank is recorded, not rank 1.",
     "Four Aspect abilities are confirmed. Individual Pet Utilities and Tracking abilities still need confirmation; Track Elementals and Track Demons are known.",
-    "Orken is level 34. Exact talents, pet levels and live bindings remain unconfirmed.",
+    "Orken is level 34; Sabor is 33 and the bear 34. Exact talents, autocast settings and the complete live binding layout remain unconfirmed.",
     "The user reports the existing macros work. New December 26 combinations and optional variants still need an in-game test. Spell values can depend on talents and tuning."
   ],
   "sources": [
@@ -346,6 +346,18 @@
       "id": "dec26-concussive",
       "title": "Wowhead Forever — Concussive Shot: cooldown and slow",
       "url": "https://www.wowhead.com/forever/spell=5116/concussive-shot",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "pet-records",
+      "title": "Player screenshots — current pet levels and trained abilities",
+      "url": "PETS.md",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "id": "quest-utility-record",
+      "title": "Project quest history — learned pet utilities",
+      "url": "../roleplay/ORKEN.md",
       "checkedOn": "2026-12-26"
     }
   ],
@@ -852,11 +864,13 @@
       "category": "Beast Mastery",
       "rank": null,
       "kind": "collapsed-group",
-      "rotationRole": "Keep existing care layout conditional on learned spells. Check these children in game; no food item or pet-training rank is established here.",
+      "rotationRole": "Use slot 5 for pet care. Quest history records Call Pet, Revive Pet, Feed Pet, Dismiss Pet and Beast Training. Current pet levels and bear skill ranks are in PETS.md; full group contents and food choices need separate checks.",
       "macroAnchor": "combined-care",
       "researchSources": [
         "trainer",
-        "december-hotfix"
+        "december-hotfix",
+        "pet-records",
+        "quest-utility-record"
       ],
       "previousObservations": [
         {
@@ -870,13 +884,15 @@
       ],
       "observedOn": "2026-12-23",
       "audit": {
-        "checkedOn": "2026-12-10",
+        "checkedOn": "2026-12-26",
         "status": "group-contents-unconfirmed",
-        "mechanics": "Collapsed group; Call, Revive, Feed and Dismiss are not individually confirmed.",
-        "recommendation": "Keep existing care layout conditional on learned spells. Check these children in game; no food item or pet-training rank is established here.",
+        "mechanics": "The spellbook group was collapsed, but the project quest history independently records Call, Revive, Feed, Dismiss and Beast Training. This does not confirm every unshown child or current autocast setting.",
+        "recommendation": "Use slot 5 for pet care. Quest history records Call Pet, Revive Pet, Feed Pet, Dismiss Pet and Beast Training. Current pet levels and bear skill ranks are in PETS.md; full group contents and food choices need separate checks.",
         "sourceIds": [
           "trainer",
-          "december-hotfix"
+          "december-hotfix",
+          "pet-records",
+          "quest-utility-record"
         ]
       }
     },
@@ -1808,18 +1824,18 @@
     }
   ],
   "observationSummary": "Orken is level 34. The latest upgrades are Disengage rank 2, Explosive Trap rank 1 and Serpent Sting rank 5. There are 45 recorded entries, including the Aspect group and its four known abilities.",
-  "coverageSummary": "Level 34 ranks remain unchanged. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks.",
+  "coverageSummary": "Level 34 ranks remain unchanged. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks. Normal Cocoon is independent of Cheetah; use Ctrl + 7 after its stun. Ctrl + the Cocoon button equips the axe and lantern and attempts healing, with another press after weapon swapping if needed.",
   "level": 34,
   "levelConfirmedOn": "2026-12-23",
   "levelEvidence": "Orken is level 34.",
   "auditSummary": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-26",
     "reviewedEntries": 45,
     "unexpandedGroups": [
       "pet-utilities",
       "tracking"
     ],
-    "method": "All entries have dated mechanics reviews. The latest update covers Disengage 2, Explosive Trap 1 and Serpent Sting 5 for level 34. Earlier mechanics retain their own check dates. Group placeholders are not individual spell confirmations.",
+    "method": "All 45 entries have dated reviews. Current level-34 ranks, two trap macros, burst controls and pet observations are aligned with the guide. Spell ranks were recorded December 23; pet screenshots and macro revisions were reviewed December 26. Earlier mechanics retain their own check dates; unshown group contents are not assumed.",
     "numericalLimits": "Exact heal and damage totals depend on server tuning, gear and talents; conflicting historical tooltip values were not promoted to guaranteed live values.",
     "priorities": [
       "Keep pet alive and establish its threat before burst.",
