@@ -7,7 +7,7 @@
   if (!levelInput || !futureInput) return;
 
   document.querySelectorAll('.level-tools, .macro-tools, .copy-macro').forEach(el => { el.hidden = false; });
-  let previewLevel = 34;
+  let previewLevel = 36;
   function updateLevel() {
     const requested = Number(levelInput.value);
     if (!Number.isInteger(requested) || requested < 34 || requested > 60) {

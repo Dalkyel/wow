@@ -2857,6 +2857,30 @@
       },
       "craftTimeSeconds": 45,
       "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=3772/green-leather-armor"
+    },
+    "leatherworking:green-whelp-bracers": {
+      "recipeName": "Green Whelp Bracers",
+      "destination": "vendor",
+      "minimumProfitCopper": 113,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Green Whelp Scale": 79,
+        "Heavy Leather": 100,
+        "Silken Thread": 500
+      },
+      "maximumBuyCopper": {
+        "Green Whelp Scale": 79,
+        "Heavy Leather": 100,
+        "Silken Thread": 500
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 45,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=9202/green-whelp-bracers"
     }
   },
   "craftInputAssumptionSource": "Fixed, per-recipe cost assumptions migrated from the previous historical snapshot references (2026-11-21), except Light Leather Pants scraps at the discussed 9c scenario. These are not profitable buy limits or current AH quotes.",

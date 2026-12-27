@@ -823,6 +823,13 @@
       "castTimeSeconds": 45,
       "status": "source-listed",
       "sourceUrl": "https://www.wowhead.com/forever/spell=3772/green-leather-armor"
+    },
+    "leatherworking:green-whelp-bracers": {
+      "recipeName": "Green Whelp Bracers",
+      "spellId": 9202,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9202/green-whelp-bracers"
     }
   }
 }

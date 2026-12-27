@@ -1245,6 +1245,17 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-12-26T15:15:54.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/turtle-meat-3712"
+    },
+    "Green Whelp Scale": {
+      "name": "Green Whelp Scale",
+      "itemId": 7392,
+      "auctionCopper": 2893,
+      "quantity": 591,
+      "vendorCopper": null,
+      "purchaseCopper": 2893,
+      "status": "available",
+      "scannedAt": "2026-12-27T16:15:56.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/green-whelp-scale-7392"
     }
   }
 };

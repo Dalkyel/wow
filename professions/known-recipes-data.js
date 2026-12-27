@@ -1,5 +1,13 @@
 const knownRecipes = [
   {
+    recipeId: "leatherworking:green-whelp-bracers",
+    name: "Green Whelp Bracers",
+    unitsPerCraft: 1,
+    vendorCopper: 2387,
+    materials: [["Green Whelp Scale", 6, 2893], ["Heavy Leather", 8, 204], ["Silken Thread", 2, 500]],
+    sourceUrl: "https://www.wowhead.com/forever/spell=9202/green-whelp-bracers",
+  },
+  {
     recipeId: "leatherworking:green-leather-armor",
     name: "Green Leather Armor",
     unitsPerCraft: 1,
