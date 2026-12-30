@@ -116,8 +116,19 @@ Source: [IMG_8381.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com
 | Attack icons | Bite 4, Claw 4 and Cower 1; two unknown tiles |
 | Trainer row | Growl 4 with pet-40 prompt; Great Stamina 5 and Natural Armor 5 with pet-36 prompts; five resistance icons marked 1 |
 
-Bite 4 is identified by the familiar attack icon and rank; the “Sparkleshell Snapper” text below it is an addon teacher lead. The cat has no direct spellbook screenshots here, so trainer-row ranks are addon observations pending spellbook confirmation. Dash, Prowl, autocast and active stance remain unconfirmed. The addon’s arrows and unknown tiles do not identify missing skills. Health, damage, Attack Power, critical strike and haste are not shown for the cat.
+Bite 4 is identified by the familiar attack icon and rank; the “Sparkleshell Snapper” text below it is an addon teacher lead. The cat has no direct spellbook screenshots here, so trainer-row ranks are addon observations pending spellbook confirmation. Dash, autocast and active stance remain unconfirmed. Prowl was confirmed learned by the player after these screenshots; its rank was not supplied. The addon’s arrows and unknown tiles do not identify missing skills. Health, damage, Attack Power, critical strike and haste are not shown for the cat.
 
 Use this cat record for current training advice. The next level goal is 34. Check eligible higher basic attacks in Beast Training; do not treat rank 4 as necessarily the highest available or send the player on trips for ranks already learned.
 
 Additional source: [IMG_8380.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8380.heic>) supplies the complementary bear addon panel documented above. Original images remain unchanged. Higher-rank teacher details and current mechanics were not newly researched in this screenshot update.
+
+
+### Later player confirmation — Prowl learned
+
+The player reports that Sabor has learned **Prowl**. Its rank and Sabor’s current level were not supplied in this update; retain the last recorded level separately rather than inferring a new one.
+
+Prowl is an active pet-stealth skill, not a passive. It slows the cat while stealthed and strengthens the first attack from stealth. Use out of combat for a deliberate opener; the first attack breaks stealth. Current rank-1 reference values are not treated as evidence of Sabor’s learned rank.
+
+The [manual Prowl preparation macro](beast-mastery.html#macro-prowl) disables autocast, sets Passive/Follow and requests Prowl. It has no attack command and does not stealth Orken. Send Sabor with the existing opener when ready. The macro requests these settings when used; the player has not yet confirmed a live test or the current autocast setting.
+
+References: [Forever Prowl](https://www.wowhead.com/forever/spell=24450/prowl), [Hunter macro examples](https://classicwowforever.com/macros/hunter/), [cast toggle syntax](https://warcraft.wiki.gg/wiki/MACRO_cast).
