@@ -88,6 +88,10 @@
     "itemId": 4233
   },
   {
+    "name": "Deeprock Salt",
+    "itemId": 8150
+  },
+  {
     "name": "Dig Rat",
     "itemId": 5051
   },
@@ -445,6 +449,14 @@
   {
     "name": "Tender Crab Meat",
     "itemId": 12206
+  },
+  {
+    "name": "Thick Hide",
+    "itemId": 8169
+  },
+  {
+    "name": "Thick Leather",
+    "itemId": 4304
   },
   {
     "name": "Thick Murloc Scale",

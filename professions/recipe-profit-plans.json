@@ -3,6 +3,116 @@
   "unit": "copper-per-item",
   "description": "Recipe-specific joint purchase plans, not AH quotes. maximumBuyCopper holds each other ingredient at buyPricesCopper. craftInputPricesCopper are separate fixed cost assumptions for evaluating known conversions; they are never recomputed to make a route profitable.",
   "recipes": {
+    "leatherworking:nightscape-headband": {
+      "recipeName": "Nightscape Headband",
+      "destination": "vendor",
+      "minimumProfitCopper": 150,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Thick Leather": 354,
+        "Silken Thread": 500
+      },
+      "maximumBuyCopper": {
+        "Thick Leather": 354,
+        "Silken Thread": 500
+      },
+      "craftInputPricesCopper": {
+        "Heavy Leather": 278,
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 60,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=10507/nightscape-headband"
+    },
+    "leatherworking:nightscape-tunic": {
+      "recipeName": "Nightscape Tunic",
+      "destination": "vendor",
+      "minimumProfitCopper": 150,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Thick Leather": 390,
+        "Silken Thread": 500
+      },
+      "maximumBuyCopper": {
+        "Thick Leather": 390,
+        "Silken Thread": 500
+      },
+      "craftInputPricesCopper": {
+        "Heavy Leather": 278,
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 60,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=10499/nightscape-tunic"
+    },
+    "leatherworking:thick-leather": {
+      "recipeName": "Thick Leather",
+      "destination": "vendor",
+      "minimumProfitCopper": 20,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 46
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 46
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 8,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=20650/thick-leather"
+    },
+    "leatherworking:cured-thick-hide": {
+      "recipeName": "Cured Thick Hide",
+      "destination": "vendor",
+      "minimumProfitCopper": 32,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Thick Hide": 218,
+        "Deeprock Salt": 250
+      },
+      "maximumBuyCopper": {
+        "Thick Hide": 218,
+        "Deeprock Salt": 250
+      },
+      "craftInputPricesCopper": {},
+      "craftTimeSeconds": 12.5,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=10482/cured-thick-hide"
+    },
+    "leatherworking:dusky-belt": {
+      "recipeName": "Dusky Belt",
+      "destination": "vendor",
+      "minimumProfitCopper": 113,
+      "ingredientRoute": "buy",
+      "status": "ready",
+      "buyPricesCopper": {
+        "Heavy Leather": 10,
+        "Bolt of Silk Cloth": 100,
+        "Black Dye": 1000,
+        "Iron Buckle": 170
+      },
+      "maximumBuyCopper": {
+        "Heavy Leather": 10,
+        "Bolt of Silk Cloth": 102,
+        "Black Dye": 1000,
+        "Iron Buckle": 174
+      },
+      "craftInputPricesCopper": {
+        "Medium Leather": 114,
+        "Light Leather": 49,
+        "Ruined Leather Scraps": 12
+      },
+      "craftTimeSeconds": 45,
+      "craftTimeSourceUrl": "https://www.wowhead.com/forever/spell=9206/dusky-belt"
+    },
     "leatherworking:dusky-leather-armor": {
       "recipeName": "Dusky Leather Armor",
       "destination": "vendor",

@@ -5,6 +5,41 @@
   "timeBasis": "Database-listed cast time for one crafting action, not an observed batch duration. Excludes vendor/AH/travel time, latency and intermediate crafting unless separately summed.",
   "scope": "Known catalog recipes with positive vendor profit at a saved purchase plan or the bundled direct-input quotes on research date.",
   "recipes": {
+    "leatherworking:nightscape-headband": {
+      "recipeName": "Nightscape Headband",
+      "spellId": 10507,
+      "castTimeSeconds": 60,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=10507/nightscape-headband"
+    },
+    "leatherworking:nightscape-tunic": {
+      "recipeName": "Nightscape Tunic",
+      "spellId": 10499,
+      "castTimeSeconds": 60,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=10499/nightscape-tunic"
+    },
+    "leatherworking:thick-leather": {
+      "recipeName": "Thick Leather",
+      "spellId": 20650,
+      "castTimeSeconds": 8,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=20650/thick-leather"
+    },
+    "leatherworking:cured-thick-hide": {
+      "recipeName": "Cured Thick Hide",
+      "spellId": 10482,
+      "castTimeSeconds": 12.5,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=10482/cured-thick-hide"
+    },
+    "leatherworking:dusky-belt": {
+      "recipeName": "Dusky Belt",
+      "spellId": 9206,
+      "castTimeSeconds": 45,
+      "status": "source-listed",
+      "sourceUrl": "https://www.wowhead.com/forever/spell=9206/dusky-belt"
+    },
     "leatherworking:earthen-leather-shoulders": {
       "recipeName": "Earthen Leather Shoulders",
       "spellId": 9147,

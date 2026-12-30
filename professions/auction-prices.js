@@ -1256,6 +1256,39 @@ const auctionPriceSnapshot = {
       "status": "available",
       "scannedAt": "2026-12-27T16:15:56.000Z",
       "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/green-whelp-scale-7392"
+    },
+    "Thick Hide": {
+      "name": "Thick Hide",
+      "itemId": 8169,
+      "auctionCopper": 521,
+      "quantity": 1720,
+      "vendorCopper": null,
+      "purchaseCopper": 521,
+      "status": "available",
+      "scannedAt": "2026-12-30T20:15:32.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thick-hide-8169"
+    },
+    "Deeprock Salt": {
+      "name": "Deeprock Salt",
+      "itemId": 8150,
+      "auctionCopper": 250,
+      "quantity": 769,
+      "vendorCopper": null,
+      "purchaseCopper": 250,
+      "status": "available",
+      "scannedAt": "2026-12-30T20:15:32.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/deeprock-salt-8150"
+    },
+    "Thick Leather": {
+      "name": "Thick Leather",
+      "itemId": 4304,
+      "auctionCopper": 483,
+      "quantity": 9257,
+      "vendorCopper": null,
+      "purchaseCopper": 483,
+      "status": "available",
+      "scannedAt": "2026-12-30T20:15:32.000Z",
+      "sourceUrl": "https://www.wowauctions.net/auctionHouse/forever-us/pve-forever-us/horde/thick-leather-4304"
     }
   }
 };
