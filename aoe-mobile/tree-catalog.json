@@ -50,6 +50,13 @@
       "type": "community compiled game data",
       "reported_version": "1.15.103.10017",
       "confidence": "Client requirements take precedence; not publisher confirmation."
+    },
+    "university_dec31": {
+      "url": "https://aoemdb.com/en/research/university/",
+      "checked": "2026-12-31",
+      "type": "community compiled game data",
+      "reported_version": "1.15.103.10053",
+      "confidence": "Defense 2 prerequisite and Health 2 opening reviewed; per-rank prices unavailable in readable source. Not publisher confirmation."
     }
   },
   "coverage": "Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean unreviewed, not root. No account rank is inferred from these definitions; ACCOUNT.md owns progress.",
@@ -59,8 +66,8 @@
       "name": "University — Military",
       "scope": "personal",
       "currency": "Resources; later Torch of Enlightenment",
-      "coverage": "Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.",
-      "policy": "All Advanced tiers, Deployable Troops 2 and Archer Defense 1 complete. Finish the paid Stone Gathering 1 final rank, then price a defined next combat/economy route. Keep five teams productive, build the Town Center 26 prerequisites, and preserve recovery.",
+      "coverage": "Curated dependency graph through T4/fifth march and Defense 2; selected early rank quotes. Later branches not fully imported.",
+      "policy": "Stone Gathering 1 complete. Finish paid Swordsmen’s Defense 2 rank 2, then compare Archers’ Defense 2 rank 3 with Gold Gathering 1 rank 5 for the actual need. Preserve TC 26 prerequisites and recovery.",
       "source": "university"
     },
     {
@@ -69,7 +76,7 @@
       "scope": "personal",
       "currency": "Resources",
       "coverage": "First and second production/speed chains; selected rank quotes.",
-      "policy": "Research Speed 1 and Building Speed 1 are complete. Finish the paid Stone Gathering 1 final rank; subsequent gathering research follows the active shortage.",
+      "policy": "Research Speed 1, Building Speed 1 and Stone Gathering 1 complete. Gold Gathering 1 remains rank 4; compare its final rank for a recurring gold shortage after the current paid Sword research.",
       "source": "university"
     },
     {
@@ -1865,6 +1872,58 @@
       ],
       "source": "alliance",
       "stage": "second Politics occurrence"
+    },
+    {
+      "id": "mil.swords.defense2",
+      "name": "Swordsmen's Defense 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy2",
+          "rank": 1
+        }
+      ],
+      "source": "university_dec31"
+    },
+    {
+      "id": "mil.pikes.defense2",
+      "name": "Pikemen's Defense 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy2",
+          "rank": 1
+        }
+      ],
+      "source": "university_dec31"
+    },
+    {
+      "id": "mil.cavalry.defense2",
+      "name": "Cavalry's Defense 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy2",
+          "rank": 1
+        }
+      ],
+      "source": "university_dec31"
+    },
+    {
+      "id": "mil.archers.defense2",
+      "name": "Archers' Defense 2",
+      "tree": "military",
+      "max_rank": 5,
+      "requires": [
+        {
+          "id": "mil.deploy2",
+          "rank": 1
+        }
+      ],
+      "source": "university_dec31"
     }
   ],
   "account_reference": "ACCOUNT.md",

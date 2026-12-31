@@ -8,8 +8,8 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 |System|Owner / currency|Coverage|Account policy|
 |---|---|---|---|
-|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|All Advanced tiers, Deployable Troops 2 and Archer Defense 1 complete. Finish the paid Stone Gathering 1 final rank, then price a defined next combat/economy route. Keep five teams productive, build the Town Center 26 prerequisites, and preserve recovery.|
-|University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Research Speed 1 and Building Speed 1 are complete. Finish the paid Stone Gathering 1 final rank; subsequent gathering research follows the active shortage.|
+|University — Military|personal; Resources; later Torch of Enlightenment|Curated dependency graph through T4/fifth march and Defense 2; selected early rank quotes. Later branches not fully imported.|Stone Gathering 1 complete. Finish paid Swordsmen’s Defense 2 rank 2, then compare Archers’ Defense 2 rank 3 with Gold Gathering 1 rank 5 for the actual need. Preserve TC 26 prerequisites and recovery.|
+|University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Research Speed 1, Building Speed 1 and Stone Gathering 1 complete. Gold Gathering 1 remains rank 4; compare its final rank for a recurring gold shortage after the current paid Sword research.|
 |University — Imperial Strategy|personal; Check current panel|Branch presence confirmed; individual dependencies not imported.|Hold until its current unlock panel and account branch are supplied.|
 |Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies only. Terminology/unlock needs client confirmation.|Later: compare economy/recovery with the active troop class after unlock.|
 |Mercenary Camp research|personal; Resources; Mercenary Knowledge Points by stage|StageI archer node names; later stage registry only. Full costs/edges not imported.|Later: inspect eligibility; retain archer focus; no knowledge exchange now.|
@@ -21,7 +21,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 ## University — Military
 
-All Advanced tiers, Deployable Troops 2 and Archer Defense 1 complete. Finish the paid Stone Gathering 1 final rank, then price a defined next combat/economy route. Keep five teams productive, build the Town Center 26 prerequisites, and preserve recovery.
+Stone Gathering 1 complete. Finish paid Swordsmen’s Defense 2 rank 2, then compare Archers’ Defense 2 rank 3 with Gold Gathering 1 rank 5 for the actual need. Preserve TC 26 prerequisites and recovery.
 
 Reference: [University — Military](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 
@@ -59,6 +59,10 @@ Reference: [University — Military](https://aoemdb.com/en/research/university/)
 |mil.archers.attack2|Archers's Attack 2|5|Deployable Troops 1 1|
 |mil.archers.advanced|Advanced Archers|1|Archers's Attack 2 3|
 |mil.deploy2|Deployable Troops 2|1|Advanced Swordsmen 1; Advanced Pikemen 1; Advanced Cavalry 1; Advanced Archers 1|
+|mil.swords.defense2|Swordsmen's Defense 2|5|Deployable Troops 2 1|
+|mil.pikes.defense2|Pikemen's Defense 2|5|Deployable Troops 2 1|
+|mil.cavalry.defense2|Cavalry's Defense 2|5|Deployable Troops 2 1|
+|mil.archers.defense2|Archers' Defense 2|5|Deployable Troops 2 1|
 
 ### Selected rank quotes
 
@@ -87,7 +91,7 @@ These are individual rank costs, not whole-node totals or current game quotes. B
 
 ## University — Economy
 
-Research Speed 1 and Building Speed 1 are complete. Finish the paid Stone Gathering 1 final rank; subsequent gathering research follows the active shortage.
+Research Speed 1, Building Speed 1 and Stone Gathering 1 complete. Gold Gathering 1 remains rank 4; compare its final rank for a recurring gold shortage after the current paid Sword research.
 
 Reference: [University — Economy](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 

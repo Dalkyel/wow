@@ -27,7 +27,7 @@ Open-bank balances are refreshed at completed Town Center25. Fixed items, shared
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
 |Blacksmith 17 → 18|Paid; completion unrefreshed|06:43:05|14/14|
-|Stone Gathering 1, rank 4 → 5|Research 1/1 occupied; paid/running|06:50:18|14/14|
+|Swordsmen’s Defense 2, rank 1 → 2|Paid/running; rank1 complete, rank2 not yet earned|10:36:36|Unshown|
 |Advanced Swordsmen IV|Training; quantity unshown|02:59:44|Not shown|
 |Advanced Pikemen IV|Training; quantity unshown|04:16:29|Not shown|
 |Advanced Cavalry IV|Training; quantity unshown|00:14:20|Not shown|
@@ -89,7 +89,7 @@ Current gathering targets, collected cargo and return timers are unrefreshed. No
 |VIP contribution to world gathering|9%|9%|9%|9%|
 |Monument contribution to world gathering|5%|5%|5%|5%|
 
-The Villagers +380 row is a production-rate contribution, not 380 workers or new staffing slots. Production totals are refreshed, but their earlier component breakdown is unrefreshed and must not be reconstructed or added to the totals. World bonuses here are separate from each march editor’s hero/talent gathering bonus; no measured combined formula or trip throughput follows. Gold Mine staffing is not refreshed despite the higher villager output. Current Gold and Stone Gathering 1 ranks are both 4; production contribution panels remain unrefreshed.
+The Villagers +380 row is a production-rate contribution, not 380 workers or new staffing slots. Production totals are refreshed, but their earlier component breakdown is unrefreshed and must not be reconstructed or added to the totals. World bonuses here are separate from each march editor’s hero/talent gathering bonus; no measured combined formula or trip throughput follows. Gold Mine staffing is not refreshed despite the higher villager output. Gold Gathering 1 is4/5; Stone Gathering 1 is5/5 complete; production contribution panels remain unrefreshed.
 
 
 |Production / speed modifier|Current increase|
@@ -147,7 +147,7 @@ Medical Security is published and available to assign, not already activated. Fr
 
 ## Military research
 
-Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployable Troops 1 are complete. Archer Defense 1 directly shows 5/5 complete.
+Military displays36/71; this is not a sum of purchased ranks or proof every technology is maxed. Advanced tiers and both Deployable Troops unlocks are complete. Archer Defense1, Health1 and Attack2 are5/5.
 
 |Technology|Current rank|
 |---|---|
@@ -168,13 +168,14 @@ Military 32/71 counts nodes, not purchased ranks. Advanced Archers and Deployabl
 |Advanced Swordsmen|1/1 complete|
 |Advanced Pikemen / Cavalry|1/1 each, complete|
 |Deployable Troops 2|1/1 complete; fifth slot unlocked|
-|Defense 2 branches|Last observed locked, 0/5; unrefreshed|
+|Swordsmen’s Defense 2|1/5 complete; rank2 paid/running|
+|Pikemen’s / Cavalry’s / Archers’ Defense 2|2/5 each complete|
 
-All four Advanced unlocks and Deployable Troops 2 are complete. Sword/Pike/Cavalry Attack 2 are3/5 and Archer Attack2 is5/5. University is running Stone Gathering 1 rank 4 → 5; Archer Defense 1 is complete. No repeat fifth-slot unlock bills. Technology-item balance shown is 0. Do not repeat completed Archer Defense 1, Attack 2, Health 1 or tier purchases.
+All four Advanced unlocks and Deployable Troops 2 are complete. Sword/Pike/Cavalry Attack 2 are3/5 and Archer Attack2 is5/5. University is running Swordsmen’s Defense 2 rank1→2; Archer Defense 1 is complete. No repeat fifth-slot unlock bills. Technology-item balance shown is 0. Do not repeat completed Archer Defense 1, Attack 2, Health 1 or tier purchases.
 
 ## Economy research
 
-Economy 13/41. Resource Protection 1, Production of Mills 1, Production of Villagers 1, Production of Lumber Camps 1, Troop Load, Food Gathering 1, Wood Gathering 1, Research Speed 1 and Building Speed 1 retain completed 5/5 observations. Stone Gathering 1 is 4/5 with rank 5 paid/running; Gold Gathering 1 is 4/5; Quarry and Gold Mine Production 1 are 1/5. Gathering Troops’ Attack/Defense are 0/5 locked. All four Production 2 branches are 0/5 locked. No higher-speed technology or extra completion inferred.
+Economy 13/41. Resource Protection 1, Production of Mills 1, Production of Villagers 1, Production of Lumber Camps 1, Troop Load, Food Gathering 1, Wood Gathering 1, Research Speed 1 and Building Speed 1 retain completed 5/5 observations. Stone Gathering 1 is5/5 complete; Gold Gathering 1 is 4/5; Quarry and Gold Mine Production 1 are 1/5. Gathering Troops’ Attack/Defense are 0/5 locked. All four Production 2 branches are 0/5 locked. No higher-speed technology or extra completion inferred.
 
 ## Troops and formations
 
@@ -495,7 +496,7 @@ Keep all four matching items and Tulip. First damage enhancement candidate is Da
 
 ## Building-chain planning gaps
 
-TC25 and University24 are complete; TC26 is blocked by Watch Tower25 and Walls25. Earlier city requirements are satisfied, including the Mine/Range21–22 route. University research retains its separate last observation of Stone Gathering 1’s final rank; its completion is unrefreshed. Current march editor selections are refreshed; deployment is unrefreshed. Archer Defense 1 is complete.
+TC25 and University24 are complete; TC26 is blocked by Watch Tower25 and Walls25. Earlier city requirements are satisfied, including the Mine/Range21–22 route. Stone Gathering1 is complete; University is running Swordsmen’s Defense2 rank1→2. Current march editor selections are refreshed; deployment is unrefreshed. Archer Defense 1 is complete.
 ## Earned hero XP allocation
 
 Main trio 57, other established teams 46, fifth team 47. Review the now-reachable level-56 pools and continue useful main-team XP and targeted secondary growth; no blanket cap or city-resource XP hold. Fifth gathering setup is complete.
@@ -582,12 +583,12 @@ Reserve attribute overview values are recorded below without adding green parent
 
 ## Current strategic objective
 
-TC 25, University 24, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Joan Pikemen team productive with Rapid Gathering equipped, finish paid Stone Gathering 1, and build Watch Tower17–25 plus Tavern25 → Walls25 for TC26 while preserving recovery. Blacksmith18 and four Advanced training jobs retain separate paid observations with completion unrefreshed; the occupied forge output is unidentified. Five permanent teams have refreshed editor selections; current deployment is unrefreshed. Main heroes are 57, other established heroes 46 and fifth heroes 47; Island defeat is confirmed for the supplied Cleopatra/Nino/Joan report, exact stage unshown; no new clear is confirmed.
+TC 25, University 24, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Joan Pikemen team productive with Rapid Gathering equipped, finish paid Swordsmen’s Defense2 rank2, and build Watch Tower17–25 plus Tavern25 → Walls25 for TC26 while preserving recovery. Blacksmith18 and four Advanced training jobs retain separate paid observations with completion unrefreshed; the occupied forge output is unidentified. Five permanent teams have refreshed editor selections; current deployment is unrefreshed. Main heroes are 57, other established heroes 46 and fifth heroes 47; Island defeat is confirmed for the supplied Cleopatra/Nino/Joan report, exact stage unshown; no new clear is confirmed.
 
 
 ## Season planning status
 
-User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 25 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is occupied by Stone Gathering 1 rank 5.
+User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 25 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is occupied by Swordsmen’s Defense2 rank2; Stone Gathering1 is complete.
 
 
 ## Luki — owned unlevelled reserve

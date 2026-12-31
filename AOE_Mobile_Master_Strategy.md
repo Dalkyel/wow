@@ -156,16 +156,16 @@ The basic counter order is **Archers → Swordsmen → Pikemen → Cavalry → A
 
 ## Research development — economy and military
 
-**Do now:** let the paid final rank of Stone Gathering 1 finish. Keep the next useful University goal ready while city construction continues.
+**Do now:** finish the already-paid **Swordsmen’s Defense 2 rank 2** job. Stone Gathering 1 is complete. Keep the TC 26 Watch Tower and Walls purchases and healing funded.
 
-1. **Finish paid Stone Gathering 1.** Its final rank is running. Collect the result before treating it as complete. Archer Defense 1, Health 1 and Attack 2, all Advanced troop unlocks and Deployable Troops 2 need no repeat purchase.
-2. **After Stone Gathering 1, choose one next goal.** For a real main-army need, price the required Archer Defense 2, Health 2 and Veteran Archer route. For repeated resource shortages, compare useful economy research instead. Include all building and research requirements before committing.
-3. **Use research speedups after available help.** Keep the next city purchase and healing affordable. A research timer does not stop independent building or earned-XP progress.
-4. **Review after the chosen goal.** Do not upgrade every branch merely because it is available.
+1. **Let the paid Swordsmen research finish and collect it.** Only its first rank is complete so far. Use research speedups after available help only for a useful timing gain; no second resource payment is needed.
+2. **Choose the next research for its job.** For main-team combat, the default is **Archers’ Defense 2 rank 3**, from the completed second rank. Deployable Troops 2 and University 24 already meet this stage’s prerequisites. Read the next quote, leave the next city purchase and healing funded, and reassess after that rank rather than maxing all four classes.
+3. **If gold repeatedly delays city purchases, compare Gold Gathering 1 rank 5 first.** Its early speed prerequisites are complete. This is an alternative use of the same queue and resources, not a requirement to buy both projects immediately.
+4. **Keep Veteran Archers as a later full-route decision.** Archer Defense 2 rank 3 opens the Health 2 branch; a Veteran plan also needs Health 2 through rank 3 and its final unlock. Price those unpaid ranks and building gates together before promoting a tier rush. Continue using existing Advanced troops.
 
 ### Economy research — what can wait
 
-Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are complete. Stone Gathering 1’s final rank is already paid and running. Review Gold Gathering 1’s final rank if gold repeatedly delays useful purchases; compare its current cost with the next Archer research goal.
+Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are complete. Stone Gathering 1 is complete. Gold Gathering 1 remains at rank 4; review its final rank if gold repeatedly delays useful purchases, comparing it with Archer Defense 2 rank 3.
 
 The later Research Speed 2 / Building Speed 2 path needs several earlier technologies. Price the complete route—including Quarry/Gold Mine Production 1, Gathering Troops’ Attack/Defense, the Production 2 branches and building requirements—before starting it. A distant speed bonus is not automatically better value than the next useful city or army improvement.
 
@@ -729,7 +729,7 @@ After a few purposeful failed changes, stop and identify what improvement could 
 |Goal|Finish line / review point|
 |---|---|
 |Main city goal|Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund Town Center 26 while preserving research and healing.|
-|Research|Finish paid Stone Gathering 1, then start a useful next economy or Archer goal; Defense 1 is complete.|
+|Research|Collect Swordsmen’s Defense 2 rank 2, then choose Archer Defense 2 rank 3 or Gold Gathering 1’s final rank according to the active need.|
 |Five productive teams|Four economy teams working, main team available for combat and extra gathering.|
 |Hero development|One useful level, talent, skill or equipment improvement at a time; review after each.|
 |Optional gems|Blacksmith 18 and a usable item socket complete without delaying the selected city/research purchases.|
@@ -744,7 +744,7 @@ Only account-specific details that change the next decision remain here. Publish
 |Before this decision|Account detail still needed|Why it matters|
 |---|---|---|
 |Fund the next city purchase|Whether Tavern 25 is complete or paid, current resource packs/choice chests, usable building speedups, occupied queues and healing needs.|Subtract available resources from the planned route and skip completed work.|
-|Start the next research|Whether Stone Gathering 1 has finished and whether your next goal is a recurring resource shortage or a specific combat weakness.|Choose the next useful purchase without repeating paid work.|
+|Start the next research|Which resource repeatedly delays the TC 26 route, or the specific combat weakness the next research should address; current packs and healing needs.|Choose the next useful purchase without repeating paid work.|
 |Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
 |Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
 |Gear or gem investment|Other heroes’ selected item/mount effects, useful spare mount attributes/traits, development materials, adornment unlock and Blacksmith 18 completion. Main-trio and Darius gear and mounts are identified; Darius and Attila ring slots retain their last separate observations.|Match researched effects and socket requirements to what you actually own.|

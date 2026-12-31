@@ -10,7 +10,7 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Fixed resource packs|Give a specific resource. Open only the shortage when you are about to buy.|
 |Choice-resource chests|Let you choose the output. Use after fixed packs; count the shared chest stock once.|
 |Building speedups|Use after help on a useful building. Use on the Watch Tower/Tavern/Walls branch actually delaying TC 26; check Blacksmith 18 separately before gems. Preserve healing and research funding.|
-|Research speedups|Use for useful University work after help. Finish paid Stone Gathering 1; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
+|Research speedups|Use for useful University work after help. Finish paid Swordsmen’s Defense 2 rank 2; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
 |Training speedups|Use for a real troop shortage or a defined useful promotion, not to fill unused gathering capacity. Check wounded troops first.|
 |Healing speedups|Use after help when healthy troops are needed for an agreed objective. They reduce time, not the resource bill.|
 |Forging speedups|Use for a useful item with an intended recipient. Identify the current forge output first.|
@@ -72,7 +72,7 @@ Always read which hero, skill or item the purchase affects. The word “Advance�
 |---|---|
 |Construction|Town Center 25 and University 24 complete. Check Blacksmith 18 separately before gem work.|
 |Town Center upgrade|26 not started. Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund its bill.|
-|University|Stone Gathering 1’s final rank running; Archer Defense 1 complete. Choose useful research afterward.|
+|University|Swordsmen’s Defense 2 rank 2 paid/running; Stone Gathering 1 complete. Next compare Archer Defense 2 rank 3 with Gold Gathering 1 rank 5.|
 |Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
 |Fifth formation|Léo/Thanius/Joan gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
 |Troop stock warning|Check wounded/eligible healthy troops. Train only if the intended activity still needs more.|
