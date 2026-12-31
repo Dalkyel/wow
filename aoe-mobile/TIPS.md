@@ -150,3 +150,7 @@ Attila’s White Wolf Bracer names Cavalry attack. His current team uses Archers
 ## Separate a passive header from its inner chance
 
 Annihilator shows Passive 100%, but the description separately gives a chance of double attacks for 3 seconds. Read that inner effect and the next-level details before estimating uptime. A passive-damage bonus does not strengthen a skill that grants a buff without dealing damage.
+
+### Review fusion inputs before pressing Fuse
+
+Keep useful defense, healing and attribute gems for their planned recipients. Compare the benefit of an upgrade with the useful sockets its consumed gems would leave empty. Start with one manual preview, and use Batch Fuse only after selecting surplus types. Targeted Fusion begins with the desired output, so read the following material selection before confirming.

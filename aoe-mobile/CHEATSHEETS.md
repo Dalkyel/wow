@@ -205,7 +205,11 @@ A socket is a gem slot. Blacksmith 18 unlocks gem work; the item still needs its
 |Strategy – Unit Attack|Matching main-team helmets when useful compatible sockets open.|
 |Heroes’ All Attributes|Compare a Hero-family socket on Mulan’s hands/boots. Flat attributes are different from troop percentages.|
 |Heroes’ Siege|Keep for a defined siege task; do not treat as gathering speed.|
-|Fuse|Check exact inputs and output before consuming copies. Prefer useful coverage first.|
+|Normal / Targeted Fuse|Use genuine surplus only; inspect eligible inputs/result and fee. Targeted selects the desired effect first, then its material bill.|
+|Batch Fuse|Select the specific surplus types; preserve equipped gems and planned main-team coverage.|
+|Remove|Read its confirmation and any fee; no assumed free transfer.|
+|Boot sockets|Hero first, Strategy second, Tactics third; confirm the actual socket and item-level gate.|
+|Composite Smelting|Separate later system; fourth socket needs Mythical level 100. Preserve current ordinary gems.|
 
 Do not buy socket-only upgrades while gem work is locked. Ordinary equipment stats can still justify a modest upgrade separately.
 

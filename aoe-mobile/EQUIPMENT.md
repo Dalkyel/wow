@@ -85,13 +85,21 @@ Ordinary reference caps are Rare 40, Epic 60 and Legendary 80; these are ceiling
 |Joan|Pikemen counterattack/recovery with her assigned gear|Replaying the former Swordsmen mismatch or buying another whole set|
 |Wu Wei and unbuilt reserves|Only equipment for a defined future permanent role|Taking assigned gear from the five active teams|
 
-## Gems without wasting an early budget
+## Gems — ordinary inlay, fusion and later smelting
 
-Separate troop-stat gems, hero-attribute gems and skill-channel gems. Match the socket family first; a desirable gem cannot be put into an incompatible slot. Hero Might is a relevant starting choice for the Might-scaling effects of this combat trio. Troop attack, health or defense choices depend on whether the problem is damage or recovery. Capacity requires enough ready troops; it does not create them.
+Keep the user-confirmed Blacksmith18 access gate; completion remains unrefreshed. Item levels independently govern sockets: confirmed owned Rare/Epic10/20/40,Legendary10/30/60. No gear-star requirement is inferred in place of levels. All main-trio/Darius sockets remain last-observed locked. Current saved gem inventory is in ACCOUNT, not replenished by this research.
 
-For skill gems, use the actual skill classification: normal attack, secondary strike, active, passive, turn-based and recovery are not interchangeable. Prefer applicable secondary-strike or normal-attack effects for the corresponding damage plan; healing effects are a separate consideration for Josephine. Do not pay for an assumed squad-wide multiplier from a wearer-only line. Keep ordinary socket upgrades ahead of expensive fusion, smelting or resonance chases. Fill useful sockets before sacrificing several usable gems to one upgrade unless the preview clearly makes that worthwhile.
+Compatibility: head Strategy, hands Hero, chest Tactics. Boots accept Hero first, Strategy second, Tactics third according to the current database; confirm each actual socket before enhancement. General category membership is corroborated by independent gem lists; exact boot order is community/database coverage, not client-confirmed for this account. Do not generalize Legendary opening levels across rarities.
 
-A spare gathering-speed gem can be useful on an economy assignment. Do not remove combat effects merely to improve an occasional gathering trip. Current owned gem stock and the next allocation are below; guaranteed fusion outcome, transfer fee and an optimized gem array remain unestablished.
+Allocation: Strategy defense→Mulan EagleEye10;Tactic healing→Josephine Grizzly10;Hero allattributes→Mulan Skyshatter10 as alternative attribute project. Strategy attack copies→Josephine/Attila compatibleheads,remainingcopyheldforcoverage. KeepSiegeforactualsiege. No Recall,borrowing,autoFusionornewitempurchase. Exactkitcost/unopenedstock determine which project comes first; centralpriorities preserveTC26/research/healing.
+
+Channel choices: Mulan Might and secondary-strike damage matchStarchaser/ArmorPiercer/Infuriation;FlyingSwallow is a separate commander damage channel. Josephine Might/recovery suitsWarcry;secondarystrikessuitsSunder/Infuriation. Attila Might/secondary suitscustomslots;passive-damagegemdoesnotraiseAnnihilator’sdoubleattackchance. Darius Might/secondary suitsSunder;passive-damagegemdoesnotstrengthenConquest’sattributegrant. Cleopatra/Nino/Baldassi favorStrategy foractualStrategy effects;LéoArmor fornativeArmor-scaledrecovery. An owned gathering-speedStrategygem can serveeconomy head/eligibleboots;no such gem ownership added. Normal-attack versus hero-only channels should follow exact client wording; database squad-scope claim is not independently tested here.
+
+Inlay workflow: collectBlacksmith18,selectkeptitem,unlockoneusefulsocket,Inlayeligiblegem,confirmwearer/result. VaultGems listsuseditemsandRemove. Removal cost and transfers outsidenormaleditingremainunknown;nofree-removalpromise. TacticHealing affectswearercombathealing,notHospitaltimer. HeroattributeStrategy differsfromtheStrategy-familylabel. Capacitydoesnotcreatetroops.
+
+NormalFusion hasthreeinputpositions;eligibility,effectretention,successprobability,feesandoutputquantityneedcurrentrecipepreviewbeforeconsumption. TargetedFusion selectsdesiredquality/family/effectfirst,thenmaterials;notassumedfreeconversionorguaranteeduniversal3:1recipe. CurrentpublisherBatchFuseletsuserschooseinputs;reviewselectionandprotectequipped/plannedcoverage. Defaultusesurplusonly,noautoFuseAll. Nofixedcurrentfusionratio/costcurveindependentlyverified.
+
+CompositeSmelting separate: publisherJuly2026launchrulesconsume2same-qualityeligibleordinarygemsplusSmeltingPoints;featuregrants40pointsandrestores40daily00:00UTCsubjectcap,Rarehighestlaunchquality. MythicalgearneedsTC30andLegendary80refinement;Composite-onlyfourthsocketatMythical100. Laterpatchchangesandcurrentservereligibilityapply;notnowaccountunlockedorfunded. Resonanceequalgemlevelsdoesnotjustifyconsumingneededcoverage;nodemooptimalgemarrayormax-statbuildadopted.
 
 ## Mounts — develop the rider’s useful effect
 

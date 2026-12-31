@@ -432,15 +432,42 @@ The named secondary Epic recipes were quoted at **400 Iron Meteorite plus the re
 
 **Finish line:** one justified item is equipped on its permanent recipient and improves the chosen weakness. Reassess before another purchase.
 
-### Gems — after Blacksmith 18 and a useful socket
+### Gems — equip useful coverage before fusion
 
-A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**, then the individual item’s required level and allowed gem family.
+A **socket** is a gem slot. First collect Blacksmith 18 if still pending, then unlock a compatible socket on an item worth keeping. Your identified Rare/Epic items open sockets at **10 / 20 / 40**; the Legendary pieces open them at **10 / 30 / 60**. Equipment stars are a separate upgrade and do not replace those level gates.
 
-1. Finish paid Blacksmith 18 and collect the result. Keep new gem spending within the budget left after the selected city/research purchases and healing.
-2. After the building unlock, inspect a useful item’s socket. Do not spend only to create an empty or unusable gem slot.
-3. For Mulan’s defense, check Eagle Eye’s level-10 socket for **Strategy – Unit Defense**. For Josephine’s combat healing, check Grizzly Chest Armor’s compatible **Tactic – Healing** socket. That healing gem does not speed up the Hospital.
-4. For damage, compare a useful Hero-family socket on Mulan’s newly equipped hands/boots for the all-attributes gem, after checking those exact items, or matching main-team helmet sockets for attack gems. Attribute points and troop percentages are different effects; read the item’s allowed family.
-5. **Fuse** combines gems using the displayed recipe. Check inputs and output before consuming copies; useful coverage across items can be worth more than one higher gem.
+1. **Choose a gem and permanent recipient before enhancing gear.** Compare one level-10 project using earned gear materials; keep TC 26 construction, research and healing funded. Do not level every piece merely to expose empty sockets.
+2. **Open the hero’s equipped item, select its unlocked socket and choose Inlay.** Read the eligible gem list, effect and wearer before confirming. The Vault’s Gems tab also shows which gems are already used; preserve another hero’s assigned gem.
+3. **Use the planned allocations below one at a time.** Mulan’s defense and Josephine’s recovery are useful first projects; a Hero-family all-attributes gem on Mulan’s Skyshatter Gauntlets is the damage/attribute alternative. Do not enhance Attila’s Cavalry White Wolf just to hold a gem for his Archer job.
+4. **Check the result after inlay.** Confirm the gem appears on the intended item and its effect is active. A healing gem improves the wearer’s combat recovery; it does not speed up the Hospital. A Strategy-family gem is not automatically a hero Strategy attribute gem.
+5. **For a replacement, read Remove and its current confirmation first.** Removal exists, but do not assume a free transfer or full refund of unrelated gear materials. Make permanent changes at a normal editing opportunity; no forced recalls or borrowing.
+
+|Gem family|Ordinary equipment destination|Useful effect direction|
+|---|---|---|
+|Strategy|Head; eligible boots socket|Troop attack/defense/health, hero capacity or gathering speed.|
+|Hero|Hands; eligible boots socket|Might, Strategy, Armor, Siege or all hero attributes.|
+|Tactics|Chest; eligible boots socket|The wearer’s actual damage channel or recovery.|
+
+Boots do not accept every family in every socket. Plan their first slot for a Hero gem, second for Strategy and third for Tactics, checking the actual slot before spending. Keep item-specific level gates above; a Legendary-only schedule is not universal.
+
+|Saved gem / planned project|Permanent allocation when its gates and budget are met|
+|---|---|
+|Strategy – Unit Defense|Mulan’s Eagle Eye level-10 socket for survival.|
+|Tactic – Healing|Josephine’s Grizzly Chest Armor level-10 socket for Warcry recovery.|
+|Heroes’ All Attributes|Mulan’s Skyshatter Gauntlets level-10 Hero socket; compare with the defense/recovery project before spending.|
+|Strategy – Unit Attack|Useful head sockets on Josephine and Attila; keep remaining copies for future coverage.|
+|Heroes’ Siege|Save for an actual siege job; it is not a gathering-speed or field-damage gem.|
+
+### Fusion — protect useful coverage
+
+**Equip useful copies before consolidating genuine surplus.** Your saved attack gems can cover separate helmets, so do not consume them automatically for one higher-quality gem. Current inventory must be checked before selecting inputs.
+
+1. Open **Vault → Gems → Fuse**. Start with one manual operation and inspect the consumed gems, result, amount and any fee. Normal Fusion uses selected inventory; its interface has three input positions. Follow the eligible recipe rather than assuming any three gems combine or that the effect is guaranteed.
+2. Use **Targeted Fusion** when you have a named missing effect and recipient: choose the desired quality, family and effect, then inspect the next screen’s entire material bill. Selecting a target is not evidence the inputs are affordable or expendable.
+3. Keep equipped gems and planned defense, healing, attributes and helmet coverage out of the input selection. A high-rarity irrelevant effect is not a useful upgrade. Stop if the result cannot be used on your intended item.
+4. For **Batch Fuse**, select only the intended surplus types and review the selection. Do not trust an automatic all-inventory choice to preserve your plan.
+
+**Smelting is a later project.** Composite Gems use a separate recipe and the fourth socket on Mythical level-100 gear. Do not spend ordinary useful gems on that distant goal while your first sockets are still undeveloped. Resonance is also a later comparison, not a reason to build an unusable matching set now.
 
 ### Gear Materials Gathering — Armament Supplies
 
