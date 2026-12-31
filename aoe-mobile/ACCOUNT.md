@@ -7,28 +7,26 @@ Latest saved account fields. Queue timers are observations, not live countdowns;
 |Field|Value|
 |---|---|
 |Governor / civilization / age|Dalkyel / Egyptians / Glorious Age|
-|Alliance / region|[FLG] MajorLeague / current personal region North Kingsland; leader Ponylover69; Kyuno retained only as prior alliance-region observation|
-|Alliance membership / contributions|Core Ally (Officials), rank IV; 1.29M Contributions, rounded; City Position: Legion Leader|
-|Alliance size / land|50 members in online denominator; 4/50 online; Core 3/8, Elite 5, Senior 11, Common 30; member cap and Land Power unrefreshed; English last recorded|
-|Town Center|22 complete; TC 23 preview: Archery Range 22 remains unmet; Walls 22 gate satisfied|
-|Power|2,803,035; personal power ranking: overall 84, regional 4; current component breakdown unrefreshed|
+|Alliance / region|[FRE] SilverPhoenix; current leader, region and duties unrefreshed. Former alliance instructions are not current calls.|
+|Alliance membership / contributions|Current rank, contributions and city position unrefreshed after alliance change|
+|Alliance size / land|SilverPhoenix roster, cap, Land Power and language unrefreshed|
+|Town Center|25 complete; 25 → 26 preview, not started. Watch Tower16/25 and Walls24→25 block it. University24 complete.|
+|Power|4,151,833; refreshed breakdown below. Current power rankings unrefreshed.|
 |VIP / XP|7 current; VIP XP 90K/165K displayed; 75,000 XP gap; current purchase quote unrefreshed; no purchase confirmed|
-|Empire Coins / VIP purchase currency|Latest silver currency balance 56,675; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 50,675 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
+|Empire Coins / VIP purchase currency|Latest silver currency balance 30,310; label not shown in header, same functional VIP-purchase currency. Preserve 6,000; 24,310 above reserve. Last observed XP quote is 1 coin per XP; full VIP 8 requirement calculated at 75,000 coins at this rate, not a selectable full quote; no spending confirmed.|
 |Marches / heroes|5 permanent teams; current editor selections refreshed, deployment/targets unrefreshed; main trio 57, nine secondary heroes 46, fifth trio 47; all fifteen opened caps 110|
-|Stamina / merits|18/100 natural stamina; Merits 510; item stamina balance unrefreshed|
-|Banked wood / food / stone / gold|835K / 10.7K / 9.41K / 817K, rounded header values; current items and chests unrefreshed|
-|Shared skill points|1.31M, rounded|
+|Stamina / merits|17/120 natural stamina; Merits 510; item stamina balance unrefreshed|
+|Banked wood / food / stone / gold|119K / 57.3K / 104K / 197K, rounded; fixed items and shared chests unrefreshed|
+|Shared skill points|1.32M, rounded|
 |Warehouse protection / exposed balances|Unconfirmed|
 
-Open-bank balances are refreshed. Fixed items, shared choice chests and speedups retain separate last observations; current combined totals and route affordability are unknown after intervening purchases. Do not add old combined totals to this bank. Count each choice chest once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded; XP books, medals and other materials are unrefreshed. TC 22 and both Speed 1 technologies are complete and excluded from new spending.
+Open-bank balances are refreshed at completed Town Center25. Fixed items, shared choice chests and speedups retain separate last observations; current combined totals and route affordability are unknown after intervening purchases. Do not add old combined totals to this bank. Count each choice chest once. Epic Scrolls 31 and Rare Scrolls 0 remain last recorded; XP books, medals and other materials are unrefreshed. TC 25, University 24 and both Speed 1 technologies are complete and excluded from new spending.
 
 ## Construction and research queues
 
 |Task|State|Saved remaining time|Alliance help|
 |---|---|---|---|
-|Archery Range 19 → 20|Paid/running|1d 00:30:42|4/14|
-|Blacksmith 17 → 18|Paid/running|06:43:05|14/14|
-|Embassy 18 → 19|Paid/running|15:04:13|14/14|
+|Blacksmith 17 → 18|Paid; completion unrefreshed|06:43:05|14/14|
 |Stone Gathering 1, rank 4 → 5|Research 1/1 occupied; paid/running|06:50:18|14/14|
 |Advanced Swordsmen IV|Training; quantity unshown|02:59:44|Not shown|
 |Advanced Pikemen IV|Training; quantity unshown|04:16:29|Not shown|
@@ -36,35 +34,32 @@ Open-bank balances are refreshed. Fixed items, shared choice chests and speedups
 |Advanced Archers IV|Training; quantity unshown|05:20:01|Not shown|
 |Forge|1/1 occupied; output unidentified|Total Time 25:05:42 displayed|Not shown|
 
-Construction 3/3, research 1/1 and training 4/4 occupied. All running resource bills are paid. Forge output, rarity, recipe count, material use and recipient are unshown; a question-mark thumbnail does not identify the piece. No forge completion/equipping is inferred. Earlier Sword research and all Advanced/Deployable Troops 2 unlocks are now complete. A University upgrade help notification is visible; its current level, target and timer are unshown. Other saved jobs have not been reopened; do not infer their completion from elapsed time.
+TC25 construction is complete. TC26 has not started; current construction occupancy otherwise unrefreshed. Research1/1 and training4/4 retain separate last observations. All running resource bills are paid. Forge output, rarity, recipe count, material use and recipient are unshown; a question-mark thumbnail does not identify the piece. No forge completion/equipping is inferred. Earlier Sword research and all Advanced/Deployable Troops 2 unlocks are now complete. University 24 is complete; no further University construction target or timer is established. Earlier Range 20 and Embassy 19 jobs are superseded by higher completed city gates. Other saved jobs have not been reopened; do not infer their completion from elapsed time.
 
 ## Next construction requirements
 
-|Target|Required path|Town Center-only cost|State|
-|---|---|---|---|
-|TC 22|Complete|Already paid|Complete|
-|TC 23|Finish paid Archery Range 20; Gold Mine 21 → Range 21; Mine 22 → Range 22; skip completed gates|10M each wood, food, stone, gold; remaining prerequisite costs and recovery extra|Preview only; not started|
+TC25 complete. TC26 preview requires22M each wood/food/stone/gold, Watch Tower25 and Walls25. Direct current levels Watch Tower16 and Walls24. TC26 is unpaid/not running; no timer/help shown. Tavern at least24 follows Walls24; exact current Tavern level and whether25 is paid remain unknown. University24 directly satisfied. Earlier Mine/Range21–22 and Embassy23 gates are satisfied lower bounds; House24 not directly refreshed, Blacksmith18 completion still independent.
 
-Current Archery Range 19, Blacksmith 17 and Embassy 18 are directly shown. Range 20, Blacksmith 18 and Embassy 19 are paid/running. Gold Mine at least 20 is a gate-derived lower bound from the running Range 20 under the established prerequisite; its own panel is unopened. Do not budget a repeat Mine 20 purchase. The TC 23 Walls 22 gate is satisfied, not an exact current Walls level. Tavern at least 22 follows the researched Walls dependency; Market/Warehouse at least 21 and Hospital at least 20 retain gate-derived bounds. University exact level remains unrefreshed; last directly 19, with a separate House at least 20 bound from the prior paid University job.
+Recursive route: Watch Tower17,18,19,20,21,22,23,24,25 requires each preceding level and Town Center at least the target level, already met. Separate Tavern25 requires TC25; Walls25 requires Tavern25 and TC25. No Quarry/House/Warehouse branch is added. TC26 follows both branches. Deduplicate TC25 (complete) and Tavern25 (one possible purchase); subtract any newly confirmed paid work.
 
-After collecting Range 20, include Gold Mine 21 → Range 21 → Gold Mine 22 → Range 22 and Town Center 23 itself. Verify live costs and skip satisfied gates; no universal upgrade of every mine copy. Range 20 and Blacksmith 18 resource bills are already paid; their costs and item-use transactions are unshown. Published base costs now price the remaining route; current affordability still needs current item stocks and recovery costs, with any client-price difference applied.
+Rounded base planning amounts, wood/food/stone/gold: Watch Tower17–25 =22.01M/10.95M/10.95M/10.95M; Tavern25 =6.7M/3.4M/6.7M/3.4M; Walls25 =6.7M/6.7M/13M/6.7M; TC26 =22M each. Full route including unpaid Tavern25 =57.41M/43.05M/52.65M/43.05M. If Tavern25 is paid/complete, subtract it:50.71M/39.65M/45.95M/39.65M. These exclude recovery/research, are not current client quotes or an affordability claim, and do not count old item/chest balances as current stock.
 
-Town Center 23 preview retains capacity 20K → 22K and building power 283,280 → 365,613; these are preview effects, not current aggregates. The prior Range 19 preview is superseded by completed level 19; no fresh Range 20 effect preview is available.
+Next Watch Tower17 base bill750K wood,370K each food/stone/gold. Open-bank-only shortfalls631K wood,312.7K food,266K stone,173K gold before unopened packs and recovery; not the final funding deficit. TC26 preview capacity26K→28.5K, building power605,895→778,560; prospective gains2.5K and172,665. Not account totals or extra march/hero slots. TC25’s capacity contribution26K is current; no additional training need is inferred.
 
-Gem access still waits for Blacksmith 18 completion and item-specific socket requirements. Embassy 19 is paid useful work, not the missing Town Center 23 direct requirement.
+Gem access still waits for Blacksmith18 completion and item-specific socket requirements.
 
 ## Production and resource stock
 
 |Resource|Current open bank, rounded|Last item stock, unrefreshed|Current combined fixed total|
 |---|---:|---:|---|
-|Wood|835K|4.23M|Unknown|
-|Food|10.7K|4.57M|Unknown|
-|Stone|9.41K|4.2M|Unknown|
-|Gold|817K|660K|Unknown|
+|Wood|119K|4.23M|Unknown|
+|Food|57.3K|4.57M|Unknown|
+|Stone|104K|4.2M|Unknown|
+|Gold|197K|660K|Unknown|
 |Custom Resource Chest|Separate shared pool|77.6M last observed, current unrefreshed|Unknown current shared value|
-|Stamina|18 natural|80 last observed, current unrefreshed|Unknown current total|
+|Stamina|17/120 natural|80 last observed, current unrefreshed|Unknown current total|
 
-Current bank supersedes prior rounded-subtraction estimates. Old combined fixed totals and hypothetical remaining-choice budgets are invalid after new purchases. Refresh item balances before claiming fifth-team development or TC 23 affordability. Do not count gathering cargo before return or allocate shared chests twice. No exact spending cause or item-use transaction is inferred.
+Current bank supersedes prior rounded-subtraction estimates. Old combined fixed totals and hypothetical remaining-choice budgets are invalid after new purchases. Refresh item balances before claiming affordability of another resource purchase. Do not count gathering cargo before return or allocate shared chests twice. No exact spending cause or item-use transaction is inferred.
 
 ### Citadel production and world gathering
 
@@ -81,7 +76,7 @@ Current gathering targets, collected cargo and return timers are unrefreshed. No
 
 |Production contribution|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
-|Citadel building production total|29%|24%|16%|16%|
+|Citadel building production total|29%|29%|26%|21%|
 |University contribution to buildings|10%|10%|2%|2%|
 |VIP contribution to buildings|9%|9%|9%|9%|
 |Monument contribution to buildings|5%|5%|5%|5%|
@@ -94,19 +89,19 @@ Current gathering targets, collected cargo and return timers are unrefreshed. No
 |VIP contribution to world gathering|9%|9%|9%|9%|
 |Monument contribution to world gathering|5%|5%|5%|5%|
 
-The Villagers +380 row is a production-rate contribution, not 380 workers or new staffing slots. Component rows add to their displayed totals; do not add totals and components again. World bonuses here are separate from each march editor’s hero/talent gathering bonus; no measured combined formula or trip throughput follows. Gold Mine staffing is not refreshed despite the higher villager output. Current Gold and Stone Gathering 1 ranks are both 4; production contribution panels remain unrefreshed.
+The Villagers +380 row is a production-rate contribution, not 380 workers or new staffing slots. Production totals are refreshed, but their earlier component breakdown is unrefreshed and must not be reconstructed or added to the totals. World bonuses here are separate from each march editor’s hero/talent gathering bonus; no measured combined formula or trip throughput follows. Gold Mine staffing is not refreshed despite the higher villager output. Current Gold and Stone Gathering 1 ranks are both 4; production contribution panels remain unrefreshed.
 
 
 |Production / speed modifier|Current increase|
 |---|---:|
-|Mills|24%|
+|Mills|29%|
 |Lumber Camps|29%|
-|Quarries|16%|
-|Gold Mines|16%|
-|Building speed|10%|
-|Research speed|25%|
+|Quarries|26%|
+|Gold Mines|21%|
+|Building speed|12%|
+|Research speed|35%|
 
-Building-production modifiers above are refreshed; building-speed and research-speed totals retain their separate last observations after the VIP change. They are not recomputed from individual contributions. These are aggregate modifiers, not new individual research ranks. Do not add research, VIP or ownership-passive contributions again; the panel does not identify their individual sources.
+Building-production, building-speed and research-speed totals above are refreshed. They are not recomputed from individual contributions. These are aggregate modifiers, not new individual research ranks. Do not add research, VIP or ownership-passive contributions again; the panel does not identify their individual sources.
 
 |Speedup category|Saved stock|Minutes|
 |---|---|---:|
@@ -117,7 +112,7 @@ Building-production modifiers above are refreshed; building-speed and research-s
 |Healing|3d 14h 37m|5,197|
 |Forging|2d 21h 20m|4,160|
 
-Repeated rows count once. Stock is unrefreshed after intervening work; do not claim the saved balance remains available for the any new research countdown. Check live stock/timer before acceleration. All category balances are separate; training, healing and forging cannot substitute for construction/research. Receive available help before acceleration. Keep universals for a justified remainder and price all unpaid Gold Mine/Archery Range/Walls steps plus TC 23 and recovery before major building acceleration.
+Repeated rows count once. Stock is unrefreshed after intervening work; do not claim the saved balance remains available for the any new research countdown. Check live stock/timer before acceleration. All category balances are separate; training, healing and forging cannot substitute for construction/research. Receive available help before acceleration. Keep universals for a justified remainder and use matching building speedups on the TC26 prerequisite branch delaying the next useful purchase, with the full route and recovery budget protected. The completed TC25 job needs no acceleration.
 
 ## Villagers and codes
 
@@ -219,17 +214,26 @@ Baldassi is active in the three-Tactician Swordsmen team; Joan is active in the 
 
 ## Power and city-size goals
 
-Current total power **2,803,035**. Component breakdown is unrefreshed and not reconstructed from building or formation power.
+Current total power **4,151,833**. Troop496,911; buildings1,951,504; technology171,144; heroes1,476,274; Castle Facility0; theme56,000. These sum to4,151,833; no growth attribution, troop quantity or new research rank derived.
 
 |City defense statistic|Current value|
 |---|---:|
 |Attack / defense increase when attacking player citadels|0% / 0%|
 |Attack / defense increase when own citadel is attacked|0% / 0%|
-|Wall durability|525,000|
+|Wall durability|675,000|
 |Wall durability recovery per minute|1,000|
 |Guard Tower attack increase|0%|
 
-Wall durability is the account statistic; remaining durability/full condition is unrefreshed. Reinforcement limit is 660,000.
+Wall durability is the account statistic, not remaining condition. Reinforcement limit860,000, Max Troops5 (march count), marching speed increase0%, troop capacity increase26,000 (building/account contribution, not total march size).
+
+|Troop class|Attack increase|Defense increase|Health increase|Siege damage increase|Training capacity|
+|---|---:|---:|---:|---:|---:|
+|Swordsmen|26.5%|19.1%|9%|0%|900|
+|Pikemen|26.5%|27.1%|9%|0%|1,000|
+|Cavalry|20%|20.6%|10%|0%|1,200|
+|Archers|27.5%|26.1%|11%|0%|1,450|
+
+All four class training-speed increases51.5%. Hospital capacity160,000; healing-speed increase32%; Hero XP Bonus0%. These are aggregate Governor panel statistics. Do not add named research/gear/alliance components again, infer precise technology completions, treat Hospital capacity as free room, or treat training capacity as healthy troop stock. Hero XP Bonus0% is not proof hero-specific talent XP effects are absent.
 
 Walls Garrison last selected heroes: Mulan → Josephine → Attila; their current hero levels are 57 each. Flying Swallow displayed, Save grey. The selected trio is visible, but no new save action is inferred. The interface states garrisoned heroes can still be deployed on expedition. Its current safety message is not proof of a shield, permanent safety or immunity to future attacks. Current Walls 21 is directly confirmed; saved durability and defense modifiers are unrefreshed after the upgrade and do not establish current damage state.
 
@@ -237,16 +241,16 @@ City Size objective panel is not reopened. Older Island objective counters are s
 
 ## Hero roster
 
-37 confirmed owned heroes: fifteen active across the five permanent teams, twenty-one level-1 reserves and developed reserve Wu Wei. Main trio57, nine secondary heroes46, fifth trio47. All have last-observed cap110. The twenty-one unlevelled reserves retain XP0/500, capacity400 and skills1/1/locked/locked. Shared skill points1.31M, rounded and counted once. Names follow established mappings; red dots and partial star progress do not prove spendable points or complete ranks. Baldassi’s and Joan’s placements are user-confirmed complete; current targets and deployment status remain unrefreshed.
+37 confirmed owned heroes: fifteen active across the five permanent teams, twenty-one level-1 reserves and developed reserve Wu Wei. Main trio57, nine secondary heroes46, fifth trio47. All have last-observed cap110. The twenty-one unlevelled reserves retain XP0/500, capacity400 and skills1/1/locked/locked. Shared skill points1.32M, rounded and counted once. Names follow established mappings; red dots and partial star progress do not prove spendable points or complete ranks. Baldassi’s and Joan’s placements are user-confirmed complete; current targets and deployment status remain unrefreshed.
 
 |Hero|Rarity|Level|Full stars|Skills|Troops / school|
 |---|---|---|---:|---|---|
 |Hua Mulan|Legendary|57|2; further partial progress unquantified|20 / 15 / 10 / 10|Archer Warrior|
 |Rani Durgavati|Legendary|46|0; further partial progress unquantified|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
 |Attila the Hun|Legendary|57|0; further partial progress unquantified|20 / 10 / 10 / 10|Archer/Cavalry Warrior|
-|Josephine|Legendary|57|4; further partial progress unquantified|20 / 10 / 10 / 10|Sword/Archer Warrior|
+|Josephine|Legendary|57|3; Rank IV incomplete|20 / 10 / 10 / 10|Sword/Archer Warrior|
 |Joan of Arc|Legendary|47|3; further partial progress unquantified|20 / 10 / 10 / 10|Pike Warrior|
-|Darius the Great|Legendary|46|3; further partial progress unquantified|20 / 10 / 10 / 10|Pike/Cavalry Warrior|
+|Darius the Great|Legendary|46|2; Rank III incomplete|20 / 10 / 10 / 10|Pike/Cavalry Warrior|
 |Cleopatra VII|Legendary|46|1; further partial progress unquantified|20 / 10 / 10 / 10|Cavalry/Sword Tactician|
 |Narses|Epic|46|2; further partial progress unquantified|20 / 10 / 10 / 10|Cavalry Warrior|
 |Nino|Epic|46|1; further partial progress unquantified|20 / 10 / 10 / 10|Sword Tactician|
@@ -303,9 +307,9 @@ Individual capacity is not complete march capacity. Current editors do not estab
 
 ## Mulan and Attila — mapped talents
 
-Current hero levels, XP, skills and equipment are in the roster and active hero details. The following talent allocations are last separate observations, not reconfirmed by a talent-menu badge. Current spendable points and connected new nodes are unshown.
+Current hero levels, XP, skills and equipment are in the roster and active hero details. Mulan’s visible connected allocation is refreshed below; Attila’s separately mapped allocation retains its own last observation. Unknown node identities remain unnamed.
 
-User identifies this tree as Mulan’s. Military Tactics Mastery and Intrepid Warrior are both1/1 activated. Intrepid's requirements show hero40/30 and talent points spent11/5. Blue-star talent balance0; the offered next normal-attack and XP ranks each cost1. No point earning formula, total available lifetime points, automatic next-level point or reset price is inferred.
+Mulan has Military Tactics Mastery, Intrepid Warrior and Strength in Numbers each1/1 activated. Current blue-star talent balance0. Earlier tooltip mapping identifies the connected Normal Attack Damage node; it remains1/2. Field Battle XP at Mastery’s right is now2/2. The newly visible neighbors have no open tooltips; do not assign their names from icons. No point-earning formula, automatic next-level point or reset price inferred.
 
 |Node / location|Observed allocation|Displayed effect / scope|
 |---|---|---|
@@ -314,31 +318,22 @@ User identifies this tree as Mulan’s. Military Tactics Mastery and Intrepid Wa
 |Normal Attack Damage, upper-left arc of Mastery|Activated; numeric rank unshown|Hero normal-attack damage+3%.|
 |Skill Damage, top arc of Mastery|Activated; numeric rank unshown|Hero skill damage+1.5%.|
 |Hero Damage, upper-right arc of Mastery|2/2 activated|Tooltip displays hero damage+1.2%; do not double the displayed figure solely because rank is2/2.|
-|Field Battle XP, right of Mastery|1/2; Activate offers next rank, cost1|Offered effect: troop XP from world tribe attacks+5%; active total and stacking across heroes not independently shown.|
+|Field Battle XP, right of Mastery|2/2 activated|Earlier tooltip: troop XP from world tribe attacks+5%; do not multiply by rank or add an unverified team total.|
 |Normal Attack Damage, lower-left connector between Mastery and Intrepid|1/2; Activate offers next rank, cost1|Offered hero normal-attack damage+3%; distinguish from the already-activated upper-left node.|
 |Skill Damage, left along that lower connector|Activated; numeric rank unshown|Hero skill damage+1.5%; separate from top-arc Skill Damage.|
 |Hero Damage, immediately left of Intrepid|Activated; numeric rank unshown|Hero damage+1.2%; separate from upper-right Hero Damage.|
 |Intrepid Warrior, central lower keystone|1/1 activated|Troop Might damage+4.5%.|
 
-Visible unallocated neighbors around Intrepid include the upper-right, right and lower-left/lower-right2-rank nodes; their names remain unknown without corresponding tooltips. Repeated names at different positions are separate nodes, not duplicate captures to merge. Selected gold outline is not proof of a completed next rank; Activated/Reset versus Activate establishes the state. Do not sum normal/skill/hero/troop damage lines into a single guaranteed damage multiplier.
+Intrepid’s upper-right connector is1/2 and lower-left connector toward Strength in Numbers is1/2; corresponding lower-right connector is1/2. Strength in Numbers is1/1; its left/right branch nodes show0/2, as do the farther left/right nodes. Unopened identities and requirements remain unconfirmed. Repeated names at different positions are separate nodes, not duplicate captures to merge. Selected gold outline is not proof of a completed next rank; Activated/Reset versus Activate establishes the state. Do not sum normal/skill/hero/troop damage lines into a single guaranteed damage multiplier.
 
-Keep this offense route and both keystones. When another point is actually available, the lower-left Normal Attack Damage1/2→2/2 is a concrete damage-oriented option; compare the next connected milestone before filling every optional node. Field Battle XP's next rank is an alternative for frequent tribe farming, not an Island damage upgrade. No reset or premium point purchase recommended. The unseen continuation and exact next keystone route remain unrecorded.
+Keep this offense route and both keystones. When another point is actually available, the lower-left Normal Attack Damage1/2→2/2 is a concrete damage-oriented option; compare the next connected milestone before filling every optional node. Field Battle XP is complete and needs no further rank. Strength in Numbers is already active; inspect connected continuation before allocating a future point. No reset or premium point purchase recommended.
 
 
-Attila’s Military Tactics Mastery and Intrepid Warrior are both 1/1 and activated. Mastery changes the activated specialty attribute bonus and each additional same-specialty contribution from 5% to 10%; hero-level requirement shows 40/20. Intrepid Warrior displays troop Might damage +4.5%, hero level 40/30 and talent points spent 11/5. Blue-star talent balance is 0, separate from shared skill points. Do not infer a point-per-level formula or sum duplicate Intrepid effects across the trio.
+### Attila’s mapped support talents
 
-|Location|Confirmed talent|State|Displayed effect|
-|---|---|---|---|
-|Mastery ring, left|Commander Normal Attack Damage|Activated; rank unshown|Commander normal-attack damage +1.5%.|
-|Mastery ring, upper-left|Commander Skill Damage|Activated; rank unshown|Commander skill damage +0.75%.|
-|Mastery ring, top|Commander Normal Attack Damage|Activated; rank unshown|Commander normal-attack damage +1.5%; distinct from left node.|
-|Mastery ring, upper-right|Commander’s Damage|2/2; activated|Commander damage +0.6% displayed; do not multiply by rank.|
-|Mastery ring, right|Field Battle XP|2/2; activated|Troop XP from world tribes +5% displayed; do not multiply by rank.|
-|Intrepid ring, left|Commander’s Damage|Activated; rank unshown|Commander damage +0.6%; distinct from upper-right Mastery-ring node.|
-|Intrepid ring, right|Damage Reduction|Activated; rank unshown|Troop damage taken reduced by 0.4%.|
+Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are1/1 active; current talent points0. Previously mapped Mastery upper-right Commander’s Damage and right Field Battle XP are2/2. Intrepid upper-left/upper-right connectors now1/2, lower-left/lower-right toward Strength also1/2. Strength right branch1/2, far-right0/2; left/far-left0/2. Unopened new node names remain unknown. Prior mapped commander-targeted effects support Mulan without activating Nomadic Strength; exact effect sums and duplicate Intrepid stacking are not inferred.
 
-Commander-targeted talents benefit Mulan while Attila supports; they do not activate his own commander skill or raise Annihilator’s activation chance. Intrepid upper-left, upper-right, lower-left and lower-right nodes show 0/2 but their names, effects and prices remain unopened. The lower continuation is not mapped. Keep the active route without a reset. Both named 2/2 nodes are complete: do not prescribe another point there. Before the next talent purchase, inspect the connected 0/2 branch tooltips and compare a commander-damage or troop-survival benefit with the next reachable milestone. No exact next click is established.
-
+Keep the route and completed keystones. No further point in completed Commander’s Damage/Field Battle XP, no reset. When a point becomes available, read the next connected unfinished branch’s actual commander-damage or troop-survival effect; no exact new node name assigned from art.
 
 ## PvE progression and defense selection
 
@@ -351,7 +346,7 @@ Bloodnight displays wood 1K/h and food 1K/h within its own interface. Its stage 
 
 ## Rani’s current setup
 
-Rani Durgavati: level 46/110, XP 46/222,500, individual capacity 9,400; 0 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Blade of Gondwana 20; Warrior Queen 10; Sunder 10; Armor Piercer 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Rani Durgavati: level 46/110, XP 46/222,500, individual capacity 9,400; 0 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Blade of Gondwana 20; Warrior Queen 10; Sunder 10; Armor Piercer 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -361,30 +356,25 @@ Military Tactics Mastery 1/1 active; specialty attribute contributions increase 
 
 ## Josephine’s current setup
 
-Josephine: level 57/110, XP 110/324,500, individual capacity 11,600; 4 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Steel Rose 20; Warcry 10; Sunder 10; Infuriation 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare head, hands and chest level 1; Legendary boots level 1. Ring level 1 equipped; purple-background mount card visible, exact ring/mount identities unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Josephine: last hero overview level 57/110, XP 110/324,500, capacity 11,600. Rank I–III complete; Rank IV incomplete. Current skills: Steel Rose20, Warcry10, slot1 Sunder10, slot2 Infuriation10. Shared skill points1.32M rounded, one account pool. Warcry is Secondary Strike25%, after-normal Might damage plus troop recovery; next10→11 costs790 skill points. Its damage and recovery use Might. Sunder/Infuriation are Secondary Strike20%, respectively Might damage plus rout damage for3s, and Might damage plus wearer Might for3s. Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack are locked in the current pool. Custom-skill advancement decorations do not establish a paid next Advance or hero-star rank.
 
-Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
+Steel Rose20 costs200 Rage. Hero60 automatically upgrades it20→25, but it is a commander skill and stays inactive while Josephine is second behind Mulan. Earned XP still improves her attributes/capacity and reachable talents. Next partial hero advancement offers Might+4 for50 Josephine Medals; stock4, shortage46 for this quoted step only. Rank IV’s troop damage-taken reduction2.5% remains locked. Do not credit it active or infer the entire remaining rank bill from one quote.
 
-Last mapped talents, unrefreshed: current spendable points are unknown.
+Confirmed equipped Archer gear: Buckskin Hat Rare1, Hunter Gauntlets Rare1, Grizzly Chest Armor Rare1, Dawnbreak Boots Legendary1; zero completed advancement stars. Head/chest currently defense1% each; hands attack1%; boots attack2.2%. Rare head/chest health/capacity, Rare hands damage/siege elimination, and all four additional Legendary boots lines remain locked. Rare sockets10/20/40; boots10/30/60, all locked. No active gems. Socket family names, kit/advancement bills and Blacksmith18 completion remain unconfirmed. Keep all four matching pieces; Archer attack is not automatically a Warcry recovery multiplier.
 
-Military Tactics Mastery and Intrepid Warrior are both 1/1 and active. Mastery changes the activated unit-specialty attribute bonus and each additional same-specialty contribution from 5% to 10%; this is not a direct damage multiplier. Intrepid Warrior gives the troop +4.5% Might damage. Its requirements show hero level 40/30 and talent points spent 11/5. Displayed blue-star talent balance is 0, separate from shared skill points.
+Ring of Violet Rare1 is equipped: troop Defense1%, Health0.5%, Hands of Industry100% activation, gathering speed magnitude unopened. Next1→2 gives Defense1.2%/Health0.6%, costing10 Copper Sand from a shared stock15. This is the same pool used by Tulip, not a second stock. Both one-step purchases cannot be funded together from15. No ring upgrade/transfer executed. Violet has some combat base stats but its special effect is for gathering; keep until a useful replacement is ready. Recommended later permanent change: Clover on Josephine and this owned Violet on Thanius at a normal editing opportunity. No forced recall, borrowing or repeated trip/battle swaps; no duplicate Violet purchase.
 
-|Location|Confirmed talent|State|Displayed effect|
-|---|---|---|---|
-|Mastery ring, left|Commander Normal Attack Damage|Activated; rank unshown|Commander normal-attack damage +1.5%.|
-|Mastery ring, upper-left|Commander Skill Damage|Activated; rank unshown|Commander skill damage +0.75%.|
-|Mastery ring, top|Commander’s Damage|1/2; next activation costs 1|Commander damage +0.6% displayed; current total versus next-rank increment is unconfirmed.|
-|Mastery ring, upper-right|Siege Increase|Activated; rank unshown|Josephine’s Siege +3.|
-|Mastery ring, right|Field Battle XP|2/2; activated|Troop XP from attacking world tribes +5%; do not multiply the tooltip by two.|
-|Intrepid ring, left|Commander’s Damage|Activated; rank unshown|Commander damage +0.6%; distinct from the top Mastery-ring node.|
-|Intrepid ring, lower-left|Commander Skill Damage|1/2; next activation costs 1|Commander skill damage +0.75% displayed; next-rank increment unconfirmed.|
-|Intrepid ring, right|Damage Reduction|Activated; rank unshown|Troop damage taken reduced by 0.4%.|
+Shiny Heirloom is mounted: purple/Destrier-family, Docile temperament, Armor5.1 and Siege8.9, explicitly No Traits. No Might or healing trait. It supplies defensive/siege attributes rather than Warcry scaling. Keep until a useful genuine spare with Might plus Renewal or Lifesaver is available; do not consume an assigned mount or chase a color. Mount list counter27 does not establish spare-parent stock. Adornment identity/unlock and Insight remain unknown.
 
-Continue leveling in the stable main trio and preserve her combat talents. Default next available talent point: complete the top Mastery-ring Commander’s Damage from 1/2 to 2/2 for its broader commander-damage scope, checking the current tooltip before buying; this is an editorial preference, not a proven optimal damage ranking. Then inspect the connected continuation before filling every small node. Lower-left Commander Skill Damage is the focused skill-damage alternative. Field Battle XP is already complete; no reset is needed. Next practical skill candidate remains one ordinary Infuriation rank, reading the current quote and comparing its Might/damage benefit with Warcry. XP remains separate from building and skill-material budgets.
+### Josephine’s current mapped support talents
+
+Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are1/1 active. Current talent balance0. Previously mapped top Mastery-ring Commander’s Damage remains1/2; Field Battle XP at the right is2/2. The lower-left Commander Skill Damage connector remains1/2; upper-right and lower-right connectors around Intrepid also show1/2 but remain unnamed without tooltips. Strength’s side branch counters0/2. Prior name/position mappings are retained; no new node identity inferred from art.
+
+Commander-targeted damage talents support Mulan from Josephine’s second slot without activating Steel Rose. Keep the tree. When a point becomes available, the known top Commander’s Damage1/2→2/2 is the broader damage candidate; inspect the offered gain and connected alternatives. Strength in Numbers and Field Battle XP need no repeat activation. No reset or premium point purchase.
 
 ## Nino’s gathering setup
 
-Nino: level 46/110, XP 339/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Intrepidity 20; Combo Strike 10; Rapid Gathering 10; Surprise Attack 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head, hands and chest level 1; Rare boots level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Nino: level 46/110, XP 339/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Intrepidity 20; Combo Strike 10; Rapid Gathering 10; Surprise Attack 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head, hands and chest level 1; Rare boots level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -394,7 +384,7 @@ Military Tactics Mastery 1/1 and left Gathering Speed 2/2 are active. Mastery sp
 
 ## Cleopatra’s gathering setup
 
-Cleopatra VII: level 46/110, XP 339/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Fatal Allure 20; Mesmerization 10; Efficient Harvest 10; Sowing Discord 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Legendary pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Cleopatra VII: level 46/110, XP 339/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Fatal Allure 20; Mesmerization 10; Efficient Harvest 10; Sowing Discord 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Legendary pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -404,7 +394,7 @@ Military Tactics Mastery is 1/1 active, requirement level 25/20; specialty attri
 
 ## Narses’s gathering setup
 
-Narses: level 46/110, XP 77/222,500, individual capacity 9,400; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Rampage 20; Relentless Pursuit 10; Rapid Gathering 10; Double Strike 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Narses: level 46/110, XP 77/222,500, individual capacity 9,400; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Rampage 20; Relentless Pursuit 10; Rapid Gathering 10; Double Strike 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -414,17 +404,21 @@ Military Tactics Mastery is 1/1 activated, requirement hero level 25/20; special
 
 ## Darius’s gathering setup
 
-Darius the Great: level 46/110, XP 77/222,500, individual capacity 9,400; 3 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Ironclad Blitz 20; Conquest 10; Efficient Harvest 10; Sunder 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head level 1; Legendary hands and chest level 1; Rare boots level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Darius the Great: last overview level46/110, XP77/222,500, individual capacity9,400. Two complete ranks; Rank III incomplete. Specific medals10/36 for the next partial Might+3 step, deficit26 for that step only; full remaining Rank III bill unknown. Rank III’s additional10 Conquest attributes remain locked. Do not describe him as three complete stars or budget36 as the entire rank.
 
-Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
+Skills: Ironclad Blitz20, Conquest10, slot1 Efficient Harvest10, slot2 Sunder10. Shared skill points1.32M counted once. Ironclad Blitz is the active commander skill here, Rage200, seven Might-damage instances; hero60 automatically raises commander20→25. Conquest is Passive with100% header activation, all-attribute increase and a separate chance to ignore enemy defense after damage. Current attribute amount, inner piercing chance/ignore amount and exact10→11 gain are unshown; next ordinary11 quotes790 skill points. No guaranteed piercing or passive damage proc is inferred. Efficient Harvest has100% activation and improves gathering speed; current numerical magnitude and next Advance bill unopened. Sunder is20% Secondary Strike after normal attacks, initial Might damage plus rout Might damage each second for3s. Both custom slots display four gold advancement pips. Supplies Transportation, Spirited Pursuit, Roar of Victory and Weak Spot Attack are locked; no switch/acquisition inferred.
 
-Last mapped talents, unrefreshed: current spendable points are unknown.
+Talents: current spendable points0. Military Tactics Mastery and Intrepid Warrior each1/1 active. Mastery immediately-left Gathering Speed retains the prior tooltip mapping and is1/2; immediately-right2/2, name unopened. Intrepid upper-left branch is connected with far-left rectangle0/2; upper-right connected with outward rectangle0/2. Lower-right outward rectangle1/2; other new small-node names unopened. No Strength in Numbers activation shown. Preserve the route; Gathering Speed1/2→2/2 is a future-point candidate after reading its offered gain, not an immediate spend or reset.
 
-Military Tactics Mastery is 1/1 activated, hero level 25/20; specialty attribute contributions change from 5% to 10%, not a direct damage multiplier. Immediately-left Gathering Speed is 1/2, next activation costs 1, tooltip displays +5%; current total versus next-rank increment is unconfirmed. Upper-left Might Increase is activated and displays own Might +3; rank unshown. Immediately-right and two lower branch nodes are 0/2 and unnamed; lower central keystone is locked with identity unconfirmed. Blue talent balance is 0. Default next available point: Gathering Speed 1/2 → 2/2 after checking the offered gain. Preserve the economy route for concurrent gathering/Island; no reset.
+Gear: Lion Helmet Epic1/60, Cavalry defense1.5%; Contract of Light Legendary1/80, Cavalry attack2.2%; Omniscience Legendary1/80, Cavalry defense2.2%; Furry Boots Rare1/40, Cavalry attack1%. All0 complete advancement stars; additional attribute lines locked. Head/chest locked lines include health/capacity/counter reduction; chest also Cavalry damage reduction. Hands locked lines include Cavalry damage/siege elimination/countered-unit damage/all heroes’ skill damage; boots damage/elimination. No locked effect is active. Epic/Rare socket gates10/20/40; Legendary10/30/60; no active gems or named gem family. Kit, Advance and material costs unopened. Ring slot retains last separately observed empty status, not reopened here. Blacksmith18 completion remains separately unconfirmed.
+
+Mounted Cirrus Steed: purple, Protective temperament, Might7.8/Siege6.7, explicitly No Traits. Keep it; Might supports his actual damaging channels, Siege is a separate siege attribute, Protective is not an active defensive trait. Compare only genuine spare Might/economy or applicable damage/defense improvements later; no borrowing or forced recall. Mount counter27 is repeated list scope, not27 spares. No adornment, breeding or item transaction established.
+
+Keep Darius → Narses → Diao Chan intact with Advanced Cavalry, Efficient Harvest and the existing gathering route. Continue useful earned XP. For recurring combat needs compare one Conquest level’s actual benefit with the main-team skill priority; do not replace assigned matching gear or buy passive-damage bonuses for Conquest.
 
 ## VIP policy
 
-VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Current purchase currency is 56,675; preserving 6,000 leaves 50,675 above reserve. At the last observed 1:1 rate, full VIP 8 plus reserve requires 81,000, a further 24,325 assuming no free XP or other spending. Current full/Max quotes are unrefreshed; the older partial selection is not the new Max. No purchase or VIP 8 completion inferred. Keep saving and collect free VIP progress.
+VIP 7 is current; last direct XP panel is 90,000/165,000, a 75,000 XP gap. Current purchase currency is 30,310; preserving 6,000 leaves 24,310 above reserve. At the last observed 1:1 rate, full VIP 8 plus reserve requires 81,000, a further 50,690 assuming no free XP or other spending. Current full/Max quotes are unrefreshed; the older partial selection is not the new Max. No purchase or VIP 8 completion inferred. Keep saving and collect free VIP progress.
 
 ## Five-march development policy
 
@@ -432,7 +426,7 @@ Keep all five permanent teams intact. The main trio is level 57, the other estab
 
 ## King Derrick’s current setup
 
-King Derrick: level 46/110, XP 146/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Defensive Slungshot 20; Grace and Blessings 10; Efficient Harvest 10; Sunder 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+King Derrick: level 46/110, XP 146/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Defensive Slungshot 20; Grace and Blessings 10; Efficient Harvest 10; Sunder 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -442,43 +436,29 @@ Military Tactics Mastery 1/1 active; specialty attribute contributions increase 
 
 ## Additional gathering candidates
 
-Kaso: level 46/110, XP 146/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Warcry of Glory 20; Tempered Blade 10; Rapid Gathering 10; Double Strike 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Kaso: level 46/110, XP 146/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Warcry of Glory 20; Tempered Blade 10; Rapid Gathering 10; Double Strike 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
-Léo: level 47/110, XP and individual capacity unrefreshed after leveling; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Seasoned Warrior 20; Perseverance 10; Rapid Gathering 11; slot 2 level 1 (Rest and Recover mapping provisional). Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare straw head level 1; Epic hands level 1; chest and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Léo: level 47/110, XP and individual capacity unrefreshed after leveling; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Seasoned Warrior 20; Perseverance 10; Rapid Gathering 11; slot 2 level 1 (Rest and Recover mapping provisional). Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare straw head level 1; Epic hands level 1; chest and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
-Thanius: level 47/110, XP and individual capacity unrefreshed after leveling; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Undefeated Array 20; Intimidation 10; Rapid Gathering 11; slot 2 level 1 (Mighty Strike mapping provisional). Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare head, hands and chest level 1; boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Thanius: level 47/110, XP and individual capacity unrefreshed after leveling; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Undefeated Array 20; Intimidation 10; Rapid Gathering 11; slot 2 level 1 (Mighty Strike mapping provisional). Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare head, hands and chest level 1; boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep all five permanent teams productive; no new reserve unlock project or forced recall is required.
 
 ## Current alliance operation
 
-Leadership announced Trojan Horse on December 13, 2026 at 13:00 server time; server UTC offset/local conversion unknown. A level 3 target/area is planned for December 13 with no location or hour supplied. Expansion toward level 5 City of Wyvern (1418,303) is planned over roughly two days, estimated four flags. Wyvern attack is tentatively December 15 or 16; no hour or troop minimum confirmed. Crossing attack is planned once it opens; opening time unshown. No event attendance, flag construction, territory capture, opening or march deployment inferred. Follow current mail/markers and the assigned role.
+SilverPhoenix’s current operation, event schedule, territory targets and assigned role are unrefreshed. Follow its present mail/markers; former alliance calls are not current commitments. No attendance, capture or deployment inferred.
 
 ## Current alliance technology priority
 
-Alliance chat reports the initial level-1 research pass complete and all four resource types unlocked. Current funding target is Purification Mission, still being unlocked; a return to Military afterward is tentative. The shared member panel shows the skill’s conditional attack/defense bonus preview and 30-minute duration discussed in chat, not an active permanent account buff. Donation attempts are 1/20 with 00:07:15 refill displayed; rewards and exact current alliance technology progress are unrefreshed. Use resource donations; no premium spending, research completion or activation inferred.
+SilverPhoenix’s current marked technology, donation rules and personal contribution currency are unrefreshed. Follow its current marker/mail and make affordable resource donations. Do not carry over the former alliance’s Purification Mission priority or its saved donation counter as current data.
 
 ## Alliance standing and overview
 
-Dalkyel is a Core Ally (Officials), rank IV, with 1.29M rounded Contributions and current Governor power recorded above. The current City Position is Legion Leader, displaying PvP Loss Prevention +5%; duration, application formula and current combat effect are unshown. This is not a shield or a confirmed reduction to all wounds. These contributions are not an Empire Coin balance, Alliance Coin balance, Merits or a verified Honor score. No promotion time or automatic promotion threshold is established.
-
-MajorLeague’s roster shows 4/50 online. Core Allies (Officials) shows 3/8; visible members are LordXenz, LazyKiD and Dalkyel. Elite 5, Senior 11 and Common 30 are shown; 8 is the Core subgroup capacity, not alliance capacity. Leader remains Ponylover69. Personal rankings identify current region North Kingsland; prior alliance-region label Kyuno is not a current personal region. Land Power and membership cap remain unrefreshed. Officer permissions, promotion time, duties and automatic contribution thresholds are unshown.
-
-Personal power ranking: overall 84, North Kingsland 4, power 2,803,035. Personal Merits: 510, North Kingsland 5; overall shown as “--”, not a numerical rank. Rankings do not establish a battle requirement or justify spending for position. No new event attendance or territory capture is inferred.
-
-|City position|Occupant|Displayed effect|
-|---|---|---|
-|Legion Leader|Dalkyel|PvP Loss Prevention +5%|
-|Financial Officer|Ponylover69|Building Speed +2.5%; Research Speed +2.5%|
-|City Administrator|LordXenz|Troop Attack/Defense/Health +2.5% each|
-|Logistics Officer|LazyKiD|Troop Attack/Defense/Health +1.25% each|
-|Instructor|RAGAPOP|Training Speed +5%|
-
-These are the position cards’ named effects, not five simultaneously active personal buffs. No officer reassignment, tenure, city identity, alliance-wide scope or stacking formula is inferred. Keep these distinct from alliance rank, Contributions, Merits and protection items.
+Current alliance [FRE] SilverPhoenix. Leader, roster size, rank/permissions, contributions, city position and territory are unrefreshed. No transfer date, reason, appointment, loss of title or inherited buff is inferred. Current Merits510; personal rankings unrefreshed. Former MajorLeague calls, officeholders and member counts are not current SilverPhoenix instructions. Use current mail and markers; no communication or deployment performed.
 
 ## Diao Chan — owned gathering support
 
-Diao Chan: level 46/110, XP 77/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Graceful Steps 20; Unit Charge 10; Rapid Gathering 10; Efficient Harvest 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Diao Chan: level 46/110, XP 77/222,500, individual capacity 9,400; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Graceful Steps 20; Unit Charge 10; Rapid Gathering 10; Efficient Harvest 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -501,20 +481,28 @@ Mastery immediately-right 0/2 remains unnamed. Strategic Preparation upper-left,
 
 ## Mulan — equipped Archer gear
 
-Hua Mulan: level 57/110, XP 410/324,500, individual capacity 11,600; 2 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Flying Swallow 20; Starchaser 15; Armor Piercer 10; Infuriation 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head level 2 (retained Eagle Eye identity); Epic hands and chest level 1; Legendary boots level 1. Ring level 3 equipped; gold-background mount card visible, exact ring/mount identities unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Hua Mulan: last hero overview level 57/110, XP 410/324,500, capacity 11,600; two complete stars and incomplete Rank III. Current skills: Flying Swallow 20; Starchaser 15; slot 1 Armor Piercer 10; slot 2 Infuriation 10. Starchaser is Secondary Strike, activation 20%, with a separate 50% conditional three-hit chance; next ordinary level 15→16 costs 1,450 shared skill points. Shared pool 1.32M rounded, counted once. Flying Swallow costs 250 Rage; hero level 60 automatically upgrades its commander skill 20→25. Act of Mercy, Weak Spot Attack, Double Attack and Furious Charge appear locked in the current pool. Do not assume hero level alone has acquired them. Custom-skill Advance marks and prices remain separate from ordinary levels.
 
-Keep the equipped Epic/Legendary coverage. Inspect the exact names, active class/effect lines, next enhancement and sockets before choosing a new item. Do not continue the superseded Rare hands/chest/boots shopping plan.
+Rank I and II are complete; Rank III remains locked/in progress. The next partial advancement offers Might +3 and costs 16 Hua Mulan Medals; specific stock is 0. That quote is one partial step, not the full remaining Rank III cost. Completed Rank III grants Starchaser activation +6 percentage points; ownership-based building speed is present in her signature text, with the Rank III continuation partly obscured. No new medal purchase, rank completion or city-wide bonus total inferred.
+
+Equipment is confirmed: Eagle Eye Forehead Protector Epic2, Skyshatter Gauntlets Epic1, Falcon Armor Epic1, Dawnbreak Boots Legendary1. All four have Archer icons and no complete advancement stars; further lines remain locked. Current active bonuses: head Archer defense1.65%, hands attack1.5%, chest defense1.5%, boots attack2.2%. Epic socket gates10/20/40; Legendary boots10/30/60. No active gems; socket families and enhancement/advancement prices unopened. Blacksmith18 completion remains unconfirmed.
+
+Ring of Tulip Rare3 is equipped. Troop Attack/Defense each1.4%; next level4 previews1.6% each. Mighty Strike has25% activation and deals Might damage; ring damage coefficient not exposed. Copper Sand15 owned /10 required for this one upgrade. No upgrade executed; total level3→10 cost unconfirmed. Josephine’s ring is Violet1; see her current setup.
+
+Mounted Thundercloud: gold quality, Warbred temperament, Armor+16, Siege+13.2; one displayed trait Phalanx Breaker, turn-based skill Might damage+4.4% to rider. No Might attribute. Listed mount counter27 is not a count of available spare parents. The bottom adornment control does not establish an equipped named adornment, Insight level or unlock. Keep this mount until a useful permanent spare with Might and Gallant/Fierce or broad applicable damage is available; preserve all other teams’ assignments. No breeding transaction or guaranteed damage improvement from color alone.
+
+Keep all four matching items and Tulip. First damage enhancement candidate is Dawnbreak Boots; compare the next kit bill with Skyshatter before paying. Defense alternative is Eagle Eye. Socket-only spending waits for Blacksmith18 and a compatible gem. No new full-set forge or paid ring replacement.
 
 ## Building-chain planning gaps
 
-TC 22 complete. TC 23 route: finish paid Range 20, then Gold Mine/Range 21 → 22; Walls 22 gate is satisfied. University is researching Stone Gathering 1’s final rank. Current march editor selections are refreshed; deployment is unrefreshed. Archer Defense 1 is complete.
+TC25 and University24 are complete; TC26 is blocked by Watch Tower25 and Walls25. Earlier city requirements are satisfied, including the Mine/Range21–22 route. University research retains its separate last observation of Stone Gathering 1’s final rank; its completion is unrefreshed. Current march editor selections are refreshed; deployment is unrefreshed. Archer Defense 1 is complete.
 ## Earned hero XP allocation
 
 Main trio 57, other established teams 46, fifth team 47. Review the now-reachable level-56 pools and continue useful main-team XP and targeted secondary growth; no blanket cap or city-resource XP hold. Fifth gathering setup is complete.
 
 ## Joan of Arc’s current setup
 
-Joan of Arc: level 47/110, XP 7,939/230,500, individual capacity 9,600; 3 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Will of Steel 20; Victory Banner 10; Vigilance 10; Mettle 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head level 1; Legendary hands and chest level 1; Rare boots level 1. Current team uses matching Pikemen; exact item effects remain unopened. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Joan of Arc: level 47/110, XP 7,939/230,500, individual capacity 9,600; 3 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Will of Steel 20; Victory Banner 10; Vigilance 10; Mettle 10. Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Epic head level 1; Legendary hands and chest level 1; Rare boots level 1. Current team uses matching Pikemen; exact item effects remain unopened. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -528,7 +516,7 @@ Gao Meng is an unused level 1/110 Sword Warrior, XP 0/500, capacity 400. Shield 
 
 ## Wu Wei — developed reserve
 
-Wu Wei: level 40/110, XP 400/174,500, individual capacity 8,200; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Wide Arc 20; Tit for Tat 10; Mighty Strike 10; slot 2 level 1 (Double Strike mapping provisional). Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare hands and chest level 1; head and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Wu Wei: level 40/110, XP 400/174,500, individual capacity 8,200; 1 completed star, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Wide Arc 20; Tit for Tat 10; Mighty Strike 10; slot 2 level 1 (Double Strike mapping provisional). Shared skill points 1.32M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare hands and chest level 1; head and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
 
 Keep the established formation and equipped gathering/combat skills. Inspect actual next gains before new skill, medal or gear spending.
 
@@ -594,12 +582,12 @@ Reserve attribute overview values are recorded below without adding green parent
 
 ## Current strategic objective
 
-TC 22, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Joan Pikemen team productive with Rapid Gathering equipped, finish paid Stone Gathering 1, and price the remaining Mine/Range 21–22 route toward TC 23 while preserving recovery. Range 20, Blacksmith 18, Embassy 19 and four Advanced training jobs are paid/running; the occupied forge output is unidentified. Five permanent teams have refreshed editor selections; current deployment is unrefreshed. Main heroes are 57, other established heroes 46 and fifth heroes 47; Island defeat is confirmed for the supplied Cleopatra/Nino/Joan report, exact stage unshown; no new clear is confirmed.
+TC 25, University 24, all four Advanced tiers and Deployable Troops 2 are complete; the fifth slot is unlocked. Keep the confirmed Léo/Thanius/Joan Pikemen team productive with Rapid Gathering equipped, finish paid Stone Gathering 1, and build Watch Tower17–25 plus Tavern25 → Walls25 for TC26 while preserving recovery. Blacksmith18 and four Advanced training jobs retain separate paid observations with completion unrefreshed; the occupied forge output is unidentified. Five permanent teams have refreshed editor selections; current deployment is unrefreshed. Main heroes are 57, other established heroes 46 and fifth heroes 47; Island defeat is confirmed for the supplied Cleopatra/Nino/Joan report, exact stage unshown; no new clear is confirmed.
 
 
 ## Season planning status
 
-User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 22 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is occupied by Stone Gathering 1 rank 5.
+User reports no season notice is shown yet. Empire #499’s current named season, next season/start date, settlement rules and upcoming system eligibility remain unconfirmed. Hero ownership, TC 25 and Glorious Age do not identify a seasonal transition. No merge, reset, free relocation/shield, new hero availability, Season Orders, Stormlands or Chaos Rift entry is inferred. Maintain useful permanent city/Archer growth and prepare recovery while awaiting the actual notice. Current research ranks remain those in the Economy/Military sections; the future queue is a recommendation; Advanced Archers is complete and Health 1 and Research Speed 1 are complete; both early speed researches are complete and Gold Gathering 1 is rank 4 and all four Advanced unlocks and Deployable Troops 2 are complete; University queue is occupied by Stone Gathering 1 rank 5.
 
 
 ## Luki — owned unlevelled reserve
@@ -620,7 +608,7 @@ Five gem types, **seven individual gems**, counted once across repeated vault pa
 |Heroes’ All Attributes, gray|1|Hero’s all attributes +0.45, flat|Hands / boots|
 |Heroes’ Siege, gray|1|Hero’s siege +0.9, flat|Hands / boots|
 
-These are inventory effects, not active account bonuses. No inlay/fusion executed or removal fee established; fusion inputs/output/cost remain unopened. Gear levels and sockets are not refreshed. Mulan’s Epic Eagle Eye remains last observed at 1/60; other main pieces retain their separate last observations.
+These are inventory effects, not active account bonuses. No inlay/fusion executed or removal fee established; fusion inputs/output/cost remain unopened. Mulan’s Eagle Eye is2/60 with sockets still locked; other gem inventory effects remain separate from active inlays.
 
 After Blacksmith 18, default defense allocation remains Mulan’s Eagle Eye and healing remains Josephine’s Grizzly Chest Armor, subject to actual sockets and cost. Attack gems remain for useful Strategy sockets on matching main-team helmets. The new all-attributes gem is an alternative useful Hero-socket project on Mulan’s currently equipped Epic hands or Legendary boots, after identifying their socket families; inspect the first socket and enhancement quote, compare with the defense project and fund one useful milestone. Flat hero attributes are not a percentage increase to troops or a proven superior combat return. Keep the siege gem for a defined siege task; it does not establish a gathering-speed bonus. Preserve usable coverage before any fusion.
 
@@ -645,7 +633,7 @@ All proposed recipient slots are filled. Compare Bear Chest Armor, White Wolf Br
 
 ## Legion Leader assignment and permissions
 
-City title Legion Leader and alliance rank Core Ally IV are separately observed. The title’s displayed personal PvP Loss Prevention effect is separate from Core Ally IV; exact alliance command rights remain unverified and it does not establish, a required rally-leader role or a known casualty formula. Actual Allies → Permission settings, title tenure/expiry, assigned city and MajorLeague’s expectations are unrefreshed. Leadership contact for clarification: alliance leader Ponylover69 or current City Administrator LordXenz. No delegation, message sent, war declaration, recruitment action, new appointment or title rotation is recorded.
+SilverPhoenix’s current city title, rank, permissions and leadership expectations are unrefreshed. Do not treat former alliance rank/title effects or officeholders as current authority. Confirm current rules in its own mail and settings; no message or game action performed.
 
 ## Fifth formation editor
 
@@ -795,11 +783,25 @@ Alliance Auto shows main Mulan-led Archers IV registered in slot 1 with 8,812; s
 
 ## Remaining city route budget
 
-Rounded published base costs after paid Range 20: Mine 21 840K wood/food/stone, zero gold; Range 21 1.9M each resource; Mine 22 1.1M wood/food/stone, zero gold; Range 22 2.4M each; TC 23 10M each. Estimated route requirement 16.24M each wood/food/stone and 14.3M gold before recovery/research. Community table estimates, not a fresh client quote or current affordability claim. Paid Range 20/Blacksmith 18/Embassy 19 and satisfied gates are excluded. Update if those remaining steps have completed or the client differs; unopened item stock remains unrefreshed.
+Use the complete TC26 branch budget in Next construction requirements. TC25 is complete and excluded. Tavern25’s payment/completion status, current item/chest balances, usable speedups, queue occupancy and healing bill remain unrefreshed. No TC26 purchase or final route affordability is established.
 
 ## Attila current hero setup
 
-Attila the Hun: level 57/110, XP 310/324,500, individual capacity 11,600; 0 completed stars, further partial progress unquantified. Commander / signature / equipped slot 1 / slot 2: Nomadic Strength 20; Annihilator 10; Armor Piercer 10; Infuriation 10. Shared skill points 1.31M are one account pool. Current effect tooltips, ordinary/Advance prices, medals and talent allocation are unrefreshed. Equipment: Rare head, chest and boots level 1; Epic hands level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed. Exact new item effects, gems and equipment stars are unconfirmed; red dots do not prove affordability.
+Attila the Hun: last overview level57/110, XP310/324500, capacity11600; zero complete stars, Rank I incomplete. Skills confirmed Nomadic Strength20, Annihilator10, slot1 Armor Piercer10, slot2 Infuriation10. Shared skill points1.32M rounded, counted once. Annihilator is Passive with100% header activation, but its effect separately gives all heroes a chance of double attacks for3s; do not equate the header with guaranteed/permanent double attacks. Its actual inner probability and exact10→11 increment are not displayed. Next ordinary level11 costs790 skill points. Check numerical details before buying repeated ranks; Might and passive-damage bonuses do not themselves raise this chance.
+
+Nomadic Strength20 costs400 Rage and gives team double attacks plus troop movement speed9s when used as commander. Hero60 automatically upgrades commander20→25, but this commander skill remains inactive in Attila’s third support slot. Keep Mulan leading. Armor Piercer/Infuriation each10, Secondary Strike20%, after-normal Might damage; respectively enemy-hero Armor reduction3s / wearer Might buff3s. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight appear locked in the current pool. No skill acquisition, ordinary upgrade or Advance performed.
+
+Rank I remains locked. Next partial step offers Might+2, specific medals0/3. Three medals are this partial quote, not the whole Rank I requirement. Completed Rank I adds a commander Might buff when Annihilator triggers, for3s; displayed base50 with Might bonus. No active buff or exact scaled value credited before completion. Favor earned specific medals toward a priced complete milestone; no automatic universal-medal spending.
+
+Gear: Buckskin Hat Rare1 and Grizzly Chest Armor Rare1 each give Archer defense1%; Hare Boots Rare1 give Archer attack1%. All corresponding advancement lines locked; Rare sockets10/20/40 locked. White Wolf Bracer Epic1/60 is Cavalry gear with Cavalry attack1.5%; damage/siege elimination/countered-unit damage locked, sockets10/20/40 locked. Zero complete advancement stars; no active gems. The bracer’s Cavalry stat is not an Archer stat, even though Attila can specialize in both classes. Replacement target is a genuine spare Hunter Gauntlets Rare or Skyshatter Gauntlets Epic; do not take Josephine’s/Mulan’s assigned items. Preserve the bracer for possible Cavalry use after replacement; no dismantling or further enhancement for this Archer job. Current replacement/forge and kit/advancement bills unknown. Ring slot retains last-observed empty status; not reopened in this batch. Blacksmith18 completion unconfirmed.
+
+Mounted White Jade Lion: purple/Destrier family, Warbred, Might5.4 and Armor8.8, explicitly No Traits. Keep this relevant attribute pair; future trait improvement may favor Gallant for his damaging secondary strikes or one distinct troop-defense effect. Valor/passive damage would not strengthen non-damaging Annihilator merely because it is Passive. Do not borrow this assigned mount for Mulan/Josephine. Mount counter27 repeats existing list count, not spare-parent stock. No adornment identity, Insight level or breeding transaction established.
+
+### Attila’s mapped support talents
+
+Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are1/1 active; current talent points0. Previously mapped Mastery upper-right Commander’s Damage and right Field Battle XP are2/2. Intrepid upper-left/upper-right connectors now1/2, lower-left/lower-right toward Strength also1/2. Strength right branch1/2, far-right0/2; left/far-left0/2. Unopened new node names remain unknown. Prior mapped commander-targeted effects support Mulan without activating Nomadic Strength; exact effect sums and duplicate Intrepid stacking are not inferred.
+
+Keep the route and completed keystones. No further point in completed Commander’s Damage/Field Battle XP, no reset. When a point becomes available, read the next connected unfinished branch’s actual commander-damage or troop-survival effect; no exact new node name assigned from art.
 
 ## Current hero attributes and mounts
 
@@ -807,9 +809,9 @@ Overview values are transcribed without adding the green parenthetical figures a
 
 |Hero|Might|Armor|Strategy|Siege|Mount card|Ring|
 |---|---:|---:|---:|---:|---|---|
-|Hua Mulan|293.98 (+0.96)|178.14 (+0.64)|179.39 (+0.68)|129.78 (+0.43)|Gold background; identity unconfirmed|Level 3 equipped|
-|Josephine|239.44 (+0.74)|143.29 (+0.56)|124.06 (+0.45)|220.29 (+0.72)|Purple background; identity unconfirmed|Level 1 equipped|
-|Attila the Hun|238.18 (+0.94)|210.96 (+0.82)|187.52 (+0.76)|67.52 (+0.25)|Purple background; identity unconfirmed|Empty|
+|Hua Mulan|293.98 (+0.96)|178.14 (+0.64)|179.39 (+0.68)|129.78 (+0.43)|Thundercloud; Warbred; Armor16 / Siege13.2; Phalanx Breaker4.4%|Ring of Tulip3|
+|Josephine|239.44 (+0.74)|143.29 (+0.56)|124.06 (+0.45)|220.29 (+0.72)|Shiny Heirloom; Docile; Armor5.1 / Siege8.9; no traits|Ring of Violet1|
+|Attila the Hun|238.18 (+0.94)|210.96 (+0.82)|187.52 (+0.76)|67.52 (+0.25)|White Jade Lion; Warbred; Might5.4 / Armor8.8; no traits|Empty, last separate observation|
 |Darius the Great|200.49 (+0.78)|124.95 (+0.58)|112.59 (+0.52)|99.98 (+0.42)|Purple background; identity unconfirmed|Empty|
 |Narses|142.56 (+0.57)|82.4 (+0.35)|60.21 (+0.24)|81.86 (+0.41)|Purple background; identity unconfirmed|Empty|
 |Diao Chan|68.54 (+0.33)|117.81 (+0.55)|155.56 (+0.86)|86.96 (+0.43)|Purple background; identity unconfirmed|Empty|
@@ -823,7 +825,7 @@ Overview values are transcribed without adding the green parenthetical figures a
 |Thanius|Unrefreshed after leveling|Unrefreshed|Unrefreshed|Unrefreshed|Purple background; identity unconfirmed|Empty|
 |Baldassi|43.86 (+0.2)|83.56 (+0.39)|131.88 (+0.57)|108.18 (+0.52)|Blue background; identity unconfirmed|Empty|
 
-Mount names, levels, traits, adornments and material balances are unrefreshed. Card colors do not identify a breed or its level requirement. No extra matching bonus or insight activation inferred. Ring names, active effects and penalties are unconfirmed; keep current assignments while identifying their useful scope. Dark equipment socket shapes do not establish active gems or completion of Blacksmith 18.
+Mulan’s Thundercloud/Tulip and Josephine’s Shiny Heirloom/Violet are identified above; other mount details remain unconfirmed. No extra matching bonus or Insight activation inferred; keep current assignments while identifying their useful scope. Dark equipment socket shapes do not establish active gems or completion of Blacksmith 18.
 
 ## Recommended permanent Swordsmen transition
 

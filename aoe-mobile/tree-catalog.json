@@ -60,7 +60,7 @@
       "scope": "personal",
       "currency": "Resources; later Torch of Enlightenment",
       "coverage": "Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.",
-      "policy": "All Advanced tiers and Deployable Troops 2 complete. Use the idle University queue for remaining Archer Defense 1 if incomplete; then price a defined next combat/economy route. Put the fifth slot to work for gathering, continue remaining Mine/Range20–22 toward TC23, and preserve recovery.",
+      "policy": "All Advanced tiers, Deployable Troops 2 and Archer Defense 1 complete. Finish the paid Stone Gathering 1 final rank, then price a defined next combat/economy route. Keep five teams productive, build the Town Center 26 prerequisites, and preserve recovery.",
       "source": "university"
     },
     {
@@ -69,7 +69,7 @@
       "scope": "personal",
       "currency": "Resources",
       "coverage": "First and second production/speed chains; selected rank quotes.",
-      "policy": "Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.",
+      "policy": "Research Speed 1 and Building Speed 1 are complete. Finish the paid Stone Gathering 1 final rank; subsequent gathering research follows the active shortage.",
       "source": "university"
     },
     {

@@ -31,7 +31,7 @@ Read the class named in each active stat line separately from hero specialty bon
 
 For any future mixed-specialty team, use a relevant owned spare item for a controlled Bonuses comparison only when the effect changes a real spending decision. Keep hero order, levels, troop class/count, other equipment and gems constant. Do not purchase or borrow gear or force a recall to test an unresolved line. Joan’s current Pikemen assignment does not require that old Swordsmen comparison.
 
-The claimed full-team Gear Chain is not an established account mechanic or budget priority. No numerical full-set penalty is used to justify buying twelve replacements. Ring effects remain evaluated individually; named ring targets remain recommendations; the two equipped rings are owned but unidentified.
+The claimed full-team Gear Chain is not an established account mechanic or budget priority. No numerical full-set penalty is used to justify buying twelve replacements. Ring effects remain evaluated individually; named ring targets remain recommendations; Mulan’s Tulip and Josephine’s Violet are identified; both are owned.
 
 ## Core systems and materials
 
@@ -69,8 +69,8 @@ Ordinary reference caps are Rare 40, Epic 60 and Legendary 80; these are ceiling
 ## Personal allocation and upgrade order
 
 1. Open the vault and identify names, unit icons, current levels, active bonuses and locked lines. Read the forged hood after collection; do not infer its identity from art. Move or equip useful owned pieces before spending on replacements. Edit at a normal opportunity when the client allows; preserve productive trips without a forced recall.
-2. Keep Mulan’s Epic head/hands/chest and Legendary boots, Josephine’s Rare head/hands/chest and Legendary boots, and Attila’s Epic hands and Rare head/chest/boots. Inspect new item labels and active Archer effects before another replacement; preserve other teams’ assignments.
-3. For Mulan, identify the equipped Epic hands/chest and Legendary boots, then compare one useful enhancement with the current head’s defense improvement. For Josephine, compare a useful hands enhancement with survival coverage when recovery or durability is the actual weakness. Check each active class line, socket requirement and price before paying.
+2. Keep Mulan’s Epic head/hands/chest and Legendary boots, Josephine’s Rare head/hands/chest and Legendary boots, and Attila’s Rare Buckskin/Grizzly/Hare pieces; replace Cavalry White Wolf hands with a useful spare Archer item when available. Inspect new item labels and active Archer effects before another replacement; preserve other teams’ assignments.
+3. For Mulan, compare Dawnbreak Boots with Skyshatter Gauntlets for the next damage enhancement; Eagle Eye is the defense alternative. Keep Falcon Armor. For Josephine, compare a useful Archer enhancement with survival coverage; Might/recovery effects and a compatible healing gem are the relevant Warcry recovery projects. Archer attack alone does not prove extra healing. Check each active class line, socket requirement and price before paying.
 4. Once coverage is useful, compare the next upgrades. Take a selected piece toward level 10 if its first socket can accept an owned useful gem. Otherwise compare the immediate stat gain against the next needed unlock; no automatic leveling of all twelve slots.
 5. Advance an affordable piece when the next line serves the current problem. Offensive damage lines help a damage shortage; defensive health/capacity lines may serve repeated wounds. Capacity helps only when additional eligible troops can actually be fielded and healed. Keep duplicate pieces needed for that planned advance.
 6. Build a useful Epic foundation, then replace individual slots with worthwhile Legendary items as earned. A fresh Legendary can be equipped if its active benefit is better, but do not promise the full displayed catalog bonus or fund a maxed gold set.
@@ -107,7 +107,7 @@ Quality has its own hero-level gate: Courser 1, Destrier 40, Skywing 56 and Cele
 |---|---|---|
 |Mulan — main Archers|Might; Fierce for normal attacks, Gallant for Might secondary strikes|Keep assigned Archer gear; hands/boots for damage, head/chest for survival.|
 |Josephine — main Archers|Might for Warcry damage and recovery; Renewal, or Lifesaver when her healing triggers it|Keep Archer gear; recovery effects must actually apply to her healing.|
-|Attila — main Archers|Might for damaging follow-ups; Gallant or a useful troop-defense trait|Keep Archer gear. More Might does not raise Annihilator’s fixed activation chance.|
+|Attila — main Archers|Keep White Jade Lion Might/Armor; later Gallant or distinct troop defense|Replace Cavalry White Wolf hands with spare Archer gear; Might does not directly raise Annihilator’s inner chance.|
 |Darius / Narses — Cavalry|Might for combat; gathering traits when available without sacrificing a working mount|Keep Darius’s higher-rarity items; modest Cavalry upgrades only for a recurring combat weakness.|
 |Diao Chan — Cavalry|Economy first; Strategy only where her actual equipped effect uses it|Keep compatible Rare coverage; avoid a new gold combat set for gathering.|
 |Cleopatra — Swordsmen|Strategy; Stratagem for Strategy secondary strikes|Keep her four Legendary pieces; enhance a useful active line before replacing them.|
@@ -116,6 +116,10 @@ Quality has its own hero-level gate: Courser 1, Destrier 40, Skywing 56 and Cele
 |Léo — Pikemen|Armor for his native recovery; Renewal or Lifesaver for that recovery|Use useful spare Pikemen chest/boots; retain his Armor route.|
 |Thanius — Pikemen|Might for damage; gathering traits for regular trips|Useful spare Pikemen boots; no complete Epic-set project.|
 |Joan — Pikemen|Might for counters; Valor when the affected damage is classified as passive|Keep her assigned higher-rarity pieces and recovery skills; protect the counterattack role.|
+
+**Josephine’s current mount:** Shiny Heirloom has Armor/Siege and no traits. A useful spare with Might and Renewal or Lifesaver is a focused improvement target for her damage/recovery role. Keep it until the replacement is ready; Docile describes breeding, not a healing bonus.
+
+**Mulan’s current mount:** Thundercloud provides Armor and Siege, but Phalanx Breaker affects turn-based Might damage. Her commander, Starchaser, Armor Piercer, Infuriation and Tulip do not supply that damage channel. Keep the mount until a useful spare with Might and Gallant/Fierce or applicable broad damage is available; do not breed Thundercloud or borrow another team’s mount to force the change. A lower-quality useful spare is worth comparing, including the Armor lost.
 
 **Trait checks:** Iron Ridge or Strategist can address the troop’s actual incoming damage. Respect each troop-unique restriction; do not pay for duplicate effects on three riders expecting triple protection. Dustbane and Tidebreaker require attacking player troops in their stated solo/rally mode; do not buy them as universal Island or tribe bonuses. Crit damage is useful only when the relevant damage can actually crit.
 
@@ -133,19 +137,20 @@ Later matching alternatives are Swift Blade/Mystic Mirror for Swordsmen and Guid
 
 ## Rings — one useful effect and one skill milestone
 
-**Keep Mulan’s and Josephine’s equipped rings until their names are read.** These targets describe desired effects, not confirmed identities. Read wearer-only skills separately from troop-stat lines. Plan only one copy of a named ring across the account.
+**Keep Tulip on Mulan; Josephine currently wears Violet.** Violet has useful Defense/Health, but its special effect improves gathering. Plan Clover as Josephine’s combat replacement and transfer the owned Violet permanently to Thanius once that replacement is ready. Other targets are conditional, not confirmed owned items. Read wearer-only skills separately from troop-stat lines. Plan only one copy of a named ring across the account.
 
-1. Identify the two equipped rings and keep any useful current effect. Claim earned free crafting/rewards when available; a random result does not guarantee the named target.
-2. If Mulan lacks a useful ring, Daisy is the default inexpensive damage target. If the main team needs mitigation, Clover on Josephine is the default inexpensive support target. Stop acquiring once the relevant job is covered.
-3. Use remaining economy-ring budget for Violet on Thanius, then Sunflower on Diao Chan. Reverse them if gathering travel dominates time and bonus yield gives the better actual daily return. Keep each on its permanent team; no ring rotation between trips.
+1. Keep Tulip on Mulan and Violet on Josephine until a useful combat replacement is ready. Make the later Violet→Thanius move once, at a normal editing opportunity; no forced recall or routine ring rotation. Tulip’s Mighty Strike is an active Might-damage skill; it is separate from Mulan’s secondary-strike skills. Claim earned free crafting/rewards when available; a random result does not guarantee the named target.
+2. Mulan already has a useful damage ring. Keep Tulip rather than spend Marks just to replace it with Daisy; consider an earned spare Daisy later if its normal-attack trigger justifies the change. If the main team needs mitigation, Clover on Josephine is the default inexpensive support target. Stop acquiring once the relevant job is covered.
+3. **Violet is already owned; do not buy it again.** After the permanent transfer, develop it for Thanius’s gathering job if the full milestone cost is worthwhile. Sunflower on Diao Chan is the next conditional economy acquisition. Keep both on their permanent teams; no ring rotation between trips.
 4. For a useful acquired ring, compare its next **level-10 skill milestone** before buying several more rings or saving for a Legendary. Intermediate levels also matter, but the advertised maximum skill effect is not granted at level 1. Review level 20 only after level 10 earns its place.
 5. Add Rose/Lily only when the Swordsmen combat problem justifies it; compare Badger’s brief protection with cheaper improvements before paying an Epic price. Empty slots can wait.
 
 |Conditional target|Permanent recipient|Benefit and release condition|
 |---|---|---|
-|Ring of Daisy — Rare|Mulan|Might damage triggered after normal attacks; fits her attack loop. Identify her equipped ring before acquiring another target.|
+|Ring of Tulip — Rare, owned|Mulan|Keep its useful Might-damage effect. Develop toward level10 only after pricing the whole milestone.|
+|Ring of Daisy — Rare, alternative|Mulan, only after a justified replacement|Normal-attack-triggered Might damage; compare an earned spare with Tulip before spending Marks.|
 |Ring of Clover — Rare|Josephine|Periodic chance of short troop mitigation; useful support carrier. This is not permanent damage reduction.|
-|Ring of Violet — Rare|Thanius|Gathering speed for the fifth economy team. Default economy acquisition when gathering time is the bottleneck.|
+|Ring of Violet — Rare, owned on Josephine|Thanius after Clover is ready|One permanent transfer for fifth-team gathering speed; no acquisition cost or duplicate purchase.|
 |Ring of Sunflower — Rare|Diao Chan|Extra resources on a successful gathering return. Favor frequent productive trips; check actual reward and eligibility.|
 |Ring of Rose — Rare|Cleopatra|Strategy damage; a later Swordsmen combat option, after the team shows a damage shortage.|
 |Ring of Lily — Rare|Nino|Strategy-scaled troop recovery; a later Swordsmen survival option. Léo’s Armor-scaled native heal does not make him the default wearer of this Strategy ring.|
@@ -153,7 +158,7 @@ Later matching alternatives are Swift Blade/Mystic Mirror for Swordsmen and Guid
 |Ring of Steed — Epic|Kaso|Gathering speed plus Load; consider after cheaper economy targets, especially when Load limits trips.|
 |Radiant Guardian — Legendary|Mulan, much later|Secondary-strike activation and temporary double attacks; compare overlap with Attila and the full development cost first.|
 
-Published base shop prices are **200 Jeweler’s Marks for a Rare**, **600 for an Epic**, and **1,600 or 4,000 for a Legendary**, before enhancement materials. A missing Daisy/Clover pair costs 400 Marks; adding the two economy targets makes 800 total. Exclude anything already owned. One Epic costs as much as three Rare acquisitions, so reserve the first useful ring’s enhancement materials before expanding. Copper Sand, Silver Sand and Fine Gold serve their respective rarity; price the entire selected level milestone from the current preview rather than treating acquisition as the full cost.
+Published base shop prices are **200 Jeweler’s Marks for a Rare**, **600 for an Epic**, and **1,600 or 4,000 for a Legendary**, before enhancement materials. With Tulip covering Mulan, do not budget Daisy as a required purchase. Violet is already owned. Missing Clover plus Sunflower costs **400 Marks** before materials; exclude either if already owned. One Epic costs as much as three Rare acquisitions, so reserve the first useful ring’s enhancement materials before expanding. Copper Sand, Silver Sand and Fine Gold serve their respective rarity; price the entire selected level milestone from the current preview rather than treating acquisition as the full cost.
 
 **Avoid harmful shortcuts:** Night Wolf’s Armor penalty affects all heroes, even on a support. Sacred Sage disables the whole team’s active skills; Messenger of Destruction penalizes normal attacks. None is a default improvement for the present main team. Radiant Guardian’s temporary double attacks are not a guaranteed additive upgrade to Attila’s effect. Read all drawbacks before equipping a higher rarity.
 
@@ -188,27 +193,47 @@ These details refine item-by-item spending; their absence does not block the def
 
 ## Mulan current coverage
 
-Epic head level 2 (retained Eagle Eye identity); Epic hands and chest level 1; Legendary boots level 1. Ring level 3 equipped; gold-background mount card visible, exact ring/mount identities unconfirmed.
+Hua Mulan: last hero overview level 57/110, XP 410/324,500, capacity 11,600; two complete stars and incomplete Rank III. Current skills: Flying Swallow 20; Starchaser 15; slot 1 Armor Piercer 10; slot 2 Infuriation 10. Starchaser is Secondary Strike, activation 20%, with a separate 50% conditional three-hit chance; next ordinary level 15→16 costs 1,450 shared skill points. Shared pool 1.32M rounded, counted once. Flying Swallow costs 250 Rage; hero level 60 automatically upgrades its commander skill 20→25. Act of Mercy, Weak Spot Attack, Double Attack and Furious Charge appear locked in the current pool. Do not assume hero level alone has acquired them. Custom-skill Advance marks and prices remain separate from ordinary levels.
 
-Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
+Rank I and II are complete; Rank III remains locked/in progress. The next partial advancement offers Might +3 and costs 16 Hua Mulan Medals; specific stock is 0. That quote is one partial step, not the full remaining Rank III cost. Completed Rank III grants Starchaser activation +6 percentage points; ownership-based building speed is present in her signature text, with the Rank III continuation partly obscured. No new medal purchase, rank completion or city-wide bonus total inferred.
+
+Equipment is confirmed: Eagle Eye Forehead Protector Epic2, Skyshatter Gauntlets Epic1, Falcon Armor Epic1, Dawnbreak Boots Legendary1. All four have Archer icons and no complete advancement stars; further lines remain locked. Current active bonuses: head Archer defense1.65%, hands attack1.5%, chest defense1.5%, boots attack2.2%. Epic socket gates10/20/40; Legendary boots10/30/60. No active gems; socket families and enhancement/advancement prices unopened. Blacksmith18 completion remains unconfirmed.
+
+Ring of Tulip Rare3 is equipped. Troop Attack/Defense each1.4%; next level4 previews1.6% each. Mighty Strike has25% activation and deals Might damage; ring damage coefficient not exposed. Copper Sand15 owned /10 required for this one upgrade. No upgrade executed; total level3→10 cost unconfirmed. Josephine’s equipped ring is Violet1; see her current coverage.
+
+Mounted Thundercloud: gold quality, Warbred temperament, Armor+16, Siege+13.2; one displayed trait Phalanx Breaker, turn-based skill Might damage+4.4% to rider. No Might attribute. Listed mount counter27 is not a count of available spare parents. The bottom adornment control does not establish an equipped named adornment, Insight level or unlock. Keep this mount until a useful permanent spare with Might and Gallant/Fierce or broad applicable damage is available; preserve all other teams’ assignments. No breeding transaction or guaranteed damage improvement from color alone.
 
 ## Josephine current coverage
 
-Rare head, hands and chest level 1; Legendary boots level 1. Ring level 1 equipped; purple-background mount card visible, exact ring/mount identities unconfirmed.
+Josephine: last hero overview level 57/110, XP 110/324,500, capacity 11,600. Rank I–III complete; Rank IV incomplete. Current skills: Steel Rose20, Warcry10, slot1 Sunder10, slot2 Infuriation10. Shared skill points1.32M rounded, one account pool. Warcry is Secondary Strike25%, after-normal Might damage plus troop recovery; next10→11 costs790 skill points. Its damage and recovery use Might. Sunder/Infuriation are Secondary Strike20%, respectively Might damage plus rout damage for3s, and Might damage plus wearer Might for3s. Siege Breaker, Double Attack, Protracted Battle and Weak Spot Attack are locked in the current pool. Custom-skill advancement decorations do not establish a paid next Advance or hero-star rank.
 
-Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
+Steel Rose20 costs200 Rage. Hero60 automatically upgrades it20→25, but it is a commander skill and stays inactive while Josephine is second behind Mulan. Earned XP still improves her attributes/capacity and reachable talents. Next partial hero advancement offers Might+4 for50 Josephine Medals; stock4, shortage46 for this quoted step only. Rank IV’s troop damage-taken reduction2.5% remains locked. Do not credit it active or infer the entire remaining rank bill from one quote.
+
+Confirmed equipped Archer gear: Buckskin Hat Rare1, Hunter Gauntlets Rare1, Grizzly Chest Armor Rare1, Dawnbreak Boots Legendary1; zero completed advancement stars. Head/chest currently defense1% each; hands attack1%; boots attack2.2%. Rare head/chest health/capacity, Rare hands damage/siege elimination, and all four additional Legendary boots lines remain locked. Rare sockets10/20/40; boots10/30/60, all locked. No active gems. Socket family names, kit/advancement bills and Blacksmith18 completion remain unconfirmed. Keep all four matching pieces; Archer attack is not automatically a Warcry recovery multiplier.
+
+Ring of Violet Rare1 is equipped: troop Defense1%, Health0.5%, Hands of Industry100% activation, gathering speed magnitude unopened. Next1→2 gives Defense1.2%/Health0.6%, costing10 Copper Sand from a shared stock15. This is the same pool used by Tulip, not a second stock. Both one-step purchases cannot be funded together from15. No ring upgrade/transfer executed. Violet has some combat base stats but its special effect is for gathering; keep until a useful replacement is ready. Recommended later permanent change: Clover on Josephine and this owned Violet on Thanius at a normal editing opportunity. No forced recall, borrowing or repeated trip/battle swaps; no duplicate Violet purchase.
+
+Shiny Heirloom is mounted: purple/Destrier-family, Docile temperament, Armor5.1 and Siege8.9, explicitly No Traits. No Might or healing trait. It supplies defensive/siege attributes rather than Warcry scaling. Keep until a useful genuine spare with Might plus Renewal or Lifesaver is available; do not consume an assigned mount or chase a color. Mount list counter27 does not establish spare-parent stock. Adornment identity/unlock and Insight remain unknown.
 
 ## Attila current coverage
 
-Rare head, chest and boots level 1; Epic hands level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
+Attila the Hun: last overview level57/110, XP310/324500, capacity11600; zero complete stars, Rank I incomplete. Skills confirmed Nomadic Strength20, Annihilator10, slot1 Armor Piercer10, slot2 Infuriation10. Shared skill points1.32M rounded, counted once. Annihilator is Passive with100% header activation, but its effect separately gives all heroes a chance of double attacks for3s; do not equate the header with guaranteed/permanent double attacks. Its actual inner probability and exact10→11 increment are not displayed. Next ordinary level11 costs790 skill points. Check numerical details before buying repeated ranks; Might and passive-damage bonuses do not themselves raise this chance.
 
-Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
+Nomadic Strength20 costs400 Rage and gives team double attacks plus troop movement speed9s when used as commander. Hero60 automatically upgrades commander20→25, but this commander skill remains inactive in Attila’s third support slot. Keep Mulan leading. Armor Piercer/Infuriation each10, Secondary Strike20%, after-normal Might damage; respectively enemy-hero Armor reduction3s / wearer Might buff3s. Act of Mercy, Weak Spot Attack, Warrior’s Hymn and Critical Insight appear locked in the current pool. No skill acquisition, ordinary upgrade or Advance performed.
+
+Rank I remains locked. Next partial step offers Might+2, specific medals0/3. Three medals are this partial quote, not the whole Rank I requirement. Completed Rank I adds a commander Might buff when Annihilator triggers, for3s; displayed base50 with Might bonus. No active buff or exact scaled value credited before completion. Favor earned specific medals toward a priced complete milestone; no automatic universal-medal spending.
+
+Gear: Buckskin Hat Rare1 and Grizzly Chest Armor Rare1 each give Archer defense1%; Hare Boots Rare1 give Archer attack1%. All corresponding advancement lines locked; Rare sockets10/20/40 locked. White Wolf Bracer Epic1/60 is Cavalry gear with Cavalry attack1.5%; damage/siege elimination/countered-unit damage locked, sockets10/20/40 locked. Zero complete advancement stars; no active gems. The bracer’s Cavalry stat is not an Archer stat, even though Attila can specialize in both classes. Replacement target is a genuine spare Hunter Gauntlets Rare or Skyshatter Gauntlets Epic; do not take Josephine’s/Mulan’s assigned items. Preserve the bracer for possible Cavalry use after replacement; no dismantling or further enhancement for this Archer job. Current replacement/forge and kit/advancement bills unknown. Ring slot retains last-observed empty status; not reopened in this batch. Blacksmith18 completion unconfirmed.
+
+Mounted White Jade Lion: purple/Destrier family, Warbred, Might5.4 and Armor8.8, explicitly No Traits. Keep this relevant attribute pair; future trait improvement may favor Gallant for his damaging secondary strikes or one distinct troop-defense effect. Valor/passive damage would not strengthen non-damaging Annihilator merely because it is Passive. Do not borrow this assigned mount for Mulan/Josephine. Mount counter27 repeats existing list count, not spare-parent stock. No adornment identity, Insight level or breeding transaction established.
 
 ## Darius current coverage
 
-Epic head level 1; Legendary hands and chest level 1; Rare boots level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
+Lion Helmet Epic1/60 (Cavalry defense1.5%); Contract of Light Legendary1/80 (Cavalry attack2.2%); Omniscience Legendary1/80 (Cavalry defense2.2%); Furry Boots Rare1/40 (Cavalry attack1%). All four match his permanent Cavalry team. Zero complete equipment advancement stars; extra attribute lines locked. No active gems; Epic/Rare sockets10/20/40, Legendary10/30/60. Blacksmith18 completion is still a separate gate. Ring retains last separately observed empty status.
 
-Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
+Keep these four items. No White Wolf or Bear Chest replacement purchase is needed for his filled Legendary slots. After the main-team mismatch and useful empty slots, compare one affordable enhancement milestone on Contract of Light for offense or Omniscience for a demonstrated survival need. Read the actual kit cost and gain; do not assume the first socket, health/capacity or final skill-damage lines already work. No equal leveling of every item or immediate gem-only spending.
+
+Cirrus Steed mounted: purple, Protective, Might7.8/Siege6.7, No Traits. Keep its useful Might; Protective describes temperament, not a damage-reduction buff. A later genuine spare may offer useful gathering or damage/defense effects. Gallant applies to Sunder’s secondary-strike Might channel; passive-damage Valor does not improve non-damaging Conquest. Do not borrow assigned mounts or breed this rider’s mount. No adornment or enhancement bill established.
 
 ## Narses current coverage
 
@@ -292,7 +317,7 @@ Five gem types, **seven individual gems**, counted once across repeated vault pa
 |Heroes’ All Attributes, gray|1|Hero’s all attributes +0.45, flat|Hands / boots|
 |Heroes’ Siege, gray|1|Hero’s siege +0.9, flat|Hands / boots|
 
-These are inventory effects, not active account bonuses. No inlay/fusion executed or removal fee established; fusion inputs/output/cost remain unopened. Gear levels and sockets are not refreshed. Mulan’s Epic Eagle Eye remains last observed at 1/60; other main pieces retain their separate last observations.
+These are inventory effects, not active account bonuses. No inlay/fusion executed or removal fee established; fusion inputs/output/cost remain unopened. Mulan’s Eagle Eye is2/60; all four socket gates are confirmed but locked. No active inlay is established.
 
 After Blacksmith 18, default defense allocation remains Mulan’s Eagle Eye and healing remains Josephine’s Grizzly Chest Armor, subject to actual sockets and cost. Attack gems remain for useful Strategy sockets on matching main-team helmets. The new all-attributes gem is an alternative useful Hero-socket project on Mulan’s currently equipped Epic hands or Legendary boots, after identifying their socket families; inspect the first socket and enhancement quote, compare with the defense project and fund one useful milestone. Flat hero attributes are not a percentage increase to troops or a proven superior combat return. Keep the siege gem for a defined siege task; it does not establish a gathering-speed bonus. Preserve usable coverage before any fusion.
 
@@ -333,9 +358,9 @@ Use useful spare compatible pieces only; no complete set required for gathering.
 
 ## Current mounts and equipped rings
 
-Mulan has a gold-background mount card, Baldassi a blue-background card and the other thirteen active heroes last-observed purple-background cards. Names, levels, traits and adornments are unopened. Keep assigned mounts; compare the rider’s useful attributes and the actual effect scope before spending free mount materials. Do not infer a breed, a Celestial Charger, an insight level or a same-quality set bonus from card color.
+Mulan has Thundercloud, gold quality, Warbred, Armor16/Siege13.2 and Phalanx Breaker4.4% turn-based Might damage. Baldassi has a blue-background card and the other thirteen active heroes last-observed purple-background cards. Josephine’s Shiny Heirloom is Docile, Armor5.1/Siege8.9 with no traits; Attila’s White Jade Lion is Warbred, Might5.4/Armor8.8 with no traits; the other eleven cards’ exact traits/attributes and all adornment identities remain unopened. Keep assigned mounts; compare the rider’s useful attributes and the actual effect scope before spending free mount materials. Do not infer a breed, a Celestial Charger, an insight level or a same-quality set bonus from card color.
 
-Mulan wears an unnamed ring level 3; Josephine wears an unnamed ring level 1. The remaining active central ring slots are empty. Keep these assignments until their names, restrictions and recipient scope are known. Daisy/Clover catalog alternatives are not confirmed owned identities from floral art. No purchase, ring-star count or full refund inferred.
+Mulan wears Ring of Tulip3 with Mighty Strike; Josephine wears Ring of Violet1 with Hands of Industry. The remaining active central ring slots are empty. Keep Tulip; plan Clover for Josephine and a single later permanent transfer of owned Violet to Thanius when the replacement is ready. Daisy/Clover remain ownership-unconfirmed conditional catalog alternatives, not identities inferred from art. No purchase, ring-star count or full refund inferred.
 
 ## Baldassi current coverage
 

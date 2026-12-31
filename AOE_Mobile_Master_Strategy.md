@@ -1,20 +1,20 @@
 # Dalkyel’s Governor strategy
 
-**Main goal: prepare Town Center 23 without running short of resources for research and healing.** Your fifth gathering team is ready. Keep the five teams together, improve the main Archer team, and work through the remaining Gold Mine and Archery Range upgrades.
+**Main goal: build the prerequisites for Town Center 26 while keeping research and healing funded.** Town Center 25 is complete; the next upgrade has not started. Keep all five teams productive and correct Attila’s Cavalry hands item for the main Archers.
 
-Town Center 22, all four Advanced troop unlocks and the fifth march slot are complete. Those unlocks do not need more spending. Keep at least 6,000 Empire Coins saved.
+Town Center 25, University 24, all four Advanced troop unlocks and the fifth march slot are complete. Those unlocks do not need more spending. Keep at least 6,000 Empire Coins saved.
 
 ## Start here — understand the plan
 
 Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before choosing a purchase. That is the single spending order. For current activities, open the [Events and modes quick guide](#cheatsheets-events-and-modes-choose-a-useful-activity). The sections below explain how to carry out the plan.
 
-**Work on three things together:** city construction toward Town Center 23, useful University research, and gathering with your existing teams. Continue using earned hero XP books while construction runs; XP books do not spend wood, food, stone or gold.
+**Work on three things together:** build the Watch Tower and Walls branches, continue useful University research, and gather with your existing teams. Continue using earned hero XP books while construction runs; XP books do not spend wood, food, stone or gold.
 
 ### Words used in this guide
 
 |Term|What it means for your decisions|
 |---|---|
-|TC|Town Center. “TC 23” means Town Center level 23.|
+|TC|Town Center. “TC 25” means Town Center level 25.|
 |March / formation|One team sent onto the map: up to three heroes and their soldiers.|
 |Commander / support|The first hero leads and uses the commander skill. The second and third heroes still contribute their other applicable skills and talents.|
 |Troop class / tier|Class is Archers, Swordsmen, Pikemen or Cavalry. Tier is the soldiers’ upgrade level: Skilled is III, Advanced is IV. Unlocking a tier does not automatically change every saved march.|
@@ -30,43 +30,38 @@ Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-
 
 **Read arrows as an order.** “Gold Mine 20 → Archery Range 20” means finish the mine upgrade first, then the range. A target level in this guide is a recommendation, not proof it has been completed.
 
-## Civilization — advance from Town Center 22
+## Civilization — prepare Town Center 26
 
-**Do now:** keep the remaining Archery Range requirements moving toward Town Center 23. The Walls/Tavern requirement is already satisfied.
+**Town Center 25 is complete.** The next target needs **Watch Tower 25 and Walls 25**; Town Center 26 itself is not paid or running. Keep University 24 working on useful research.
 
-1. **Check the paid upgrades first.** Archery Range 20, Blacksmith 18 and Embassy 19 are running. Collect each result when complete; request available alliance help before using speedups. Do not pay their resource costs again in your planning.
-2. **After Archery Range 20 finishes, follow the remaining building order:** Gold Mine 21 → Archery Range 21 → Gold Mine 22 → Archery Range 22. The Mine 20 requirement for the running Range upgrade is satisfied. Skip any later completed step.
-3. **Check each building’s own requirements.** Open the next upgrade panel before spending. Include any additional requirement it shows. Upgrade one qualifying mine when one is required; do not upgrade every copy automatically.
-4. **Add the whole remaining cost.** Town Center 23 itself costs 10M wood, 10M food, 10M stone and 10M gold. The unfinished mine/range upgrades cost extra. Keep healing resources available too.
-5. **Use speedups when they let useful work continue.** Get available help first. Before shortening a timer, know what you will start next and whether you can afford it. Keep universal speedups for a worthwhile shortage after using the matching building speedups.
-6. **Start Town Center 23 when Archery Range 22 and the required resources are ready.** Research and hero development can continue while you build.
+1. **Start the Watch Tower catch-up:** upgrade **17 → 18 → 19 → 20 → 21 → 22 → 23 → 24 → 25** in sequence. Each step needs the preceding level and a Town Center level you already meet. No extra Quarry chain is required for this branch.
+2. **Prepare the Walls branch:** finish **Tavern 25 → Walls 25**. Skip Tavern 25’s purchase if already complete or paid. Earlier Tavern levels are satisfied by Walls 24; there is no need to rebuild them. Use another available construction queue for this branch when the next purchase and recovery are funded.
+3. **Budget both branches and Town Center together.** Plan the amounts below, then check current packs and shared choice chests once. These are rounded base estimates; check the actual quote before each purchase and subtract any completed or already-paid step.
+4. **Gather for the next payable step.** Watch Tower 17 is the first small city purchase: about **750K wood and 370K each food, stone and gold** before recovery. Keep four economy teams working, with main Archers gathering when free. Wood carries the largest total requirement; compare shortages after fixed packs before assigning choice chests.
+5. **Receive available help before matching building speedups.** Accelerate the branch that is delaying the next useful purchase; preserve universals and the coin reserve. Do not accelerate an isolated prerequisite while the other branch and final bill remain unfunded.
+6. **Start Town Center 26 only after both branches are complete and its 22M of each resource leaves research and healing affordable.** Collect its result when finished. Continue earned hero XP and useful research throughout the route.
 
-**Finish line:** Town Center 23 has started and you can still afford useful research and healing.
-
-### Remaining building route at a glance
-
-|Building|What remains|
-|---|---|
-|Gold Mine / Archery Range|Finish paid Range 20, then matching Mine and Range levels 21 and 22.|
-|Walls / Tavern|Already satisfy the current Town Center requirement. No new purchase for this branch.|
-|Town Center|Start level 23 after Range 22; its own bill is 10M of each resource.|
-|Blacksmith|Finish paid 18 for gem access, then check the individual item’s socket requirements.|
-|Embassy|Collect paid 19 when ready. It is not the remaining Town Center 23 requirement.|
-
-### Remaining Town Center route — planning costs
-
-Use these rounded base-cost estimates to plan the unpaid route after Range 20. Compare the confirmation before spending; update the budget for a different client price or any step already completed. Keep paid upgrades outside this bill.
-
-|Upgrade|Wood|Food|Stone|Gold|
+|Unpaid route component|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
-|Gold Mine 21|840K|840K|840K|0|
-|Archery Range 21|1.9M|1.9M|1.9M|1.9M|
-|Gold Mine 22|1.1M|1.1M|1.1M|0|
-|Archery Range 22|2.4M|2.4M|2.4M|2.4M|
-|Town Center 23|10M|10M|10M|10M|
-|Remaining base budget|16.24M|16.24M|16.24M|14.3M|
+|Watch Tower 17–25|22.01M|10.95M|10.95M|10.95M|
+|Tavern 25, if not complete/paid|6.7M|3.4M|6.7M|3.4M|
+|Walls 25|6.7M|6.7M|13M|6.7M|
+|Town Center 26|22M|22M|22M|22M|
+|Planning total including Tavern 25|57.41M|43.05M|52.65M|43.05M|
 
-Add useful research and healing reserves. This is the route's estimated requirement, not a claim that your current bank and unopened items can fund it. Only current completions, available packs/chests and recovery needs are needed to calculate your remaining shortage.
+If Tavern 25 is already complete or paid, plan **50.71M wood, 39.65M food, 45.95M stone and 39.65M gold** instead. Neither total includes healing or other research purchases. Unopened packs are not a confirmed current balance.
+
+**Finish line:** Watch Tower 25 and Walls 25 complete, then Town Center 26 paid without exhausting recovery resources. The higher Town Center’s capacity gain is separate from march-slot unlocks.
+
+### City job decisions
+
+|Job / branch|Action|
+|---|---|
+|Town Center 25|Complete; no new purchase or speedup needed.|
+|Watch Tower|Work through 17–25; keep the next step funded.|
+|Walls|Tavern 25 first if needed, then Walls 25.|
+|University 24|Continue useful research; no repeat payment for this satisfied gate.|
+|Blacksmith|Check whether paid 18 has completed before planning gem work. Item/socket gates still apply.|
 
 ### Blacksmith 18 — finish the paid gem-access upgrade
 
@@ -233,13 +228,33 @@ A **signature skill** belongs to that hero. **Customizable skills** are the skil
 A **normal attack** is a hero’s regular automatic attack. A **follow-up** is an additional skill effect triggered under its stated conditions. Double-attack support creates more normal-attack opportunities; it does not mean every source of damage simply doubles.
 
 1. Keep Mulan leading, Josephine second and Attila third. Their normal-attack plan combines damage and recovery. Keep Josephine’s Sunder/Infuriation and Mulan’s and Attila’s Armor Piercer/Infuriation unless a specific improvement justifies a change.
-2. Review the now-reachable level-56 skill options against the developed equipped skills. Continue useful earned XP; reaching an unlock is a reason to compare choices, not to buy them all or stop leveling.
-3. For skill points, compare a useful available Warcry damage/recovery gain, Attila’s Annihilator support or Mulan’s next available Starchaser gain. Buy one useful step, then reassess. Their equipped combat skills are already developed; compare any further skill Advance separately by its actual gain and cost.
-4. Keep the useful talent routes. For Mulan, check whether the lower-left **Normal Attack Damage** connector above **Intrepid Warrior** still needs its second rank. For Josephine, check **Commander’s Damage** at the top of the Mastery ring. Attila’s completed nodes need no repeat spending. Use current tree labels and available points before clicking.
-5. Keep **Field Battle XP** as a tribe-farming alternative to immediate combat talents. It is not an Island damage bonus. Inspect the connected lower tree before planning **Strength in Numbers**; no reset is needed merely to follow this guide.
-6. Use earned Mulan medals toward a useful Rank III result, checking the complete remaining cost. Keep universal medals until that whole result can be compared with other active needs.
+2. Use earned XP toward **Mulan level 60**: Flying Swallow automatically improves from 20 to 25 at that milestone. Keep the developed equipped skills; her other listed pool options remain locked until their actual acquisition requirements are met.
+3. **Starchaser 15→16 for 1,450 skill points** is a reasonable next Mulan purchase. For Josephine, **Warcry 10→11 costs 790 skill points** and serves damage plus recovery. Choose Warcry first when recovery is the weakness, or Starchaser for damage; inspect later gains before buying further levels. Their equipped combat skills are already developed; compare any further skill Advance separately by its actual gain and cost.
+4. Keep the useful talent routes. Mulan has no unspent talent point; her lower-left **Normal Attack Damage** connector above **Intrepid Warrior** remains 1/2. Complete its second rank when a point is available and the current effect still serves combat. Josephine also has no unspent point; her top **Commander’s Damage** remains 1/2 and is a future support option. Attila’s Mastery, Intrepid and Strength are active; no point is unspent and completed nodes need no repeat spending. Use current tree labels and available points before clicking.
+5. All three main heroes have **Field Battle XP** complete and **Strength in Numbers** active. Keep both; no repeat activation or talent reset. World tribe XP is not an Island damage bonus. Inspect the next connected node’s tooltip before assigning it a name or purpose.
+6. Use earned Mulan medals toward **completed Rank III**, which adds 6 percentage points to Starchaser activation. The next partial step costs 16 medals; it does not finish the entire rank. Her ownership building-speed effect needs no special deployment. Price all remaining steps before committing universal medals.
 
-For the now-reachable level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** against the developed equipped skills and their acquisition cost. Attila already provides double-attack support; check overlap before adding **Double Attack**.
+Keep **Armor Piercer + Infuriation**. Their after-normal-attack Might damage, enemy Armor reduction and temporary Might buff fit the current team. Revisit locked **Furious Charge** or **Weak Spot Attack** only when actually obtainable and worthwhile. Attila already provides double-attack support; check overlap before adding **Double Attack**.
+
+#### Josephine — keep recovery working from support
+
+1. Keep her second with **Warcry, Sunder and Infuriation**. Might benefits Warcry’s damage and recovery; skill-damage wording alone does not establish a healing bonus.
+2. Compare **Warcry 10→11 for 790 skill points** before another expensive skill acquisition. The locked alternatives do not require replacing her working pair now.
+3. Keep **Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Dawnbreak Boots**. All match Archers. Develop a useful piece or owned compatible healing gem after Blacksmith 18, rather than buy a new full set. Archer attack does not automatically increase Warcry healing.
+4. Target a useful spare mount with **Might + Renewal/Lifesaver**; retain Shiny Heirloom until it is ready. Plan **Clover → Josephine**, then a permanent **Violet → Thanius** transfer at normal editing time.
+5. Rank IV’s **2.5% troop damage reduction is still locked**. The next partial step costs 50 specific medals; price the whole remaining rank before using universal medals.
+
+Continue useful earned XP. Hero 60 automatically improves Steel Rose 20→25, but that commander skill stays inactive in her second position. Keep Mulan leading; hero growth still helps Josephine’s actual support effects.
+
+#### Attila — retain double-attack support and correct the hands slot
+
+1. Keep him third with **Annihilator, Armor Piercer and Infuriation**. His Passive 100% header is not a 100% chance of double attacks; the effect has its own chance. **Annihilator 10→11 costs 790 skill points**; check the numerical effect before buying further ranks. More Might does not directly raise its trigger chance.
+2. **Replace White Wolf Bracer with a genuine spare Archer hands item** at a normal editing opportunity. It currently supplies Cavalry attack, not Archer attack. Hunter Gauntlets is a useful Rare candidate; Skyshatter is the Epic candidate. Do not borrow the other heroes’ assigned gloves or enhance this Cavalry piece for the Archer team. Keep the displaced bracer for a possible Cavalry recipient.
+3. Keep **Buckskin Hat, Grizzly Chest Armor and Hare Boots**, which match Archers. The hands correction comes before a fresh full set or an expensive ring. His last ring slot was empty; Badger remains conditional on repeated early normal/secondary burst losses.
+4. Keep **White Jade Lion**: Might and Armor fit his combat job. A useful trait is a later improvement; passive-damage traits do not improve a non-damaging buff skill. Preserve assigned mounts across all teams.
+5. Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are active; no talent point is unspent. Read unfinished connected node tooltips when another point is available. Rank I is still locked; price all remaining partial steps before funding its commander-Might buff.
+
+Hero 60 automatically improves Nomadic Strength 20→25, but it remains inactive from third position. Continue useful earned XP for attributes/capacity without moving Attila into the lead.
 
 ### XP for the other teams
 
@@ -250,9 +265,12 @@ For the now-reachable level-56 choices, inspect **Furious Charge** and **Weak Sp
 
 ### Darius — lead the Cavalry team
 
-1. Keep Efficient Harvest equipped and Darius leading Narses/Diao Chan.
-2. Check whether Gathering Speed still needs its second talent rank; buy it with an available point if the current effect is useful. Keep the existing talent route.
-3. Keep the equipped Epic head and Legendary hands/chest. Inspect their names, Cavalry stat lines and active effects before buying replacements or upgrading them.
+1. Keep **Darius → Narses → Diao Chan**, Efficient Harvest and Sunder equipped. Continue useful earned XP for gathering and recurring Island combat; review Strength in Numbers at level 50 without undoing the economy route.
+2. Keep the current talent route. When a point becomes available, compare **Gathering Speed 1/2 → 2/2** using its offered gain. Military Tactics Mastery and Intrepid Warrior are already active; no reset is needed.
+3. For a recurring combat weakness, compare **Conquest 10 → 11 for 790 skill points** with the useful main-team improvement. Read the actual attribute/piercing gain before further ranks. Passive 100% does not mean every damage instance ignores defense; passive-damage bonuses do not raise this attribute effect.
+4. Keep **Lion Helmet, Contract of Light, Omniscience and Furry Boots**: all match Cavalry. No filled-slot replacement purchase is needed. After higher equipment needs, compare one affordable Contract of Light offense milestone or Omniscience survival milestone. Keep gem work behind Blacksmith 18 and the item’s own socket gate.
+5. Keep **Cirrus Steed** until a genuinely useful spare is available. Its Might supports his damage; Protective is temperament and supplies no defensive trait. No mount borrowing or forced recall.
+6. Save specific medals toward the useful complete Rank III effect. The next partial step is short by **26 Darius medals**; that is not the whole remaining rank cost. Conquest’s extra 10 attributes stay locked until Rank III completes. Price the whole rank before using universal medals.
 
 ### Narses — support Cavalry and gathering
 
@@ -317,14 +335,14 @@ Continue useful XP and connected talents without rebuilding the gatherers’ eco
 
 **Equipment coverage** means useful items in the heroes’ gear slots. A bonus line shown as locked does not help until its requirement is met.
 
-1. **Keep the new equipped coverage.** Mulan has Epic head/hands/chest and Legendary boots; Josephine also has Legendary boots. Attila has Epic hands with Rare head/chest/boots. Inspect the new item labels and their active Archer effects before choosing another replacement.
-2. **Choose one useful main-team improvement.** Compare the actual next enhancement on Mulan’s equipped hands/boots for damage, or head/chest for survival. A higher rarity does not make all locked lines active.
+1. **Keep Mulan’s matching Archer pieces:** Eagle Eye Forehead Protector, Skyshatter Gauntlets, Falcon Armor and Dawnbreak Boots. All have useful active class bonuses. Josephine’s matching Buckskin/Hunter/Grizzly pieces and Legendary Dawnbreak Boots also stay assigned, while Attila keeps his matching Rare head/chest/boots and replaces Cavalry White Wolf hands with a useful spare Archer item.
+2. **Correct Attila’s Cavalry hands first with a useful spare Archer piece.** Keep White Wolf Bracer for later Cavalry use, and spend no further kits on it for this Archer team. Then choose one useful main-team enhancement. Start the damage comparison with **Dawnbreak Boots**, then Skyshatter Gauntlets; choose Eagle Eye or Falcon Armor when wounds are the actual problem. Check the next kit cost before paying. A higher rarity does not make all locked lines active.
 3. **Review the filled secondary sets.** Darius has an Epic head and Legendary hands/chest; Cleopatra has four Legendary pieces; Nino has Epic head/hands/chest. Narses, Diao Chan and Kaso now have all four Rare slots filled. Check class/effect lines and improve one actual weakness rather than buying the former missing pieces.
 4. **Keep Joan’s assigned gear in her Pikemen team.** Identify the actual Pikemen and skill-effect lines before enhancement. The former Swordsmen mismatch no longer defines her current assignment; no comparison purchase or borrowed gear is needed.
 5. Check each equipment operation separately. **Enhance** raises an item’s level; **Advance** raises its stars or unlocks further lines. Read the required materials. Keep useful duplicates until you know whether another hero needs them or they are required for an advancement.
 6. Read **Reset** and **Dismantle** separately. Dismantling destroys an item for the displayed return; do not assume either operation returns every material. Lock useful items against automatic disposal.
 
-**Working item targets:** keep Mulan’s Eagle Eye; Skyshatter Gauntlets, Falcon Armor and Night Owl Boots are conditional Archer alternatives, not replacements for her already equipped higher-rarity items. For an actual secondary need, compare White Wolf Bracer/Bear Chest Armor for Cavalry, Star Handguards/Silver Chest Armor for Swordsmen, or Legacy Arm Armor/Silk Shirt for Pikemen. Léo’s empty chest and boots and Thanius’s empty boots get useful spare coverage first; preserve Joan’s assigned pieces. Do not forge another filled-slot replacement just because its blueprint is available.
+**Working item targets:** Mulan already has Eagle Eye, Skyshatter Gauntlets, Falcon Armor and Legendary Dawnbreak Boots. Enhance those useful pieces; Night Owl Boots are not a new purchase for her filled Legendary slot. For an actual secondary need, compare White Wolf Bracer/Bear Chest Armor for Cavalry, Star Handguards/Silver Chest Armor for Swordsmen, or Legacy Arm Armor/Silk Shirt for Pikemen. Léo’s empty chest and boots and Thanius’s empty boots get useful spare coverage first; preserve Joan’s assigned pieces. Do not forge another filled-slot replacement just because its blueprint is available.
 
 **First development stop:** choose Mulan’s hands/boots for damage or head/chest for wounds, then a useful Josephine improvement, before spreading kits across all fifteen heroes. A first socket opens at equipment level 10, but socket-only spending waits for Blacksmith 18 and a compatible owned gem. Ordinary stat gains can justify enhancement before that gate. Enhancement, star advancement and gems have different bills; retain exact duplicates for a justified advancement.
 
@@ -344,7 +362,7 @@ Quality has its own hero-level gate: Courser 1, Destrier 40, Skywing 56 and Cele
 |---|---|---|
 |Mulan — main Archers|Might; Fierce for normal attacks, Gallant for Might secondary strikes|Keep assigned Archer gear; hands/boots for damage, head/chest for survival.|
 |Josephine — main Archers|Might for Warcry damage and recovery; Renewal, or Lifesaver when her healing triggers it|Keep Archer gear; recovery effects must actually apply to her healing.|
-|Attila — main Archers|Might for damaging follow-ups; Gallant or a useful troop-defense trait|Keep Archer gear. More Might does not raise Annihilator’s fixed activation chance.|
+|Attila — main Archers|Keep White Jade Lion’s Might/Armor; later Gallant or a distinct troop-defense trait|Replace Cavalry White Wolf hands with a useful spare Archer piece. Might does not directly raise Annihilator’s chance.|
 |Darius / Narses — Cavalry|Might for combat; gathering traits when available without sacrificing a working mount|Keep Darius’s higher-rarity items; modest Cavalry upgrades only for a recurring combat weakness.|
 |Diao Chan — Cavalry|Economy first; Strategy only where her actual equipped effect uses it|Keep compatible Rare coverage; avoid a new gold combat set for gathering.|
 |Cleopatra — Swordsmen|Strategy; Stratagem for Strategy secondary strikes|Keep her four Legendary pieces; enhance a useful active line before replacing them.|
@@ -353,6 +371,10 @@ Quality has its own hero-level gate: Courser 1, Destrier 40, Skywing 56 and Cele
 |Léo — Pikemen|Armor for his native recovery; Renewal or Lifesaver for that recovery|Use useful spare Pikemen chest/boots; retain his Armor route.|
 |Thanius — Pikemen|Might for damage; gathering traits for regular trips|Useful spare Pikemen boots; no complete Epic-set project.|
 |Joan — Pikemen|Might for counters; Valor when the affected damage is classified as passive|Keep her assigned higher-rarity pieces and recovery skills; protect the counterattack role.|
+
+**Josephine’s current mount:** Shiny Heirloom has Armor/Siege and no traits. A useful spare with Might and Renewal or Lifesaver is a focused improvement target for her damage/recovery role. Keep it until the replacement is ready; Docile describes breeding, not a healing bonus.
+
+**Mulan’s current mount:** Thundercloud provides Armor and Siege, but Phalanx Breaker affects turn-based Might damage. Her commander, Starchaser, Armor Piercer, Infuriation and Tulip do not supply that damage channel. Keep the mount until a useful spare with Might and Gallant/Fierce or applicable broad damage is available; do not breed Thundercloud or borrow another team’s mount to force the change. A lower-quality useful spare is worth comparing, including the Armor lost.
 
 **Trait checks:** Iron Ridge or Strategist can address the troop’s actual incoming damage. Respect each troop-unique restriction; do not pay for duplicate effects on three riders expecting triple protection. Dustbane and Tidebreaker require attacking player troops in their stated solo/rally mode; do not buy them as universal Island or tribe bonuses. Crit damage is useful only when the relevant damage can actually crit.
 
@@ -370,19 +392,20 @@ Later matching alternatives are Swift Blade/Mystic Mirror for Swordsmen and Guid
 
 ### Rings — one useful effect and one skill milestone
 
-**Keep Mulan’s and Josephine’s equipped rings until their names are read.** These targets describe desired effects, not confirmed identities. Read wearer-only skills separately from troop-stat lines. Plan only one copy of a named ring across the account.
+**Keep Tulip on Mulan; Josephine currently wears Violet.** Violet has useful Defense/Health, but its special effect improves gathering. Plan Clover as Josephine’s combat replacement and transfer the owned Violet permanently to Thanius once that replacement is ready. Other targets are conditional, not confirmed owned items. Read wearer-only skills separately from troop-stat lines. Plan only one copy of a named ring across the account.
 
-1. Identify the two equipped rings and keep any useful current effect. Claim earned free crafting/rewards when available; a random result does not guarantee the named target.
-2. If Mulan lacks a useful ring, Daisy is the default inexpensive damage target. If the main team needs mitigation, Clover on Josephine is the default inexpensive support target. Stop acquiring once the relevant job is covered.
-3. Use remaining economy-ring budget for Violet on Thanius, then Sunflower on Diao Chan. Reverse them if gathering travel dominates time and bonus yield gives the better actual daily return. Keep each on its permanent team; no ring rotation between trips.
-4. For a useful acquired ring, compare its next **level-10 skill milestone** before buying several more rings or saving for a Legendary. Intermediate levels also matter, but the advertised maximum skill effect is not granted at level 1. Review level 20 only after level 10 earns its place.
+1. Keep Tulip on Mulan and Violet on Josephine until a useful combat replacement is ready. Make the later Violet→Thanius move once, at a normal editing opportunity; no forced recall or routine ring rotation. Tulip’s Mighty Strike is an active Might-damage skill; it is separate from Mulan’s secondary-strike skills. Claim earned free crafting/rewards when available; a random result does not guarantee the named target.
+2. Mulan already has a useful damage ring. Keep Tulip rather than spend Marks just to replace it with Daisy; consider an earned spare Daisy later if its normal-attack trigger justifies the change. If the main team needs mitigation, Clover on Josephine is the default inexpensive support target. Stop acquiring once the relevant job is covered.
+3. **Violet is already owned; do not buy it again.** After the permanent transfer, develop it for Thanius’s gathering job if the full milestone cost is worthwhile. Sunflower on Diao Chan is the next conditional economy acquisition. Keep both on their permanent teams; no ring rotation between trips.
+4. Tulip’s next level 3→4 costs 10 Copper Sand and adds 0.2 percentage point each to troop Attack and Defense; this is optional, not an extra skill rank. For a useful acquired ring, compare its next **level-10 skill milestone** before buying several more rings or saving for a Legendary. Intermediate levels also matter, but the advertised maximum skill effect is not granted at level 1. Review level 20 only after level 10 earns its place.
 5. Add Rose/Lily only when the Swordsmen combat problem justifies it; compare Badger’s brief protection with cheaper improvements before paying an Epic price. Empty slots can wait.
 
 |Conditional target|Permanent recipient|Benefit and release condition|
 |---|---|---|
-|Ring of Daisy — Rare|Mulan|Might damage triggered after normal attacks; fits her attack loop. Identify her equipped ring before acquiring another target.|
+|Ring of Tulip — Rare, owned|Mulan|Keep its useful Might-damage effect. Develop toward level 10 only after pricing the whole milestone.|
+|Ring of Daisy — Rare, alternative|Mulan, only after a justified replacement|Normal-attack-triggered Might damage; compare an earned spare with Tulip before spending Marks.|
 |Ring of Clover — Rare|Josephine|Periodic chance of short troop mitigation; useful support carrier. This is not permanent damage reduction.|
-|Ring of Violet — Rare|Thanius|Gathering speed for the fifth economy team. Default economy acquisition when gathering time is the bottleneck.|
+|Ring of Violet — Rare, owned on Josephine|Thanius after Clover is ready|One permanent transfer for fifth-team gathering speed; no acquisition cost or duplicate purchase.|
 |Ring of Sunflower — Rare|Diao Chan|Extra resources on a successful gathering return. Favor frequent productive trips; check actual reward and eligibility.|
 |Ring of Rose — Rare|Cleopatra|Strategy damage; a later Swordsmen combat option, after the team shows a damage shortage.|
 |Ring of Lily — Rare|Nino|Strategy-scaled troop recovery; a later Swordsmen survival option. Léo’s Armor-scaled native heal does not make him the default wearer of this Strategy ring.|
@@ -390,7 +413,7 @@ Later matching alternatives are Swift Blade/Mystic Mirror for Swordsmen and Guid
 |Ring of Steed — Epic|Kaso|Gathering speed plus Load; consider after cheaper economy targets, especially when Load limits trips.|
 |Radiant Guardian — Legendary|Mulan, much later|Secondary-strike activation and temporary double attacks; compare overlap with Attila and the full development cost first.|
 
-Published base shop prices are **200 Jeweler’s Marks for a Rare**, **600 for an Epic**, and **1,600 or 4,000 for a Legendary**, before enhancement materials. A missing Daisy/Clover pair costs 400 Marks; adding the two economy targets makes 800 total. Exclude anything already owned. One Epic costs as much as three Rare acquisitions, so reserve the first useful ring’s enhancement materials before expanding. Copper Sand, Silver Sand and Fine Gold serve their respective rarity; price the entire selected level milestone from the current preview rather than treating acquisition as the full cost.
+Published base shop prices are **200 Jeweler’s Marks for a Rare**, **600 for an Epic**, and **1,600 or 4,000 for a Legendary**, before enhancement materials. With Tulip covering Mulan, do not budget Daisy as a required purchase. Violet is already owned. Missing Clover plus Sunflower costs **400 Marks** before materials; exclude either if already owned. One Epic costs as much as three Rare acquisitions, so reserve the first useful ring’s enhancement materials before expanding. Copper Sand, Silver Sand and Fine Gold serve their respective rarity; price the entire selected level milestone from the current preview rather than treating acquisition as the full cost.
 
 **Avoid harmful shortcuts:** Night Wolf’s Armor penalty affects all heroes, even on a support. Sacred Sage disables the whole team’s active skills; Messenger of Destruction penalizes normal attacks. None is a default improvement for the present main team. Radiant Guardian’s temporary double attacks are not a guaranteed additive upgrade to Attila’s effect. Read all drawbacks before equipping a higher rarity.
 
@@ -459,7 +482,7 @@ Keep any confirmed ownership-only development benefit separate from march skills
 
 ## Alliance
 
-**Do now:** follow current MajorLeague mail and map markers, give helps, make affordable resource donations, and prepare the main Archers for calls you accept. Use current instructions rather than old announced dates.
+**Do now:** follow current SilverPhoenix mail and map markers, give helps, make affordable resource donations, and prepare the main Archers for calls you accept. Use current instructions rather than old announced dates.
 
 ### Understand alliance actions
 
@@ -487,7 +510,7 @@ Keep Mulan → Josephine → Attila as the only registered team for now. Island 
 ### Daily participation
 
 1. Read current mail/markers, give available helps and claim earned gifts.
-2. Donate affordable resources to the marked technology. **Purification Mission** is the last named project; follow any newer officer instruction. Skip Empire Coin donations by default.
+2. Donate affordable resources to the marked technology. Follow SilverPhoenix’s current officer marker; its selected project is not yet recorded. Skip Empire Coin donations by default.
 3. Accept achievable Alliance Glory tasks that fit work already planned. Check whether you must accept before the counted action and what completes the task.
 4. For a combat call, confirm target, server time, rally leader, class/tier and travel time. Use Mulan/Josephine/Attila when Advanced Archers are requested.
 5. Fight with the group, focus the approved target and withdraw when the fight becomes unaffordable. Check Hospital room, wounds and healing cost afterward.
@@ -497,7 +520,7 @@ Purification Mission is an activated, limited-duration skill for qualifying stru
 
 ### Trojan Turmoil — prepare for the scheduled alliance event
 
-**Next scheduled start: December 24 at 19:00 UTC**, with rounds at **19:00, 19:10 and 19:20 UTC**. Confirm the current event panel and MajorLeague’s call before committing; the event schedule can be edited by leadership.
+**Use SilverPhoenix’s current event panel and call.** Confirm the next start and all rounds before committing; do not carry over the former alliance’s schedule.
 
 1. Confirm your role, rally leader, requested class/tier and travel time to the Supply Depot area. Request the current location from the event/map rather than relying on an old pin.
 2. Bring **Mulan → Josephine → Attila with Advanced Archers** for an eligible Archer call. Use another intact team only when its class and strength suit the requested target.
@@ -550,7 +573,7 @@ This mode combines a challenge ladder with a reward-production timer. The challe
 
 City Clash concerns control of the selected city/capital. The displayed weekly time is **Saturday 11:00 UTC**; confirm the actual city, upcoming date, access rules and battle window in the current panel.
 
-1. Ask MajorLeague whether it is attacking, defending, supporting an ally or staying out. A city visible in the selector is not an approved target.
+1. Ask SilverPhoenix whether it is attacking, defending, supporting an ally or staying out. A city visible in the selector is not an approved target.
 2. Read **Governance Information** for that selected city. Its City Administrator is not automatically the administrator of your alliance’s other city or your own title assignment.
 3. Join only the assigned rally/reinforcement/field task with the requested troops. Keep healing resources and appropriate protection/relocation items ready if leadership calls for them.
 4. Report your availability and withdraw on instruction. Do not solo-attack the capital or assume capture/holding rewards before the rules and outcome establish them.
@@ -562,9 +585,9 @@ City Clash concerns control of the selected city/capital. The displayed weekly t
 3. Choose the reward you can reach with those actions. A higher-rarity task is not better if its cost or deadline makes it unrealistic.
 4. Claim completed tasks and rewards. Skip purchase tasks and unwanted upgrades; keep recovery and the selected city purchase funded.
 
-### Your Legion Leader role
+### If assigned Legion Leader
 
-Legion Leader is a **city position**, separate from your Core Ally IV alliance rank. Its loss-prevention benefit is not a shield and does not establish command permissions.
+If assigned Legion Leader, treat it as a **city position**, separate from your current alliance rank. Confirm any present appointment and permissions in SilverPhoenix. Its loss-prevention benefit is not a shield and does not establish command permissions.
 
 1. Agree on the expected job with the alliance leader or City Administrator: combat participation, organizing a group, coordinating an event or holding the position temporarily.
 2. Check **Allies → Permission**. Use only your actual rights and agreed duties. Leave diplomacy, war declarations, technology and city-management decisions with authorized leadership.
@@ -705,7 +728,7 @@ After a few purposeful failed changes, stop and identify what improvement could 
 
 |Goal|Finish line / review point|
 |---|---|
-|Main city goal|Range 22 complete, Town Center 23 started, healing still affordable.|
+|Main city goal|Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund Town Center 26 while preserving research and healing.|
 |Research|Finish paid Stone Gathering 1, then start a useful next economy or Archer goal; Defense 1 is complete.|
 |Five productive teams|Four economy teams working, main team available for combat and extra gathering.|
 |Hero development|One useful level, talent, skill or equipment improvement at a time; review after each.|
@@ -720,12 +743,12 @@ Only account-specific details that change the next decision remain here. Publish
 
 |Before this decision|Account detail still needed|Why it matters|
 |---|---|---|
-|Fund the next city purchase|Which paid buildings have completed, current resource packs/choice chests and healing needs.|Subtract available resources from the planned route and skip completed work.|
+|Fund the next city purchase|Whether Tavern 25 is complete or paid, current resource packs/choice chests, usable building speedups, occupied queues and healing needs.|Subtract available resources from the planned route and skip completed work.|
 |Start the next research|Whether Stone Gathering 1 has finished and whether your next goal is a recurring resource shortage or a specific combat weakness.|Choose the next useful purchase without repeating paid work.|
 |Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
 |Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
-|Gear or gem investment|Exact names/effects of the two equipped rings and selected gear, current mount traits/useful spares, available development materials, adornment unlock and Blacksmith 18 completion.|Match researched effects and socket requirements to what you actually own.|
+|Gear or gem investment|Other heroes’ selected item/mount effects, useful spare mount attributes/traits, development materials, adornment unlock and Blacksmith 18 completion. Main-trio and Darius gear and mounts are identified; Darius and Attila ring slots retain their last separate observations.|Match researched effects and socket requirements to what you actually own.|
 |Further secondary talents|Current connected talent routes and spendable points.|Activate useful matching or role benefits without undoing gathering routes.|
-|VIP purchase|Current VIP XP, available coins and any account-specific discounted offer.|Calculate the remaining target while preserving 6,000 coins; general benefits do not need another screenshot.|
+|VIP purchase|Current VIP XP and any account-specific discounted offer; the latest coin balance is recorded.|Calculate the remaining target while preserving 6,000 coins; general benefits do not need another screenshot.|
 |Event or season commitment|Your server’s current notice, personal eligibility/progress and actual shop selections or discounts.|Apply researched rules to the offer and deadline available to you.|
 |Island or Arena optimization|Exact stage/opponent, full placement, equipped cards and the relevant Comparison breakdown; synchronization settings if changing a preset.|Select a targeted improvement from your actual battle, retaining the teams already identified.|

@@ -1,6 +1,6 @@
 # Tips and tricks
 
-Simple habits that support Town Center 23, useful hero growth and affordable combat. Use the Priorities page to decide which purchase comes first.
+Simple habits that support Town Center 26, useful hero growth and affordable combat. Use the Priorities page to decide which purchase comes first.
 
 ## Check in when there is a useful decision
 
@@ -110,7 +110,7 @@ More soldiers can carry more; they do not automatically gather faster. A nearly 
 ## Follow the whole building requirement chain
 
 1. Open each required building’s own upgrade panel until the earlier requirements are clear.
-2. For Town Center 23, finish paid Range 20, then missing matching Gold Mine/Archery Range levels 21 and 22. Skip the satisfied Walls/Tavern branch.
+2. For Town Center 26, build Watch Tower 17–25 and Tavern 25 → Walls 25. The Watch Tower branch requires no extra resource-building upgrade; skip Tavern 25 if already paid or complete.
 3. Add all unpaid steps, Town Center’s own bill and healing needs. Count shared requirements and choice chests once.
 4. Use speedups on the requirement actually delaying useful progress. Upgrade one qualifying resource building when the game requires one, rather than every copy.
 
@@ -141,3 +141,12 @@ Lock assigned mounts and special economy-trait parents before using batch action
 ## Read a temporary bonus against battle length
 
 Badger protects only the opening 18 seconds; Clover has intermittent mitigation. Compare early losses with the rest of the fight before buying either for survival. A short-burst solution may not fix sustained damage, and a player-only mount/adornment effect does not solve an Island stage. Keep troop class, target and conditions comparable and change one permanent item at a time.
+
+
+## Match the active equipment line before its rarity
+
+Attila’s White Wolf Bracer names Cavalry attack. His current team uses Archers, so a genuine spare Hunter Gauntlets or Skyshatter is the relevant replacement. Preserve the bracer for a possible Cavalry role. Check every active class line before enhancing; locked bonuses and a purple frame do not make the currently useful effect universal.
+
+## Separate a passive header from its inner chance
+
+Annihilator shows Passive 100%, but the description separately gives a chance of double attacks for 3 seconds. Read that inner effect and the next-level details before estimating uptime. A passive-damage bonus does not strengthen a skill that grants a buff without dealing damage.

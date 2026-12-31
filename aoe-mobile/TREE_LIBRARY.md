@@ -8,8 +8,8 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 |System|Owner / currency|Coverage|Account policy|
 |---|---|---|---|
-|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|All Advanced tiers and Deployable Troops 2 complete. Use the idle University queue for remaining Archer Defense 1 if incomplete; then price a defined next combat/economy route. Put the fifth slot to work for gathering, continue remaining Mine/Range20–22 toward TC23, and preserve recovery.|
-|University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.|
+|University — Military|personal; Resources; later Torch of Enlightenment|Early dependency graph through T4/fifth march; selected rank quotes. Later ranks not imported.|All Advanced tiers, Deployable Troops 2 and Archer Defense 1 complete. Finish the paid Stone Gathering 1 final rank, then price a defined next combat/economy route. Keep five teams productive, build the Town Center 26 prerequisites, and preserve recovery.|
+|University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Research Speed 1 and Building Speed 1 are complete. Finish the paid Stone Gathering 1 final rank; subsequent gathering research follows the active shortage.|
 |University — Imperial Strategy|personal; Check current panel|Branch presence confirmed; individual dependencies not imported.|Hold until its current unlock panel and account branch are supplied.|
 |Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies only. Terminology/unlock needs client confirmation.|Later: compare economy/recovery with the active troop class after unlock.|
 |Mercenary Camp research|personal; Resources; Mercenary Knowledge Points by stage|StageI archer node names; later stage registry only. Full costs/edges not imported.|Later: inspect eligibility; retain archer focus; no knowledge exchange now.|
@@ -21,7 +21,7 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 
 ## University — Military
 
-All Advanced tiers and Deployable Troops 2 complete. Use the idle University queue for remaining Archer Defense 1 if incomplete; then price a defined next combat/economy route. Put the fifth slot to work for gathering, continue remaining Mine/Range20–22 toward TC23, and preserve recovery.
+All Advanced tiers, Deployable Troops 2 and Archer Defense 1 complete. Finish the paid Stone Gathering 1 final rank, then price a defined next combat/economy route. Keep five teams productive, build the Town Center 26 prerequisites, and preserve recovery.
 
 Reference: [University — Military](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 
@@ -87,7 +87,7 @@ These are individual rank costs, not whole-node totals or current game quotes. B
 
 ## University — Economy
 
-Finish early Research Speed 1 and Building Speed 1 when still incomplete; gathering branch follows the active shortage.
+Research Speed 1 and Building Speed 1 are complete. Finish the paid Stone Gathering 1 final rank; subsequent gathering research follows the active shortage.
 
 Reference: [University — Economy](https://aoemdb.com/en/research/university/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
 

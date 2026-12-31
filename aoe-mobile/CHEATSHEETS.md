@@ -9,7 +9,7 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Wood, food, stone and gold|Fund the selected building/research upgrade and keep healing affordable. Do not budget completed or already-paid upgrades again.|
 |Fixed resource packs|Give a specific resource. Open only the shortage when you are about to buy.|
 |Choice-resource chests|Let you choose the output. Use after fixed packs; count the shared chest stock once.|
-|Building speedups|Use after help on a useful building. Finish paid Range 20, Blacksmith 18 or Embassy 19 when it serves the plan; price the remaining Town Center route before major acceleration.|
+|Building speedups|Use after help on a useful building. Use on the Watch Tower/Tavern/Walls branch actually delaying TC 26; check Blacksmith 18 separately before gems. Preserve healing and research funding.|
 |Research speedups|Use for useful University work after help. Finish paid Stone Gathering 1; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
 |Training speedups|Use for a real troop shortage or a defined useful promotion, not to fill unused gathering capacity. Check wounded troops first.|
 |Healing speedups|Use after help when healthy troops are needed for an agreed objective. They reduce time, not the resource bill.|
@@ -70,8 +70,8 @@ Always read which hero, skill or item the purchase affects. The word “Advance�
 
 |System|What to do|
 |---|---|
-|Construction|Check paid Range 20, Blacksmith 18 and Embassy 19; collect completed results.|
-|Town Center 23|After paid Range 20, finish missing Gold Mine/Range levels 21 and 22. Walls/Tavern already satisfy the requirement.|
+|Construction|Town Center 25 and University 24 complete. Check Blacksmith 18 separately before gem work.|
+|Town Center upgrade|26 not started. Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund its bill.|
 |University|Stone Gathering 1’s final rank running; Archer Defense 1 complete. Choose useful research afterward.|
 |Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
 |Fifth formation|Léo/Thanius/Joan gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
@@ -85,22 +85,22 @@ A running job is already paid, but its result is not available until completed a
 
 |Step|Action|
 |---|---|
-|Already started|Finish Archery Range 20. Its resource bill is already paid.|
-|Satisfied gate|Mine 20’s requirement for the running Range 20 is satisfied; no repeat purchase.|
-|Following pair|Gold Mine 21 → Archery Range 21.|
-|Final pair|Gold Mine 22 → Archery Range 22.|
-|Town Center 23|Start after requirements; own cost is 10M of each resource, plus the earlier unpaid building costs and healing reserve.|
+|Completed|Town Center 25 and University 24; no repeat bill or timer task.|
+|Watch Tower branch|17 → 18 → 19 → 20 → 21 → 22 → 23 → 24 → 25.|
+|Walls branch|Tavern 25 if needed → Walls 25; skip any paid/completed step.|
+|Full route budget|Use Civilization’s complete branch budget; TC 26’s 22M each resource is only the final building’s bill.|
+|Alongside construction|Gather, fund useful research and healing, and continue earned hero XP.|
 
-Skip any step completed since the last update. Check each building’s own upgrade panel for additional requirements. Price the whole remaining route before spending many speedups.
+Town Center 26 is a purchase preview, not an already-paid job. Receive help after starting each eligible upgrade and before useful speedups.
 
 ## What not to do
 
 |Avoid|Do this instead|
 |---|---|
-|Count only Town Center’s own cost.|Include all unfinished Mine/Range steps and healing. Exclude completed/paid work.|
+|Count only Town Center’s own cost.|Include all unfinished dependencies of the selected next target and healing. Exclude completed/paid work.|
 |Keep working on the old fourth/fifth unlock goals.|Those slots and all Advanced tiers are unlocked; use the five existing teams.|
 |Rearrange heroes or remove gathering skills for every Island attempt.|Select three whole established teams; improve permanent combat contributions.|
-|Replace an Epic just because a Legendary is owned.|Choose by role, useful skills, current development and cost.|
+|Choose a purple item solely over a blue one.|Read the troop stat: spare Archer gloves suit this team better than Cavalry White Wolf. Preserve the bracer for Cavalry.|
 |Freeze all active heroes to save for a building.|Use earned XP on active heroes; XP books are a separate budget.|
 |Level every hero equally.|Choose the next useful improvement on the main or a needed secondary team.|
 |Fill every gathering soldier bar.|Send useful carrying capacity and preserve combat stock.|
@@ -119,11 +119,11 @@ Skip any step completed since the last update. Check each building’s own upgra
 
 |Budget|Next useful check|
 |---|---|
-|Earned XP|Continue the main trio; review the now-reachable level-56 options. No blanket level cap or automatic new-skill purchase.|
-|Skill points|Compare an available useful Warcry, Annihilator or Starchaser gain, then a separate equipped-skill Advance. The old low-level Infuriation task is complete. Keep the current useful equipped skills.|
-|Mulan talent points|Check the lower-left Normal Attack Damage node above Intrepid Warrior; complete its second rank if still missing and useful.|
-|Josephine talent points|Check Commander’s Damage at the top of the Mastery ring; her commander-targeted talents support Mulan.|
-|Attila talent points|Preserve completed nodes and inspect the next connected useful support/survival effect.|
+|Earned XP|Mulan 60 grants Flying Swallow 20→25 automatically. Continue the main trio without buying premium XP; locked pool skills still need acquisition.|
+|Skill points|Warcry 10→11 costs 790 for damage/recovery; Starchaser 15→16 costs 1450 for damage; compare subsequent gains with Warcry/Annihilator before further purchases. Separate equipped-skill Advance. The old low-level Infuriation task is complete. Keep the current useful equipped skills.|
+|Mulan talent points|No point currently unspent. Next damage candidate: known Normal Attack Damage 1/2→2/2 above Intrepid. Field Battle XP complete; Strength in Numbers active.|
+|Josephine talent points|Zero points; top Commander’s Damage remains 1/2 for a future point. Strength in Numbers active, Field Battle XP complete. Her commander-targeted talents support Mulan.|
+|Attila talent points|Zero points; Mastery/Intrepid/Strength active, Commander’s Damage and Field Battle XP complete. Read unfinished connected tooltips next.|
 |Skill scrolls|Compare the actual equipped-skill Advance gain and cost separately from ordinary levels.|
 |Baldassi development|Initial catch-up, skills and placement complete. Review a useful next gain; inspect the Swordsmen trio’s connected level-50 matching route.|
 |Mulan medals|Work toward useful Rank III with earned specific medals; price all remaining steps before using universal medals.|
@@ -135,41 +135,52 @@ A named talent is a clickable node only if the current tree shows that exact lab
 |Decision|Action|
 |---|---|
 |Current headgear|Keep Eagle Eye on Mulan and Buckskin Hat on Attila.|
-|Mulan damage|Compare her currently equipped Epic hands/Legendary boots by actual active effect and next cost; old Rare candidates are no longer her items.|
+|Mulan damage|Keep Skyshatter Gauntlets and Dawnbreak Boots; start the next enhancement comparison with Dawnbreak. Read kit cost and socket family.|
 |Main-team survival|Consider useful head/chest defense when repeated wounds are the problem.|
-|Attila coverage|Epic hands and Rare head/chest/boots are equipped. Check exact current effects before further replacement.|
-|Secondary teams|Narses, Nino, Diao and Kaso have four slots filled; Darius/Cleopatra/Nino have higher-rarity items. Inspect actual effects before more shopping.|
+|Attila hands correction|White Wolf Bracer is Cavalry. Replace with spare Hunter/Skyshatter Archer gloves; keep his matching Buckskin/Grizzly/Hare pieces. No borrowed gear or further bracer enhancement for Archers.|
+|Secondary teams|Darius’s four items match Cavalry; keep his Legendary hands/chest. Narses, Nino, Diao and Kaso have four slots filled; inspect their unopened effects before shopping.|
 |Joan in Pikemen|Keep her assigned gear and counterattack/recovery skills with Léo/Thanius. Wu Wei is in reserve.|
 |Mounts|Keep assigned mounts; compare actual attributes, traits and restrictions before using earned materials. No matching-color set project.|
 |Higher rarity|Compare the active useful benefit and cost; locked bonus lines do not help yet.|
 |Duplicates|Keep useful coverage and items needed for planned advancement.|
 |Reset / Dismantle|Read the exact return. Dismantling destroys the item; never assume a full refund.|
-|Rings|Read benefits, penalties and affected heroes/troops. Keep Mulan’s and Josephine’s equipped rings; identify their names before another purchase.|
+|Rings|Read benefits, penalties and affected heroes/troops. Keep Tulip/Mulan and Violet/Josephine until Clover is ready; then transfer Violet permanently to Thanius. No duplicate Violet purchase.|
 
-Later Archer item candidates include Skyshatter Gauntlets, Falcon Armor and Night Owl Boots. They are alternatives when available and worthwhile, not a shopping list to buy before the team can work.
+Mulan’s Skyshatter Gauntlets and Falcon Armor are owned. Keep her Legendary Dawnbreak Boots rather than shopping for Night Owl Boots; improve a useful active line.
 
 ## Mounts and rings — benefits and spending stops
 
 |Choice|Default / stop|
 |---|---|
 |Main mounts|Mulan: Might + normal/secondary damage. Josephine: Might + recovery. Attila: useful damage or troop defense.|
+|Attila mount|Keep White Jade Lion: Might/Armor, no traits. Future useful trait after the hands correction; no passive-damage investment solely for Annihilator.|
+|Josephine mount|Shiny Heirloom has no traits or Might. Keep until a useful spare with Might/recovery is ready.|
 |Other mounts|Swordsmen: Strategy. Léo: Armor/recovery. Gatherers: useful economy traits; Load only when it limits trips.|
 |Quality gates|Courser 1 / Destrier 40 / Skywing 56 / Celestial Charger 90; hero level, not a universal level-90 lock.|
 |Whistles / breeding|One whistle per search; breed genuine spare parents only. Two consumed for one offspring. Preserve chest-origin economy traits.|
 |Insight|Choose a useful Archer combat branch or the connected adornment-unlock route; avoid maximizing both.|
 |Adornment craft|10 Meteorite Steel; chosen type, random special effect. First advancement review at level 20.|
 |Adornment reroll|First free; later base cost 1 Chalcedony + 150 Raw Iron. Tier can fall; no perfect-roll chase.|
-|Main ring targets|Daisy → Mulan; Clover → Josephine, only if their present rings do not already cover a useful job.|
-|Economy ring targets|Violet → Thanius for speed; Sunflower → Diao for successful-gathering yield. Permanent assignments.|
+|Main rings|Keep Tulip → Mulan; Daisy is a later alternative, not a required purchase. Josephine wears Violet; plan Clover, then move owned Violet permanently to Thanius when ready.|
+|Economy ring targets|Owned Violet currently on Josephine → Thanius after her combat replacement; Sunflower → Diao is a later acquisition. No duplicate Violet purchase.|
 |Secondary combat targets|Rose → Cleopatra for Strategy damage; Lily → Nino for Strategy-scaled recovery. Only for a recurring combat need.|
 |Optional Epic|Badger → Attila for the first 18 seconds against normal/secondary damage; Steed → Kaso if speed and Load are useful.|
 |Ring acquisition budget|Published base Rare 200 / Epic 600 / Legendary 1,600 or 4,000 Jeweler’s Marks. Materials cost extra.|
-|Ring milestone|Fund one useful level 10 before expanding; skill ranks improve at 10/20/30, with higher ranks depending on rarity.|
+|Ring milestone|Keep useful Tulip; its next level raises basic stats, while level 10 is the first skill milestone. Price the whole route; skill ranks improve at 10/20/30, with higher ranks depending on rarity.|
 |One-copy rule|Never plan the same named ring on two heroes; owned items reduce the acquisition budget.|
 |Penalty rings|Read the whole troop’s losses: Sacred Sage disables active skills; Messenger penalizes normal attacks; Night Wolf reduces Armor.|
 |Maximum numbers|Catalog level-30/50 rings, level-60 adornments and tier-20 traits are ceilings, not fresh-item effects.|
 
-A missing Rare main pair costs 400 Marks; adding the two Rare economy targets makes 800 before materials. One Epic is the acquisition price of three Rares. Choose the actual job before allocating that shared ring currency. Keep earned coins and the city/recovery reserve protected.
+Tulip already covers Mulan. Violet is owned. Missing Clover plus Sunflower costs 400 Marks before materials; exclude anything owned. One Epic is the acquisition price of three Rares. Choose the actual job before allocating that shared ring currency. Keep earned coins and the city/recovery reserve protected.
+
+### Darius — keep both jobs working
+
+|Decision|Action|
+|---|---|
+|Skills|Keep Efficient Harvest and Sunder. Compare Conquest’s next ordinary level at 790 skill points only for a recurring combat need; inspect its actual gain.|
+|Talents|No point available. Gathering Speed 1/2 is a future-point candidate; preserve the route and completed keystones.|
+|Rank III|Incomplete; next partial medal gap is 26. Price all remaining steps before universal medals. Extra Conquest attributes are still locked.|
+|Mount|Keep Cirrus Steed. Protective is temperament; No Traits means no active defensive trait.|
 
 ## Forge choices
 
@@ -177,8 +188,8 @@ A missing Rare main pair costs 400 Marks; adding the two Rare economy targets ma
 |---|---|
 |Current job|Check queue/output and identify the piece before choosing its recipient or another recipe.|
 |Former empty slots|Narses/Nino/Kaso gaps are filled; do not repeat an old filler purchase.|
-|Darius upgrades|Keep his equipped Epic head and Legendary hands/chest until their actual effects and the proposed alternative are compared.|
-|Main-team upgrades|Identify Mulan’s new Epic hands/chest and Legendary boots, and Josephine’s Legendary boots; compare useful active effects before further spending.|
+|Darius upgrades|Keep Lion Helmet, Contract of Light, Omniscience and Furry Boots; all match Cavalry. Compare one useful offense/survival enhancement after higher equipment needs; no replacement set.|
+|Main-team upgrades|Mulan’s Skyshatter/Falcon/Dawnbreak are identified; Josephine also has Dawnbreak Boots. Keep all matching items and compare useful active effects before further spending.|
 |Joan gear|Epic head, Legendary hands/chest and Rare boots equipped. Keep them in her current Pikemen team; inspect exact effects before more spending.|
 |Fifth-team gear|Useful spare chest/boots for Léo and boots for Thanius; keep Joan’s items assigned. Wu is in reserve.|
 |Materials|Read the actual blueprint/output, required materials and cost. Keep useful duplicates and assigned items.|
@@ -216,7 +227,7 @@ Read availability and the current worker rules in the game. Workers in a cooling
 |Situation|Action|
 |---|---|
 |Each login|Read current mail/markers, give helps, claim earned gifts and make affordable marked-tech resource donations.|
-|Technology|Follow the current officer marker. Purification Mission is the last named project; it is separate from your University.|
+|Technology|Follow the current officer marker. Use SilverPhoenix’s current marked project; alliance research is separate from your University.|
 |Taking the Legion Leader job|Agree on expected duties and check Allies → Permission. City position and alliance rank are separate.|
 |Before combat|Confirm target, server time, rally leader, troop requirements, meeting point and withdrawal signal. Prepare main Archers and healing.|
 |During combat|Carry out the assigned role, report threats, stay with the group and avoid unsupported attacks.|
@@ -231,7 +242,7 @@ Use the event’s current status and rules. A reward preview is not an owned ite
 
 |Activity|Status / next action|Where to read the steps|
 |---|---|---|
-|Trojan Turmoil|Prepare for December 24, 19:00 UTC; confirm MajorLeague’s call and three rounds.|Alliance in Progression guide.|
+|Trojan Turmoil|Confirm SilverPhoenix’s current schedule, requested class and rounds.|Alliance in Progression guide.|
 |Fallen Frontier|Preview: open How to Play and confirm actual launch before spending.|Alliance.|
 |Marauder Hunt|Combat round says ended; check earned rewards and wait for the next leadership call.|Alliance.|
 |Rally against Tribes|Check whether the round is still open and rewards remain before spending more stamina.|Alliance.|
@@ -251,7 +262,7 @@ Use the event’s current status and rules. A reward preview is not an owned ite
 |Military Exercise|Work through Stage 5 using permitted Hero Assist, manageable fights and recovery points.|PvE.|
 |Island Tactics|Try stage 269; keep whole teams and adjust placement/cards at a failure.|PvE.|
 
-Town Center 23 remains the main resource goal. Free claims, mode attempts and ordinary participation can run alongside it; extra paid draws, ranking pushes or troop losses need a separate cost comparison.
+Town Center 25 is complete; fund the verified TC 26 prerequisite branches and final bill. Free claims, mode attempts and ordinary participation can run alongside it; extra paid draws, ranking pushes or troop losses need a separate cost comparison.
 
 ## PvE and season decisions
 
@@ -264,4 +275,4 @@ Town Center 23 remains the main resource goal. Free claims, mode attempts and or
 |New season notice|Check local entry, expiry and reset rules before spending.|
 |New hero or system|Confirm free access, useful role and full affordable improvement before funding.|
 
-**Current finish line:** Range 22 complete, Town Center 23 started with healing affordable, useful Archer research progressing, and five teams productive.
+**Current finish line:** the TC 26 prerequisites are complete and its bill is funded, useful research progresses and five teams stay productive with affordable healing.
