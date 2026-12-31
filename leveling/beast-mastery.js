@@ -7,11 +7,11 @@
   if (!levelInput || !futureInput) return;
 
   document.querySelectorAll('.level-tools, .macro-tools, .copy-macro').forEach(el => { el.hidden = false; });
-  let previewLevel = 36;
+  let previewLevel = 38;
   function updateLevel() {
     const requested = Number(levelInput.value);
-    if (!Number.isInteger(requested) || requested < 34 || requested > 60) {
-      document.getElementById('level-status').textContent = 'Enter a whole level from 34 to 60.';
+    if (!Number.isInteger(requested) || requested < 38 || requested > 60) {
+      document.getElementById('level-status').textContent = 'Enter a whole level from 38 to 60.';
       levelInput.setAttribute('aria-invalid', 'true');
       return;
     }

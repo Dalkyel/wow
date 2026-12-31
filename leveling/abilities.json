@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "character": "Orken Stonewalker",
   "game": "World of Warcraft: Forever",
-  "observedOn": "2026-12-27",
-  "researchCheckedOn": "2026-12-27",
+  "observedOn": "2026-12-30",
+  "researchCheckedOn": "2026-12-30",
   "limitations": [
-    "Five rank upgrades and Viper Sting 1 are confirmed trained December 27. Other recorded ranks retain their individual observation dates; a complete level-36 spellbook was not shown.",
+    "Aspect of the Hawk 4 and Wing Clip 2 are the latest player-reported upgrades, supported by IMG_8407.heic; Orken’s level 38 is explicitly confirmed. Other ranks retain their individual observation dates; a complete level-38 spellbook was not shown.",
     "A null rank means no numeric rank is recorded, not rank 1.",
     "Four Aspect abilities are confirmed. Individual Pet Utilities and Tracking abilities still need confirmation; Track Elementals and Track Demons are known.",
-    "Orken is level 36; Sabor is 33 and the bear 34. Exact talents, autocast settings and the complete live binding layout remain unconfirmed.",
+    "Orken is level 38; Sabor is 33 and the bear 34. Exact talents, autocast settings and the complete live binding layout remain unconfirmed.",
     "The user reports the existing macros work. New December 26 combinations and optional variants still need an in-game test. Spell values can depend on talents and tuning.",
-    "The new Viper / Ctrl-Scorpid utility macro has been checked for syntax and length, but still needs a live-client test. Existing rank-free macros need no recopy for level-36 training."
+    "The new Viper / Ctrl-Scorpid utility macro has been checked for syntax and length, but still needs a live-client test. Existing rank-free macros need no recopy for these rank upgrades."
   ],
   "sources": [
     {
@@ -390,6 +390,18 @@
       "title": "Wowhead Forever — Immolation Trap rank 3",
       "url": "https://www.wowhead.com/forever/spell=14303/immolation-trap",
       "checkedOn": "2026-12-27"
+    },
+    {
+      "id": "level38-hawk",
+      "title": "Wowhead Forever — Aspect of the Hawk rank 4",
+      "url": "https://www.wowhead.com/forever/spell=14320/aspect-of-the-hawk",
+      "checkedOn": "2026-12-30"
+    },
+    {
+      "id": "level38-wing",
+      "title": "Wowhead Forever — Wing Clip rank 2",
+      "url": "https://www.wowhead.com/forever/spell=14267/wing-clip",
+      "checkedOn": "2026-12-30"
     }
   ],
   "entries": [
@@ -765,7 +777,7 @@
       "category": "Beast Mastery",
       "rank": null,
       "kind": "spell-group",
-      "rotationRole": "Four children confirmed: Hawk 3, Beast 1, Cheetah and Monkey. Slot 7 remains Hawk / Ctrl-Cheetah; optional Monkey / Ctrl-Beast is separate.",
+      "rotationRole": "Four children confirmed: Hawk 4, Beast 1, Cheetah and Monkey. Slot 7 remains Hawk / Ctrl-Cheetah; optional Monkey / Ctrl-Beast is separate.",
       "macroAnchor": "combined-aspect",
       "researchSources": [
         "dec23-utility"
@@ -780,12 +792,12 @@
           "observedOn": "2026-12-10"
         }
       ],
-      "observedOn": "2026-12-23",
+      "observedOn": "2026-12-30",
       "audit": {
         "checkedOn": "2026-12-23",
         "status": "mechanics-cross-checked",
         "mechanics": "Only one Aspect can be active at a time. The four known aspects are listed below.",
-        "recommendation": "Four children confirmed: Hawk 3, Beast 1, Cheetah and Monkey. Slot 7 remains Hawk / Ctrl-Cheetah; optional Monkey / Ctrl-Beast is separate.",
+        "recommendation": "Four children confirmed: Hawk 4, Beast 1, Cheetah and Monkey. Slot 7 remains Hawk / Ctrl-Cheetah; optional Monkey / Ctrl-Beast is separate.",
         "sourceIds": [
           "dec23-utility"
         ]
@@ -1229,14 +1241,15 @@
       "id": "wing-clip",
       "name": "Wing Clip",
       "category": "Survival",
-      "rank": 1,
+      "rank": 2,
       "kind": "active",
-      "rotationRole": "Ctrl + 9 slows in melee. Optional retreat variant casts Wing Clip without queuing a new Raptor. Disengage needs its own activation.",
+      "rotationRole": "Ctrl + 9 uses Wing Clip rank 2 automatically. It slows in melee while the current macro also queues Raptor Strike; move out afterward. Disengage requires a separate activation. The optional retreat variant omits new Raptor queues.",
       "macroAnchor": "combined-melee",
       "researchSources": [
         "wing-record",
         "raptor-record",
-        "dec26-wing"
+        "dec26-wing",
+        "level38-wing"
       ],
       "previousObservations": [
         {
@@ -1246,18 +1259,23 @@
         {
           "rank": 1,
           "observedOn": "2026-12-10"
+        },
+        {
+          "rank": 1,
+          "observedOn": "2026-12-23"
         }
       ],
-      "observedOn": "2026-12-23",
+      "observedOn": "2026-12-30",
       "audit": {
-        "checkedOn": "2026-12-26",
+        "checkedOn": "2026-12-30",
         "status": "mechanics-cross-checked",
-        "mechanics": "Rank 1 slows movement by 50% for ten seconds. No individual cooldown; 1.5-second global cooldown.",
-        "recommendation": "Ctrl + 9 slows in melee. Optional retreat variant casts Wing Clip without queuing a new Raptor. Disengage needs its own activation.",
+        "mechanics": "Rank 2 deals 25 physical damage and slows movement by 55% for ten seconds, for 60 mana. Melee range, 1.5-second global cooldown and no individual cooldown; requires a melee main-hand weapon. It starts combat/autoattack.",
+        "recommendation": "Ctrl + 9 uses Wing Clip rank 2 automatically. It slows in melee while the current macro also queues Raptor Strike; move out afterward. Disengage requires a separate activation. The optional retreat variant omits new Raptor queues.",
         "sourceIds": [
           "wing-record",
           "raptor-record",
-          "dec26-wing"
+          "dec26-wing",
+          "level38-wing"
         ]
       }
     },
@@ -1673,30 +1691,38 @@
     {
       "id": "aspect-of-the-hawk",
       "name": "Aspect of the Hawk",
-      "rank": 3,
+      "rank": 4,
       "category": "Beast Mastery",
       "kind": "active",
-      "observedOn": "2026-12-23",
-      "rotationRole": "Normal 7 for ranged combat. The existing rank-free macro uses rank 3.",
+      "observedOn": "2026-12-30",
+      "rotationRole": "Normal 7 restores Aspect of the Hawk rank 4 and the battle axe. The rank-free spell name automatically uses the newly learned rank; no recopy is needed.",
       "macroAnchor": "combined-aspect",
       "researchSources": [
         "dec23-utility",
-        "dec23-syntax"
+        "dec23-syntax",
+        "level38-hawk"
       ],
       "audit": {
-        "checkedOn": "2026-12-23",
+        "checkedOn": "2026-12-30",
         "status": "mechanics-cross-checked",
-        "mechanics": "50 mana, instant, +50 ranged Attack Power. Only one Aspect active.",
-        "recommendation": "Normal 7 for ranged combat. The existing rank-free macro uses rank 3.",
+        "mechanics": "Rank 4 grants +70 ranged Attack Power for 70 mana. Instant, 1.5-second global cooldown and no individual cooldown. Only one Aspect can be active.",
+        "recommendation": "Normal 7 restores Aspect of the Hawk rank 4 and the battle axe. The rank-free spell name automatically uses the newly learned rank; no recopy is needed.",
         "sourceIds": [
           "dec23-utility",
-          "dec23-syntax"
+          "dec23-syntax",
+          "level38-hawk"
         ]
       },
-      "observedTooltip": {
-        "mana": 50,
-        "rangedAttackPower": 50
-      }
+      "previousObservations": [
+        {
+          "rank": 3,
+          "observedOn": "2026-12-23",
+          "observedTooltip": {
+            "mana": 50,
+            "rangedAttackPower": 50
+          }
+        }
+      ]
     },
     {
       "id": "aspect-of-the-cheetah",
@@ -1907,19 +1933,19 @@
       }
     }
   ],
-  "observationSummary": "Orken is level 36. The player confirms Aimed Shot 3, Arcane Shot 5, Immolation Trap 3, Mend Pet 4, Summon Hawk 2 and Viper Sting 1 are trained. There are 46 recorded entries, including the Aspect group and its four known abilities.",
-  "coverageSummary": "Level-36 upgrades use the existing rank-free buttons: slot 2 Hawk 2 / Ctrl-Arcane 5, normal 3 Aimed 3, normal 5 Mend Pet 4 and normal 6 Immolation 3. Viper 1 is on a separate optional Viper / Ctrl-Scorpid utility button; slot 4 stays Serpent / Ctrl-Concussive. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks. Normal Cocoon cancels Cheetah before attempting the item, without casting Hawk first. Existing dazes are not cleared; leave Cheetah off during the escape and use normal 7 to restore Hawk afterward. Ctrl + the Cocoon button equips the axe and lantern and attempts healing, using an explicit item:5323 off-hand equip request; wait for weapon-swap cooldowns and Ctrl-press again if only the axe equips or healing has not started. Feign Death and supplies are separate buttons: the emergency macro never dispatches food/drink after combat drops; normal recovery uses Healing Potion in combat (interrupting casts/channels), Rockscale Cod only outside combat, and Ctrl self-bandage. Ctrl and normal outside combat protect active channels. Sweet Nectar has a separate mana-only button, so normal health recovery does not consume a drink. Use both recovery buttons deliberately only when both resources need replenishing.",
-  "level": 36,
-  "levelConfirmedOn": "2026-12-27",
-  "levelEvidence": "Player confirms Orken is level 36 and all six abilities shown in IMG_8392.heic have been trained.",
+  "observationSummary": "Orken is level 38. The latest player-reported upgrades are Aspect of the Hawk 4 and Wing Clip 2. The existing Aimed Shot 3, Arcane Shot 5, Immolation Trap 3, Mend Pet 4, Summon Hawk 2 and Viper Sting 1 records remain in place. There are 46 entries, including the Aspect group and its four known children.",
+  "coverageSummary": "The level-38 upgrades use existing rank-free buttons: normal 7 now requests Aspect of the Hawk 4 (+70 ranged Attack Power), and Ctrl + 9 uses Wing Clip 2 (55% slow for ten seconds). No recopy is needed for either rank upgrade. Other recorded ranks keep their existing buttons: slot 2 Hawk 2 / Ctrl-Arcane 5, normal 3 Aimed 3, normal 5 Mend Pet 4 and normal 6 Immolation 3. Viper 1 is on a separate optional Viper / Ctrl-Scorpid utility button; slot 4 stays Serpent / Ctrl-Concussive. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use the direct emergency Feign Death binding during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks. Normal Cocoon cancels Cheetah before attempting the item, without casting Hawk first. Existing dazes are not cleared; leave Cheetah off during the escape and use normal 7 to restore Hawk afterward. Ctrl + the Cocoon button equips the axe and lantern and attempts healing, using an explicit item:5323 off-hand equip request; wait for weapon-swap cooldowns and Ctrl-press again if only the axe equips or healing has not started. Feign Death and supplies are separate buttons: the emergency macro never dispatches food/drink after combat drops; normal recovery uses Healing Potion in combat (interrupting casts/channels), Rockscale Cod only outside combat, and Ctrl self-bandage. Ctrl and normal outside combat protect active channels. Sweet Nectar has a separate mana-only button, so normal health recovery does not consume a drink. Use both recovery buttons deliberately only when both resources need replenishing.",
+  "level": 38,
+  "levelConfirmedOn": "2026-12-30",
+  "levelEvidence": "Player explicitly confirms Orken is level 38 after supplying IMG_8407.heic and reporting new abilities.",
   "auditSummary": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-30",
     "reviewedEntries": 46,
     "unexpandedGroups": [
       "pet-utilities",
       "tracking"
     ],
-    "method": "All 46 entries have dated reviews. December 27 trainer screenshot plus explicit player confirmation establish the five upgraded ranks and Viper Sting 1 at level 36. Their usage notes and macros were reviewed; older entries retain their individual dates. Pet levels remain the December 26 observations, not assumed to match Orken. The new Viper / Ctrl-Scorpid macro still needs a client check.",
+    "method": "All 46 entries have dated reviews. The latest update records player-reported Aspect of the Hawk 4 and Wing Clip 2, the trainer screenshot and explicit level-38 confirmation. Their Forever rank tooltips were checked separately; other mechanics retain their own dates. Pet levels remain their last separate observations, not assumed to match Orken.",
     "numericalLimits": "Exact heal and damage totals depend on server tuning, gear and talents; conflicting historical tooltip values were not promoted to guaranteed live values.",
     "priorities": [
       "Keep pet alive and establish its threat before burst.",
@@ -1930,8 +1956,8 @@
     ]
   },
   "lastConfirmedLevel": {
-    "level": 36,
-    "confirmedOn": "2026-12-27"
+    "level": 38,
+    "confirmedOn": "2026-12-30"
   },
   "previousConfirmedLevels": [
     {
@@ -1943,21 +1969,41 @@
       "level": 34,
       "confirmedOn": "2026-12-23",
       "evidence": "Orken is level 34."
+    },
+    {
+      "level": 36,
+      "confirmedOn": "2026-12-27",
+      "evidence": "Player confirms Orken is level 36 and all six abilities shown in IMG_8392.heic have been trained."
     }
   ],
   "trainingEvidence": {
-    "confirmedOn": "2026-12-27",
-    "level": 36,
-    "file": "IMG_8392.heic",
-    "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8392.heic",
-    "confirmation": "Trainer screenshot lists six level-36 abilities. Player explicitly confirms all six are trained.",
+    "confirmedOn": "2026-12-30",
+    "level": 38,
+    "file": "IMG_8407.heic",
+    "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8407.heic",
+    "confirmation": "Player reports obtaining new abilities and explicitly confirms level 38. The screenshot is a trainer list offering Aspect of the Hawk 4 and Wing Clip 2, not an expanded spellbook; learned status is recorded from the player report.",
     "abilityRanks": {
-      "aimed-shot": 3,
-      "arcane-shot": 5,
-      "immolation-trap": 3,
-      "mend-pet": 4,
-      "summon-hawk": 2,
-      "viper-sting": 1
+      "aspect-of-the-hawk": 4,
+      "wing-clip": 2
+    },
+    "displayedTrainingPriceCopperEach": 13500,
+    "priceLimitation": "The screenshot shows 1g 35s for each entry; this is a quoted trainer price, not a confirmed gold transaction."
+  },
+  "previousTrainingEvidence": [
+    {
+      "confirmedOn": "2026-12-27",
+      "level": 36,
+      "file": "IMG_8392.heic",
+      "originalPath": "/Users/alejandro.castaneda/Library/Mobile Documents/com~apple~CloudDocs/IMG_8392.heic",
+      "confirmation": "Trainer screenshot lists six level-36 abilities. Player explicitly confirms all six are trained.",
+      "abilityRanks": {
+        "aimed-shot": 3,
+        "arcane-shot": 5,
+        "immolation-trap": 3,
+        "mend-pet": 4,
+        "summon-hawk": 2,
+        "viper-sting": 1
+      }
     }
-  }
+  ]
 }
