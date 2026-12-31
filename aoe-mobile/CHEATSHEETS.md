@@ -9,7 +9,7 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Wood, food, stone and gold|Fund the selected building/research upgrade and keep healing affordable. Do not budget completed or already-paid upgrades again.|
 |Fixed resource packs|Give a specific resource. Open only the shortage when you are about to buy.|
 |Choice-resource chests|Let you choose the output. Use after fixed packs; count the shared chest stock once.|
-|Building speedups|Use after help on a useful building. Use on the Watch Tower/Tavern/Walls branch actually delaying TC 26; check Blacksmith 18 separately before gems. Preserve healing and research funding.|
+|Building speedups|Use after help on a useful building. Use on the Watch Tower/Tavern/Walls branch actually delaying TC 26; Blacksmith 18 is complete; fund only a useful item socket. Preserve healing and research funding.|
 |Research speedups|Use for useful University work after help. Finish paid Swordsmen’s Defense 2 rank 2; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
 |Training speedups|Use for a real troop shortage or a defined useful promotion, not to fill unused gathering capacity. Check wounded troops first.|
 |Healing speedups|Use after help when healthy troops are needed for an agreed objective. They reduce time, not the resource bill.|
@@ -70,14 +70,14 @@ Always read which hero, skill or item the purchase affects. The word “Advance�
 
 |System|What to do|
 |---|---|
-|Construction|Town Center 25 and University 24 complete. Check Blacksmith 18 separately before gem work.|
+|Construction|Town Center 25 and University 24 complete. Blacksmith 18 is complete; equipment sockets still need their own levels.|
 |Town Center upgrade|26 not started. Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund its bill.|
 |University|Swordsmen’s Defense 2 rank 2 paid/running; Stone Gathering 1 complete. Next compare Archer Defense 2 rank 3 with Gold Gathering 1 rank 5.|
 |Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
 |Fifth formation|Léo/Thanius/Joan gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
 |Troop stock warning|Check wounded/eligible healthy troops. Train only if the intended activity still needs more.|
 |Forge|Running output needs identifying before another recipe decision.|
-|Gem access|Finish paid Blacksmith 18, then check each item’s socket requirements and useful gem cost.|
+|Gem access|Blacksmith 18 is complete. Mulan’s Falcon Armor 10 with Epic Secondary Strike is complete; Josephine’s Healing and Darius’s Gathering Speed sockets are also complete. Keep all three at 10.|
 
 A running job is already paid, but its result is not available until completed and collected. A saved timer is not a live completion check.
 
@@ -135,7 +135,7 @@ A named talent is a clickable node only if the current tree shows that exact lab
 |Decision|Action|
 |---|---|
 |Current headgear|Keep Eagle Eye on Mulan and Buckskin Hat on Attila.|
-|Mulan damage|Keep Skyshatter Gauntlets and Dawnbreak Boots; start the next enhancement comparison with Dawnbreak. Read kit cost and socket family.|
+|Mulan damage|Keep Skyshatter Gauntlets and Dawnbreak Boots; Falcon Armor 10 and Epic Secondary Strike are complete; compare Dawnbreak afterward. Read kit cost and socket family.|
 |Main-team survival|Consider useful head/chest defense when repeated wounds are the problem.|
 |Attila hands correction|White Wolf Bracer is Cavalry. Replace with spare Hunter/Skyshatter Archer gloves; keep his matching Buckskin/Grizzly/Hare pieces. No borrowed gear or further bracer enhancement for Archers.|
 |Secondary teams|Darius’s four items match Cavalry; keep his Legendary hands/chest. Narses, Nino, Diao and Kaso have four slots filled; inspect their unopened effects before shopping.|
@@ -200,18 +200,22 @@ A socket is a gem slot. Blacksmith 18 unlocks gem work; the item still needs its
 
 |Gem / operation|Useful planned use|
 |---|---|
-|Strategy – Unit Defense|Mulan’s Eagle Eye; check its level-10 socket requirement and cost.|
-|Tactic – Healing|Josephine’s Grizzly Chest Armor; improves combat recovery, not Hospital speed.|
-|Strategy – Unit Attack|Matching main-team helmets when useful compatible sockets open.|
-|Heroes’ All Attributes|Compare a Hero-family socket on Mulan’s hands/boots. Flat attributes are different from troop percentages.|
+|Epic Secondary Strike|Equipped on Mulan’s level-10 Falcon Armor; keep it there.|
+|Rare Healing|Equipped on Josephine’s Grizzly chest level 10; combat recovery, not Hospital speed.|
+|Legendary Gathering Speed|Equipped on Darius’s Lion Helmet level 10; Common Gathering Speed later goes to Cleopatra’s head.|
+|Rare Unit Defense / Attack|Defense on Mulan’s Eagle Eye, then Josephine’s Buckskin; attack on Attila’s Buckskin.|
+|Rare Normal Attack / Advanced Secondary Strike|Normal Attack on Attila’s Grizzly chest; Secondary Strike on Darius’s Omniscience.|
+|Advanced All Attributes / Common Might|All Attributes on Mulan’s Skyshatter; Might reserved for Josephine’s Hunter or a later useful Hero socket. Flat attributes are not troop percentages.|
+|Legendary Passive / Rare Active / Turn-based|Hold for matching damaging skills; passive buffs and Commander skills do not automatically qualify.|
 |Heroes’ Siege|Keep for a defined siege task; do not treat as gathering speed.|
+|Common duplicate gems|Review attack/all-attributes only after reserving useful coverage; no automatic Fuse All.|
 |Normal / Targeted Fuse|Use genuine surplus only; inspect eligible inputs/result and fee. Targeted selects the desired effect first, then its material bill.|
 |Batch Fuse|Select the specific surplus types; preserve equipped gems and planned main-team coverage.|
 |Remove|Read its confirmation and any fee; no assumed free transfer.|
 |Boot sockets|Hero first, Strategy second, Tactics third; confirm the actual socket and item-level gate.|
 |Composite Smelting|Separate later system; fourth socket needs Mythical level 100. Preserve current ordinary gems.|
 
-Do not buy socket-only upgrades while gem work is locked. Ordinary equipment stats can still justify a modest upgrade separately.
+Completed: Mulan’s Falcon Armor level 10 with Epic Secondary Strike +1.0%. Keep it at 10; no star advancement or level-20 push is needed for this socket. Keep city/research/healing funded and avoid coin purchases for this modest bonus.
 
 ## Villager codes
 

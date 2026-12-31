@@ -61,11 +61,11 @@ If Tavern 25 is already complete or paid, plan **50.71M wood, 39.65M food, 45.95
 |Watch Tower|Work through 17–25; keep the next step funded.|
 |Walls|Tavern 25 first if needed, then Walls 25.|
 |University 24|Continue useful research; no repeat payment for this satisfied gate.|
-|Blacksmith|Check whether paid 18 has completed before planning gem work. Item/socket gates still apply.|
+|Blacksmith 18|Complete. Develop one useful item socket; no further building upgrade is needed for this gem project.|
 
-### Blacksmith 18 — finish the paid gem-access upgrade
+### Blacksmith 18 — use the unlocked gem system
 
-Blacksmith 18 is already running. Collect its result when complete, then compare one useful gem project while keeping the next city purchase and recovery funded. Each equipment piece still has its own socket level and allowed gem family.
+Blacksmith 18 is complete. Mulan’s Falcon Armor level 10 and Epic Secondary Strike inlay are complete. Josephine’s Grizzly Healing socket and Darius’s Lion Helmet Gathering Speed socket are also complete. Keep all three items at 10 while reassessing the next useful improvement. Keep the next city purchase and recovery funded. Each equipment piece still has its own socket level and allowed gem family.
 
 ## Economy development
 
@@ -228,9 +228,9 @@ A **signature skill** belongs to that hero. **Customizable skills** are the skil
 A **normal attack** is a hero’s regular automatic attack. A **follow-up** is an additional skill effect triggered under its stated conditions. Double-attack support creates more normal-attack opportunities; it does not mean every source of damage simply doubles.
 
 1. Keep Mulan leading, Josephine second and Attila third. Their normal-attack plan combines damage and recovery. Keep Josephine’s Sunder/Infuriation and Mulan’s and Attila’s Armor Piercer/Infuriation unless a specific improvement justifies a change.
-2. Use earned XP toward **Mulan level 60**: Flying Swallow automatically improves from 20 to 25 at that milestone. Keep the developed equipped skills; her other listed pool options remain locked until their actual acquisition requirements are met.
+2. **The main trio has reached level 60.** Continue useful earned XP and inspect newly available talent points; Flying Swallow’s automatic level-60 improvement is reached. Keep the developed equipped skills; her other listed pool options remain locked until their actual acquisition requirements are met.
 3. **Starchaser 15→16 for 1,450 skill points** is a reasonable next Mulan purchase. For Josephine, **Warcry 10→11 costs 790 skill points** and serves damage plus recovery. Choose Warcry first when recovery is the weakness, or Starchaser for damage; inspect later gains before buying further levels. Their equipped combat skills are already developed; compare any further skill Advance separately by its actual gain and cost.
-4. Keep the useful talent routes. Mulan has no unspent talent point; her lower-left **Normal Attack Damage** connector above **Intrepid Warrior** remains 1/2. Complete its second rank when a point is available and the current effect still serves combat. Josephine also has no unspent point; her top **Commander’s Damage** remains 1/2 and is a future support option. Attila’s Mastery, Intrepid and Strength are active; no point is unspent and completed nodes need no repeat spending. Use current tree labels and available points before clicking.
+4. Keep the useful talent routes. Mulan’s current spendable points need checking after leveling; her lower-left **Normal Attack Damage** connector above **Intrepid Warrior** remains 1/2. Complete its second rank when a point is available and the current effect still serves combat. Josephine’s spendable points also need checking; her top **Commander’s Damage** remains 1/2 and is a future support option. Attila’s Mastery, Intrepid and Strength are active; current spendable points need checking and completed nodes need no repeat spending. Use current tree labels and available points before clicking.
 5. All three main heroes have **Field Battle XP** complete and **Strength in Numbers** active. Keep both; no repeat activation or talent reset. World tribe XP is not an Island damage bonus. Inspect the next connected node’s tooltip before assigning it a name or purpose.
 6. Use earned Mulan medals toward **completed Rank III**, which adds 6 percentage points to Starchaser activation. The next partial step costs 16 medals; it does not finish the entire rank. Her ownership building-speed effect needs no special deployment. Price all remaining steps before committing universal medals.
 
@@ -240,11 +240,11 @@ Keep **Armor Piercer + Infuriation**. Their after-normal-attack Might damage, en
 
 1. Keep her second with **Warcry, Sunder and Infuriation**. Might benefits Warcry’s damage and recovery; skill-damage wording alone does not establish a healing bonus.
 2. Compare **Warcry 10→11 for 790 skill points** before another expensive skill acquisition. The locked alternatives do not require replacing her working pair now.
-3. Keep **Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Dawnbreak Boots**. All match Archers. Develop a useful piece or owned compatible healing gem after Blacksmith 18, rather than buy a new full set. Archer attack does not automatically increase Warcry healing.
+3. Keep **Buckskin Hat, Hunter Gauntlets, Grizzly Chest Armor and Dawnbreak Boots**. All match Archers. Her Grizzly Chest Armor level 10 and Rare Healing +0.7% inlay are complete. Keep them and compare another useful improvement before spending on higher sockets. Archer attack does not automatically increase Warcry healing.
 4. Target a useful spare mount with **Might + Renewal/Lifesaver**; retain Shiny Heirloom until it is ready. Plan **Clover → Josephine**, then a permanent **Violet → Thanius** transfer at normal editing time.
-5. Rank IV’s **2.5% troop damage reduction is still locked**. The next partial step costs 50 specific medals; price the whole remaining rank before using universal medals.
+5. **Rank IV is complete**, unlocking 2.5% troop damage reduction. Keep this support benefit; inspect the next Rank V effect and full remaining bill before committing universal medals.
 
-Continue useful earned XP. Hero 60 automatically improves Steel Rose 20→25, but that commander skill stays inactive in her second position. Keep Mulan leading; hero growth still helps Josephine’s actual support effects.
+Steel Rose is now 25, but that commander skill stays inactive in her second position. Continue useful earned XP. Keep Mulan leading; hero growth still helps Josephine’s actual support effects.
 
 #### Attila — retain double-attack support and correct the hands slot
 
@@ -254,7 +254,7 @@ Continue useful earned XP. Hero 60 automatically improves Steel Rose 20→25, bu
 4. Keep **White Jade Lion**: Might and Armor fit his combat job. A useful trait is a later improvement; passive-damage traits do not improve a non-damaging buff skill. Preserve assigned mounts across all teams.
 5. Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are active; no talent point is unspent. Read unfinished connected node tooltips when another point is available. Rank I is still locked; price all remaining partial steps before funding its commander-Might buff.
 
-Hero 60 automatically improves Nomadic Strength 20→25, but it remains inactive from third position. Continue useful earned XP for attributes/capacity without moving Attila into the lead.
+Nomadic Strength is now 25, but it remains inactive from third position. Continue useful earned XP for attributes/capacity without moving Attila into the lead.
 
 ### XP for the other teams
 
@@ -268,7 +268,7 @@ Hero 60 automatically improves Nomadic Strength 20→25, but it remains inactive
 1. Keep **Darius → Narses → Diao Chan**, Efficient Harvest and Sunder equipped. Continue useful earned XP for gathering and recurring Island combat; review Strength in Numbers at level 50 without undoing the economy route.
 2. Keep the current talent route. When a point becomes available, compare **Gathering Speed 1/2 → 2/2** using its offered gain. Military Tactics Mastery and Intrepid Warrior are already active; no reset is needed.
 3. For a recurring combat weakness, compare **Conquest 10 → 11 for 790 skill points** with the useful main-team improvement. Read the actual attribute/piercing gain before further ranks. Passive 100% does not mean every damage instance ignores defense; passive-damage bonuses do not raise this attribute effect.
-4. Keep **Lion Helmet, Contract of Light, Omniscience and Furry Boots**: all match Cavalry. No filled-slot replacement purchase is needed. After higher equipment needs, compare one affordable Contract of Light offense milestone or Omniscience survival milestone. Keep gem work behind Blacksmith 18 and the item’s own socket gate.
+4. Keep **Lion Helmet, Contract of Light, Omniscience and Furry Boots**: all match Cavalry. No filled-slot replacement purchase is needed. After higher equipment needs, compare one affordable Contract of Light offense milestone or Omniscience survival milestone. Lion Helmet level 10 with Legendary Gathering Speed +2.0% is complete; keep it at 10 before another socket project.
 5. Keep **Cirrus Steed** until a genuinely useful spare is available. Its Might supports his damage; Protective is temperament and supplies no defensive trait. No mount borrowing or forced recall.
 6. Save specific medals toward the useful complete Rank III effect. The next partial step is short by **26 Darius medals**; that is not the whole remaining rank cost. Conquest’s extra 10 attributes stay locked until Rank III completes. Price the whole rank before using universal medals.
 
@@ -300,7 +300,7 @@ Hero 60 automatically improves Nomadic Strength 20→25, but it remains inactive
 
 **Keep Cleopatra → Nino → Baldassi.** His preparation and permanent placement are complete. Keep Biding Time, Rapid Gathering and Surprise Attack working from support; Cleopatra remains commander.
 
-1. Continue useful earned XP alongside the main team. The next concrete matching milestone is level 50: inspect the connected **Strength in Numbers** route on Cleopatra, Nino and Baldassi, preserving their gathering talents. Reaching the level alone does not activate it.
+1. Continue useful earned XP alongside the main team. Cleopatra, Nino and Baldassi are now level 50: inspect the connected **Strength in Numbers** route and available points on all three, preserving their gathering talents. Reaching the level alone does not activate it.
 2. Compare one useful signature, talent or skill improvement at a time. Baldassi’s support skills are developed; do not repeat their unlocks or spend on his commander skill solely for third position.
 3. Keep his filled gear and assigned mount. Identify actual Swordsmen/Strategy effects before another replacement; there is no empty-set shopping task.
 4. Review Prudent Handling at level 56 only when its economy gain justifies the materials. Keep Rapid Gathering in both gathering and Island use; no routine loadout swaps.
@@ -336,7 +336,7 @@ Continue useful XP and connected talents without rebuilding the gatherers’ eco
 **Equipment coverage** means useful items in the heroes’ gear slots. A bonus line shown as locked does not help until its requirement is met.
 
 1. **Keep Mulan’s matching Archer pieces:** Eagle Eye Forehead Protector, Skyshatter Gauntlets, Falcon Armor and Dawnbreak Boots. All have useful active class bonuses. Josephine’s matching Buckskin/Hunter/Grizzly pieces and Legendary Dawnbreak Boots also stay assigned, while Attila keeps his matching Rare head/chest/boots and replaces Cavalry White Wolf hands with a useful spare Archer item.
-2. **Correct Attila’s Cavalry hands first with a useful spare Archer piece.** Keep White Wolf Bracer for later Cavalry use, and spend no further kits on it for this Archer team. Then choose one useful main-team enhancement. Start the damage comparison with **Dawnbreak Boots**, then Skyshatter Gauntlets; choose Eagle Eye or Falcon Armor when wounds are the actual problem. Check the next kit cost before paying. A higher rarity does not make all locked lines active.
+2. **Correct Attila’s Cavalry hands first with a useful spare Archer piece.** Keep White Wolf Bracer for later Cavalry use, and spend no further kits on it for this Archer team. Then choose one useful main-team enhancement. **Falcon Armor level 10 with Epic Secondary Strike is complete.** Keep it at 10 and compare Dawnbreak Boots or Skyshatter for damage and Eagle Eye for survival. Check the next kit cost before paying. A higher rarity does not make all locked lines active.
 3. **Review the filled secondary sets.** Darius has an Epic head and Legendary hands/chest; Cleopatra has four Legendary pieces; Nino has Epic head/hands/chest. Narses, Diao Chan and Kaso now have all four Rare slots filled. Check class/effect lines and improve one actual weakness rather than buying the former missing pieces.
 4. **Keep Joan’s assigned gear in her Pikemen team.** Identify the actual Pikemen and skill-effect lines before enhancement. The former Swordsmen mismatch no longer defines her current assignment; no comparison purchase or borrowed gear is needed.
 5. Check each equipment operation separately. **Enhance** raises an item’s level; **Advance** raises its stars or unlocks further lines. Read the required materials. Keep useful duplicates until you know whether another hero needs them or they are required for an advancement.
@@ -344,7 +344,7 @@ Continue useful XP and connected talents without rebuilding the gatherers’ eco
 
 **Working item targets:** Mulan already has Eagle Eye, Skyshatter Gauntlets, Falcon Armor and Legendary Dawnbreak Boots. Enhance those useful pieces; Night Owl Boots are not a new purchase for her filled Legendary slot. For an actual secondary need, compare White Wolf Bracer/Bear Chest Armor for Cavalry, Star Handguards/Silver Chest Armor for Swordsmen, or Legacy Arm Armor/Silk Shirt for Pikemen. Léo’s empty chest and boots and Thanius’s empty boots get useful spare coverage first; preserve Joan’s assigned pieces. Do not forge another filled-slot replacement just because its blueprint is available.
 
-**First development stop:** choose Mulan’s hands/boots for damage or head/chest for wounds, then a useful Josephine improvement, before spreading kits across all fifteen heroes. A first socket opens at equipment level 10, but socket-only spending waits for Blacksmith 18 and a compatible owned gem. Ordinary stat gains can justify enhancement before that gate. Enhancement, star advancement and gems have different bills; retain exact duplicates for a justified advancement.
+**Completed development stop:** Mulan’s Falcon Armor level 10 with Epic Secondary Strike. Keep it there; compare a useful Josephine improvement or another Mulan piece before further spending. Do not spread kits across all fifteen heroes. A first socket opens at equipment level 10; Mulan’s first chest socket is already filled. Enhancement, star advancement and gems have different bills; retain exact duplicates for a justified advancement.
 
 Choose bonuses that affect the actual skill. **Might, Strategy and Armor** are hero attributes; their value depends on the effect’s wording. Josephine’s recovery uses Might. A larger formation power number is not proof of more damage or better healing.
 
@@ -434,11 +434,11 @@ The named secondary Epic recipes were quoted at **400 Iron Meteorite plus the re
 
 ### Gems — equip useful coverage before fusion
 
-A **socket** is a gem slot. First collect Blacksmith 18 if still pending, then unlock a compatible socket on an item worth keeping. Your identified Rare/Epic items open sockets at **10 / 20 / 40**; the Legendary pieces open them at **10 / 30 / 60**. Equipment stars are a separate upgrade and do not replace those level gates.
+A **socket** is a gem slot. Blacksmith 18 is complete. Unlock a compatible socket on an item worth keeping. Your identified Rare/Epic items open sockets at **10 / 20 / 40**; the Legendary pieces open them at **10 / 30 / 60**. Equipment stars are a separate upgrade and do not replace those level gates.
 
-1. **Choose a gem and permanent recipient before enhancing gear.** Compare one level-10 project using earned gear materials; keep TC 26 construction, research and healing funded. Do not level every piece merely to expose empty sockets.
+1. **Keep Mulan’s completed Falcon Armor level 10 and Epic Secondary Strike +1.0% inlay.** It now gives Archer defense +2.85% and the wearer’s secondary-strike damage +1.0%; health, capacity and counter-reduction lines remain locked. Leave its level-20 and level-40 sockets for later. Josephine’s Grizzly Chest Armor level 10 with Rare Healing +0.7% and Darius’s Lion Helmet level 10 with Legendary Gathering Speed +2.0% are also complete. Keep all three at 10; the next combat socket candidate is Rare Unit Defense on Mulan’s Eagle Eye when survival justifies the kit bill. Check the full kit bill, preserve TC 26/research/healing funding and use earned materials. Do not buy kits with coins or real money for this modest bonus.
 2. **Open the hero’s equipped item, select its unlocked socket and choose Inlay.** Read the eligible gem list, effect and wearer before confirming. The Vault’s Gems tab also shows which gems are already used; preserve another hero’s assigned gem.
-3. **Use the planned allocations below one at a time.** Mulan’s defense and Josephine’s recovery are useful first projects; a Hero-family all-attributes gem on Mulan’s Skyshatter Gauntlets is the damage/attribute alternative. Do not enhance Attila’s Cavalry White Wolf just to hold a gem for his Archer job.
+3. **Use the planned allocations below one at a time.** Mulan’s Epic Secondary Strike, Josephine’s Rare Healing and Darius’s Legendary Gathering Speed are already inlaid. Choose the next concrete need before paying another enhancement bill. Do not enhance Attila’s Cavalry White Wolf just to hold a gem for his Archer job.
 4. **Check the result after inlay.** Confirm the gem appears on the intended item and its effect is active. A healing gem improves the wearer’s combat recovery; it does not speed up the Hospital. A Strategy-family gem is not automatically a hero Strategy attribute gem.
 5. **For a replacement, read Remove and its current confirmation first.** Removal exists, but do not assume a free transfer or full refund of unrelated gear materials. Make permanent changes at a normal editing opportunity; no forced recalls or borrowing.
 
@@ -450,21 +450,30 @@ A **socket** is a gem slot. First collect Blacksmith 18 if still pending, then u
 
 Boots do not accept every family in every socket. Plan their first slot for a Hero gem, second for Strategy and third for Tactics, checking the actual slot before spending. Keep item-specific level gates above; a Legendary-only schedule is not universal.
 
-|Saved gem / planned project|Permanent allocation when its gates and budget are met|
+|Gem / planned project|Permanent allocation when its gates and budget are met|
 |---|---|
-|Strategy – Unit Defense|Mulan’s Eagle Eye level-10 socket for survival.|
-|Tactic – Healing|Josephine’s Grizzly Chest Armor level-10 socket for Warcry recovery.|
-|Heroes’ All Attributes|Mulan’s Skyshatter Gauntlets level-10 Hero socket; compare with the defense/recovery project before spending.|
-|Strategy – Unit Attack|Useful head sockets on Josephine and Attila; keep remaining copies for future coverage.|
-|Heroes’ Siege|Save for an actual siege job; it is not a gathering-speed or field-damage gem.|
+|Epic Secondary Strike +1.0%|Already equipped on Mulan’s level-10 Falcon Armor first Tactics socket. Starchaser, Armor Piercer and Infuriation give her relevant secondary-strike damage.|
+|Rare Healing +0.7%|Already equipped on Josephine’s level-10 Grizzly Chest Armor for Warcry recovery.|
+|Legendary Gathering Speed +2.0%|Already equipped on Darius’s level-10 Lion Helmet for his permanent economy team.|
+|Rare Unit Defense +0.9%|Mulan’s Eagle Eye first Strategy socket; reserve the other copy for Josephine’s Buckskin Hat.|
+|Rare Unit Attack +0.9%|Attila’s Buckskin Hat first Strategy socket.|
+|Rare Normal Attack +0.7%|Attila’s Grizzly Chest Armor first Tactics socket; his double-attack support makes normal attacks relevant. No exact superiority or stacking multiplier is assumed.|
+|Advanced Secondary Strike +0.45%|Darius’s Omniscience first Tactics socket for Sunder; keep his gathering skill.|
+|Advanced All Attributes +0.65|Mulan’s Skyshatter Gauntlets first Hero socket. Keep Common Might for Josephine’s Hunter Gauntlets or a later useful Hero socket; do not spend on Attila’s mismatched White Wolf.|
+|Common Gathering Speed +0.4%|Cleopatra’s equipped Swordsmen head, at its first Strategy socket, as a later economy project.|
+|Legendary Passive +1.5%; Rare Active / Turn-based|Keep for a wearer with damage of that exact skill type. Attila’s Annihilator and Darius’s Conquest do not become passive damage just because they are Passive; Commander is not automatically Active. Do not replace needed gathering skills to use a gem.|
+|Advanced Healing; Common attack, defense, health, attributes and damage gems|Retain useful secondary-team and later-socket coverage. Use lower-quality effects where a better copy is already assigned elsewhere; do not duplicate one gem across recipients.|
+|Heroes’ Siege|Save for an actual siege job; it is not gathering speed or ordinary field damage.|
+
+When using **The Mightiest Troop**, select Advanced Archers for the main trio before interpreting its power calculation or applying it. A saved name does not choose the unit class. Keep the permanent Archer formation and matching equipment; do not change troop type solely for a power number.
 
 ### Fusion — protect useful coverage
 
-**Equip useful copies before consolidating genuine surplus.** Your saved attack gems can cover separate helmets, so do not consume them automatically for one higher-quality gem. Current inventory must be checked before selecting inputs.
+**Equip useful copies before consolidating genuine surplus.** Reserve the Legendary Gathering Speed, Epic Secondary Strike and useful Rare gems for their named recipients. Review Common Unit Attack and All Attributes duplicates only after reserving useful coverage; several helmets and Hero sockets can use them. A duplicate is not automatically surplus.
 
 1. Open **Vault → Gems → Fuse**. Start with one manual operation and inspect the consumed gems, result, amount and any fee. Normal Fusion uses selected inventory; its interface has three input positions. Follow the eligible recipe rather than assuming any three gems combine or that the effect is guaranteed.
 2. Use **Targeted Fusion** when you have a named missing effect and recipient: choose the desired quality, family and effect, then inspect the next screen’s entire material bill. Selecting a target is not evidence the inputs are affordable or expendable.
-3. Keep equipped gems and planned defense, healing, attributes and helmet coverage out of the input selection. A high-rarity irrelevant effect is not a useful upgrade. Stop if the result cannot be used on your intended item.
+3. Keep equipped gems and planned gathering, secondary-strike, defense, healing, attributes and helmet coverage out of the input selection. A high-rarity irrelevant effect is not a useful upgrade. Stop if the result cannot be used on your intended item.
 4. For **Batch Fuse**, select only the intended surplus types and review the selection. Do not trust an automatic all-inventory choice to preserve your plan.
 
 **Smelting is a later project.** Composite Gems use a separate recipe and the fourth socket on Mythical level-100 gear. Do not spend ordinary useful gems on that distant goal while your first sockets are still undeveloped. Resonance is also a later comparison, not a reason to build an unusable matching set now.
@@ -759,7 +768,7 @@ After a few purposeful failed changes, stop and identify what improvement could 
 |Research|Collect Swordsmen’s Defense 2 rank 2, then choose Archer Defense 2 rank 3 or Gold Gathering 1’s final rank according to the active need.|
 |Five productive teams|Four economy teams working, main team available for combat and extra gathering.|
 |Hero development|One useful level, talent, skill or equipment improvement at a time; review after each.|
-|Optional gems|Blacksmith 18 and a usable item socket complete without delaying the selected city/research purchases.|
+|Optional gems|Blacksmith 18 is complete; open a useful item socket without delaying the selected city/research purchases.|
 |Island|A new stage cleared or a specific problem identified for the next improvement.|
 
 Follow the [central priorities](#playbook-priorities-what-to-advance-next) whenever two purchases need the same resources.
@@ -774,7 +783,7 @@ Only account-specific details that change the next decision remain here. Publish
 |Start the next research|Which resource repeatedly delays the TC 26 route, or the specific combat weakness the next research should address; current packs and healing needs.|Choose the next useful purchase without repeating paid work.|
 |Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
 |Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
-|Gear or gem investment|Other heroes’ selected item/mount effects, useful spare mount attributes/traits, development materials, adornment unlock and Blacksmith 18 completion. Main-trio and Darius gear and mounts are identified; Darius and Attila ring slots retain their last separate observations.|Match researched effects and socket requirements to what you actually own.|
+|Gear or gem investment|Other heroes’ selected item/mount effects, useful spare mount attributes/traits, development materials, adornment unlock. Main-trio and Darius gear and mounts are identified; Darius and Attila ring slots retain their last separate observations.|Match researched effects and socket requirements to what you actually own.|
 |Further secondary talents|Current connected talent routes and spendable points.|Activate useful matching or role benefits without undoing gathering routes.|
 |VIP purchase|Current VIP XP and any account-specific discounted offer; the latest coin balance is recorded.|Calculate the remaining target while preserving 6,000 coins; general benefits do not need another screenshot.|
 |Event or season commitment|Your server’s current notice, personal eligibility/progress and actual shop selections or discounts.|Apply researched rules to the offer and deadline available to you.|
