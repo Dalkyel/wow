@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read KillTrackerForever schema 3 as data; never execute imported Lua."""
+"""Read KillTrackerForever schemas 3 and 7 as data; never execute imported Lua."""
 import argparse
 import hashlib
 import json
@@ -108,8 +108,8 @@ class LuaData:
 def extract(text, character):
     db = LuaData(text).database()
     global_data = db.get('global', {})
-    if global_data.get('schema') != 3:
-        raise ValueError('Expected KillTrackerForever global.schema = 3; inspect changed schema before importing')
+    if global_data.get('schema') not in (3, 7):
+        raise ValueError('Expected KillTrackerForever global.schema 3 or 7; inspect changed schema before importing')
     chars = global_data.get('chars', {})
     matches = [(guid, char) for guid, char in chars.items()
                if guid == character or char.get('meta', {}).get('name') == character]

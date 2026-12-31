@@ -75,6 +75,16 @@ class ExtractionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'exactly one character'):
             module.extract('KillTrackerForeverDB = {global={schema=3,chars={a={meta={name="Orken"}},b={meta={name="Orken"}}}}}', 'Orken')
 
+    def test_schema_seven_uses_only_selected_characters_scalar_kills(self):
+        text = '''KillTrackerForeverDB = {global={schema=7,
+            npc={[1]={name="Boar",class="elite",type="Beast",typeID=1},[2]={name="Wolf"}},
+            chars={a={meta={name="Orken"},kills={[1]=4},npc={[2]={loots=99}}},
+                   b={meta={name="Other"},kills={[2]=100}}},
+            bosses={[9]={name="Boss",kill={history={[1]=1000}}}}}}'''
+        result = module.extract(text, 'Orken')
+        self.assertEqual(result['totalKills'], 4)
+        self.assertEqual(result['creatures'], [{'id': 1, 'name': 'Boar', 'kills': 4, 'type': 'Beast', 'rank': 'elite'}])
+
     def test_real_save(self):
         root = Path(__file__).resolve().parents[4]
         data = module.extract((root / 'KillTrackerForever.lua').read_text(encoding='utf-8-sig'), 'Orken Stonewalker')

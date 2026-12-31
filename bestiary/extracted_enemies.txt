@@ -1,26 +1,76 @@
+"Pretty Boy" Duncan
 "Squealer" Thornmantle
 Adder
 Adult Plainstrider
+Aean Swiftriver
 Aggor the Young
+Alina
+Antlered Courser
 Apothecary Berard
 Archmage Ataeric
+Argus Shadow Mage
+Arikara
 Armored Scorpid
+Arnak Grimtotem
 Arra'chea
+Ashenvale Bear
 Ashenvale Outrunner
 Avelina Lilly
 Bael'dun Appraiser
 Bael'dun Digger
+Bael'dun Excavator
+Bael'dun Foreman
+Bael'dun Officer
+Bael'dun Rifleman
+Bael'dun Soldier
 Barak Kodobane
 Baron Longshore
 Barrens Giraffe
+Barton
 Battleboar
 Bazzalan
+Befouled Water Elemental
+Besseleth
+Black Rat
+Black Slime
+Blackened Basilisk
+Blacksmith Verringtan
+Bleakheart Hellcaller
+Bleakheart Satyr
+Bleakheart Shadowstalker
+Bleakheart Trickster
 Bleeding Horror
+Blink Dragon
+Bloodfury Ambusher
+Bloodfury Harpy
+Bloodfury Ripper
+Bloodfury Roguefeather
+Bloodfury Slayer
+Bloodfury Storm Witch
+Bloodfury Windcaller
+Bloodsail Mage
+Bloodsail Raider
+Bloodscalp Axe Thrower
+Bloodscalp Beastmaster
+Bloodscalp Berserker
+Bloodscalp Headhunter
+Bloodscalp Hunter
+Bloodscalp Mystic
+Bloodscalp Scavenger
+Bloodscalp Scout
+Bloodscalp Shaman
+Bloodscalp Tiger
+Bloodscalp Warrior
+Bloodscalp Witch Doctor
 Bloodsnout Worg
 Bloodtalon Matriarch
 Bloodtalon Scythemaw
 Bloodtalon Taillasher
+Boiling Elemental
 Boss Copperplug
+Boulderfist Brute
+Boulderfist Enforcer
+Boulderfist Ogre
 Bristleback Battleboar
 Bristleback Geomancer
 Bristleback Hunter
@@ -28,6 +78,9 @@ Bristleback Interloper
 Bristleback Quilboar
 Bristleback Shaman
 Bristleback Thornweaver
+Broodmother Valraxx
+Brother Ravenoak
+Bruuz
 Burning Blade Acolyte
 Burning Blade Apprentice
 Burning Blade Bruiser
@@ -35,20 +88,37 @@ Burning Blade Cultist
 Burning Blade Fanatic
 Burning Blade Neophyte
 Burning Blade Thug
+Burning Destroyer
+Burning Ravager
 Cannoneer Smythe
 Cannoneer Whessan
 Captain Dargol
 Captain Fairmount
 Captain Flat Tusk
+Captain Ironhill
 Captain Melrache
 Captain Perrine
 Captain Vachon
+Carnivorous Weed
+Cave Yeti
+Cenarion Botanist
+Cenarion Caretaker
+Cenarion Druid
+Cenarion Protector
+Cenarion Vindicator
 Chakuyak
+Charred Ancient
 Chicken
 Chief Sharptusk Thornmantle
+Chimaera Matriarch
 Chol'aruk
+Citizen Wilkes
 Clattering Scorpid
+Clerk Horrace Whitesteed
+Cloud Serpent
+Compact Harvest Reaper
 Corporal Adamore
+Corrosive Sap Beast
 Corrupted Bloodtalon Scythemaw
 Corrupted Mottled Boar
 Corrupted Scorpid
@@ -62,80 +132,224 @@ Councilman Smithers
 Councilman Thatcher
 Councilman Wilhelm
 Cracked Skull Soldier
+Crag Stalker
+Crazed Ancient
+Crushridge Brute
+Crushridge Mage
+Crushridge Mauler
+Crushridge Ogre
+Crystal Spine Basilisk
 Cursed Darkhound
+Dabyrie Laborer
+Dabyrie Militia
+Daggerspine Raider
+Daggerspine Shorehunter
+Daggerspine Shorestalker
+Daggerspine Siren
+Daggerspine Sorceress
+Dal Bloodclaw
 Dalaran Apprentice
 Dalaran Brewmaster
 Dalaran Conjuror
 Dalaran Mage
 Dalaran Protector
 Dalaran Serpent
+Dalaran Shield Guard
 Dalaran Spellscribe
+Dalaran Summoner
+Dalaran Theurgist
 Dalaran Warder
 Dalaran Watcher
 Dalaran Wizard
+Dalin Forgewright
 Daniel Ulfman
 Dark Enforcer
 Dark Neophyte
 Darkeye Bonecaster
+Daughter of Cenarius
+Death's Head Cultist
 Decrepit Darkhound
 Decrepit Harvester
+Deepmoss Creeper
 Deepmoss Hatchling
 Deepmoss Matriarch
 Deepmoss Venomspitter
+Deepmoss Webspinner
 Deer
+Dermot
 Deviate Creeper
 Devlin Agamand
 Devouring Ectoplasm
+Dig Rat
 Dire Mottled Boar
 Dreadmaw Crocolisk
+Dun Garok Mountaineer
+Dun Garok Priest
+Dun Garok Rifleman
+Dun Garok Soldier
+Duriel Moonfire
 Durotar Tiger
 Duskbat
 Dustwind Harpy
 Dustwind Pillager
 Dustwind Savage
 Dustwind Storm Witch
+Earthborer
+Earthgrab Totem
+Elder Ashenvale Bear
+Elder Cloud Serpent
+Elder Gray Bear
 Elder Lake Creeper
 Elder Lake Skulker
+Elder Mesa Buzzard
+Elder Moss Creeper
 Elder Mottled Boar
 Elder Plainstrider
+Elder Shadowhorn Stag
+Elder Stranglethorn Tiger
+Elemental Slave
+Encroaching Soldier
 Encrusted Surf Crawler
+Enforcer Emilgund
+Enraged Panther
+Enraged Stanley
+Fardel Dabyrie
+Farmer Getz
+Farmer Kalaba
+Farmer Ray
 Farmer Solliden
+Felguard
+Felslayer
 Felstalker
 Felweaver Scornn
+Feral Mountain Lion
 Ferocious Grizzled Bear
+Ferocious Yeti
+Fey Dragon
 Fizzle Darkstorm
 Flatland Cougar
 Flatland Prowler
+Fledgling Chimaera
 Fleeting Plainstrider
+Fleshripper
 Foothills Duskbat
+Force of Nature
+Foreman Bonds
+Forest Moss Creeper
+Foulweald Den Watcher
+Foulweald Pathfinder
+Foulweald Shaman
+Foulweald Totemic
+Foulweald Ursa
+Foulweald Warrior
+Frostmaw
+Furious Stone Spirit
+Galak Assassin
 Galak Centaur
+Galak Flame Guard
+Galak Marauder
+Galak Mauler
+Galak Messenger
 Galak Outrunner
+Galak Scout
+Galak Stormer
+Galak Windchaser
+Galak Wrangler
 Gamon
+Gatekeeper Kordurus
 Gazelle
 Gazz'uz
 Geolord Mottle
+Gerenzo Wrenchwhistle
+Ghost Howl
+Ghostpaw Alpha
+Ghostpaw Howler
+Ghostpaw Runner
+Giant Ashenvale Bear
 Giant Grizzled Bear
+Giant Moss Creeper
+Giant Plains Creeper
+Giant Yeti
+Gloomrise Hatchling
+Gloomrise Soldier
+Gloomrise Spinner
+Gnawed Corpse
+Gogger Geomancer
+Gogger Rock Keeper
+Gogger Stonepounder
+Goggeroc
+Gravelsnout Digger
+Gravelsnout Forager
+Gravelsnout Kobold
+Gravelsnout Surveyor
+Gravelsnout Vermin
+Gravis Slipknot
+Gray Bear
+Great Courser
 Greater Duskbat
 Greater Plainstrider
+Greater Thunderhawk
 Gregor Agamand
+Grenka Bloodscreech
 Grimson the Pale
+Grimtotem Bandit
+Grimtotem Brute
+Grimtotem Geomancer
+Grimtotem Mercenary
+Grimtotem Reaver
 Grimtotem Ruffian
+Grimtotem Sorcerer
+Grimtotem Stomper
+Gritjaw Basilisk
+Grundig Darkcloud
+Haggard Refugee
 Halikor
 Hand of Ravenclaw
 Hannah Bladeleaf
+Harb Foulmountain
 Hare
+Harvest Watcher
+Harvester Swarm
+Hay Weevil
+Healing Ward
+Healing Ward IV
 Hecklefang Hyena
+Hecklefang Snarler
+Hecklefang Stalker
 Herak the Pillager
 Hexed Troll
 Hezrul Bloodmark
+Highland Strider
+Highland Thrasher
+Highperch Consort
+Highperch Wyvern
+Hillsbrad Apprentice Blacksmith
+Hillsbrad Councilman
+Hillsbrad Farmer
+Hillsbrad Farmhand
+Hillsbrad Footman
+Hillsbrad Foreman
+Hillsbrad Miner
+Hillsbrad Peasant
+Hillsbrad Sentry
+Hillsbrad Tailor
+Hulking Mountain Lion
 Hungering Dead
+Ilkrud Magthrull
 Imp Minion
 Infected Deer
 Isaac Pearson
+Isha Awak
 Ishamuhale
 Ivar the Foul
+Jailor Borhuin
+Jailor Eston
+Jailor Marlgen
 Jergosh the Invoker
 Karrel Grayves
+Keeper Ordanus
+Kegan Darkmar
+Kenata Dabyrie
 Kodo Bull
 Kolkar Bloodcharger
 Kolkar Drudge
@@ -150,34 +364,62 @@ Kolkar Wrangler
 Kreenig Snarlsnout
 Kul Tiras Marine
 Kul Tiras Sailor
+Kuz
 Lake Creeper
 Lake Frenzy
 Lake Skulker
+Lakota'mani
+Lashtail Raptor
+Laughing Sister
+Leech Stalker
+Lesser Felguard
 Lieutenant Benedict
 Lightning Hide
 Lillith Nefara
+Lok Orcbane
 Lord Mayor Morrison
+Lord Tomas
 Lost Barrens Kodo
 Maggot Eye
+Magistrate Burnside
 Makasgar
 Makrura Clacker
 Makrura Shellhide
 Makrura Snapclaw
 Mangy Duskbat
+Marcel Dabyrie
 Marcus Bel
+Mavoris Cloudsbreak
 Mazzranache
+Mesa Buzzard
 Meven Korgal
 Mindless Zombie
+Miner Hackett
+Mirkfallon Dryad
+Mirkfallon Keeper
 Mist Creeper
+Mistvale Gorilla
+Molten Elemental
 Moonrage Bloodhowler
 Moonrage Darkrunner
 Moonrage Darksoul
 Moonrage Glutton
 Moonrage Whitescalp
+Mosh'Ogg Brute
+Mosh'Ogg Witch Doctor
 Moss Stalker
 Mottled Boar
 Mottled Worg
 Mountain Cougar
+Mountain Lion
+Mountain Yeti
+Mudsnout Gnoll
+Mudsnout Shaman
+Murkgill Forager
+Murkgill Warrior
+Mystlash Hydra
+Nak
+Needles Cougar
 Night Web Matriarch
 Night Web Spider
 Nightlash
@@ -185,31 +427,44 @@ Nissa Agamand
 Oasis Snapjaw
 Oggleflint
 Ornery Plainstrider
+Outraged Pillager
 Overseer Glibby
 Owatanka
 Palemane Poacher
 Palemane Skinner
 Palemane Tanner
+Panther
+Pesterhide Hyena
+Pesterhide Snarler
+Plains Creeper
 Plainstrider
 Prairie Dog
 Prairie Stalker
 Prairie Wolf
 Prairie Wolf Alpha
+Pridewing Wyvern
+Prospector Khazgorm
 Pygmy Surf Crawler
 Pyrewood Elder
 Pyrewood Leatherworker
 Pyrewood Sentry
 Pyrewood Watcher
 Rabbit
+Ragefire Shaman
+Ragefire Trogg
+Raging Cliff Stormer
 Raging Rot Hide
 Rat
 Rattlecage Skeleton
 Rattlecage Soldier
 Ravaged Corpse
 Ravenclaw Champion
+Ravenclaw Drudger
+Ravenclaw Guardian
 Ravenclaw Servant
 Ravenclaw Slave
 Ravenous Darkhound
+Razorfen Battleguard
 Razormane Battleguard
 Razormane Berserker
 Razormane Defender
@@ -218,17 +473,26 @@ Razormane Flesheater
 Razormane Geomancer
 Razormane Hunter
 Razormane Mystic
+Razormane Pathfinder
 Razormane Quilboar
 Razormane Raider
 Razormane Scout
+Razormane Seer
+Razormane Stalker
 Razormane Thornweaver
+Razormane Warfrenzy
 Razormane Water Seeker
 Razormane Wolf
 Ressan the Needler
+Ricter
 Ridgeshade Creeper
 Ridgeshade Lurker
 Riptear
+River Crocolisk
+Roach
 Rocklance
+Rogue Flame Spirit
+Rok'Alim the Pounder
 Rot Hide Brute
 Rot Hide Gladerunner
 Rot Hide Gnoll
@@ -240,10 +504,21 @@ Rot Hide Savage
 Rotting Ancestor
 Rotting Dead
 Rotting Slime
+Rumbling Exile
+Rynthariel the Keymaster
+Salt Flats Scavenger
+Salt Flats Vulture
+Saltspittle Puddlejumper
+Saltstone Basilisk
+Saltstone Crystalhide
+Saltstone Gazer
+Saltwater Crocolisk
 Samuel Fipps
+Sap Beast
 Sarkoth
 Savannah Huntress
 Savannah Prowler
+Scalding Elemental
 Scarlet Bodyguard
 Scarlet Convert
 Scarlet Friar
@@ -254,31 +529,73 @@ Scarlet Vanguard
 Scarlet Warrior
 Scarlet Zealot
 School of Fish
+Scorpid Reaver
+Scorpid Terror
 Scorpid Worker
+Screeching Harpy
+Screeching Roguefeather
+Screeching Windcaller
+Searing Blade Cultist
+Searing Blade Enforcer
+Searing Blade Warlock
+Searing Infernal
+Searing Totem II
 Serena Bloodfeather
+Severed Dreamer
+Severed Druid
+Severed Keeper
+Severed Sleeper
+Shadethicket Bark Ripper
+Shadethicket Stone Mover
 Shadowvale Lurcher
 Shadowvale Mystic
+Shadumbra
 Shal'ma
 Shambling Horror
+Sharptalon
+Sharptooth Frenzy
 Sickly Gazelle
+Sickly Refugee
 Silithid Creeper
 Silithid Creeper Egg
 Silithid Grub
+Silithid Harvester
+Silithid Hive Drone
+Silithid Invader
 Silithid Protector
+Silithid Searcher
 Silithid Swarm
 Silithid Swarmer
+Silverwing Sentinel
+Silverwing Warrior
+Sin'Dall
 Slimeshell Makrura
 Sludge Beast
+Snapjaw
 Snort the Heckler
+Son of Cenarius
 Southsea Brigand
 Southsea Cannoneer
 Southsea Cutthroat
 Southsea Privateer
+Sparkleshell Borer
+Sparkleshell Snapper
+Sparkleshell Tortoise
+Spirit of Old
 Spitelash Attendant
 Spitelash Scout
 Squirrel
+Starving Mountain Lion
+Steelsnap
 Stephen Bhartec
+Stone Maw Basilisk
+Stormheart
+Stormhide
 Stormsnout
+Stranglethorn Raptor
+Stranglethorn Tiger
+Strength of Earth Totem II
+Succubus Minion
 Sunscale Lashtail
 Sunscale Screecher
 Sunscale Scytheclaw
@@ -287,38 +604,77 @@ Supervisor Lugwizzle
 Surf Crawler
 Swine
 Swoop
+Syndicate Footpad
+Syndicate Rogue
+Syndicate Shadow Mage
+Syndicate Spy
+Syndicate Watchman
+Syndicate Wizard
 Taloned Swoop
+Tamra Stormpike
+Taneel Darkwood
 Taragaman the Hungerer
 Tarnished Drudge
 Tarnished Zealot
 Tazan
+Terrowulf Shadow Weaver
 Terry Longdrink
+The Abominable Greench
+The Rake
 Theramore Marine
 Theramore Preserver
+Thistlefur Avenger
+Thistlefur Pathfinder
+Thistlefur Shaman
+Thistlefur Totemic
+Thistlefur Ursa
+Thora Feathermoon
 Thornstarter Igleg
 Thule Ravenclaw
 Thunder Lizard
 Thunderhawk Cloudscraper
+Thunderhawk Hatchling
 Thunderhead
+Thundering Boulderkin
 Thurman Agamand
+Tideress
 Tinkerer Sniggles
 Tirisfal Farmer
 Tirisfal Farmhand
+Toad
+Torn Fin Coastrunner
+Torn Fin Muckdweller
+Tortured Soul
+Treant Ally
+Twilight Runner
 Ukorsbane
+Valdred Moray
 Vampiric Duskbat
+Venomous Cloud Serpent
 Venomtail Scorpid
+Venture Co. Builder
 Venture Co. Clearclutter
+Venture Co. Deforester
 Venture Co. Drudger
 Venture Co. Enforcer
+Venture Co. Engineer
+Venture Co. Geologist
 Venture Co. Hireling
 Venture Co. Laborer
+Venture Co. Logger
+Venture Co. Machine Smith
+Venture Co. Mechanic
 Venture Co. Mercenary
+Venture Co. Miner
+Venture Co. Operator
 Venture Co. Overseer
 Venture Co. Peon
 Venture Co. Supervisor
 Venture Co. Taskmaster
+Venture Co. Workboss
 Venture Co. Worker
 Verog the Dervish
+Vicious Gray Bear
 Vicious Night Web Spider
 Vile Familiar
 Vile Fin Attacker
@@ -335,23 +691,56 @@ Voidwalker Minion
 Voodoo Troll
 Wailing Ancestor
 Wandering Spirit
+Ward of Laze
+Warden Belamoore
 Warlord Krom'zar
+Washte Pawne
 Whispering Horror
+Wild Buck
+Wild Gryphon
+Wildthorn Lurker
+Wildthorn Stalker
+Wildthorn Venomspitter
 Windfury Harpy
 Windfury Matriarch
 Windfury Sorceress
 Windfury Wind Witch
+Windshear Digger
+Windshear Geomancer
+Windshear Overlord
+Windshear Stonecutter
+Windshear Tunnel Rat
+Windshear Vermin
 Wiry Swoop
 Witchwing Ambusher
 Witchwing Harpy
 Witchwing Roguefeather
 Witchwing Slayer
 Witchwing Windcaller
+Witherbark Shadowcaster
+Witherbark Troll
+Witherbark Witch Doctor
+Withered Ancient
 Worg
+Wrathtail Myrmidon
+Wrathtail Priestess
+Wrathtail Razortail
+Wrathtail Sea Witch
+Wrathtail Sorceress
+Wrathtail Wave Rider
 Wretched Zombie
+Xavian Felsworn
+Xavian Rogue
+XT:4
+XT:9
 Yarrog Baneshadow
+Young Lashtail Raptor
 Young Night Web Spider
+Young Panther
 Young Scavenger
+Young Stranglethorn Raptor
+Young Stranglethorn Tiger
+Young Wetlands Crocolisk
 Zalazane
 Zhevra Charger
 Zhevra Runner

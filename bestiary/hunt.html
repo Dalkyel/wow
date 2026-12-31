@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hunting List — Orken Stonewalker</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="bestiary.css">
+  <script defer src="kills-data.js"></script>
+  <script defer src="lore-data.js"></script>
+  <script defer src="../quests-data.js"></script>
+  <script defer src="../quests-core.js"></script>
+  <script defer src="hunt-data.js"></script>
+  <script defer src="hunt-core.js"></script>
+  <script defer src="hunt.js"></script>
+  <script defer src="../navigation.js"></script>
+</head>
+<body class="bestiary-page">
+  <header>
+    <a class="home-link" href="../index.html">← Orken’s Journal</a>
+    <span class="header-title">The Creature Journal</span>
+    <details class="site-menu"><summary aria-label="More options">☰ More</summary>
+      <nav class="site-menu-links" aria-label="Project pages">
+        <a href="../index.html">Home</a><a href="../index.html#journal">My Journal</a>
+        <a href="../index.html#quests">My Quest Log</a><a href="../index.html#roleplay">Roleplaying</a>
+        <a href="index.html" aria-current="page">Creature Journal</a>
+        <a href="../leveling/index.html">Character &amp; Leveling</a><a href="../professions/index.html">Crafting Profit</a>
+        <a href="../index.html#map">Map</a><a href="../index.html#figures">Figures &amp; Factions</a>
+        <a href="../index.html#connections">Explore Connections</a><a href="../index.html#notable">★ Notable</a>
+        <a href="../aoe-mobile/index.html">Age of Empires Mobile</a>
+      </nav>
+    </details>
+  </header>
+  <main>
+    <section class="bestiary-intro">
+      <p class="eyebrow">ORKEN STONEWALKER · A FIELD JOURNAL · WOW FOREVER</p>
+      <h1>The next quarry.</h1>
+      <p class="lede">Your rare-creature and beast hunting list, with addon location references, tameability marks, and progress from Orken’s kill ledger.</p>
+      <p id="totals" class="totals"></p>
+    </section>
+    <nav class="journal-sections" aria-label="Creature journal sections"><a href="index.html">Recorded creatures</a><a href="hunt.html" aria-current="page">Hunting list</a></nav>
+    <div class="journal-layout">
+      <aside class="creature-index" aria-label="Creature index">
+        <div class="index-tools">
+          <h2>In these pages</h2>
+          <label for="search">Find a creature</label>
+          <input type="search" id="search" placeholder="Name, zone, family, ability, or NPC ID…" autocomplete="off">
+          <div class="filter-pair">
+            <label for="status">Hunt progress<select id="status"><option value="">All targets</option><option value="unrecorded">No recorded kill</option><option value="recorded">Recorded kills</option></select></label>
+            <label for="zone">Zone<select id="zone"><option value="">All zones</option></select></label>
+          </div>
+          <div class="filter-pair">
+            <label for="maxLevel">Maximum target level<input id="maxLevel" type="number" min="1" max="100" placeholder="Any level"></label>
+            <label for="tameable">Tameability<select id="tameable"><option value="">All targets</option><option value="yes">Marked tameable</option><option value="possible">Possibly tameable</option><option value="unknown">Unknown</option></select></label>
+          </div>
+          <div class="filter-pair">
+            <label for="kind">Target group<select id="kind"><option value="">All groups</option><option value="catalogue">Original hunting catalogue</option><option value="scanner">RareScanner catalogue</option><option value="scanner-only">RareScanner · names only</option><option value="beasts">Beasts catalogue</option><option value="rare">Rare beasts</option><option value="elite">Elite beasts</option><option value="forever">Forever additions / updates</option><option value="dungeon">Dungeon targets</option><option value="unknown">Undiscovered locations</option><option value="quest">Quest targets</option></select></label>
+            <label for="sort">Order<select id="sort"><option value="name">A → Z</option><option value="level">Lowest level first</option></select></label>
+          </div>
+          <p id="results-count" role="status" aria-live="polite"></p>
+        </div>
+        <ul id="creature-list"></ul>
+      </aside>
+      <section class="journal-leaf" aria-label="Creature entry">
+        <div class="leaf-top"><span>THE CREATURE JOURNAL</span><span id="folio"></span></div>
+        <article id="entry" aria-labelledby="creature-name"><h2 id="creature-name">Opening the hunting list…</h2></article>
+        <nav class="leaf-navigation" aria-label="Browse entries"><button id="previous" type="button">← Previous</button><button id="next" type="button">Next →</button></nav>
+      </section>
+    </div>
+    <footer>
+      <p>Hunt completion comes only from Orken’s positive kill counts matched by NPC ID. A target without a recorded kill may have been encountered before logging began. New kill imports update this page automatically.</p>
+      <p>Levels, tameability, and coordinates come from the supplied addon files and may be incomplete. Unknown levels are excluded when a maximum level is set; a level range must fit fully under that limit. “Possibly tameable” is a separate, unconfirmed addon flag.</p>
+      <p>The supplied addon catalogues provide the target list. Their original data credits are preserved in the linked source files.</p>
+      <p><a href="hunt-targets.json" download>Download hunting targets</a> · <a href="https://warcraft.wiki.gg/wiki/UiMapID/Classic">Zone map ID reference</a></p>
+    </footer>
+    <noscript><p>Enable JavaScript to browse or <a href="hunt-targets.json">download the target list</a>.</p></noscript>
+  </main>
+</body>
+</html>
