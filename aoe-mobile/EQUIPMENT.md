@@ -21,7 +21,7 @@ Evaluate the actual effect gained, the formation that uses it, its complete cost
 
 For a hero whose specialty and selected march both match the item, matching gear is a sound recommendation. Mulan/Attila with Archers and Darius with Cavalry satisfy that condition. Read troop-specific effects separately from wearer attributes, skill-channel bonuses and capacity; they do not all share one scope.
 
-Written references do not settle whether a troop-specific line worn by an off-specialty support applies without a matching hero specialty. Joan is Pikemen in the permanent Swordsmen team; the previous categorical recommendation to replace her Pikemen gear with Swordsmen gear was insufficiently verified. Joan now has an unidentified Epic head equipped; hold further paid head replacement and preserve current gear until the client’s formation Bonuses comparison or explicit rules establish this edge case. A compatible alternative recipient such as Cleopatra can be considered on its own value; do not assume Joan must change or dismantle her gear.
+Written references do not settle every off-specialty support item effect. Joan now serves in Léo/Thanius/Joan Pikemen, matching her specialty; the former Swordsmen edge case no longer blocks her current allocation. Keep her Epic head, Legendary hands/chest and Rare boots assigned while checking exact active effects before further spending.
 
 At a normal editing opportunity, compare the same formation’s relevant Bonuses with a useful owned spare item equipped versus unequipped on the support. Hold hero order, levels, troop type and other equipment constant; use no borrowed gear, forced recall, paid upgrade or troop-power-only comparison. If the panel does not expose the relevant change, leave the effect unverified rather than claiming a combat result. Supporting source limits and conflicts are in RESEARCH.md.
 
@@ -29,7 +29,7 @@ At a normal editing opportunity, compare the same formation’s relevant Bonuses
 
 Read the class named in each active stat line separately from hero specialty bonuses. A Pikemen-stat line does not describe a Swordsmen-stat increase; untyped wearer attributes, recovery, capacity and other effects need their own scope checks. Do not label an entire mismatched piece useless or assume every untyped line stays active. Being able to equip an item does not by itself prove its bonuses apply.
 
-For Joan in Cleopatra/Nino/Joan Swordsmen, an owned spare Swordsmen defense piece is the useful verification candidate. At a normal permitted editing opportunity, record the Swordsmen defense bonus with it off/on; keep hero order, levels, troop class/count, all other gear, gems and other bonuses unchanged. Use a piece with an already active named defense line; do not buy a socket, star or enhancement to run the comparison. A matching change would support the march-type rule for that tested line; an unchanged or hidden statistic leaves applicability unresolved. Preserve her existing Pikemen gear and productive trips. No recall or gear borrowing is needed for this plan.
+For any future mixed-specialty team, use a relevant owned spare item for a controlled Bonuses comparison only when the effect changes a real spending decision. Keep hero order, levels, troop class/count, other equipment and gems constant. Do not purchase or borrow gear or force a recall to test an unresolved line. Joan’s current Pikemen assignment does not require that old Swordsmen comparison.
 
 The claimed full-team Gear Chain is not an established account mechanic or budget priority. No numerical full-set penalty is used to justify buying twelve replacements. Ring effects remain evaluated individually; no new ring inventory or assignment follows from this equipment review.
 
@@ -69,7 +69,7 @@ Ordinary reference caps are Rare 40, Epic 60 and Legendary 80; these are ceiling
 ## Personal allocation and upgrade order
 
 1. Open the vault and identify names, unit icons, current levels, active bonuses and locked lines. Read the forged hood after collection; do not infer its identity from art. Move or equip useful owned pieces before spending on replacements. Edit when the client allows; return the relevant hero/march if equipment changes are blocked.
-2. Keep Mulan’s Epic head/hands/chest and Legendary boots, Josephine’s Rare head/hands/chest and Legendary boots, and Attila’s four Rare items. Inspect new item labels and active Archer effects before another replacement; preserve other teams’ assignments.
+2. Keep Mulan’s Epic head/hands/chest and Legendary boots, Josephine’s Rare head/hands/chest and Legendary boots, and Attila’s Epic hands and Rare head/chest/boots. Inspect new item labels and active Archer effects before another replacement; preserve other teams’ assignments.
 3. For Mulan, identify the equipped Epic hands/chest and Legendary boots, then compare one useful enhancement with the current head’s defense improvement. For Josephine, compare a useful hands enhancement with survival coverage when recovery or durability is the actual weakness. Check each active class line, socket requirement and price before paying.
 4. Once coverage is useful, compare the next upgrades. Take a selected piece toward level 10 if its first socket can accept an owned useful gem. Otherwise compare the immediate stat gain against the next needed unlock; no automatic leveling of all twelve slots.
 5. Advance an affordable piece when the next line serves the current problem. Offensive damage lines help a damage shortage; defensive health/capacity lines may serve repeated wounds. Capacity helps only when additional eligible troops can actually be fielded and healed. Keep duplicate pieces needed for that planned advance.
@@ -137,73 +137,73 @@ These details refine item-by-item spending; their absence does not block the def
 
 ## Mulan current coverage
 
-Epic head level 2 (retained Eagle Eye identity); Epic hands level 1; Epic chest level 1; Legendary boots level 1. New hands/chest/boots names, class lines and active effects need tooltips.
+Epic head level 2 (retained Eagle Eye identity); Epic hands and chest level 1; Legendary boots level 1. Ring level 3 equipped; gold-background mount card visible, exact ring/mount identities unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Josephine current coverage
 
-Rare head/hands/chest level 1, visually retained Buckskin Hat/Hunter Gauntlets/Grizzly Chest Armor; Legendary boots level 1, exact name/effects unopened.
+Rare head, hands and chest level 1; Legendary boots level 1. Ring level 1 equipped; purple-background mount card visible, exact ring/mount identities unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Attila current coverage
 
-Four Rare pieces level 1. Head/hands/chest visually match Buckskin Hat/Hunter Gauntlets/Grizzly Chest Armor; boots thumbnail differs from prior Cavalry boots, exact label/effect unopened.
+Rare head, chest and boots level 1; Epic hands level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Darius current coverage
 
-Epic steel helmet level 1; Epic steel armguard level 1; Legendary gold chest armor level 1; Rare boots level 1. New higher-rarity item names/class lines unshown; prior three-Pikemen-item replacement task superseded.
+Epic head level 1; Legendary hands and chest level 1; Rare boots level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Narses current coverage
 
-Four Rare pieces level 1; all slots filled. Retained Cavalry hood and new hands/chest/boots visible; exact new labels/class lines unopened.
+Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Diao Chan current coverage
 
-Four Rare pieces level 1; all slots filled. Head/hands/chest/boots visually match the Cavalry-style hood/fur gloves/fur chest/fur boots; exact current effects unopened.
+Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Cleopatra current coverage
 
-Epic head level 1; Legendary hands level 1; Epic chest level 1; Rare boots level 1. New higher-rarity labels/class lines unopened.
+Four Legendary pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Nino current coverage
 
-Rare head level 1; Epic hands level 1; Rare chest level 1; Rare boots level 1. All slots filled; new bracer/chest labels/class lines unopened.
+Epic head, hands and chest level 1; Rare boots level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Joan current coverage
 
-Epic feathered head level 1; Rare hands/chest/boots level 1. All slots filled. Exact new head label/effect unshown; mixed-specialty gear scope remains unverified.
+Epic head level 1; Legendary hands and chest level 1; Rare boots level 1. Joan now serves in a matching Pikemen team; exact effects remain unopened. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Derrick current coverage
 
-Four Rare pieces level 1. Archer-style head now visible; hands/chest/boots present. Exact new head label/effect unopened; inspect class lines before further replacement.
+Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Rani current coverage
 
-Four Rare pieces level 1; retained head/hands/chest and Cavalry-style boots visible. Exact effects not reopened.
+Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Kaso current coverage
 
-Four Rare pieces level 1; hood, fur gloves, fur chest and boots present. Old empty hands/chest/boots task complete; exact new labels/class lines unshown.
+Four Rare pieces level 1. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
@@ -212,21 +212,20 @@ Current exact item tooltips, active/locked stat lines, sockets, gems, enhancemen
 All four gear slots empty. User confirms Gao is unused. Keep established teams’ assigned gear intact while reviewing developed reserves; no gear purchase or borrowing prescribed without a defined permanent role. No material stock, socket/gem, ring, price or refund established.
 
 
-## Wu Wei current coverage
+## Wu Wei reserve coverage
 
-All four gear slots empty.
+Rare hands and chest level 1; head and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Current exact item tooltips, active/locked stat lines, sockets, gems, enhancement costs and material stock are unrefreshed. Keep the assigned items; compare one useful improvement without borrowing gear or recalling productive teams. Thumbnail star shapes alone do not establish completed equipment stars.
 
 ## Axel current coverage
 
-All four gear slots empty. Axel is an unused developed reserve; keep gear on the five permanent teams while reviewing his future role. No borrowing or gear purchase prescribed without a defined permanent job. Prices, material stock, sockets/gems, ring and refund unknown.
+All four gear slots empty. Axel is an unused level-1 reserve; keep gear on the five permanent teams while reviewing his future role. No borrowing or gear purchase prescribed without a defined permanent job. Prices, material stock, sockets/gems, ring and refund unknown.
 
 
 ## Unlevelled reserves current coverage
 
-Tokugawa Ieyasu, Queen Dido, Miyamoto Musashi, Hammurabi, Henry V, Leonidas I, Yi Sun-shin, Sejong the Great, Cui Ruyi, Li Daoxuan, Luki, Leon, Yuan Xia and Oda Nobunaga all have four empty gear slots. No gear project prescribed without a defined permanent role; preserve assignments on the five established teams. No prices, material stock, sockets/gems, rings or refunds established.
-
+Tokugawa has four Rare pieces level 1; Harald Rare head/hands/chest level 1; Justinian Epic chest level 1; Yi Sun-shin Rare hands/boots level 1; Henry Rare boots level 1; Oda Rare head level 1. Remaining unlevelled reserve gear slots are empty. Baldassi is active with four Rare pieces; developed reserve Wu Wei retains his separately listed coverage. No reserve ring/mount is equipped. Keep these assignments until a permanent recipient and actual effect justify a change; no automatic stripping of inactive heroes or borrowing from other active teams. Exact names, stats, sockets and equipment stars are unconfirmed.
 
 ## Current gems — next allocation
 
@@ -261,22 +260,32 @@ These are available recipes, not finished or equipped items. Each displayed outp
 |Silk Shirt|Chest / Pikemen|Defense +1.5%|Health, capacity, counter damage reduction|
 |Bear Chest Armor|Chest / Cavalry|Defense +1.5%|Health, capacity, counter damage reduction|
 
-The first forge slot is occupied; its output is unidentified and Total Time 25:05:42 is displayed. Additional slots retain last-observed locks at18,21,24and a separate final lock. Blacksmith 17 → 18 is paid/running; gem work awaits completion. Auto Dismantle filters remain unknown. No collection, equipment change, advancement, enhancement or inlay is confirmed. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
+The first forge slot is occupied; its output is unidentified and Total Time 25:05:42 is displayed. Additional slots retain last-observed locks at18,21,24and a separate final lock. Blacksmith 17 → 18 is paid/running; gem work awaits completion. Auto Dismantle filters remain unknown. No collection of this forge output, item advancement or inlay is confirmed; current equipped items are recorded separately. The older Lion Helmet recipe is not refreshed here; check its blueprint and current quote before buying. Mulan’s equipped Eagle Eye and Attila’s Buckskin Hat remain their last confirmed assignments.
 
-All proposed recipient slots are filled. Compare Bear Chest Armor, White Wolf Bracer or Silver Chest Armor with the recipient’s actual equipped item and active effects before paying; these are catalog alternatives, not missing owned coverage. Keep Joan’s Epic head while its exact effect and mixed-specialty scope are resolved. Preserve assigned gear and productive trips.
+All proposed recipient slots are filled. Compare Bear Chest Armor, White Wolf Bracer or Silver Chest Armor with the recipient’s actual equipped item and active effects before paying; these are catalog alternatives, not missing owned coverage. Keep Joan’s gear assigned in her Pikemen team; identify exact item effects before more spending. Preserve assigned gear and productive trips.
 
-Justinian the Great is an owned unassigned reserve with all four gear slots empty. Current equipment coverage includes new higher-rarity items and filled secondary slots. Their acquisition/forge path is unknown; the last forge queue was occupied, 1/1, with unidentified output. Check its current state before another recipe.
+Justinian the Great is an owned unassigned reserve with an Epic chest level 1; other slots empty. Current equipment coverage includes new higher-rarity items and filled secondary slots. Their acquisition/forge path is unknown; the last forge queue was occupied, 1/1, with unidentified output. Check its current state before another recipe.
 
-Harald III, Yi Seong-gye, Gatos and Clyde each have four empty gear slots. Their equipment remains unrefreshed. No Joan comparison or current forge output is confirmed.
+Harald III has Rare head/hands/chest level 1 with empty boots. Yi Seong-gye, Gatos and Clyde have empty gear slots. No Joan comparison or current forge output is confirmed.
 
-The level-30 fifth editor selects Léo/Thanius/Wu Wei; their current gear is unrefreshed. Use useful spare compatible pieces, preserve active assignments, and avoid a full-set purchase solely for gathering.
+The fifth editor selects level47 Léo/Thanius/Joan; their current coverage is listed below. Use useful spare compatible pieces, preserve active assignments, and avoid a full-set purchase solely for gathering.
 
 Armament Supplies / Gear Materials Gathering is directly available as a permanent activity. The Gather destination and reward details are unopened: do not assign guaranteed blueprint slot, item, count or node level. Compare a useful material trip with the next city-resource need; preserve all five teams and owned gear.
 
 ## Léo and Thanius current coverage
 
-Rare straw head level 1; hands/chest/boots empty. Exact current head effect unopened.
+Rare straw head level 1; Epic hands level 1; chest and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
-Rare straw head, gloves and cloth chest each level 1; boots empty. Exact current item effects unopened.
+Rare head, hands and chest level 1; boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Use useful spare compatible pieces only; no complete set required for gathering.
+
+## Current mounts and equipped rings
+
+Mulan has a gold-background mount card, Baldassi a blue-background card and the other thirteen active heroes last-observed purple-background cards. Names, levels, traits and adornments are unopened. Keep assigned mounts; compare the rider’s useful attributes and the actual effect scope before spending free mount materials. Do not infer a breed, a Celestial Charger, an insight level or a same-quality set bonus from card color.
+
+Mulan wears an unnamed ring level 3; Josephine wears an unnamed ring level 1. The remaining active central ring slots are empty. Keep these assignments until their names, restrictions and recipient scope are known. Daisy/Clover catalog alternatives are not confirmed owned identities from floral art. No purchase, ring-star count or full refund inferred.
+
+## Baldassi current coverage
+
+Baldassi is active with Cleopatra/Nino. Four Rare pieces level1 are equipped; central ring empty; blue-background mount card visible with exact name, level and traits unconfirmed. Initial coverage is complete. Identify actual Swordsmen/Strategy effects before enhancement or replacement; no new full-set purchase or gear borrowing. Joan retains her own assigned items in the fifth Pikemen team; no item transfer is inferred.

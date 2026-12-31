@@ -148,6 +148,8 @@ These are text features of the base skill description, not a complete trigger, s
 
 **Epic · Swordsman · Tactician · Season 1**
 
+**Other names:** Badassi.
+
 **Job:** Charging strategy damage and commander support; also has an early gathering option.
 
 **Talent direction:** Active strategy. Follow the matching direction in the Hero development guide.

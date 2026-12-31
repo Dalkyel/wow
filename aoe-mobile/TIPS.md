@@ -121,3 +121,11 @@ More soldiers can carry more; they do not automatically gather faster. A nearly 
 3. Check mode-specific controls before spending: Arena clarions, Military Exercise Hero Assist and Survivor talents each follow different rules.
 4. Prepare for the scheduled Trojan rounds with the alliance. Read the active target every round instead of assuming the same troop counter always applies.
 5. Return to normal gathering and the mine/range chain afterward. A preview or ended round is a reason to check rules/rewards, not to buy more troops or draws.
+
+## Use the lineup bonus panel precisely
+
+Check unit matching and military matching separately. Strength in Numbers needs activation before military specialty contributes; a matching style label alone is insufficient. Read the panel’s basic-stat scope and retain a developed support whose skills justify the role even when its unit specialty does not match. Resolve equipment scope separately before paying for a replacement.
+
+## Prepare a permanent support replacement
+
+The permanent changes are complete: Cleopatra/Nino/Baldassi uses Swordsmen and Léo/Thanius/Joan uses Pikemen. Keep their useful gathering skills and assigned gear, then assess whole-team returns or combat performance. Do not rotate Joan, Baldassi and Wu Wei between world and Island attempts. The matching panel describes hero basic stats; use actual reports for damage and survival decisions.

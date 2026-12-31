@@ -33,15 +33,15 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 
 ## Five-team reference
 
-The first hero leads. Keep these teams together for their regular jobs.
+The first hero leads. These are the current teams. Baldassi’s Swordsmen placement and Joan’s move to Pikemen are complete; Wu Wei is a reserve.
 
 |March|Heroes and troops|Combat troop tier|Job|
 |---|---|---|---|
 |1|Mulan → Josephine → Attila — Archers|IV (4), Advanced; Island confirmed|Main combat; extra gathering when free.|
 |2|Darius → Narses → Diao Chan — Cavalry|IV (4), Advanced; Island confirmed|Gathering and secondary Island combat.|
-|3|Cleopatra → Nino → Joan — Swordsmen|IV (4), Advanced; Island confirmed|Gathering and secondary Island combat.|
+|3|Cleopatra → Nino → Baldassi — Swordsmen|IV (4), Advanced selected; new trio’s Island combat unconfirmed|Gathering and secondary Island combat.|
 |4|Derrick → Rani → Kaso — Archers|IV (4), Advanced world selection; Island unconfirmed|Gathering; Island alternative.|
-|5|Léo → Thanius → Wu Wei — Pikemen|III (3), Skilled gathering selection; combat unconfirmed|Gathering; retain equipped Rapid Gathering on Léo/Thanius.|
+|5|Léo → Thanius → Joan — Pikemen|IV (4), Advanced selected; combat unconfirmed|Gathering; retain equipped Rapid Gathering on Léo/Thanius.|
 
 The commander skill belongs to position one. Supports still contribute their applicable other skills and talents. Epic/Legendary rarity alone does not decide who deserves the next investment.
 
@@ -70,7 +70,7 @@ Always read which hero, skill or item the purchase affects. The word “Advance�
 |Town Center 23|After paid Range 20, finish missing Gold Mine/Range levels 21 and 22. Walls/Tavern already satisfy the requirement.|
 |University|Stone Gathering 1’s final rank running; Archer Defense 1 complete. Choose useful research afterward.|
 |Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
-|Fifth formation|Léo/Thanius/Wu Wei gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
+|Fifth formation|Léo/Thanius/Joan gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
 |Troop stock warning|Check wounded/eligible healthy troops. Train only if the intended activity still needs more.|
 |Forge|Running output needs identifying before another recipe decision.|
 |Gem access|Finish paid Blacksmith 18, then check each item’s socket requirements and useful gem cost.|
@@ -112,12 +112,13 @@ Skip any step completed since the last update. Check each building’s own upgra
 
 |Budget|Next useful check|
 |---|---|
-|Earned XP|Continue the main trio; review useful level-56 options when reached. No blanket level cap or automatic new-skill purchase.|
+|Earned XP|Continue the main trio; review the now-reachable level-56 options. No blanket level cap or automatic new-skill purchase.|
 |Skill points|Compare an available useful Warcry, Annihilator or Starchaser gain, then a separate equipped-skill Advance. The old low-level Infuriation task is complete. Keep the current useful equipped skills.|
 |Mulan talent points|Check the lower-left Normal Attack Damage node above Intrepid Warrior; complete its second rank if still missing and useful.|
 |Josephine talent points|Check Commander’s Damage at the top of the Mastery ring; her commander-targeted talents support Mulan.|
 |Attila talent points|Preserve completed nodes and inspect the next connected useful support/survival effect.|
 |Skill scrolls|Compare the actual equipped-skill Advance gain and cost separately from ordinary levels.|
+|Baldassi development|Initial catch-up, skills and placement complete. Review a useful next gain; inspect the Swordsmen trio’s connected level-50 matching route.|
 |Mulan medals|Work toward useful Rank III with earned specific medals; price all remaining steps before using universal medals.|
 
 A named talent is a clickable node only if the current tree shows that exact label. Read connected requirements before spending; no routine talent reset is part of this plan.
@@ -129,13 +130,14 @@ A named talent is a clickable node only if the current tree shows that exact lab
 |Current headgear|Keep Eagle Eye on Mulan and Buckskin Hat on Attila.|
 |Mulan damage|Compare her currently equipped Epic hands/Legendary boots by actual active effect and next cost; old Rare candidates are no longer her items.|
 |Main-team survival|Consider useful head/chest defense when repeated wounds are the problem.|
-|Attila coverage|All four Rare slots are filled and the old Cavalry hands/chest have been replaced. Check exact current effects before further replacement.|
+|Attila coverage|Epic hands and Rare head/chest/boots are equipped. Check exact current effects before further replacement.|
 |Secondary teams|Narses, Nino, Diao and Kaso have four slots filled; Darius/Cleopatra/Nino have higher-rarity items. Inspect actual effects before more shopping.|
-|Joan in Swordsmen|Retain her new Epic head; check an owned spare defense piece’s effect before further paid replacement.|
+|Joan in Pikemen|Keep her assigned gear and counterattack/recovery skills with Léo/Thanius. Wu Wei is in reserve.|
+|Mounts|Keep assigned mounts; compare actual attributes, traits and restrictions before using earned materials. No matching-color set project.|
 |Higher rarity|Compare the active useful benefit and cost; locked bonus lines do not help yet.|
 |Duplicates|Keep useful coverage and items needed for planned advancement.|
 |Reset / Dismantle|Read the exact return. Dismantling destroys the item; never assume a full refund.|
-|Rings|Read benefits, penalties and affected heroes/troops. Daisy/Clover are optional if owned.|
+|Rings|Read benefits, penalties and affected heroes/troops. Keep Mulan’s and Josephine’s equipped rings; identify their names before another purchase.|
 
 Later Archer item candidates include Skyshatter Gauntlets, Falcon Armor and Night Owl Boots. They are alternatives when available and worthwhile, not a shopping list to buy before the team can work.
 
@@ -145,9 +147,9 @@ Later Archer item candidates include Skyshatter Gauntlets, Falcon Armor and Nigh
 |---|---|
 |Current job|Check queue/output and identify the piece before choosing its recipient or another recipe.|
 |Former empty slots|Narses/Nino/Kaso gaps are filled; do not repeat an old filler purchase.|
-|Darius upgrades|Keep his equipped Epic head/hands and Legendary chest until their actual effects and the proposed alternative are compared.|
+|Darius upgrades|Keep his equipped Epic head and Legendary hands/chest until their actual effects and the proposed alternative are compared.|
 |Main-team upgrades|Identify Mulan’s new Epic hands/chest and Legendary boots, and Josephine’s Legendary boots; compare useful active effects before further spending.|
-|Joan head|Epic piece now equipped, exact name/effect unshown. Keep it while resolving mixed-specialty scope.|
+|Joan gear|Epic head, Legendary hands/chest and Rare boots equipped. Keep them in her current Pikemen team; inspect exact effects before more spending.|
 |Fifth-team gear|Useful spare pieces for Léo/Thanius/Wu; no complete Epic gathering set.|
 |Materials|Read the actual blueprint/output, required materials and cost. Keep useful duplicates and assigned items.|
 

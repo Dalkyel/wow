@@ -77,7 +77,7 @@ Blacksmith 18 is already running. Collect its result when complete, then compare
 **Do now:** gather for the next building and research purchase, rather than trying to increase every resource equally.
 
 1. **Name the next purchase.** Check its wood, food, stone and gold cost. Set aside healing resources before deciding what is missing.
-2. **Use the four gathering teams.** Darius/Narses/Diao Chan, Cleopatra/Nino/Joan, Derrick/Rani/Kaso and Léo/Thanius/Wu Wei should collect the resources you actually need. Use the main Archer team for extra gathering when no combat call needs it.
+2. **Use the four gathering teams.** Darius/Narses/Diao Chan, Cleopatra/Nino/Baldassi, Derrick/Rani/Kaso and Léo/Thanius/Joan should collect the resources you actually need. Use the main Archer team for extra gathering when no combat call needs it.
 3. **Choose a suitable resource point.** A resource point, also called a node, is a place on the map where troops gather. Compare travel time, safety, remaining resources and how long you will be away.
 4. **Send enough carrying capacity for that trip.** Check Load in the march editor. A gathering team does not need a full soldier-capacity bar or the newest troop tier just to carry a useful collection.
 5. **Use fixed resource packs before choice chests.** A fixed pack gives one resource; a choice chest lets you choose. Open only the shortage immediately before buying. The same choice chest cannot fund both gold and wood.
@@ -182,27 +182,35 @@ The later Research Speed 2 / Building Speed 2 path needs several earlier technol
 
 ### Your five permanent teams
 
-The first named hero leads. “Support” means positions two and three, not an inactive hero.
+The first named hero leads. “Support” means positions two and three, not an inactive hero. The Swordsmen and Pikemen changes are complete. Keep Baldassi with Cleopatra/Nino and Joan with Léo/Thanius; Wu Wei is a reserve.
 
 |March|Heroes in order|Combat troop tier|Main job|
 |---|---|---|---|
-|1|Mulan → Josephine → Attila — Archers|IV (4), Advanced — confirmed in Island combat|Main combat team; gathers when free.|
-|2|Darius → Narses → Diao Chan — Cavalry|IV (4), Advanced — confirmed in Island combat|Gathering and secondary Island combat.|
-|3|Cleopatra → Nino → Joan — Swordsmen|IV (4), Advanced — confirmed in Island combat|Gathering and secondary Island combat.|
-|4|Derrick → Rani → Kaso — Archers|IV (4), Advanced selected on the world map; Island combat unconfirmed|Gathering; Island alternative when useful.|
-|5|Léo → Thanius → Wu Wei — Pikemen|III (3), Skilled selected for gathering; combat unconfirmed|Additional gathering team.|
+|1|Mulan → Josephine → Attila — Archers|IV (4), Advanced selected; used in Island combat|Main combat team; gathers when free.|
+|2|Darius → Narses → Diao Chan — Cavalry|IV (4), Advanced selected; used in Island combat|Gathering and secondary Island combat.|
+|3|Cleopatra → Nino → Baldassi — Swordsmen|IV (4), Advanced selected; new trio’s Island combat unconfirmed|Gathering and secondary Island combat.|
+|4|Derrick → Rani → Kaso — Archers|IV (4), Advanced selected; Island combat unconfirmed|Gathering; Island alternative when useful.|
+|5|Léo → Thanius → Joan — Pikemen|IV (4), Advanced selected; combat unconfirmed|Additional gathering team.|
 
-Tier describes the soldiers: III (3) is Skilled and IV (4) is Advanced. The first three teams used tier IV in the supplied Island reports. World gathering selections can differ: Darius last gathered with tier III, and Cleopatra’s world selection showed both IV and III badges. Check the actual combat selection before a world battle.
+Tier describes the soldiers: III (3) is Skilled and IV (4) is Advanced. All five teams now select Advanced troops. Before a world battle, check the actual deployment, healthy stock and affordable healing. Keep Auto Replenish enabled; a Train More Units warning calls for checking stock and wounds before targeted replacement, not training every team to maximum capacity.
 
 Epic and Legendary describe rarity. Choose a hero for the job, useful skills, compatibility and development cost. An unbuilt Legendary does not automatically improve an established team. Léo and Thanius have a specific gathering job; their Epic rarity is not a reason to replace them.
 
+### Matching bonuses — retain the established roles
+
+Keep the main Archer trio together. Its unit and Warrior matching benefits are active. These bonuses improve **hero basic stats**; the lineup rating is not a direct damage multiplier.
+
+Keep **Cleopatra → Nino → Baldassi** with Swordsmen and **Léo → Thanius → Joan** with Pikemen. All three heroes now match the selected troop type in each team. The military-specialty contributions remain locked; troop matching does not prove a direct damage increase of the same size.
+
+For secondary combat development, inspect **Strength in Numbers** when a useful hero reaches level 50. Activating that talent enables military-specialty participation; reaching the level alone is insufficient. Derrick/Rani/Kaso share Warrior, so this is a useful future whole-team route if they need combat development. Darius/Narses/Diao and Léo/Thanius/Joan mix specialties. Cleopatra/Nino/Baldassi share Tactician, but their military benefits still need activation on the connected routes. Preserve gathering routes and check connected requirements without a reset.
+
 ### Fifth march — keep the gathering setup working
 
-**Setup complete:** Léo → Thanius → Wu Wei is deployed and gathering with Pikemen. Rapid Gathering is equipped on Léo and Thanius; keep both skills and the team together.
+**Setup complete:** keep Léo → Thanius → Joan with Pikemen. Rapid Gathering is equipped on Léo and Thanius; keep both skills and the team together.
 
 1. Collect completed trips and send the team toward the next city/research shortage. Use enough carrying capacity for the chosen trip; no full soldier bar or Advanced-tier conversion is required.
-2. Keep Wu Wei’s Mighty Strike and Tit for Tat development. His second customizable slot, like Léo’s and Thanius’s, remains locked; do not budget it as an active benefit.
-3. Use useful spare Pikemen gear for Léo’s empty hands/chest/boots, Thanius’s empty boots, or Wu’s empty slots when normally editing. A complete set is not required for gathering; keep other teams’ items assigned.
+2. Keep Joan’s Victory Banner, Vigilance and Mettle development. Léo leads; Joan and Thanius contribute their applicable support skills and talents. Keep Wu Wei’s development in reserve without funding his commander skill for an inactive role.
+3. Use useful spare Pikemen gear for Léo’s empty chest/boots, Thanius’s empty boots, and keep Joan’s filled gear assigned when normally editing. A complete set is not required for gathering; keep other teams’ items assigned.
 4. Consider more XP or a gathering-skill improvement only for a useful reachable gain. Keep main-team XP moving; no new hero, medal project or automatic level-56 rush is needed.
 
 **Ongoing goal:** regular useful resource returns without interrupting the other teams or spending the healing budget.
@@ -225,26 +233,26 @@ A **signature skill** belongs to that hero. **Customizable skills** are the skil
 A **normal attack** is a hero’s regular automatic attack. A **follow-up** is an additional skill effect triggered under its stated conditions. Double-attack support creates more normal-attack opportunities; it does not mean every source of damage simply doubles.
 
 1. Keep Mulan leading, Josephine second and Attila third. Their normal-attack plan combines damage and recovery. Keep Josephine’s Sunder/Infuriation and Mulan’s and Attila’s Armor Piercer/Infuriation unless a specific improvement justifies a change.
-2. Continue earned XP toward the next useful review, including the level-56 skill options. That level is a place to check new choices, not a required stopping point or an instruction to buy every skill.
+2. Review the now-reachable level-56 skill options against the developed equipped skills. Continue useful earned XP; reaching an unlock is a reason to compare choices, not to buy them all or stop leveling.
 3. For skill points, compare a useful available Warcry damage/recovery gain, Attila’s Annihilator support or Mulan’s next available Starchaser gain. Buy one useful step, then reassess. Their equipped combat skills are already developed; compare any further skill Advance separately by its actual gain and cost.
 4. Keep the useful talent routes. For Mulan, check whether the lower-left **Normal Attack Damage** connector above **Intrepid Warrior** still needs its second rank. For Josephine, check **Commander’s Damage** at the top of the Mastery ring. Attila’s completed nodes need no repeat spending. Use current tree labels and available points before clicking.
 5. Keep **Field Battle XP** as a tribe-farming alternative to immediate combat talents. It is not an Island damage bonus. Inspect the connected lower tree before planning **Strength in Numbers**; no reset is needed merely to follow this guide.
 6. Use earned Mulan medals toward a useful Rank III result, checking the complete remaining cost. Keep universal medals until that whole result can be compared with other active needs.
 
-For later level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** against the developed equipped skills and their acquisition cost. Attila already provides double-attack support; check overlap before adding **Double Attack**.
+For the now-reachable level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** against the developed equipped skills and their acquisition cost. Attila already provides double-attack support; check overlap before adding **Double Attack**.
 
 ### XP for the other teams
 
 1. Keep the main trio growing. XP books are separate from city resources, so an expensive Town Center upgrade is not a reason to stop all hero levels.
 2. For secondary teams, start with a useful next level or talent on **Darius**, then **Cleopatra**. Both also fight in Island. Check actual gains rather than trying to make every hero the same level.
-3. Next improve the team that repeatedly fails in Island: **Narses** for Cavalry, **Nino/Joan** for Swordsmen, or **Derrick/Rani/Kaso** when that whole team is the better choice.
+3. Next improve the team that repeatedly fails in Island: **Narses** for Cavalry, **Nino/Baldassi** for Swordsmen, or **Derrick/Rani/Kaso** when that whole team is the better choice.
 4. Keep gathering skills and existing equipment assigned. Strengthen combat through useful permanent signatures, talents, spare equipment or a genuinely free skill slot; do not remove the gathering skill for every Island attempt.
 
 ### Darius — lead the Cavalry team
 
 1. Keep Efficient Harvest equipped and Darius leading Narses/Diao Chan.
 2. Check whether Gathering Speed still needs its second talent rank; buy it with an available point if the current effect is useful. Keep the existing talent route.
-3. Keep the equipped Epic head/hands and Legendary chest. Inspect their names, Cavalry stat lines and active effects before buying replacements or upgrading them.
+3. Keep the equipped Epic head and Legendary hands/chest. Inspect their names, Cavalry stat lines and active effects before buying replacements or upgrading them.
 
 ### Narses — support Cavalry and gathering
 
@@ -260,21 +268,32 @@ For later level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** 
 
 ### Cleopatra — lead the Swordsmen team
 
-1. Keep Efficient Harvest equipped and Cleopatra leading Nino/Joan.
-2. Keep her equipped Epic head/chest, Legendary hands and Rare boots; inspect their exact Swordsmen effects before further gear spending. Preserve the completed Gathering Speed talent. Read connected talent requirements before spending another point.
+1. Keep Efficient Harvest equipped and Cleopatra leading Nino/Baldassi.
+2. Keep her four equipped Legendary pieces; inspect their exact Swordsmen effects before further gear spending. Preserve the completed Gathering Speed talent. Read connected talent requirements before spending another point.
 3. For an Island weakness, compare one useful Mesmerization improvement or a relevant equipment upgrade. Compare Efficient Harvest Advance separately using its actual gain and cost.
 
 ### Nino — support Swordsmen and gathering
 
-1. Keep Rapid Gathering equipped and Joan as the permanent third hero.
-2. All four gear slots are filled, including Epic hands. Inspect active Swordsmen effects and the next useful upgrade instead of repeating the empty-slot shopping task.
+1. Keep Rapid Gathering equipped and Baldassi in the third position. Preserve the shared Strategy and gathering plan.
+2. All four gear slots are filled, with Epic head/hands/chest and Rare boots. Inspect active Swordsmen effects and the next useful upgrade instead of repeating the empty-slot shopping task.
 3. If this team needs combat help, compare one useful signature improvement. A commander-skill upgrade does not improve that skill’s use from a support position, where it is inactive.
 
-### Joan — retain the developed third hero
+### Baldassi — maintain the completed Swordsmen team
 
-1. Keep Joan with Cleopatra/Nino. Retain her useful counterattack development; do not move her to the fifth march or remove her skills just to change the gathering bonus.
-2. Check the actual next Vigilance or signature gain if she needs a combat improvement. An activation label does not mean every described counterattack happens on every hit.
-3. Keep her new Epic head and remaining gear until their effects in this mixed-specialty team are resolved. Her Pikemen specialty differs from the selected Swordsmen; follow the owned-spare comparison below before buying replacements.
+**Keep Cleopatra → Nino → Baldassi.** His preparation and permanent placement are complete. Keep Biding Time, Rapid Gathering and Surprise Attack working from support; Cleopatra remains commander.
+
+1. Continue useful earned XP alongside the main team. The next concrete matching milestone is level 50: inspect the connected **Strength in Numbers** route on Cleopatra, Nino and Baldassi, preserving their gathering talents. Reaching the level alone does not activate it.
+2. Compare one useful signature, talent or skill improvement at a time. Baldassi’s support skills are developed; do not repeat their unlocks or spend on his commander skill solely for third position.
+3. Keep his filled gear and assigned mount. Identify actual Swordsmen/Strategy effects before another replacement; there is no empty-set shopping task.
+4. Review Prudent Handling at level 56 only when its economy gain justifies the materials. Keep Rapid Gathering in both gathering and Island use; no routine loadout swaps.
+
+Avoid Maneuver when its effect requires a charging commander signature: Cleopatra’s normal-attack signature does not meet that condition. Judge the completed trio’s combat from its own reports; a higher matching rating alone does not establish superior damage or survival.
+
+### Joan — support the fifth Pikemen team
+
+Keep **Léo → Thanius → Joan**, with Léo leading and both gatherers’ Rapid Gathering retained. Keep Joan’s counterattack/recovery skills and assigned gear. She now matches the team’s Pikemen, so the former off-specialty Swordsmen equipment comparison is no longer a spending blocker for her current role.
+
+Continue useful XP and connected talents without rebuilding the gatherers’ economy routes. Léo/Thanius are Marshals and Joan is a Warrior; do not expect a full three-Warrior military bonus. Wu Wei remains a developed reserve. Joan’s separate Bloodnight role can remain available without changing the world team.
 
 ### Derrick — lead the fourth team
 
@@ -298,14 +317,21 @@ For later level-56 choices, inspect **Furious Charge** and **Weak Spot Attack** 
 
 **Equipment coverage** means useful items in the heroes’ gear slots. A bonus line shown as locked does not help until its requirement is met.
 
-1. **Keep the new equipped coverage.** Mulan has Epic head/hands/chest and Legendary boots; Josephine also has Legendary boots. Attila has four Rare pieces. Inspect the new item labels and their active Archer effects before choosing another replacement.
+1. **Keep the new equipped coverage.** Mulan has Epic head/hands/chest and Legendary boots; Josephine also has Legendary boots. Attila has Epic hands with Rare head/chest/boots. Inspect the new item labels and their active Archer effects before choosing another replacement.
 2. **Choose one useful main-team improvement.** Compare the actual next enhancement on Mulan’s equipped hands/boots for damage, or head/chest for survival. A higher rarity does not make all locked lines active.
-3. **Review the filled secondary sets.** Darius has Epic head/hands and a Legendary chest; Cleopatra has Epic head/chest and Legendary hands; Nino has Epic hands. Narses, Diao Chan and Kaso now have all four Rare slots filled. Check class/effect lines and improve one actual weakness rather than buying the former missing pieces.
-4. **Keep Joan’s new Epic head.** She specializes in Pikemen while the march uses Swordsmen; that gear-scope question remains unresolved. At a normal editing opportunity, compare a useful owned spare defense piece with everything else unchanged before further paid replacement. No forced recall or gear borrowing.
+3. **Review the filled secondary sets.** Darius has an Epic head and Legendary hands/chest; Cleopatra has four Legendary pieces; Nino has Epic head/hands/chest. Narses, Diao Chan and Kaso now have all four Rare slots filled. Check class/effect lines and improve one actual weakness rather than buying the former missing pieces.
+4. **Keep Joan’s assigned gear in her Pikemen team.** Identify the actual Pikemen and skill-effect lines before enhancement. The former Swordsmen mismatch no longer defines her current assignment; no comparison purchase or borrowed gear is needed.
 5. Check each equipment operation separately. **Enhance** raises an item’s level; **Advance** raises its stars or unlocks further lines. Read the required materials. Keep useful duplicates until you know whether another hero needs them or they are required for an advancement.
 6. Read **Reset** and **Dismantle** separately. Dismantling destroys an item for the displayed return; do not assume either operation returns every material. Lock useful items against automatic disposal.
 
 Choose bonuses that affect the actual skill. **Might, Strategy and Armor** are hero attributes; their value depends on the effect’s wording. Josephine’s recovery uses Might. A larger formation power number is not proof of more damage or better healing.
+
+### Equipped rings and mounts — improve the useful effect
+
+1. Keep Mulan’s and Josephine’s equipped rings. Before enhancing either, identify its named effect, affected hero or troop, and any restriction. Compare the next useful gain with available ring materials; floral appearance alone does not identify the item.
+2. Keep the assigned mounts across all five teams. Compare the rider’s actual attributes and traits with the hero’s job: damage and recovery for the main team, useful gathering effects for economy teams. A mount’s color or breed is not proof of a better effect.
+3. Use earned mount materials only for a clear permanent gain. Read duplicate-effect restrictions and adornment eligibility before spending; do not buy breeding materials or chase a complete matching-color set.
+4. Keep ring, mount, equipment and gem budgets separate. Visible mounts, rings or dark socket shapes do not establish that Blacksmith 18 has completed or that a gem is active.
 
 ### Forge — reassess before another recipe
 
@@ -327,7 +353,7 @@ A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**,
 3. For Mulan’s defense, check Eagle Eye’s level-10 socket for **Strategy – Unit Defense**. For Josephine’s combat healing, check Grizzly Chest Armor’s compatible **Tactic – Healing** socket. That healing gem does not speed up the Hospital.
 4. For damage, compare a useful Hero-family socket on Mulan’s newly equipped hands/boots for the all-attributes gem, after checking those exact items, or matching main-team helmet sockets for attack gems. Attribute points and troop percentages are different effects; read the item’s allowed family.
 5. **Fuse** combines gems using the displayed recipe. Check inputs and output before consuming copies; useful coverage across items can be worth more than one higher gem.
-6. Rings are later optional choices. If owned, examine Daisy for Mulan or Clover for support, including every drawback. A penalty affecting normal attacks can weaken this team even when the ring is on a support.
+6. Keep Mulan’s and Josephine’s equipped rings. Identify their exact effects before considering a researched Daisy or Clover alternative, including every drawback. A penalty affecting normal attacks can weaken this team even when the ring is on a support.
 
 ### Gear Materials Gathering — Armament Supplies
 
@@ -350,9 +376,18 @@ If a future use becomes available, compare the full confirmation first: hero lev
 
 ### Reserves — when to build another hero
 
-Gao Meng and Axel remain unused developed options. The newly owned legendaries and other reserves are available choices, not a reason to rearrange the five teams now.
+Baldassi is established in the Swordsmen team; his preparation is complete. Wu Wei is a developed reserve, while Gao Meng and Axel remain unbuilt. Preserve the five current teams while choosing the next specific combat project.
 
-**Queen Dido is a later candidate for Cleopatra → Nino → Dido**, replacing Joan only when prepared for both gathering and combat. First inspect her recovery and gathering-skill costs, then compare one useful development step. Keep Joan working during preparation. Tokugawa is a survival alternative for that same job, not a second simultaneous project.
+**Queen Dido and Tokugawa wait as survival alternatives.** Dido offers recovery and gathering, but her Marshal specialty does not complete the Tactician trio. Choose Baldassi for the current economy/Strategy plan; revisit a survival alternative only if that is the actual team bottleneck. Do not develop both replacements together.
+
+|Available option|Decision for this account|
+|---|---|
+|Baldassi|Active Swordsmen support; maintain his useful skills and inspect the next matching milestone.|
+|Queen Dido / Tokugawa|Hold as Swordsmen survival alternatives; a different specialty and role tradeoff.|
+|Harald III|Hold for a later Sword/Cavalry Might team. His support targets the commander’s customizable active/secondary-strike damage, not every commander effect.|
+|Musashi / Hammurabi / Harald|A future Might/Warrior Swordsmen project: Musashi → Hammurabi → Harald. Prepare gradually only after pricing useful catch-up; preserve current economy teams.|
+|Leonidas|Future Pike combat option; no immediate replacement of the productive fifth team.|
+|Other Archer/Cavalry reserves|Keep available; do not replace developed heroes solely for rarity or a matching icon.|
 
 Keep any confirmed ownership-only development benefit separate from march skills. Check the permanent-effect text on owned Mulan, Musashi and Leonidas before leveling a reserve just to seek a city bonus. A benefit granted by ownership does not require a march change.
 
@@ -380,7 +415,7 @@ Keep Mulan → Josephine → Attila as the only registered team for now. Island 
 
 1. Read the **?** rules and the registered formation’s settings. Check eligible activities, offline requirements, deployment/loss limits and whether gathering troops can be used.
 2. Verify the saved troop quantity and whether it updates with replenishment. Do not assume the main team’s Island capacity is the amount Auto will deploy. Keep Auto Replenish enabled; no manual-filling or mass-training task follows.
-3. Use the second slot only for a defined alliance need and affordable recovery: Darius/Narses/Diao for requested Cavalry, or Cleopatra/Nino/Joan for requested Swordsmen. Keep their permanent trios, skills and gear.
+3. Use the second slot only for a defined alliance need and affordable recovery: Darius/Narses/Diao for requested Cavalry, or Cleopatra/Nino/Baldassi for requested Swordsmen. Keep their permanent trios, skills and gear.
 4. Leave the second slot empty while requirements or recovery limits are unclear. Preserve productive gathering and the current city/research budget.
 
 **Ready for a second Auto team when:** its class/tier meets the alliance’s request, its saved deployment amount is suitable, the client’s rules are understood and recovery is affordable.
@@ -482,7 +517,7 @@ PvE means game-controlled enemies. Each mode has its own lineup and rules; world
 ### Island Tactics — use whole established teams
 
 1. Use three complete three-hero teams. Start with main Archers, the Darius Cavalry team and the Cleopatra Swordsmen team. Derrick/Rani/Kaso is the alternative when its matchup is better. Keep the fifth team focused on gathering for now.
-2. Keep Mulan/Josephine/Attila together. Joan stays with Cleopatra/Nino and Diao Chan stays with Darius/Narses. Select whole teams rather than moving heroes between them.
+2. Keep Mulan/Josephine/Attila together. Keep Cleopatra/Nino/Baldassi and Léo/Thanius/Joan together. Diao Chan stays with Darius/Narses. Select whole teams rather than moving heroes between them.
 3. Play Island while their world gathering continues. Keep gathering skills, talents and assigned gear; improve useful permanent combat effects instead of changing equipment for each attempt.
 4. At a failed stage, watch the first problem. If a front team dies quickly, try positioning or control. If your teams survive but time runs out, work on effective damage or target order.
 5. Change one placement or skill-card timing at a time. An **interceptor/frontline** is the team positioned to catch enemy attacks before they reach the main damage team. Check whether enemies bypass it.
@@ -497,7 +532,7 @@ Mulan → Josephine → Attila has the match’s only winning report, with survi
 
 The Swordsmen team runs out of troops in its supplied Island report. Its Cavalry opponent is the most concerning matchup shown: Cleopatra’s team takes its largest wounded count there while inflicting its smallest. That identifies a contact to inspect; it does not yet identify a weak skill or prove which enemy attacked first.
 
-1. Keep all three established teams together: Cleopatra → Nino → Joan, Darius → Narses → Diao Chan and Mulan → Josephine → Attila. Review their full placement and target paths before choosing the next improvement.
+1. Keep the three working teams together: Cleopatra → Nino → Baldassi, Darius → Narses → Diao Chan and Mulan → Josephine → Attila. Review their full placement and target paths before choosing the next improvement.
 2. Check whether this Swordsmen team can engage enemy Pikemen while a suitable established team handles Cavalry. Test one whole-team placement or targeting change; keep world gathering, assigned gear and skills intact.
 3. Open **Comparison** for the Cavalry contact. Check damage sources, recovery and skill activations if provided, then compare with the other two contacts. Read **Compatibility** before treating it as a missing bonus; the report label and world formation bonus may have different scopes.
 4. Protect Mulan’s Archers from direct Cavalry focus where placement allows; Cavalry counters Archers. Check whether another whole team can intercept while the Archers keep attacking. Use an appropriate available control card when that contact begins, after checking its targeting rules. Test one change at a time; do not move individual heroes or gear between teams.
@@ -542,13 +577,13 @@ Use Darius in the shield-marked front position and Mulan in the opposite rear po
 |---|---|---|
 |Front / shield-marked position|Darius → Narses → Diao Chan — Cavalry IV|Watch whether it holds long enough for Mulan to contribute.|
 |Rear / opposite frontline|Mulan → Josephine → Attila — Archers IV|Protect the main damage team from early Cavalry focus.|
-|One flank|Cleopatra → Nino → Joan — Swordsmen IV|Adjust the whole team’s position for the opponent.|
+|One flank|Cleopatra → Nino → Baldassi — Swordsmen IV|Adjust the whole team’s position for the opponent.|
 |Other flank|Derrick → Rani → Kaso — Archers IV|Use the developed fourth team; keep the fifth trio gathering.|
 
 On the attack panel, front is right and rear is left. On defense, front is left and rear is right. Keep those roles when comparing the mirrored diagrams. The existing attack has Cleopatra above and Derrick below; defense has Derrick above and Cleopatra below. A flank difference alone is not a reason to change it.
 
 1. Start with this layout and inspect an Arena report: which team falls first, and does enemy Cavalry reach Mulan?
-2. If Darius collapses too early, compare one attempt with Cleopatra’s whole team in front. Her commander damage reduction and Joan’s counterattack development justify a test, not a guarantee she will survive better.
+2. If Darius collapses too early, compare one attempt with Cleopatra’s whole team in front. Her commander damage reduction offers a reason to test her current whole team, not a guarantee it will survive better. Joan now supports the fifth Pikemen team.
 3. On attack, adapt flanks to the opponent’s classes and placement while protecting Mulan. On defense, favor a repeatable arrangement that performs across opponents.
 4. Read what **Lineup Sync Enabled** synchronizes before assuming an Arena edit is independent. Keep permanent heroes, gathering skills and gear assigned; no borrowing, reset or new hero project is needed for the test.
 
@@ -625,8 +660,8 @@ Only account-specific details that change the next decision remain here. Publish
 |Start the next research|Whether Stone Gathering 1 has finished and whether your next goal is a recurring resource shortage or a specific combat weakness.|Choose the next useful purchase without repeating paid work.|
 |Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
 |Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
-|Gear or gem investment|Exact names of the newly equipped items, available materials/gems and whether Blacksmith 18 has completed.|Match researched effects and socket requirements to what you actually own.|
-|Paid Joan gear replacement|Same-march Bonuses comparison with an owned spare defense piece.|Resolve the remaining mixed-specialty equipment-scope question before buying.|
+|Gear or gem investment|Exact names/effects of the equipped items, rings and mount traits, available materials/gems and whether Blacksmith 18 has completed.|Match researched effects and socket requirements to what you actually own.|
+|Further secondary talents|Current connected talent routes and spendable points.|Activate useful matching or role benefits without undoing gathering routes.|
 |VIP purchase|Current VIP XP, available coins and any account-specific discounted offer.|Calculate the remaining target while preserving 6,000 coins; general benefits do not need another screenshot.|
 |Event or season commitment|Your server’s current notice, personal eligibility/progress and actual shop selections or discounts.|Apply researched rules to the offer and deadline available to you.|
 |Island or Arena optimization|Exact stage/opponent, full placement, equipped cards and the relevant Comparison breakdown; synchronization settings if changing a preset.|Select a targeted improvement from your actual battle, retaining the teams already identified.|

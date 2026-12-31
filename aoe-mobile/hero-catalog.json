@@ -362,7 +362,9 @@
       "route": "Active strategy",
       "role": "Charging strategy damage and commander support; also has an early gathering option.",
       "note": "",
-      "aliases": [],
+      "aliases": [
+        "Badassi"
+      ],
       "attributes": {
         "force": {
           "base": 24.54,
@@ -420,7 +422,7 @@
         }
       },
       "profileReview": {
-        "date": "2026-12-09",
+        "date": "2026-12-31",
         "retrieval": "direct-page",
         "fieldsCompared": [
           "rarity",
@@ -430,7 +432,7 @@
           "commander",
           "pool"
         ],
-        "result": "matches saved catalog"
+        "result": "matches saved catalog; account ownership recorded separately in ACCOUNT.md"
       }
     },
     {

@@ -192,7 +192,7 @@
         "saved_lineup_confirmed": false,
         "concurrent_world_gathering_reported": true,
         "allocation_policy": "Stable established marches and gathering loadouts; select three whole teams without hero borrowing, recalls or routine skill/talent/gear swaps.",
-        "world_marches_confirmed": "Five permanent teams deployed gathering; main heroes 52, secondary 42, fifth 30, all opened caps 100. Island reports confirm all three established combat teams: Cleopatra/Nino/Joan, Darius/Narses/Diao and Mulan/Josephine/Attila; placement/cards unshown.",
+        "world_marches_confirmed": "Five permanent teams; main57, nine secondary46, fifth47, cap110. Current Swordsmen Cleopatra/Nino/Baldassi and fifth Pikemen Léo/Thanius/Joan; Wu Wei reserved. Dispatch/gathering targets unrefreshed. Historical Island reports retain Cleopatra/Nino/Joan, Darius/Narses/Diao and Mulan/Josephine/Attila; new trios not yet combat-tested in supplied reports.",
         "available_stage": 269,
         "next_locked_stage": 270,
         "income_per_hour": 2782,
