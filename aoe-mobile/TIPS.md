@@ -129,3 +129,15 @@ Check unit matching and military matching separately. Strength in Numbers needs 
 ## Prepare a permanent support replacement
 
 The permanent changes are complete: Cleopatra/Nino/Baldassi uses Swordsmen and Léo/Thanius/Joan uses Pikemen. Keep their useful gathering skills and assigned gear, then assess whole-team returns or combat performance. Do not rotate Joan, Baldassi and Wu Wei between world and Island attempts. The matching panel describes hero basic stats; use actual reports for damage and survival decisions.
+
+## Judge a gathering upgrade over a whole trip
+
+Record resources actually returned and the full time from departure to return on a comparable resource point. A speed bonus saves gathering time; it does not shorten every minute of travel. A yield bonus helps only on an eligible successful return. Prefer the ring that improves resources per real hour for that permanent team. Load matters when the team leaves resources behind because it fills first.
+
+## Protect a useful mount before breeding
+
+Lock assigned mounts and special economy-trait parents before using batch actions. Breed expendable spares toward useful trait types rather than perfect values. An unsuccessful quality promotion still consumes both parents; do not spend a working gatherer’s mount to make another hero’s upgrade attempt.
+
+## Read a temporary bonus against battle length
+
+Badger protects only the opening 18 seconds; Clover has intermittent mitigation. Compare early losses with the rest of the fight before buying either for survival. A short-burst solution may not fix sustained damage, and a player-only mount/adornment effect does not solve an Island stage. Keep troop class, target and conditions comparable and change one permanent item at a time.

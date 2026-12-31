@@ -24,6 +24,10 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Universal medals|Can serve different heroes; reserve for a chosen useful long-term result, not just an almost-filled medal step.|
 |Talent points / currency|Use on connected named nodes serving the hero’s actual job. Check the effect before clicking.|
 |Equipment and blueprints|Use useful owned gear first. Forge one needed replacement or fill a useful empty slot without taking gear from another team.|
+|Mount Whistles / spare mounts|Use earned searches; lock assigned mounts and chest-origin economy traits before breeding genuine spares.|
+|Insight Points|Choose one useful combat branch or the connected adornment unlock; do not max every branch.|
+|Meteorite Steel / Raw Iron / Chalcedony|One useful adornment craft and affordable milestone; cap rerolls and keep the materials distinct from ordinary forging.|
+|Jeweler’s Marks / ring materials|Useful named ring, then its selected level-10 milestone. Compare acquisition and enhancement together.|
 |Empire Coins|Keep 6,000 saved. Work toward a useful VIP 8 purchase; avoid routine resources, timers and expensive partial VIP progress.|
 |Natural stamina|Use regenerated stamina on manageable useful fights before it remains at its cap for long periods.|
 |Stamina items|Save for a worthwhile event or objective, rather than repeated failures.|
@@ -107,6 +111,9 @@ Skip any step completed since the last update. Check each building’s own upgra
 |Assume a timer has finished.|Check and collect the result before planning around the unlock.|
 |Judge a lineup by power alone.|Compare useful damage, recovery and wounds against similar targets with similar troops.|
 |Forge a full set before using a team.|Use spare useful pieces and improve one real weakness.|
+|Breed assigned mounts or chase matching colors.|Protect useful mounts; use expendable spares for relevant attributes/traits.|
+|Buy three expensive rings before improving one useful ring.|Compare Rare targets and the first level-10 milestone; keep the shared currency budget focused.|
+|Put a team-penalty ring on a support to avoid its drawback.|Read affected heroes; a troop-wide penalty still applies.|
 
 ## Main Archer hero spending
 
@@ -141,6 +148,29 @@ A named talent is a clickable node only if the current tree shows that exact lab
 
 Later Archer item candidates include Skyshatter Gauntlets, Falcon Armor and Night Owl Boots. They are alternatives when available and worthwhile, not a shopping list to buy before the team can work.
 
+## Mounts and rings — benefits and spending stops
+
+|Choice|Default / stop|
+|---|---|
+|Main mounts|Mulan: Might + normal/secondary damage. Josephine: Might + recovery. Attila: useful damage or troop defense.|
+|Other mounts|Swordsmen: Strategy. Léo: Armor/recovery. Gatherers: useful economy traits; Load only when it limits trips.|
+|Quality gates|Courser 1 / Destrier 40 / Skywing 56 / Celestial Charger 90; hero level, not a universal level-90 lock.|
+|Whistles / breeding|One whistle per search; breed genuine spare parents only. Two consumed for one offspring. Preserve chest-origin economy traits.|
+|Insight|Choose a useful Archer combat branch or the connected adornment-unlock route; avoid maximizing both.|
+|Adornment craft|10 Meteorite Steel; chosen type, random special effect. First advancement review at level 20.|
+|Adornment reroll|First free; later base cost 1 Chalcedony + 150 Raw Iron. Tier can fall; no perfect-roll chase.|
+|Main ring targets|Daisy → Mulan; Clover → Josephine, only if their present rings do not already cover a useful job.|
+|Economy ring targets|Violet → Thanius for speed; Sunflower → Diao for successful-gathering yield. Permanent assignments.|
+|Secondary combat targets|Rose → Cleopatra for Strategy damage; Lily → Nino for Strategy-scaled recovery. Only for a recurring combat need.|
+|Optional Epic|Badger → Attila for the first 18 seconds against normal/secondary damage; Steed → Kaso if speed and Load are useful.|
+|Ring acquisition budget|Published base Rare 200 / Epic 600 / Legendary 1,600 or 4,000 Jeweler’s Marks. Materials cost extra.|
+|Ring milestone|Fund one useful level 10 before expanding; skill ranks improve at 10/20/30, with higher ranks depending on rarity.|
+|One-copy rule|Never plan the same named ring on two heroes; owned items reduce the acquisition budget.|
+|Penalty rings|Read the whole troop’s losses: Sacred Sage disables active skills; Messenger penalizes normal attacks; Night Wolf reduces Armor.|
+|Maximum numbers|Catalog level-30/50 rings, level-60 adornments and tier-20 traits are ceilings, not fresh-item effects.|
+
+A missing Rare main pair costs 400 Marks; adding the two Rare economy targets makes 800 before materials. One Epic is the acquisition price of three Rares. Choose the actual job before allocating that shared ring currency. Keep earned coins and the city/recovery reserve protected.
+
 ## Forge choices
 
 |Decision|Action|
@@ -150,7 +180,7 @@ Later Archer item candidates include Skyshatter Gauntlets, Falcon Armor and Nigh
 |Darius upgrades|Keep his equipped Epic head and Legendary hands/chest until their actual effects and the proposed alternative are compared.|
 |Main-team upgrades|Identify Mulan’s new Epic hands/chest and Legendary boots, and Josephine’s Legendary boots; compare useful active effects before further spending.|
 |Joan gear|Epic head, Legendary hands/chest and Rare boots equipped. Keep them in her current Pikemen team; inspect exact effects before more spending.|
-|Fifth-team gear|Useful spare pieces for Léo/Thanius/Wu; no complete Epic gathering set.|
+|Fifth-team gear|Useful spare chest/boots for Léo and boots for Thanius; keep Joan’s items assigned. Wu is in reserve.|
 |Materials|Read the actual blueprint/output, required materials and cost. Keep useful duplicates and assigned items.|
 
 ## Gems — after Blacksmith 18

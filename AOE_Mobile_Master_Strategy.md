@@ -324,14 +324,77 @@ Continue useful XP and connected talents without rebuilding the gatherers’ eco
 5. Check each equipment operation separately. **Enhance** raises an item’s level; **Advance** raises its stars or unlocks further lines. Read the required materials. Keep useful duplicates until you know whether another hero needs them or they are required for an advancement.
 6. Read **Reset** and **Dismantle** separately. Dismantling destroys an item for the displayed return; do not assume either operation returns every material. Lock useful items against automatic disposal.
 
+**Working item targets:** keep Mulan’s Eagle Eye; Skyshatter Gauntlets, Falcon Armor and Night Owl Boots are conditional Archer alternatives, not replacements for her already equipped higher-rarity items. For an actual secondary need, compare White Wolf Bracer/Bear Chest Armor for Cavalry, Star Handguards/Silver Chest Armor for Swordsmen, or Legacy Arm Armor/Silk Shirt for Pikemen. Léo’s empty chest and boots and Thanius’s empty boots get useful spare coverage first; preserve Joan’s assigned pieces. Do not forge another filled-slot replacement just because its blueprint is available.
+
+**First development stop:** choose Mulan’s hands/boots for damage or head/chest for wounds, then a useful Josephine improvement, before spreading kits across all fifteen heroes. A first socket opens at equipment level 10, but socket-only spending waits for Blacksmith 18 and a compatible owned gem. Ordinary stat gains can justify enhancement before that gate. Enhancement, star advancement and gems have different bills; retain exact duplicates for a justified advancement.
+
 Choose bonuses that affect the actual skill. **Might, Strategy and Armor** are hero attributes; their value depends on the effect’s wording. Josephine’s recovery uses Might. A larger formation power number is not proof of more damage or better healing.
 
-### Equipped rings and mounts — improve the useful effect
+### Mounts — develop the rider’s useful effect
 
-1. Keep Mulan’s and Josephine’s equipped rings. Before enhancing either, identify its named effect, affected hero or troop, and any restriction. Compare the next useful gain with available ring materials; floral appearance alone does not identify the item.
-2. Keep the assigned mounts across all five teams. Compare the rider’s actual attributes and traits with the hero’s job: damage and recovery for the main team, useful gathering effects for economy teams. A mount’s color or breed is not proof of a better effect.
-3. Use earned mount materials only for a clear permanent gain. Read duplicate-effect restrictions and adornment eligibility before spending; do not buy breeding materials or chase a complete matching-color set.
-4. Keep ring, mount, equipment and gem budgets separate. Visible mounts, rings or dark socket shapes do not establish that Blacksmith 18 has completed or that a gem is active.
+1. **Keep every assigned mount.** At a normal editing opportunity, read its attributes, traits and their scope. Use the allocation table below for a permanent upgrade; an extra trait or higher quality is useful only if it helps the rider’s job. Do not recall gatherers or borrow mounts for Island.
+2. **Favor useful attributes and channels.** Mulan wants Might and normal/secondary damage; Josephine wants Might and applicable recovery. The Swordsmen damage plan wants Strategy. Léo’s native healing uses Armor. A trait on a support can help the troop if its wording says so; a rider-only damage trait does not boost all three heroes.
+3. **Use earned searches and protect special gatherers.** One search uses one Mount Whistle. Swift improves gathering speed, Abundance adds gathering resources, and Full Stores helps Load. These economy traits are chest-origin traits: ordinary searches do not generate them, and breeding requires an eligible parent carrying them. Preserve such mounts instead of treating them as disposable breeding stock.
+4. **Breed only genuine spares.** Two parents are consumed for one offspring and trait levels can reroll. Select parents carrying useful trait types; matching temperament favors inheritance. Set a small attempt budget, retain all assigned coverage and stop at a usable result. Do not chase a perfect trait list or a Celestial Charger.
+5. **Choose one Insight goal.** For immediate main-team combat, use a relevant Archer stat branch. If adornments are available and are the selected project, check the connected route to Bloodline Stability level 1 instead. These compete for Insight Points; avoid fully funding both branches at once. Breeding research does not turn quality promotion into a guarantee.
+
+Quality has its own hero-level gate: Courser 1, Destrier 40, Skywing 56 and Celestial Charger 90. There is no universal level-90 requirement. Keep a useful Destrier while preparing a higher-quality replacement; there is no same-quality team bonus to complete.
+
+|Hero / permanent team|Useful attributes and mount direction|Equipment direction|
+|---|---|---|
+|Mulan — main Archers|Might; Fierce for normal attacks, Gallant for Might secondary strikes|Keep assigned Archer gear; hands/boots for damage, head/chest for survival.|
+|Josephine — main Archers|Might for Warcry damage and recovery; Renewal, or Lifesaver when her healing triggers it|Keep Archer gear; recovery effects must actually apply to her healing.|
+|Attila — main Archers|Might for damaging follow-ups; Gallant or a useful troop-defense trait|Keep Archer gear. More Might does not raise Annihilator’s fixed activation chance.|
+|Darius / Narses — Cavalry|Might for combat; gathering traits when available without sacrificing a working mount|Keep Darius’s higher-rarity items; modest Cavalry upgrades only for a recurring combat weakness.|
+|Diao Chan — Cavalry|Economy first; Strategy only where her actual equipped effect uses it|Keep compatible Rare coverage; avoid a new gold combat set for gathering.|
+|Cleopatra — Swordsmen|Strategy; Stratagem for Strategy secondary strikes|Keep her four Legendary pieces; enhance a useful active line before replacing them.|
+|Nino / Baldassi — Swordsmen|Strategy; Spiritbond for Strategy active damage|Keep Nino’s Epic foundation and Baldassi’s filled Rare set. A useful spare Strategy mount is a Baldassi improvement candidate.|
+|Derrick / Rani / Kaso — secondary Archers|Might for actual combat effects; gathering traits for their regular economy job|Keep assigned Archer sets; buy combat upgrades only when this team has a recurring use.|
+|Léo — Pikemen|Armor for his native recovery; Renewal or Lifesaver for that recovery|Use useful spare Pikemen chest/boots; retain his Armor route.|
+|Thanius — Pikemen|Might for damage; gathering traits for regular trips|Useful spare Pikemen boots; no complete Epic-set project.|
+|Joan — Pikemen|Might for counters; Valor when the affected damage is classified as passive|Keep her assigned higher-rarity pieces and recovery skills; protect the counterattack role.|
+
+**Trait checks:** Iron Ridge or Strategist can address the troop’s actual incoming damage. Respect each troop-unique restriction; do not pay for duplicate effects on three riders expecting triple protection. Dustbane and Tidebreaker require attacking player troops in their stated solo/rally mode; do not buy them as universal Island or tribe bonuses. Crit damage is useful only when the relevant damage can actually crit.
+
+**Finish line:** one permanent mount improvement helps an active job, without losing another assigned mount or spending the next project’s materials.
+
+### Mount adornments — a separate, conditional project
+
+1. Check availability: the published unlock is kingdom milestone stage 17 plus **Bloodline Stability level 1**. This is separate from the Blacksmith gem gate. An equipped mount does not prove adornments are unlocked.
+2. If available, choose **one main-Archer adornment**: Eagle’s Blessing for a survival problem, or Gleaming Arrow for a damage problem. Match class-specific attack/defense/health to Archers; read the special effect separately.
+3. Budget **10 Meteorite Steel per craft**. The special effect is random, even when the adornment type is chosen. Accept a useful common effect rather than repeatedly destroying items to chase a rare one. Dismantling a fresh item may return only 5 Steel; read the actual preview.
+4. Improve a useful item toward its first advancement at **level 20** if affordable; level 40 opens another bonus later. Read the actual upgrade/advance bill before starting. A displayed level-60 or tier-20 effect is not the starting benefit.
+5. Use the free first reroll only on a keeper. Further published rerolls cost **1 Chalcedony and 150 Raw Iron** each and may lower the effect tier; discard a worse result when allowed. Reroll materials are not refunded. No paid perfect-roll project.
+
+Later matching alternatives are Swift Blade/Mystic Mirror for Swordsmen and Guiding Star/Stalwart Shield for Pikemen. Read each effect’s trigger and mode restriction. Preserve permanent mounts and gathering; a decorated mount also needs its adornment removed before breeding eligibility can be checked.
+
+### Rings — one useful effect and one skill milestone
+
+**Keep Mulan’s and Josephine’s equipped rings until their names are read.** These targets describe desired effects, not confirmed identities. Read wearer-only skills separately from troop-stat lines. Plan only one copy of a named ring across the account.
+
+1. Identify the two equipped rings and keep any useful current effect. Claim earned free crafting/rewards when available; a random result does not guarantee the named target.
+2. If Mulan lacks a useful ring, Daisy is the default inexpensive damage target. If the main team needs mitigation, Clover on Josephine is the default inexpensive support target. Stop acquiring once the relevant job is covered.
+3. Use remaining economy-ring budget for Violet on Thanius, then Sunflower on Diao Chan. Reverse them if gathering travel dominates time and bonus yield gives the better actual daily return. Keep each on its permanent team; no ring rotation between trips.
+4. For a useful acquired ring, compare its next **level-10 skill milestone** before buying several more rings or saving for a Legendary. Intermediate levels also matter, but the advertised maximum skill effect is not granted at level 1. Review level 20 only after level 10 earns its place.
+5. Add Rose/Lily only when the Swordsmen combat problem justifies it; compare Badger’s brief protection with cheaper improvements before paying an Epic price. Empty slots can wait.
+
+|Conditional target|Permanent recipient|Benefit and release condition|
+|---|---|---|
+|Ring of Daisy — Rare|Mulan|Might damage triggered after normal attacks; fits her attack loop. Identify her equipped ring before acquiring another target.|
+|Ring of Clover — Rare|Josephine|Periodic chance of short troop mitigation; useful support carrier. This is not permanent damage reduction.|
+|Ring of Violet — Rare|Thanius|Gathering speed for the fifth economy team. Default economy acquisition when gathering time is the bottleneck.|
+|Ring of Sunflower — Rare|Diao Chan|Extra resources on a successful gathering return. Favor frequent productive trips; check actual reward and eligibility.|
+|Ring of Rose — Rare|Cleopatra|Strategy damage; a later Swordsmen combat option, after the team shows a damage shortage.|
+|Ring of Lily — Rare|Nino|Strategy-scaled troop recovery; a later Swordsmen survival option. Léo’s Armor-scaled native heal does not make him the default wearer of this Strategy ring.|
+|Ring of Badger — Epic|Attila|Helps against normal/secondary damage during the first 18 seconds; consider only for repeated early burst losses.|
+|Ring of Steed — Epic|Kaso|Gathering speed plus Load; consider after cheaper economy targets, especially when Load limits trips.|
+|Radiant Guardian — Legendary|Mulan, much later|Secondary-strike activation and temporary double attacks; compare overlap with Attila and the full development cost first.|
+
+Published base shop prices are **200 Jeweler’s Marks for a Rare**, **600 for an Epic**, and **1,600 or 4,000 for a Legendary**, before enhancement materials. A missing Daisy/Clover pair costs 400 Marks; adding the two economy targets makes 800 total. Exclude anything already owned. One Epic costs as much as three Rare acquisitions, so reserve the first useful ring’s enhancement materials before expanding. Copper Sand, Silver Sand and Fine Gold serve their respective rarity; price the entire selected level milestone from the current preview rather than treating acquisition as the full cost.
+
+**Avoid harmful shortcuts:** Night Wolf’s Armor penalty affects all heroes, even on a support. Sacred Sage disables the whole team’s active skills; Messenger of Destruction penalizes normal attacks. None is a default improvement for the present main team. Radiant Guardian’s temporary double attacks are not a guaranteed additive upgrade to Attila’s effect. Read all drawbacks before equipping a higher rarity.
+
+**Finish line:** one useful ring is assigned permanently and reaches the chosen affordable milestone. Keep ring materials, Insight, mount materials, ordinary gear kits and gem costs as separate budgets; protect city/research funding, healing and the 6,000-coin reserve.
 
 ### Forge — reassess before another recipe
 
@@ -342,9 +405,11 @@ Keep the equipped Epic and Legendary items. Check current forge status before pa
 3. Compare one proposed item’s active class/effect and complete recipe cost with keeping or enhancing the current piece. Keep a useful equipped piece until the alternative offers a worthwhile improvement.
 4. Keep duplicates and displaced useful items until their role and advancement use are clear. For the fifth gatherers, use useful spare pieces first; no full Epic set is required.
 
+The named secondary Epic recipes were quoted at **400 Iron Meteorite plus the required blueprint per item**. Use that as a planning allowance, check the current quote and exclude the already-paid forge job. Forging does not include the later enhancement or advancement bill.
+
 **Finish line:** one justified item is equipped on its permanent recipient and improves the chosen weakness. Reassess before another purchase.
 
-### Gems and rings — optional after the next city purchase is protected
+### Gems — after Blacksmith 18 and a useful socket
 
 A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**, then the individual item’s required level and allowed gem family.
 
@@ -353,7 +418,6 @@ A **socket** is a gem slot on equipment. Gem work first needs **Blacksmith 18**,
 3. For Mulan’s defense, check Eagle Eye’s level-10 socket for **Strategy – Unit Defense**. For Josephine’s combat healing, check Grizzly Chest Armor’s compatible **Tactic – Healing** socket. That healing gem does not speed up the Hospital.
 4. For damage, compare a useful Hero-family socket on Mulan’s newly equipped hands/boots for the all-attributes gem, after checking those exact items, or matching main-team helmet sockets for attack gems. Attribute points and troop percentages are different effects; read the item’s allowed family.
 5. **Fuse** combines gems using the displayed recipe. Check inputs and output before consuming copies; useful coverage across items can be worth more than one higher gem.
-6. Keep Mulan’s and Josephine’s equipped rings. Identify their exact effects before considering a researched Daisy or Clover alternative, including every drawback. A penalty affecting normal attacks can weaken this team even when the ring is on a support.
 
 ### Gear Materials Gathering — Armament Supplies
 
@@ -660,7 +724,7 @@ Only account-specific details that change the next decision remain here. Publish
 |Start the next research|Whether Stone Gathering 1 has finished and whether your next goal is a recurring resource shortage or a specific combat weakness.|Choose the next useful purchase without repeating paid work.|
 |Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
 |Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
-|Gear or gem investment|Exact names/effects of the equipped items, rings and mount traits, available materials/gems and whether Blacksmith 18 has completed.|Match researched effects and socket requirements to what you actually own.|
+|Gear or gem investment|Exact names/effects of the two equipped rings and selected gear, current mount traits/useful spares, available development materials, adornment unlock and Blacksmith 18 completion.|Match researched effects and socket requirements to what you actually own.|
 |Further secondary talents|Current connected talent routes and spendable points.|Activate useful matching or role benefits without undoing gathering routes.|
 |VIP purchase|Current VIP XP, available coins and any account-specific discounted offer.|Calculate the remaining target while preserving 6,000 coins; general benefits do not need another screenshot.|
 |Event or season commitment|Your server’s current notice, personal eligibility/progress and actual shop selections or discounts.|Apply researched rules to the offer and deadline available to you.|
