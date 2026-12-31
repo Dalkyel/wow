@@ -212,6 +212,10 @@ Battle comparisons are optional targeted verification for a poor outcome, a spec
 
 Main trio 60; Cleopatra/Nino/Baldassi 50; Darius/Narses/Diao and Derrick/Rani/Kaso 46; Léo/Thanius/Joan 47. Cap 115 is directly shown for Josephine, Attila, Cleopatra, Nino and Baldassi; other current caps are unrefreshed. Reserve caps retain their separate last observations; no exact Tavern completion is inferred. Continue useful earned XP and choose useful skill unlocks rather than leveling every reserve equally.
 
+### Personal secondary leveling targets
+
+Use the canonical guide’s XP for the other teams section for allocation. Next catch-up target is level50 on Darius/Narses/Diao, then Derrick/Rani/Kaso, then Léo/Thanius/Joan, commander first within each team. Cleopatra/Nino/Baldassi have reached50; inspect their actual connected Strength in Numbers route without assuming activation. After catch-up, favor Darius/Cleopatra toward56 and targeted support growth, eventually60 for the most-used secondary combat team. These are editorial allocation targets, not universal caps, free skill acquisitions or evidence of completed levels. Keep main-trio growth, gathering skills and all permanent allocations. XP uses its own budget; no skill/gear spending is automatically bundled with levels.
+
 ## Dalkyel’s Mulan setup
 
 Hua Mulan: level 60 in the troop editor; current XP, individual capacity and cap unrefreshed; two complete stars and incomplete Rank III. Current skills: Flying Swallow 25 confirmed; Starchaser 15; slot 1 Armor Piercer 10; slot 2 Infuriation 10. Starchaser is Secondary Strike, activation 20%, with a separate 50% conditional three-hit chance; next ordinary level 15→16 costs 1,450 shared skill points. Shared pool 1.32M rounded, counted once. Flying Swallow costs 250 Rage; hero level 60 automatically upgrades its commander skill 20→25. Act of Mercy, Weak Spot Attack, Double Attack and Furious Charge appear locked in the current pool. Do not assume hero level alone has acquired them. Custom-skill Advance marks and prices remain separate from ordinary levels.

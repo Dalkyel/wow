@@ -258,10 +258,19 @@ Nomadic Strength is now 25, but it remains inactive from third position. Continu
 
 ### XP for the other teams
 
-1. Keep the main trio growing. XP books are separate from city resources, so an expensive Town Center upgrade is not a reason to stop all hero levels.
-2. For secondary teams, start with a useful next level or talent on **Darius**, then **Cleopatra**. Both also fight in Island. Check actual gains rather than trying to make every hero the same level.
-3. Next improve the team that repeatedly fails in Island: **Narses** for Cavalry, **Nino/Baldassi** for Swordsmen, or **Derrick/Rani/Kaso** when that whole team is the better choice.
-4. Keep gathering skills and existing equipment assigned. Strengthen combat through useful permanent signatures, talents, spare equipment or a genuinely free skill slot; do not remove the gathering skill for every Island attempt.
+**Next target: bring every permanent secondary hero below 50 to level 50 using earned XP.** This is a practical catch-up target for capacity, attributes and talent review, not a permanent gathering cap or a requirement to fund new skills and equipment on everyone.
+
+|Permanent team|Next leveling target|Allocation direction|
+|---|---|---|
+|Darius → Narses → Diao Chan|50 each|First secondary catch-up project: Darius first, then Narses, then Diao Chan. Keep Efficient Harvest/Rapid Gathering and permanent Cavalry assignments.|
+|Cleopatra → Nino → Baldassi|50 checkpoint reached; selected growth toward 56 after the catch-up projects|Review available points and connected Strength in Numbers now. Continue Cleopatra first, then the support with a concrete useful talent/pool choice; do not buy every level-56 skill automatically.|
+|Derrick → Rani → Kaso|50 each|Second catch-up project, in commander/support order. Their shared Warrior specialty makes the connected Strength in Numbers route useful to review, but level 50 does not activate it by itself.|
+|Léo → Thanius → Joan|50 each|Third catch-up project, in commander/support order. Preserve Rapid Gathering and Joan’s combat skills. Mixed Marshal/Warrior styles do not produce a full same-style trio bonus.|
+
+1. Keep the main Mulan/Josephine/Attila team growing with earned XP; reaching 60 is not a permanent stop. Allocate secondary catch-up books deliberately rather than dividing every batch equally across fifteen heroes.
+2. Default secondary sequence: finish the Cavalry team’s level-50 target, then Derrick/Rani/Kaso, then Léo/Thanius/Joan. A recurring Island problem can move that affected team ahead; no exhaustive partner testing is required.
+3. After these targets, favor Darius and Cleopatra toward 56 and review their actual connected talents and available skill choices. Continue useful support levels for capacity/attributes; a new skill unlock is not required for XP to help. Develop the most-used secondary combat team toward 60 over time, rather than raising every gathering team to 60 together.
+4. Keep gathering skills, established teams and assigned equipment. XP books do not spend city resources; skill points, medals, scrolls and gear remain separate purchases. These targets create no new deployment, reset or equipment-borrowing task.
 
 ### Darius — lead the Cavalry team
 

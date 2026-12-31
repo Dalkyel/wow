@@ -284,3 +284,15 @@ Town Center 25 is complete; fund the verified TC 26 prerequisite branches and fi
 |New hero or system|Confirm free access, useful role and full affordable improvement before funding.|
 
 **Current finish line:** the TC 26 prerequisites are complete and its bill is funded, useful research progresses and five teams stay productive with affordable healing.
+
+
+## Secondary hero XP targets
+
+|Team|Next XP target|
+|---|---|
+|Darius / Narses / Diao Chan|50 each; first secondary catch-up project.|
+|Cleopatra / Nino / Baldassi|50 reached; review connected talents, then selected growth toward 56 after catch-up.|
+|Derrick / Rani / Kaso|50 each; next after Cavalry.|
+|Léo / Thanius / Joan|50 each; next after Derrick’s team.|
+
+These are next targets, not permanent caps. Continue the main trio beyond 60 with useful earned XP. After catch-up, favor Darius/Cleopatra toward 56 and the most-used secondary combat team toward 60 over time. Keep gathering skills and permanent allocations; do not attach automatic skill, medal or equipment purchases to every level.
