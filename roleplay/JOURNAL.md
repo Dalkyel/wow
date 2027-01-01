@@ -5,9 +5,9 @@ Original campaign scenes are separate from the completed in-game quest log in `.
 ## Current recap
 
 <!-- web-recap:start -->
-I have traveled beyond the Valley of Trials, through Razor Hill and Sen'jin, the Echo Isles, and Orgrimmar. Carrying supplies, returning the belongings of the dead, and helping Rhinag survive a scorpid sting have shown me how much work goes into making a home here. Fighting at Tiragarde and among the Razormane has left me with more history to understand.
+I have traveled far beyond Durotar: through the Barrens, Mulgore, Stonetalon and Thousand Needles, then Hillsbrad, Alterac and Arathi. I met Thrall and carried his investigation into Neeru's confidence; the warlock's own words exposed his allegiance to the Shadow Council. In Mulgore, I carried water and furs, hunted provisions, and offered incense at the shrine of An'she and Mu'sha.
 
-My latest lessons brought me to Thotar and then Ormak Grimshot in the Valley of Honor. I learned to work alongside beasts and care for them. During that training, I tamed Shal'ma and earned the black tiger's trust. I still want to know this world better, and I will not betray a companion for what I might learn.
+My latest travels have taken me through Grom'gol, Booty Bay and Nesingwary's expedition, hunting tigers, raptors and panthers and fighting the Venture Company and Bloodscalps. I defeated Bhag'thera and reached my fortieth level at Gurubashi Arena. Shal'ma, the grizzly and the black tabby remain my companions. I still seek to understand this world, and I will not betray a companion for knowledge.
 <!-- web-recap:end -->
 
 The recap is the default webpage journal and should stay around 100–150 words. Replace or revise it as the journey changes instead of appending routine quest recaps. The longer prose below is preserved history, available on demand.
@@ -84,8 +84,27 @@ Jen'shan then judged me ready to learn how to handle a beast companion and sent 
 An armored scorpid completed those exercises. Thotar wanted me to learn from its quick strikes as well as tame it. I practiced, brought back his rod, and learned Tame Beast, Call Pet, and Dismiss Pet. He trusted me to choose a companion of my own. Ormak Grimshot took the lessons further in Orgrimmar's Valley of Honor, teaching me Beast Training, Feed Pet, and Revive Pet. I left thinking about what a companion would need from me wherever we traveled. It was during this part of my training that I tamed Shal'ma. I earned the black tiger's trust, and the lessons in feeding, care, and training belonged to our journey together now.
 <!-- web-journal:end -->
 
-### Latest synchronization state
+### Earlier synchronization state · Durotar training
 
-All 49 completed game quests are covered in the continuous narrative above; the source IDs remain in its hidden provenance marker. Full quest accounts remain in the game log. Latest recorded turn-in: Ormak Grimshot in the Valley of Honor, Orgrimmar, not a live position reading. The earlier delivery to Nazgrel in Thrall's chamber does not establish meeting Thrall. The original scene Above the Den remains preserved separately, and What We Leave Behind is still in progress.
+The first 49 completed game quests are covered in the continuous narrative above; the source IDs remain in its hidden provenance marker. Full quest accounts remain in the game log. At that earlier stage, the latest recorded turn-in was Ormak Grimshot in the Valley of Honor, Orgrimmar, not a live position reading. The earlier delivery to Nazgrel in Thrall's chamber does not establish meeting Thrall. The original scene Above the Den remains preserved separately, and What We Leave Behind is still in progress.
 
 Player confirmation, December 2, 2026: the taming-beast arc is when Orken tamed Shal'ma. That personal milestone is player-reported, not an additional quest record or one of Thotar's three training beasts. The exact taming location, method of earning trust, and placement relative to the individual training stages remain open. Earlier spellings Shalma and Shal ma refer to the same tiger. Preserve the already reported scene with the tiger above the Den as an undated roleplaying scene, not evidence of the taming's order within the game log. Do not reassign the bear's Tirisfal origin or imply the training beasts are permanent additions to the companion roster.
+
+
+## Journey to level 40
+
+<!-- journey-sync: journey-level-40; sections Bosses defeated, Notable kills, Quests done, Level-ups -->
+<!-- web-journal:start -->
+### From the northern roads to Stranglethorn
+
+The roads have carried me through Thousand Needles and Stonetalon, through Hillsbrad, Alterac and Arathi, and on into Stranglethorn. In Ragefire Chasm I defeated Oggleflint, Taragaman the Hungerer, Jergosh the Invoker and Bazzalan. Later came the hunts around Nesingwary's expedition, work for Grom'gol, and the errands and rivalries of Booty Bay. I hunted tigers, raptors and panthers, fought the Venture Company and Bloodscalps, and defeated Bhag'thera. My record places my fortieth level at Gurubashi Arena. The valley where I began is now only one part of the country I have walked.
+<!-- web-journal:end -->
+
+### Current reconciliation state
+
+- Source: [complete level-40 journey export](JOURNEY_LEVEL_40.md), plus all 79 detailed entries in `../quests-data.js`. The export reports 616 completed quests overall and omits older entries; the two sources overlap and must not be added together.
+- Latest dated export event: January 1, 15:08, level 40 at Gurubashi Arena, Stranglethorn Vale. Latest listed place discovery: Bloodsail Compound at 15:00. Latest listed quest turn-ins: Mirage Raceway at 14:30. These are distinct timestamped events, not a live location reading. Event years/timezone are not printed.
+- Original scene Above the Den and What We Leave Behind remain unchanged and unfinished. Later travel does not resolve Kzan's original adventure. Companion presence on later journeys is unreported.
+- Thirty additional detailed project quests are now reconciled in the context table. They establish meeting Thrall and learning Neeru's allegiance; the earlier Nazgrel delivery alone did not. Array order does not date these quests against the export.
+
+<!-- quest-reviewed: lost-but-not-forgotten, securing-the-lines, a-simmering-storm, a-missing-hand, stormy-potential, threat-from-below, threat-from-below-2, threat-from-below-3, halikors-hoof, dark-storms, margoz, burning-shadows, skull-rock, neeru-fireblade, akzeloth, conscript-of-the-horde, crossroads-conscription, the-hunters-path-2, hidden-enemies, hidden-enemies-2, a-humble-task, a-humble-task-2, the-hunt-begins, the-hunt-continues, rites-of-the-earthmother, attack-on-camp-narache, the-battleboars, grace-of-anshe-and-musha, a-task-unfinished, rite-of-strength -->

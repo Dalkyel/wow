@@ -5,12 +5,13 @@
   "observedOn": "2026-12-30",
   "researchCheckedOn": "2026-12-30",
   "limitations": [
-    "Aspect of the Hawk 4 and Wing Clip 2 are the latest player-reported upgrades, supported by IMG_8407.heic; Orken’s level 38 is explicitly confirmed. Other ranks retain their individual observation dates; a complete level-38 spellbook was not shown.",
+    "Aspect of the Hawk 4 and Wing Clip 2 are the latest player-reported upgrades, supported by IMG_8407.heic; Orken was level 38 at that report and is now confirmed level 40 by the journey export. Other ranks retain their individual observation dates; a complete level-40 spellbook has not been shown.",
     "A null rank means no numeric rank is recorded, not rank 1.",
     "Four Aspect abilities are confirmed. Individual Pet Utilities and Tracking abilities still need confirmation; Track Elementals and Track Demons are known.",
-    "Orken is level 38; Sabor is 33 and the bear 34. Exact talents, autocast settings and the complete live binding layout remain unconfirmed.",
+    "Orken is level 40; Sabor 33 and bear 34 are their last separate level observations, not current confirmed levels. The export records Intimidation learned on Dec 29, with no complete talent build, autocast settings or live binding layout.",
     "The user reports the existing macros work. New December 26 combinations and optional variants still need an in-game test. Spell values can depend on talents and tuning.",
-    "The new Viper / Ctrl-Scorpid utility macro has been checked for syntax and length, but still needs a live-client test. Existing rank-free macros need no recopy for these rank upgrades."
+    "The new Viper / Ctrl-Scorpid utility macro has been checked for syntax and length, but still needs a live-client test. Existing rank-free macros need no recopy for these rank upgrades.",
+    "Journey record Orken - Forever.txt is saved in roleplay/JOURNEY_LEVEL_40.md. It confirms level 40 and Intimidation learned, but not Bestial Wrath, riding, new pet levels or additional rank upgrades. Spell mechanics retain their prior research dates."
   ],
   "sources": [
     {
@@ -402,6 +403,12 @@
       "title": "Wowhead Forever — Wing Clip rank 2",
       "url": "https://www.wowhead.com/forever/spell=14267/wing-clip",
       "checkedOn": "2026-12-30"
+    },
+    {
+      "id": "journey-level-40",
+      "title": "Player journey export — Intimidation learned Dec 29; level 40 Jan 1",
+      "url": "../roleplay/JOURNEY_LEVEL_40.md",
+      "checkedOn": "Player-supplied export; event year unspecified"
     }
   ],
   "entries": [
@@ -1931,13 +1938,32 @@
           "dec23-syntax"
         ]
       }
+    },
+    {
+      "id": "intimidation",
+      "name": "Intimidation",
+      "rank": null,
+      "category": "Beast Mastery",
+      "kind": "active · learned per journey export",
+      "observedOn": null,
+      "evidence": {
+        "source": "roleplay/JOURNEY_LEVEL_40.md",
+        "section": "Spells learned",
+        "printedEvent": "Dec 29 14:29 · Royal Quarter, Undercity",
+        "limitation": "Event year/timezone and numeric rank are not supplied; complete talent allocation remains unconfirmed."
+      },
+      "rotationRole": "The journey records this ability learned. Keep the existing separate pet-control button accessible; no combined macro change is required. Its existing guide mechanics retain their earlier research date.",
+      "macroAnchor": "macro-intimidation",
+      "researchSources": [
+        "journey-level-40"
+      ]
     }
   ],
-  "observationSummary": "Orken is level 38. The latest player-reported upgrades are Aspect of the Hawk 4 and Wing Clip 2. The existing Aimed Shot 3, Arcane Shot 5, Immolation Trap 3, Mend Pet 4, Summon Hawk 2 and Viper Sting 1 records remain in place. There are 46 entries, including the Aspect group and its four known children.",
+  "observationSummary": "Orken is now player-confirmed level 40; the journey export records Jan 01 at Gurubashi Arena. A full level-40 spellbook has not been provided. The latest rank-specific player-reported upgrades are Aspect of the Hawk 4 and Wing Clip 2. The existing Aimed Shot 3, Arcane Shot 5, Immolation Trap 3, Mend Pet 4, Summon Hawk 2 and Viper Sting 1 records remain in place. Intimidation is also confirmed learned by the journey export. There are 47 entries, including the Aspect group and its four known children.",
   "coverageSummary": "The level-38 upgrades use existing rank-free buttons: normal 7 now requests Aspect of the Hawk 4 (+70 ranged Attack Power), and Ctrl + 9 uses Wing Clip 2 (55% slow for ten seconds). No recopy is needed for either rank upgrade. Other recorded ranks keep their existing buttons: slot 2 Hawk 2 / Ctrl-Arcane 5, normal 3 Aimed 3, normal 5 Mend Pet 4 and normal 6 Immolation 3. Viper 1 is on a separate optional Viper / Ctrl-Scorpid utility button; slot 4 stays Serpent / Ctrl-Concussive. Slot 6 is single-target Immolation / Ctrl-Freezing; the additional area-trap macro is Explosive / Ctrl-Frost. Freezing alone stops attacks and recalls the main pet. All four traps share 30 seconds. Slot 10 combines Rapid Fire and Blood Fury, with Ctrl for Blood Fury alone. Use Ctrl + the Cocoon emergency button for Feign Death, including during channels. Wing Clip-only retreat remains optional; the new area-trap macro and burst combination still need client checks. Normal Cocoon cancels Cheetah before attempting the item, without casting Hawk first. Existing dazes are not cleared; leave Cheetah off during the escape and use normal 7 to restore Hawk afterward. The lantern healing/equipment branch is removed. Ctrl-Cocoon now stops casts/attacks, recalls the pet and attempts Feign Death, exiting before Cocoon. Normal 7 restores Hawk without swapping weapons. Feign Death and supplies are separate buttons: the emergency macro never dispatches food/drink after combat drops; normal recovery uses Healing Potion in combat (interrupting casts/channels), Rockscale Cod only outside combat, and Ctrl self-bandage. Ctrl and normal outside combat protect active channels. Sweet Nectar has a separate mana-only button, so normal health recovery does not consume a drink. Use both recovery buttons deliberately only when both resources need replenishing. The player confirms Dash learned on both Sabor and the bear, with ranks unconfirmed. Slot 1, Group pet attack and standalone Send now request rank-free Dash when sending the active pet to a living enemy; recopy those buttons if used.",
-  "level": 38,
-  "levelConfirmedOn": "2026-12-30",
-  "levelEvidence": "Player explicitly confirms Orken is level 38 after supplying IMG_8407.heic and reporting new abilities.",
+  "level": 40,
+  "levelConfirmedOn": null,
+  "levelEvidence": "Player explicitly confirms level 40 and supplies Journey record Orken - Forever.txt; Level-ups records Jan 01 15:08 at Gurubashi Arena. Event year/timezone and report date are unspecified. Saved as roleplay/JOURNEY_LEVEL_40.md.",
   "auditSummary": {
     "checkedOn": "2026-12-30",
     "reviewedEntries": 46,
@@ -1945,7 +1971,7 @@
       "pet-utilities",
       "tracking"
     ],
-    "method": "All 46 entries have dated reviews. The latest update records player-reported Aspect of the Hawk 4 and Wing Clip 2, the trainer screenshot and explicit level-38 confirmation. Their Forever rank tooltips were checked separately; other mechanics retain their own dates. Pet levels remain their last separate observations, not assumed to match Orken.",
+    "method": "The 46 previously recorded entries retain their dated mechanics reviews. The newly added Intimidation entry records player-provided learning evidence only; no new mechanics audit was performed. Prior Hawk and Wing Clip rank research remains dated December 30, 2026. Pet levels remain their last separate observations, not assumed to match Orken.",
     "numericalLimits": "Exact heal and damage totals depend on server tuning, gear and talents; conflicting historical tooltip values were not promoted to guaranteed live values.",
     "priorities": [
       "Keep pet alive and establish its threat before burst.",
@@ -1956,8 +1982,12 @@
     ]
   },
   "lastConfirmedLevel": {
-    "level": 38,
-    "confirmedOn": "2026-12-30"
+    "level": 40,
+    "confirmedOn": null,
+    "source": "roleplay/JOURNEY_LEVEL_40.md",
+    "printedEventDate": "Jan 01 15:08",
+    "location": "Gurubashi Arena, Stranglethorn Vale",
+    "dateLimitation": "The export omits the event year/timezone; the player report is undated."
   },
   "previousConfirmedLevels": [
     {
@@ -1974,6 +2004,11 @@
       "level": 36,
       "confirmedOn": "2026-12-27",
       "evidence": "Player confirms Orken is level 36 and all six abilities shown in IMG_8392.heic have been trained."
+    },
+    {
+      "level": 38,
+      "confirmedOn": "2026-12-30",
+      "evidence": "Player explicitly confirms Orken is level 38 after supplying IMG_8407.heic and reporting new abilities."
     }
   ],
   "trainingEvidence": {

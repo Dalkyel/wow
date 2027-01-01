@@ -1,8 +1,8 @@
 // Generated from roleplay files by npm run roleplay:sync.
 const roleplaySnapshot = {
   "recap": [
-    "I have traveled beyond the Valley of Trials, through Razor Hill and Sen'jin, the Echo Isles, and Orgrimmar. Carrying supplies, returning the belongings of the dead, and helping Rhinag survive a scorpid sting have shown me how much work goes into making a home here. Fighting at Tiragarde and among the Razormane has left me with more history to understand.",
-    "My latest lessons brought me to Thotar and then Ormak Grimshot in the Valley of Honor. I learned to work alongside beasts and care for them. During that training, I tamed Shal'ma and earned the black tiger's trust. I still want to know this world better, and I will not betray a companion for what I might learn."
+    "I have traveled far beyond Durotar: through the Barrens, Mulgore, Stonetalon and Thousand Needles, then Hillsbrad, Alterac and Arathi. I met Thrall and carried his investigation into Neeru's confidence; the warlock's own words exposed his allegiance to the Shadow Council. In Mulgore, I carried water and furs, hunted provisions, and offered incense at the shrine of An'she and Mu'sha.",
+    "My latest travels have taken me through Grom'gol, Booty Bay and Nesingwary's expedition, hunting tigers, raptors and panthers and fighting the Venture Company and Bloodscalps. I defeated Bhag'thera and reached my fortieth level at Gurubashi Arena. Shal'ma, the grizzly and the black tabby remain my companions. I still seek to understand this world, and I will not betray a companion for knowledge."
   ],
   "adventures": [
     {
@@ -101,6 +101,12 @@ const roleplaySnapshot = {
         "Gadrin finally asked me to confront Zalazane. The trolls I fought on the islands had once been his own people, he told me, before the witch doctor's hexes. I defeated them and brought Zalazane's head back to Sen'jin. Gadrin said his tribe could sleep in peace again. After carrying back the idols and his brother's remains, I was glad to hear relief in his voice. He mentioned Bom'bay if I ever needed help with an ailment. For now, I had brought him the proof he wanted.",
         "Jen'shan then judged me ready to learn how to handle a beast companion and sent me to Thotar in Razor Hill. His first lesson put a taming rod in my hands and a dire mottled boar at my side. I practiced fighting with it and returned the rod. Gornek had sent me after boars to prove I could hunt; this lesson made me pay attention to what one could do beside me. Thotar sent me to the coast for a surf crawler next. I had gathered their mucus for Vornal, but working with one required another kind of attention. When I returned, he called me a swift learner.",
         "An armored scorpid completed those exercises. Thotar wanted me to learn from its quick strikes as well as tame it. I practiced, brought back his rod, and learned Tame Beast, Call Pet, and Dismiss Pet. He trusted me to choose a companion of my own. Ormak Grimshot took the lessons further in Orgrimmar's Valley of Honor, teaching me Beast Training, Feed Pet, and Revive Pet. I left thinking about what a companion would need from me wherever we traveled. It was during this part of my training that I tamed Shal'ma. I earned the black tiger's trust, and the lessons in feeding, care, and training belonged to our journey together now."
+      ]
+    },
+    {
+      "title": "From the northern roads to Stranglethorn",
+      "paragraphs": [
+        "The roads have carried me through Thousand Needles and Stonetalon, through Hillsbrad, Alterac and Arathi, and on into Stranglethorn. In Ragefire Chasm I defeated Oggleflint, Taragaman the Hungerer, Jergosh the Invoker and Bazzalan. Later came the hunts around Nesingwary's expedition, work for Grom'gol, and the errands and rivalries of Booty Bay. I hunted tigers, raptors and panthers, fought the Venture Company and Bloodscalps, and defeated Bhag'thera. My record places my fortieth level at Gurubashi Arena. The valley where I began is now only one part of the country I have walked."
       ]
     }
   ]

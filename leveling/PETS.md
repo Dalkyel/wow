@@ -1,5 +1,7 @@
 # Orken's pet records
 
+Orken is now player-confirmed level 40; the [journey export](../roleplay/JOURNEY_LEVEL_40.md) does not supply new pet levels. Bear 34 and Sabor 33 below remain last observations. Plan catch-up toward 40 and confirm each pet’s current level before training.
+
 ## Bear — screenshot record saved December 26, 2026
 
 The player identified this companion as the bear. These are observations from the four supplied screenshots, not an Armory refresh or a new mechanics review. The first four screenshots' capture date is not established. IMG_8380 and IMG_8381 were supplied afterward; their addon panels display December 25, 2026.

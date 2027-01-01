@@ -84,7 +84,7 @@ Researched December 1, 2026 (America/Bogota). A first collection of real-world a
 
 ### 7. Thunder Ridge and Fizzle Darkstorm — landscape and hostile NPC
 
-**Orken's experience:** Beasts of Thunder Ridge establishes visiting the ridge and gathering lizard hides for Kamari. Fizzle has not been met or defeated in the recorded quests; future stories should begin from a known landscape without inventing that encounter.
+**Orken's experience:** Beasts of Thunder Ridge establishes visiting the ridge and gathering lizard hides for Kamari. Dark Storms now establishes defeating Fizzle and returning his claw to Orgnil; any future scene must preserve that outcome.
 
 **Grounding:** Fizzle Darkstorm is a Burning Blade goblin warlock associated with Thunder Ridge. The modern name Darkclaw and his death in the Cataclysm must not be projected backward into the Classic setting. A Forever Wowhead listing retains Darkstorm.
 
@@ -97,6 +97,8 @@ Researched December 1, 2026 (America/Bogota). A first collection of real-world a
 ## Beyond Durotar
 
 ### 8. Ratchet and Wharfmaster Dizzywig — port and information exchange
+
+**Orken’s experience:** the level-40 journey export records the Wharfmaster Dizzywig quest turn-in at Ratchet on December 25. Ratchet is already visited; a future cargo story would be a return, not a first discovery.
 
 **Grounding:** Ratchet is a Steamwheedle goblin settlement in the Barrens where trade brings different travelers together. Wharfmaster Dizzywig is among its established NPCs.
 
@@ -144,7 +146,7 @@ Researched December 1, 2026 (America/Bogota). A first collection of real-world a
 
 **Original possibility — What the Clan Remembers:** A future homecoming lets Orken compare his memories with an invented elder's account. The mystery could concern an ordinary clan member rather than rewriting the lives of major lore figures.
 
-**Playable actions:** Research and journal preparation now; a visit only when the relevant content is accessible and the player wants it. Alterac Valley is a battleground, not a freely accessible peaceful outdoor village. Orken's level 24 does not establish access. Verify Forever's requirements and match conditions before planning travel.
+**Playable actions:** Research and journal preparation now; a visit only when the relevant content is accessible and the player wants it. Alterac Valley is a battleground, not a freely accessible peaceful outdoor village. Orken is now player-confirmed level 40; that alone does not establish access. Verify Forever's requirements and match conditions before planning travel.
 
 **Sources:** [Frostwolf Village](https://warcraft.wiki.gg/wiki/Frostwolf_Village); [Alterac Valley](https://warcraft.wiki.gg/wiki/Alterac_Valley); [Durotan](https://warcraft.wiki.gg/wiki/Durotan). **Status:** Later campaign destination; access and era checks required. Do not import modern heritage-quest visitors or dialogue.
 
