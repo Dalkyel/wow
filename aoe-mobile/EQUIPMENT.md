@@ -313,7 +313,7 @@ Tokugawa has four Rare pieces level 1; Harald Rare head/hands/chest level 1; Jus
 
 ## Current gems — next allocation
 
-ACCOUNT.md owns the current complete inventory: 34 known owned gems: 3 equipped (Mulan Secondary Strike, Josephine Healing, Darius Gathering Speed) and 31 remaining unequipped, carried forward without a new full Vault refresh. Blacksmith 18 is complete; no fusion is established. Use Rare/Epic socket gates 10/20/40 and Legendary 10/30/60, checking the actual family. Fund one useful level-10 project at a time, preserving assigned equipment, productive trips and TC 26/research/healing funding.
+ACCOUNT.md owns the current complete inventory: 34 known owned gems: 3 equipped (Mulan Secondary Strike, Josephine Healing, Darius Gathering Speed) and 31 remaining unequipped, carried forward without a new full Vault refresh. Blacksmith 18 is complete; no fusion is established. Use Rare/Epic socket gates 10/20/40 and Legendary 10/30/60, checking the actual family. Fund one useful level-10 project at a time, preserving assigned equipment, productive trips and TC 27/research/healing funding.
 
 |Gem / planned project|Permanent allocation when its gates and budget are met|
 |---|---|
@@ -361,7 +361,7 @@ Armament Supplies / Gear Materials Gathering is directly available as a permanen
 
 ## Léo and Thanius current coverage
 
-Rare straw head level 1; Epic hands level 1; chest and boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
+Rare straw head level 1; Epic hands level 1; chest and boots empty, last separate gear observation. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 
 Rare head, hands and chest level 1; boots empty. Central ring slot empty; purple-background mount card visible, exact mount identity unconfirmed.
 

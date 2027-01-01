@@ -9,8 +9,8 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Wood, food, stone and gold|Fund the selected building/research upgrade and keep healing affordable. Do not budget completed or already-paid upgrades again.|
 |Fixed resource packs|Give a specific resource. Open only the shortage when you are about to buy.|
 |Choice-resource chests|Let you choose the output. Use after fixed packs; count the shared chest stock once.|
-|Building speedups|Use after help on a useful building. Use on the Watch Tower/Tavern/Walls branch actually delaying TC 26; Blacksmith 18 is complete; fund only a useful item socket. Preserve healing and research funding.|
-|Research speedups|Use for useful University work after help. Finish paid Swordsmen’s Defense 2 rank 2; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
+|Building speedups|Use after help on a useful building. Use on the Warehouse/Market or Tavern/Walls branch actually delaying TC 27; Blacksmith 18 is complete; fund only a useful item socket. Preserve healing and research funding.|
+|Research speedups|Use for useful University work after help. Finish the paid Archer Defense 2 and separate mercenary Archer Counter Damage jobs; Archer Defense 1 and tier/slot unlocks need no repeat spending.|
 |Training speedups|Use for a real troop shortage or a defined useful promotion, not to fill unused gathering capacity. Check wounded troops first.|
 |Healing speedups|Use after help when healthy troops are needed for an agreed objective. They reduce time, not the resource bill.|
 |Forging speedups|Use for a useful item with an intended recipient. Identify the current forge output first.|
@@ -28,6 +28,9 @@ Quick answers while playing. Use [Priorities — what to advance next](#playbook
 |Insight Points|Choose one useful combat branch or the connected adornment unlock; do not max every branch.|
 |Meteorite Steel / Raw Iron / Chalcedony|One useful adornment craft and affordable milestone; cap rerolls and keep the materials distinct from ordinary forging.|
 |Jeweler’s Marks / ring materials|Useful named ring, then its selected level-10 milestone. Compare acquisition and enhancement together.|
+|Technique Points|Camp 1 at 200 points after all four training buildings reach 26; no city-budget diversion. Then useful first facility ranks, saving the rest.|
+|Mercenary Contracts|First hire Korean Archer for the main team. Check confirmation cost and removal cooldown; no routine rotation or coin purchase.|
+|Mercenary research resources|Finish the paid counter job. Compare one Archer Health first rank at 2.5M each resource only after protecting city/recovery; check scope before more research without a hire.|
 |Empire Coins|Keep 6,000 saved. Work toward a useful VIP 8 purchase; avoid routine resources, timers and expensive partial VIP progress.|
 |Natural stamina|Use regenerated stamina on manageable useful fights before it remains at its cap for long periods.|
 |Stamina items|Save for a worthwhile event or objective, rather than repeated failures.|
@@ -70,9 +73,9 @@ Always read which hero, skill or item the purchase affects. The word “Advance�
 
 |System|What to do|
 |---|---|
-|Construction|Town Center 25 and University 24 complete. Blacksmith 18 is complete; equipment sockets still need their own levels.|
-|Town Center upgrade|26 not started. Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund its bill.|
-|University|Swordsmen’s Defense 2 rank 2 paid/running; Stone Gathering 1 complete. Next compare Archer Defense 2 rank 3 with Gold Gathering 1 rank 5.|
+|Construction|Town Center 26 and University 24 complete. Blacksmith 18 is complete; equipment sockets still need their own levels.|
+|Town Center upgrade|27 not started. Complete missing Warehouse / Market tiers through 26 and Tavern 26 → Walls 26, then fund its 28M-each bill.|
+|Research|Archer Defense 2 and mercenary Archer Counter Damage rank 1 paid/running. Check the Defense rank after collection before selecting Health 2 or Gold Gathering 1.|
 |Advanced troops / fifth slot|All unlocked. Use them; no repeat research or bulk training requirement.|
 |Fifth formation|Léo/Thanius/Joan gathering; Rapid Gathering equipped on Léo/Thanius. Keep useful trips running.|
 |Troop stock warning|Check wounded/eligible healthy troops. Train only if the intended activity still needs more.|
@@ -85,13 +88,13 @@ A running job is already paid, but its result is not available until completed a
 
 |Step|Action|
 |---|---|
-|Completed|Town Center 25 and University 24; no repeat bill or timer task.|
-|Watch Tower branch|17 → 18 → 19 → 20 → 21 → 22 → 23 → 24 → 25.|
-|Walls branch|Tavern 25 if needed → Walls 25; skip any paid/completed step.|
-|Full route budget|Use Civilization’s complete branch budget; TC 26’s 22M each resource is only the final building’s bill.|
+|Completed|Town Center 26 and University 24; no repeat bill or timer task.|
+|Market branch|Warehouse first at each missing tier, then Market, through 26.|
+|Walls branch|Tavern 26 if needed → Walls 26; skip any paid/completed step.|
+|Full route budget|Use Civilization’s complete branch budget; TC 27’s 28M each resource is only the final building’s bill.|
 |Alongside construction|Gather, fund useful research and healing, and continue earned hero XP.|
 
-Town Center 26 is a purchase preview, not an already-paid job. Receive help after starting each eligible upgrade and before useful speedups.
+Town Center 27 is a purchase preview, not an already-paid job. Receive help after starting each eligible upgrade and before useful speedups.
 
 ## What not to do
 
@@ -270,7 +273,7 @@ Use the event’s current status and rules. A reward preview is not an owned ite
 |Military Exercise|Work through Stage 5 using permitted Hero Assist, manageable fights and recovery points.|PvE.|
 |Island Tactics|Try stage 269; keep whole teams and adjust placement/cards at a failure.|PvE.|
 
-Town Center 25 is complete; fund the verified TC 26 prerequisite branches and final bill. Free claims, mode attempts and ordinary participation can run alongside it; extra paid draws, ranking pushes or troop losses need a separate cost comparison.
+Town Center 26 is complete; fund the verified TC 27 prerequisite branches and final bill. Free claims, mode attempts and ordinary participation can run alongside it; extra paid draws, ranking pushes or troop losses need a separate cost comparison.
 
 ## PvE and season decisions
 
@@ -283,16 +286,16 @@ Town Center 25 is complete; fund the verified TC 26 prerequisite branches and fi
 |New season notice|Check local entry, expiry and reset rules before spending.|
 |New hero or system|Confirm free access, useful role and full affordable improvement before funding.|
 
-**Current finish line:** the TC 26 prerequisites are complete and its bill is funded, useful research progresses and five teams stay productive with affordable healing.
+**Current finish line:** the TC 27 prerequisites are complete and its bill is funded, useful research progresses and five teams stay productive with affordable healing.
 
 
 ## Secondary hero XP targets
 
 |Team|Next XP target|
 |---|---|
-|Darius / Narses / Diao Chan|50 each; first secondary catch-up project.|
-|Cleopatra / Nino / Baldassi|50 reached; review connected talents, then selected growth toward 56 after catch-up.|
-|Derrick / Rani / Kaso|50 each; next after Cavalry.|
-|Léo / Thanius / Joan|50 each; next after Derrick’s team.|
+|Darius / Narses / Diao Chan|50 each complete; next Darius toward 56.|
+|Cleopatra / Nino / Baldassi|50 each complete; Cleopatra toward 56 after Darius, plus useful support growth.|
+|Derrick / Rani / Kaso|50 each complete; review connected talents and grow further for a recurring combat need.|
+|Léo / Thanius / Joan|50 each complete; targeted useful growth while preserving gathering skills.|
 
-These are next targets, not permanent caps. Continue the main trio beyond 60 with useful earned XP. After catch-up, favor Darius/Cleopatra toward 56 and the most-used secondary combat team toward 60 over time. Keep gathering skills and permanent allocations; do not attach automatic skill, medal or equipment purchases to every level.
+These are next targets, not permanent caps. Continue the main trio beyond 60 with useful earned XP. With catch-up complete, favor Darius/Cleopatra toward 56 and the most-used secondary combat team toward 60 over time. Keep gathering skills and permanent allocations; do not attach automatic skill, medal or equipment purchases to every level.

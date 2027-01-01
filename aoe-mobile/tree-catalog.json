@@ -11,16 +11,16 @@
     },
     "castle": {
       "url": "https://aoemdb.com/en/research/advanced-castle/",
-      "checked": "2026-12-08",
+      "checked": "2027-01-01",
       "type": "community compiled game data",
-      "reported_version": "1.15.103.10017",
+      "reported_version": "1.15.103.10053",
       "confidence": "Client requirements take precedence; not publisher confirmation."
     },
     "mercenary": {
       "url": "https://aoemdb.com/en/research/mercenary/",
-      "checked": "2026-12-08",
+      "checked": "2027-01-01",
       "type": "community compiled game data",
-      "reported_version": "1.15.103.10017",
+      "reported_version": "1.15.103.10053",
       "confidence": "Client requirements take precedence; not publisher confirmation."
     },
     "warhorse": {
@@ -57,6 +57,18 @@
       "type": "community compiled game data",
       "reported_version": "1.15.103.10053",
       "confidence": "Defense 2 prerequisite and Health 2 opening reviewed; per-rank prices unavailable in readable source. Not publisher confirmation."
+    },
+    "castle_illustrated": {
+      "url": "https://guide-aoem.fr/guides/ville/chateau/",
+      "checked": "2027-01-01",
+      "type": "community illustrated guide, updated 2026-12-10",
+      "confidence": "Selected unlocks and first-rank costs; verify current client before purchase."
+    },
+    "mercenary_illustrated": {
+      "url": "https://guide-aoem.fr/guides/armee/mercenaires/",
+      "checked": "2027-01-01",
+      "type": "community illustrated guide, updated 2026-12-09",
+      "confidence": "Selected first-rank effects/costs; ordinary-troop scope conflicts with launch reporting."
     }
   },
   "coverage": "Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean unreviewed, not root. No account rank is inferred from these definitions; ACCOUNT.md owns progress.",
@@ -93,8 +105,8 @@
       "name": "Advanced Castle / Castle Facilities",
       "scope": "personal",
       "currency": "Technique Points",
-      "coverage": "Selected foundation dependencies only. Terminology/unlock needs client confirmation.",
-      "policy": "Later: compare economy/recovery with the active troop class after unlock.",
+      "coverage": "Selected foundation dependencies; first Camp gates and costs reviewed January 1. Remaining rank quotes not imported.",
+      "policy": "Camp 1 only after prerequisite buildings and higher city funding; one useful facility branch, no blanket leveling.",
       "source": "castle"
     },
     {
@@ -102,8 +114,8 @@
       "name": "Mercenary Camp research",
       "scope": "personal",
       "currency": "Resources; Mercenary Knowledge Points by stage",
-      "coverage": "StageI archer node names; later stage registry only. Full costs/edges not imported.",
-      "policy": "Later: inspect eligibility; retain archer focus; no knowledge exchange now.",
+      "coverage": "Six Stage I Archer effects and first-rank resource plans; later stage registry only. Full costs/edges not imported.",
+      "policy": "Finish paid Archer counter job; check ordinary-troop scope before more research without a hire. One funded Archer effect, no Stage II rush.",
       "source": "mercenary"
     },
     {
@@ -1472,8 +1484,12 @@
       "tree": "castle",
       "max_rank": 12,
       "requires": null,
-      "source": "castle",
-      "note": "Foundation gates need client confirmation; distinct from same-named city building."
+      "source": "castle_illustrated",
+      "note": "Camp 1: all four troop-training buildings 26; Camp 2: 27, with matching resource-building prerequisites. Account levels unrefreshed. Facility unlock is distinct from placing the city camp.",
+      "technique_point_costs": {
+        "1": 200,
+        "2": 300
+      }
     },
     {
       "id": "castle.training",
@@ -1687,9 +1703,16 @@
       "tree": "mercenary",
       "max_rank": 5,
       "requires": null,
-      "source": "mercenary",
+      "source": "mercenary_illustrated",
       "stage": 1,
-      "note": "Branch membership verified; dependency edges and per-rank costs not imported."
+      "note": "First-rank community planning quote; counter-dealt rank 1 also observed in client. Dependency edges/time not imported. Ordinary-troop effect scope requires account verification.",
+      "first_rank_effect": "+2%",
+      "first_rank_resources": {
+        "wood": 2500000,
+        "food": 2500000,
+        "stone": 2500000,
+        "gold": 2500000
+      }
     },
     {
       "id": "merc.defense",
@@ -1697,9 +1720,16 @@
       "tree": "mercenary",
       "max_rank": 5,
       "requires": null,
-      "source": "mercenary",
+      "source": "mercenary_illustrated",
       "stage": 1,
-      "note": "Branch membership verified; dependency edges and per-rank costs not imported."
+      "note": "First-rank community planning quote; counter-dealt rank 1 also observed in client. Dependency edges/time not imported. Ordinary-troop effect scope requires account verification.",
+      "first_rank_effect": "+2%",
+      "first_rank_resources": {
+        "wood": 2500000,
+        "food": 2500000,
+        "stone": 2500000,
+        "gold": 2500000
+      }
     },
     {
       "id": "merc.health",
@@ -1707,9 +1737,16 @@
       "tree": "mercenary",
       "max_rank": 5,
       "requires": null,
-      "source": "mercenary",
+      "source": "mercenary_illustrated",
       "stage": 1,
-      "note": "Branch membership verified; dependency edges and per-rank costs not imported."
+      "note": "First-rank community planning quote; counter-dealt rank 1 also observed in client. Dependency edges/time not imported. Ordinary-troop effect scope requires account verification.",
+      "first_rank_effect": "+1%",
+      "first_rank_resources": {
+        "wood": 2500000,
+        "food": 2500000,
+        "stone": 2500000,
+        "gold": 2500000
+      }
     },
     {
       "id": "horse.keen",
@@ -1924,6 +1961,57 @@
         }
       ],
       "source": "university_dec31"
+    },
+    {
+      "id": "merc.damage",
+      "name": "Archers' Damage Bonus",
+      "tree": "mercenary",
+      "max_rank": 5,
+      "requires": null,
+      "stage": 1,
+      "source": "mercenary_illustrated",
+      "first_rank_effect": "+0.8%",
+      "first_rank_resources": {
+        "wood": 2500000,
+        "food": 2500000,
+        "stone": 2500000,
+        "gold": 2500000
+      },
+      "note": "First-rank community planning quote; counter-dealt rank 1 also observed in client. Dependency edges/time not imported. Ordinary-troop effect scope requires account verification."
+    },
+    {
+      "id": "merc.counter_dealt",
+      "name": "Archers' Bonus to Counter Damage Dealt",
+      "tree": "mercenary",
+      "max_rank": 5,
+      "requires": null,
+      "stage": 1,
+      "source": "mercenary_illustrated",
+      "first_rank_effect": "+1.6%",
+      "first_rank_resources": {
+        "wood": 2500000,
+        "food": 2500000,
+        "stone": 2500000,
+        "gold": 2500000
+      },
+      "note": "First-rank community planning quote; counter-dealt rank 1 also observed in client. Dependency edges/time not imported. Ordinary-troop effect scope requires account verification."
+    },
+    {
+      "id": "merc.counter_taken",
+      "name": "Archers' Counter Damage Taken Reduction",
+      "tree": "mercenary",
+      "max_rank": 5,
+      "requires": null,
+      "stage": 1,
+      "source": "mercenary_illustrated",
+      "first_rank_effect": "+1.6%",
+      "first_rank_resources": {
+        "wood": 2500000,
+        "food": 2500000,
+        "stone": 2500000,
+        "gold": 2500000
+      },
+      "note": "First-rank community planning quote; counter-dealt rank 1 also observed in client. Dependency edges/time not imported. Ordinary-troop effect scope requires account verification."
     }
   ],
   "account_reference": "ACCOUNT.md",
@@ -1931,7 +2019,9 @@
     "Current rank-specific in-game research quotes and local building/season gates",
     "Unshown Health1 and Deployable Troops1 ranks",
     "Alliance science progress and officer priorities",
-    "Mercenary, castle, warhorse and Imperial Strategy account availability"
+    "Current Camp prerequisite building levels and hiring contract stock",
+    "Whether completed mercenary research appears in ordinary Archer Bonuses; published sources conflict",
+    "Warhorse and Imperial Strategy account availability"
   ],
   "building_reference": [
     {

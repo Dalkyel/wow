@@ -56,7 +56,7 @@ npm test
 
 The [Cat & Bear Solo Plan](leveling/index.html#pets) now uses the latest supplied screenshots: cat Sabor (addon origin Shal’ma) at level 33 and bear at 34, both Happy and Best Friend (6/6). Bite 4 and Claw 4 are recorded for both; the bear’s spellbook confirms Growl 4, Swipe 2, Great Stamina/Natural Armor 5 and five rank-1 resistance skills. The plan focuses on cat-to-34 leveling, checks for eligible higher basic attacks, pet-36 passive/Swipe checkpoints and pet-40 Growl checks. Completed-rank teacher trips have been removed from the guide.
 
-The [pet screenshot record](leveling/PETS.md), saved December 26, 2026, contains displayed stats, point counters (cat 37 / 165; bear 50 / 170), image sources and evidence limits. The new addon panels display December 25. Cat trainer-row ranks, autocast, spendable-point semantics and Orken’s exact talents remain unconfirmed; Dash is not shown in the bear’s spellbook. The HTML guide and Markdown record now use the same current pet observations.
+The [pet screenshot record](leveling/PETS.md), saved December 26, 2026, contains displayed stats, point counters (cat 37 / 165; bear 50 / 170), image sources and evidence limits. The new addon panels display December 25. Cat trainer-row ranks, autocast, spendable-point semantics and Orken’s exact talents remain unconfirmed; a later player report confirms Dash learned by both pets, with ranks unconfirmed. The HTML guide and Markdown record now use the same current pet observations.
 
 ## Armory reference on Character & Leveling
 
@@ -112,3 +112,6 @@ Source copies live under `bestiary/hunt-sources/`. After replacing those catalog
 Data credits: Seed.lua attributes QuestieDB Forever (GPL-3.0) and vmangos. ForeverRares.lua attributes wow-raredb, separately identifies ForeverChanges data used with permission, and references a NOTICE that was not included with the supplied files. Original source headers are retained. Zone names use the [Warcraft Wiki UI map reference](https://warcraft.wiki.gg/wiki/UiMapID/Classic). Hunt data is supplied reference material, not independently verified lore or live spawn tracking.
 
 Beasts.lua source credits are preserved verbatim: cMaNGOS classic-db (GPL-3.0), Blizzard client tables via wago.tools, pfQuest (MIT), Warcraft Wiki (CC BY-SA 4.0), QuestieDB (GPL-3.0), and EG Link / Efficient Games (CC BY 4.0). Its name-keyed coordinates are not attached to ambiguous NPC variants; ID-specific areas retain their supplied radius.
+
+
+Both Sabor and the bear are now player-confirmed to know Dash. The [main opener](leveling/beast-mastery.html#combined-opener), [Group pet attack](leveling/beast-mastery.html#dungeon-pet) and [standalone send macro](leveling/beast-mastery.html#macro-send) request it when sending the active pet to a living enemy. Recopy the send buttons you use; pet levels, Dash ranks and current autocast settings were not updated by this report.

@@ -1,14 +1,14 @@
 # Dalkyel’s Governor strategy
 
-**Main goal: build the prerequisites for Town Center 26 while keeping research and healing funded.** Town Center 25 is complete; the next upgrade has not started. Keep all five teams productive and correct Attila’s Cavalry hands item for the main Archers.
+**Main goal: prepare Town Center 27 while keeping research and healing funded.** Town Center 26 is complete; level 27 has not started. Keep all five teams productive and correct Attila’s Cavalry hands item for the main Archers.
 
-Town Center 25, University 24, all four Advanced troop unlocks and the fifth march slot are complete. Those unlocks do not need more spending. Keep at least 6,000 Empire Coins saved.
+Town Center 26, the level-50 secondary hero checkpoint, all four Advanced troop unlocks and the fifth march slot are complete. University 24 remains the last identified University level. Those unlocks do not need more spending. Keep at least 6,000 Empire Coins saved.
 
 ## Start here — understand the plan
 
 Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-next) before choosing a purchase. That is the single spending order. For current activities, open the [Events and modes quick guide](#cheatsheets-events-and-modes-choose-a-useful-activity). The sections below explain how to carry out the plan.
 
-**Work on three things together:** build the Watch Tower and Walls branches, continue useful University research, and gather with your existing teams. Continue using earned hero XP books while construction runs; XP books do not spend wood, food, stone or gold.
+**Work on three things together:** build the Warehouse/Market and Tavern/Walls branches, finish useful paid research, and gather with your existing teams. Continue using earned hero XP books while construction runs; XP books do not spend wood, food, stone or gold.
 
 ### Words used in this guide
 
@@ -30,38 +30,61 @@ Open [Priorities — what to advance next](#playbook-priorities-what-to-advance-
 
 **Read arrows as an order.** “Gold Mine 20 → Archery Range 20” means finish the mine upgrade first, then the range. A target level in this guide is a recommendation, not proof it has been completed.
 
-## Civilization — prepare Town Center 26
+## Civilization — prepare Town Center 27
 
-**Town Center 25 is complete.** The next target needs **Watch Tower 25 and Walls 25**; Town Center 26 itself is not paid or running. Keep University 24 working on useful research.
+**Town Center 26 is complete.** Level 27 needs **Market 26 and Walls 26**, plus its own **28M of each resource**. The full route also includes Warehouse levels required by Market and Tavern 26 required by Walls. Hospital 21 is already paid and running; it is not another bill in this route.
 
-1. **Start the Watch Tower catch-up:** upgrade **17 → 18 → 19 → 20 → 21 → 22 → 23 → 24 → 25** in sequence. Each step needs the preceding level and a Town Center level you already meet. No extra Quarry chain is required for this branch.
-2. **Prepare the Walls branch:** finish **Tavern 25 → Walls 25**. Skip Tavern 25’s purchase if already complete or paid. Earlier Tavern levels are satisfied by Walls 24; there is no need to rebuild them. Use another available construction queue for this branch when the next purchase and recovery are funded.
-3. **Budget both branches and Town Center together.** Plan the amounts below, then check current packs and shared choice chests once. These are rounded base estimates; check the actual quote before each purchase and subtract any completed or already-paid step.
-4. **Gather for the next payable step.** Watch Tower 17 is the first small city purchase: about **750K wood and 370K each food, stone and gold** before recovery. Keep four economy teams working, with main Archers gathering when free. Wood carries the largest total requirement; compare shortages after fixed packs before assigning choice chests.
-5. **Receive available help before matching building speedups.** Accelerate the branch that is delaying the next useful purchase; preserve universals and the coin reserve. Do not accelerate an isolated prerequisite while the other branch and final bill remain unfunded.
-6. **Start Town Center 26 only after both branches are complete and its 22M of each resource leaves research and healing affordable.** Collect its result when finished. Continue earned hero XP and useful research throughout the route.
+1. **Check Warehouse and Tavern, then skip completed work.** Market is 21 and Walls are 25. Warehouse is at least 21 through the Market prerequisite; Tavern is at least 25 through Walls. Their exact higher levels are not yet confirmed. Inspect their current levels before paying, without repeating old purchases.
+2. **Follow the Warehouse → Market branch:** for each target **22 → 23 → 24 → 25 → 26**, finish Warehouse at that level before the matching Market upgrade. If Warehouse is already ahead, proceed directly to the missing Market level. Both branches’ Town Center level gates are satisfied. No additional resource-building chain is required for Warehouse.
+3. **Follow Tavern 26 → Walls 26** in another available construction queue when funded. Skip Tavern 26 if complete or paid. Keep the Hospital job running and the next purchase plus recovery affordable; do not buy unrelated construction merely because two slots are idle.
+4. **Gather for the next missing prerequisite.** Warehouse 22 is about **1.9M each wood, food and stone plus 3.9M gold**; Market 22 is about **1.1M each wood, food and stone plus 3.2M gold**. Choose the first actually missing step and account for packs and healing before spending. Gold has the largest full-route demand.
+5. **Use the full planning budget below.** These are rounded base estimates assuming Warehouse is still 21 and Tavern is still 25. Subtract every already-complete or paid tier and check the actual quote; exclude the paid Hospital and research jobs. Receive remaining alliance help before using worthwhile matching speedups.
+6. **Start Town Center 27 after Market 26 and Walls 26 are complete**, with its 28M of each resource leaving healing and useful research funded. A Castle icon or a full calculation in The Mightiest Troop is not another completed building or a dispatch.
 
-|Unpaid route component|Wood|Food|Stone|Gold|
+|Route component, if unpaid|Wood|Food|Stone|Gold|
 |---|---:|---:|---:|---:|
-|Watch Tower 17–25|22.01M|10.95M|10.95M|10.95M|
-|Tavern 25, if not complete/paid|6.7M|3.4M|6.7M|3.4M|
-|Walls 25|6.7M|6.7M|13M|6.7M|
-|Town Center 26|22M|22M|22M|22M|
-|Planning total including Tavern 25|57.41M|43.05M|52.65M|43.05M|
+|Warehouse 22–26, skip completed tiers|16.8M|16.8M|16.8M|33.2M|
+|Market 22–26|9.4M|9.4M|9.4M|27.9M|
+|Tavern 26, if needed|8.6M|4.3M|8.6M|4.3M|
+|Walls 26|8.6M|8.6M|17M|8.6M|
+|Town Center 27|28M|28M|28M|28M|
+|Planning total before subtracting completed tiers|71.4M|67.1M|79.8M|102M|
 
-If Tavern 25 is already complete or paid, plan **50.71M wood, 39.65M food, 45.95M stone and 39.65M gold** instead. Neither total includes healing or other research purchases. Unopened packs are not a confirmed current balance.
+If Warehouse 26 is already complete, subtract its whole row; subtract Tavern 26 too if complete or paid. Other research and healing are additional budgets. Unopened packs and choice chests must be counted once before claiming affordability.
 
-**Finish line:** Watch Tower 25 and Walls 25 complete, then Town Center 26 paid without exhausting recovery resources. The higher Town Center’s capacity gain is separate from march-slot unlocks.
+**Finish line:** Market 26 and Walls 26 complete, then Town Center 27 paid without exhausting recovery. Its capacity improvement does not create a sixth march.
 
 ### City job decisions
 
 |Job / branch|Action|
 |---|---|
-|Town Center 25|Complete; no new purchase or speedup needed.|
-|Watch Tower|Work through 17–25; keep the next step funded.|
-|Walls|Tavern 25 first if needed, then Walls 25.|
-|University 24|Continue useful research; no repeat payment for this satisfied gate.|
-|Blacksmith 18|Complete. Develop one useful item socket; no further building upgrade is needed for this gem project.|
+|Town Center 26|Complete; remove the old Watch Tower 17–25 and Walls 25 catch-up tasks.|
+|Warehouse / Market|Warehouse first at each missing level, then Market, through 26.|
+|Tavern / Walls|Tavern 26 if needed, then Walls 26.|
+|Hospital 20 → 21|Already paid and running; collect when complete, without paying again.|
+|Research|Two jobs are running: Archer Defense 2 and Archer Counter Damage. Keep their completion states separate.|
+|Blacksmith 18|Complete; preserve the useful level-10 items and active gems.|
+
+### Castle facilities — unlock one useful path
+
+**First project: Mercenary Camp 1**, using **200 earned Technique Points**, once all four troop-training buildings meet level 26. Technique Points come from Exploration and eligible rewards; they are separate from Empire Coins, hiring contracts and ordinary research resources. Follow the central spending priorities before paying for prerequisite buildings.
+
+1. **Check the complete Camp route.** Bring the required resource building to 26 before its corresponding training building. Complete missing intermediate levels in order; skip satisfied or paid tiers.
+
+|Resource-building prerequisite|Training building needed for Camp 1|
+|---|---|
+|Mill 26|Swordsmen Barracks 26|
+|Lumber Camp 26|Pikemen Barracks 26|
+|Quarry 26|Stable 26|
+|Gold Mine 26|Archery Range 26|
+
+2. **Budget before catching up.** If all eight buildings were at 25, their final upgrades would cost about **34.7M of each resource** together. If the four resource buildings are already 26, the four training upgrades alone cost about **26M each**. Earlier missing tiers add costs; completed work subtracts costs. Do not divert the Town Center 27 and healing budget into this route merely to unlock a hire.
+3. **Unlock Camp 1 when its gates are met**, then place the Mercenary Camp city building if prompted. Its first contract is for the main Archer army. Read the hire confirmation before consuming it; a locked portrait is not an owned unit.
+4. **Choose useful first facility ranks.** After Camp 1, Wood Workshop 1 and Milling Workshop 1 each cost 150 Technique Points and improve their city's production by 10%; their resource-building gates are already included above. Training Ground 1 costs 150 points for 2% training speed; buy it when useful training is actually running. Training Hall 1 adds batch capacity, so leave it until batch size is a real limit. Save the rest instead of buying every unlocked node.
+5. **Choose one later branch.** For recovery/economy, Wood Workshop 5 plus Milling Workshop 5 opens Stone/Gold Workshops; Stone Workshop 5 leads to Emergency Care, Gold Workshop 5 to Infirmary Expansion, each also needing Hospital 26. Both recovery facilities at 5 and Warehouse 26 lead to Chamber of Harvest. Its world-gathering bonus is a deeper project; the starting workshops improve city production only. For combat, Training Ground 5 plus Training Hall 5 opens Armament Enhancement/Tactical Evasion, then their rank-5 paths lead to Armory/Armor Depot for attack/defense. Price all missing ranks and building gates before committing to either route.
+6. **Leave distant unlocks for later.** Camp 2 offers another contract but needs the four training buildings at 27 as well as 300 Technique Points; include their matching resource-building upgrades. Citadel Renovation belongs to a later Town Center 30 route, with both development and military branches required. Neither is a reason to rush unrelated buildings now.
+
+**Finish line:** Camp 1 and one useful hire are available without interrupting the funded city route. Buy facility effects you need; milestone rewards do not justify filler upgrades.
 
 ### Blacksmith 18 — use the unlocked gem system
 
@@ -154,18 +177,53 @@ A villager code is a special worker action. Check the game’s current availabil
 
 The basic counter order is **Archers → Swordsmen → Pikemen → Cavalry → Archers**. An arrow means the first class counters the next. Treat class advantage as one factor: troop tier, strength and allied support still matter. Avoid sending the main Archers into comparable Cavalry without a good reason.
 
+### Mercenaries — first hire for the main Archers
+
+**Default first hire: Korean Archer for Mulan → Josephine → Attila.** Its active/secondary-strike activation bonus fits this team's secondary strikes, while its standing damage reduction helps survival. Hiring is available across civilizations; keep Egyptians, your heroes and their matching Archer gear.
+
+1. Unlock the Camp and inspect the available contract. Choose **Korean Archer** in Hire Mercenaries; confirm the contract cost before hiring.
+2. At a normal march-editing opportunity, select the matching Archer unit card and apply the hired mercenary. Existing soldiers convert to the selected unit; this does not require training a separate mercenary army. Check the formation's Bonuses afterward.
+3. Keep Auto Replenish, ordinary healthy troop stock and affordable healing. Mercenaries still take losses. Do not recall productive gatherers simply to change a unit.
+4. Keep the choice stable: removing or changing a mercenary triggers a cooldown. Read its current duration before confirming; do not plan instant rotation between both Archer teams or assume one hire equips several teams simultaneously.
+
+|Hire choice|Use for this account|
+|---|---|
+|Korean Archer|First choice for the main Archers: +1% active/secondary activation and 2% all-damage reduction. This is not a promised 1% total DPS gain.|
+|Egyptian Chariot Archer|Alternative: +2% hero skill damage with temporary mitigation after dealing skill damage. Being Egyptian does not automatically make it the better first hire.|
+|Indian Battle Elephant|Later Cavalry option for Darius/Narses/Diao: normal-attack doubling chance and reduced skill damage taken. Keep gathering skills.|
+|Japanese Samurai|Later Swordsmen option for Cleopatra/Nino/Baldassi: activation support suits the team's active skills.|
+|Swiss Pikeman|Later Pikemen option for Léo/Thanius/Joan: passive/turn-based damage support fits Joan's counterattack role.|
+
+Later choices are conditional on a genuinely useful combat role, available contracts and their full Camp unlock cost. Do not spend coins, replace heroes or hire every class just because it appears in the catalog.
+
 ## Research development — economy and military
 
-**Do now:** finish the already-paid **Swordsmen’s Defense 2 rank 2** job. Stone Gathering 1 is complete. Keep the TC 26 Watch Tower and Walls purchases and healing funded.
+**Do now:** keep the paid **Archers’ Defense 2** and **Archers’ Bonus to Counter Damage Dealt rank 1** jobs running. Two research jobs are active; the mercenary branch is separate from University progression, while both spend the same ordinary resources. Do not cancel paid work or count either bonus complete from elapsed time.
 
-1. **Let the paid Swordsmen research finish and collect it.** Only its first rank is complete so far. Use research speedups after available help only for a useful timing gain; no second resource payment is needed.
-2. **Choose the next research for its job.** For main-team combat, the default is **Archers’ Defense 2 rank 3**, from the completed second rank. Deployable Troops 2 and University 24 already meet this stage’s prerequisites. Read the next quote, leave the next city purchase and healing funded, and reassess after that rank rather than maxing all four classes.
-3. **If gold repeatedly delays city purchases, compare Gold Gathering 1 rank 5 first.** Its early speed prerequisites are complete. This is an alternative use of the same queue and resources, not a requirement to buy both projects immediately.
-4. **Keep Veteran Archers as a later full-route decision.** Archer Defense 2 rank 3 opens the Health 2 branch; a Veteran plan also needs Health 2 through rank 3 and its final unlock. Price those unpaid ranks and building gates together before promoting a tier rush. Continue using existing Advanced troops.
+1. **Finish the active University Archer Defense 2 job.** Its current target rank is not displayed in the queue. The earlier completed rank 2 remains the known floor; read the resulting rank after collection. The older Swordsmen Defense 2 job is no longer listed, but its final completed rank was not reopened.
+2. **Finish the separate mercenary Archer Counter Damage rank 1 job.** It is paid; receive the remaining available helps, then use matching research speedups only for a useful timing gain. Do not apply the displayed resource quote a second time.
+3. **Choose the next University job after checking the result.** For combat, complete Archer Defense 2 through rank 3 if still missing, then compare the first Archer Health 2 rank. For a repeated gold bottleneck on the city route, compare Gold Gathering 1 rank 5 instead. Protect the next Warehouse/Market or Tavern/Walls purchase and healing.
+4. **Keep Veteran Archers as a later full-route decision.** Price remaining Defense 2 ranks, Health 2 through rank 3, building gates and the final tier unlock together. Continue using Advanced troops; do not repeat completed first-tier research or march-slot unlocks.
+5. **Reassess mercenary research separately when its job finishes.** Select one useful main-Archer effect by its actual gain and full bill, leaving Town Center 27 and recovery funded. An available independent queue is not a reason to buy every branch.
+
+### Mercenary research — one useful Archer rank
+
+Let **Archers’ Bonus to Counter Damage Dealt rank 1** finish. Its 1.6% counter bonus concerns targets Archers counter; it does not fix their Cavalry disadvantage. This queue is independent of University work, but both draw on wood, food, stone, gold and available research speedups.
+
+Before funding another mercenary rank without a hire, check whether the completed effect appears in your ordinary Archer formation's Bonuses. Once using hired Archers, choose **Health rank 1** for a survival/healing problem, then compare Defense. Choose Attack or Damage instead when affordable survival is adequate and damage is the actual bottleneck. Do not automatically buy Counter Damage rank 2.
+
+|Stage I Archer effect|First-rank gain|Decision|
+|---|---|---|
+|Health|+1%|Default next survival comparison.|
+|Defense|+2%|Alternative against sustained losses.|
+|Attack / Damage|+2% / +0.8%|Choose one for an offensive need.|
+|Counter damage dealt / counter damage taken reduction|+1.6% / +1.6%|Match the actual enemy class; these are conditional effects.|
+
+Plan **2.5M of each resource for one first rank**, checking the current panel before purchase. That bill is additional to the next city prerequisite and recovery. Leave the queue idle if the useful purchase is not funded; keep gathering and University work productive where affordable. Stage II requires broad Stage I progress, so do not spread purchases across four classes merely to unlock it.
 
 ### Economy research — what can wait
 
-Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are complete. Stone Gathering 1 is complete. Gold Gathering 1 remains at rank 4; review its final rank if gold repeatedly delays useful purchases, comparing it with Archer Defense 2 rank 3.
+Research Speed 1, Building Speed 1, Food Gathering 1 and Wood Gathering 1 are complete. Stone Gathering 1 is complete. Gold Gathering 1 remains at rank 4; review its final rank if gold repeatedly delays useful purchases, comparing it with the next unpaid Archer Defense/Health rank.
 
 The later Research Speed 2 / Building Speed 2 path needs several earlier technologies. Price the complete route—including Quarry/Gold Mine Production 1, Gathering Troops’ Attack/Defense, the Production 2 branches and building requirements—before starting it. A distant speed bonus is not automatically better value than the next useful city or army improvement.
 
@@ -252,24 +310,24 @@ Steel Rose is now 25, but that commander skill stays inactive in her second posi
 2. **Replace White Wolf Bracer with a genuine spare Archer hands item** at a normal editing opportunity. It currently supplies Cavalry attack, not Archer attack. Hunter Gauntlets is a useful Rare candidate; Skyshatter is the Epic candidate. Do not borrow the other heroes’ assigned gloves or enhance this Cavalry piece for the Archer team. Keep the displaced bracer for a possible Cavalry recipient.
 3. Keep **Buckskin Hat, Grizzly Chest Armor and Hare Boots**, which match Archers. The hands correction comes before a fresh full set or an expensive ring. His last ring slot was empty; Badger remains conditional on repeated early normal/secondary burst losses.
 4. Keep **White Jade Lion**: Might and Armor fit his combat job. A useful trait is a later improvement; passive-damage traits do not improve a non-damaging buff skill. Preserve assigned mounts across all teams.
-5. Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are active; no talent point is unspent. Read unfinished connected node tooltips when another point is available. Rank I is still locked; price all remaining partial steps before funding its commander-Might buff.
+5. Military Tactics Mastery, Intrepid Warrior and Strength in Numbers are active; current spendable points are unrefreshed after leveling. Read unfinished connected node tooltips when another point is available. Rank I is still locked; price all remaining partial steps before funding its commander-Might buff.
 
 Nomadic Strength is now 25, but it remains inactive from third position. Continue useful earned XP for attributes/capacity without moving Attila into the lead.
 
 ### XP for the other teams
 
-**Next target: bring every permanent secondary hero below 50 to level 50 using earned XP.** This is a practical catch-up target for capacity, attributes and talent review, not a permanent gathering cap or a requirement to fund new skills and equipment on everyone.
+**All four permanent secondary teams have reached level 50.** The catch-up target is complete. Continue useful main-trio growth beyond 60, and put the next selected secondary XP into Darius toward 56, then Cleopatra toward 56. Review connected talents now, without automatically buying new skills or equipment for everyone.
 
 |Permanent team|Next leveling target|Allocation direction|
 |---|---|---|
-|Darius → Narses → Diao Chan|50 each|First secondary catch-up project: Darius first, then Narses, then Diao Chan. Keep Efficient Harvest/Rapid Gathering and permanent Cavalry assignments.|
-|Cleopatra → Nino → Baldassi|50 checkpoint reached; selected growth toward 56 after the catch-up projects|Review available points and connected Strength in Numbers now. Continue Cleopatra first, then the support with a concrete useful talent/pool choice; do not buy every level-56 skill automatically.|
-|Derrick → Rani → Kaso|50 each|Second catch-up project, in commander/support order. Their shared Warrior specialty makes the connected Strength in Numbers route useful to review, but level 50 does not activate it by itself.|
-|Léo → Thanius → Joan|50 each|Third catch-up project, in commander/support order. Preserve Rapid Gathering and Joan’s combat skills. Mixed Marshal/Warrior styles do not produce a full same-style trio bonus.|
+|Darius → Narses → Diao Chan|50 checkpoint complete; Darius toward 56 next|Continue Darius first; give Narses/Diao useful support growth as needed. Keep Efficient Harvest/Rapid Gathering and permanent Cavalry assignments.|
+|Cleopatra → Nino → Baldassi|50 checkpoint complete; Cleopatra toward 56 after Darius|Review available points and connected Strength in Numbers now. Continue Cleopatra first, then the support with a concrete useful talent/pool choice; do not buy every level-56 skill automatically.|
+|Derrick → Rani → Kaso|50 checkpoint complete; next growth for a recurring combat need| Their shared Warrior specialty makes the connected Strength in Numbers route useful to review, but level 50 does not activate it by itself.|
+|Léo → Thanius → Joan|50 checkpoint complete; targeted growth when useful| Preserve Rapid Gathering and Joan’s combat skills. Mixed Marshal/Warrior styles do not produce a full same-style trio bonus.|
 
 1. Keep the main Mulan/Josephine/Attila team growing with earned XP; reaching 60 is not a permanent stop. Allocate secondary catch-up books deliberately rather than dividing every batch equally across fifteen heroes.
-2. Default secondary sequence: finish the Cavalry team’s level-50 target, then Derrick/Rani/Kaso, then Léo/Thanius/Joan. A recurring Island problem can move that affected team ahead; no exhaustive partner testing is required.
-3. After these targets, favor Darius and Cleopatra toward 56 and review their actual connected talents and available skill choices. Continue useful support levels for capacity/attributes; a new skill unlock is not required for XP to help. Develop the most-used secondary combat team toward 60 over time, rather than raising every gathering team to 60 together.
+2. The level-50 catch-up sequence is finished. Default next secondary sequence is Darius toward 56, then Cleopatra toward 56, with useful support levels for the team facing a recurring Island problem. No exhaustive partner testing is required.
+3. With the catch-up complete, favor Darius and Cleopatra toward 56 and review their actual connected talents and available skill choices. Continue useful support levels for capacity/attributes; a new skill unlock is not required for XP to help. Develop the most-used secondary combat team toward 60 over time, rather than raising every gathering team to 60 together.
 4. Keep gathering skills, established teams and assigned equipment. XP books do not spend city resources; skill points, medals, scrolls and gear remain separate purchases. These targets create no new deployment, reset or equipment-borrowing task.
 
 ### Darius — lead the Cavalry team
@@ -445,7 +503,7 @@ The named secondary Epic recipes were quoted at **400 Iron Meteorite plus the re
 
 A **socket** is a gem slot. Blacksmith 18 is complete. Unlock a compatible socket on an item worth keeping. Your identified Rare/Epic items open sockets at **10 / 20 / 40**; the Legendary pieces open them at **10 / 30 / 60**. Equipment stars are a separate upgrade and do not replace those level gates.
 
-1. **Keep Mulan’s completed Falcon Armor level 10 and Epic Secondary Strike +1.0% inlay.** It now gives Archer defense +2.85% and the wearer’s secondary-strike damage +1.0%; health, capacity and counter-reduction lines remain locked. Leave its level-20 and level-40 sockets for later. Josephine’s Grizzly Chest Armor level 10 with Rare Healing +0.7% and Darius’s Lion Helmet level 10 with Legendary Gathering Speed +2.0% are also complete. Keep all three at 10; the next combat socket candidate is Rare Unit Defense on Mulan’s Eagle Eye when survival justifies the kit bill. Check the full kit bill, preserve TC 26/research/healing funding and use earned materials. Do not buy kits with coins or real money for this modest bonus.
+1. **Keep Mulan’s completed Falcon Armor level 10 and Epic Secondary Strike +1.0% inlay.** It now gives Archer defense +2.85% and the wearer’s secondary-strike damage +1.0%; health, capacity and counter-reduction lines remain locked. Leave its level-20 and level-40 sockets for later. Josephine’s Grizzly Chest Armor level 10 with Rare Healing +0.7% and Darius’s Lion Helmet level 10 with Legendary Gathering Speed +2.0% are also complete. Keep all three at 10; the next combat socket candidate is Rare Unit Defense on Mulan’s Eagle Eye when survival justifies the kit bill. Check the full kit bill, preserve TC 27/research/healing funding and use earned materials. Do not buy kits with coins or real money for this modest bonus.
 2. **Open the hero’s equipped item, select its unlocked socket and choose Inlay.** Read the eligible gem list, effect and wearer before confirming. The Vault’s Gems tab also shows which gems are already used; preserve another hero’s assigned gem.
 3. **Use the planned allocations below one at a time.** Mulan’s Epic Secondary Strike, Josephine’s Rare Healing and Darius’s Legendary Gathering Speed are already inlaid. Choose the next concrete need before paying another enhancement bill. Do not enhance Attila’s Cavalry White Wolf just to hold a gem for his Archer job.
 4. **Check the result after inlay.** Confirm the gem appears on the intended item and its effect is active. A healing gem improves the wearer’s combat recovery; it does not speed up the Hospital. A Strategy-family gem is not automatically a hero Strategy attribute gem.
@@ -773,8 +831,8 @@ After a few purposeful failed changes, stop and identify what improvement could 
 
 |Goal|Finish line / review point|
 |---|---|
-|Main city goal|Complete Watch Tower 25 and Tavern 25 → Walls 25, then fund Town Center 26 while preserving research and healing.|
-|Research|Collect Swordsmen’s Defense 2 rank 2, then choose Archer Defense 2 rank 3 or Gold Gathering 1’s final rank according to the active need.|
+|Main city goal|Complete the missing Warehouse/Market tiers and Tavern 26 → Walls 26, then fund Town Center 27 while preserving research and healing.|
+|Research|Finish both paid Archer research jobs; check the Defense 2 rank before choosing Archer Health 2 or Gold Gathering 1’s final rank.|
 |Five productive teams|Four economy teams working, main team available for combat and extra gathering.|
 |Hero development|One useful level, talent, skill or equipment improvement at a time; review after each.|
 |Optional gems|Blacksmith 18 is complete; open a useful item socket without delaying the selected city/research purchases.|
@@ -788,8 +846,9 @@ Only account-specific details that change the next decision remain here. Publish
 
 |Before this decision|Account detail still needed|Why it matters|
 |---|---|---|
-|Fund the next city purchase|Whether Tavern 25 is complete or paid, current resource packs/choice chests, usable building speedups, occupied queues and healing needs.|Subtract available resources from the planned route and skip completed work.|
-|Start the next research|Which resource repeatedly delays the TC 26 route, or the specific combat weakness the next research should address; current packs and healing needs.|Choose the next useful purchase without repeating paid work.|
+|Fund the next city purchase|Current Warehouse level and Tavern 26 status, resource packs/choice chests, usable building speedups and healing needs.|Subtract available resources from the planned route and skip completed work.|
+|Start the next research|Which resource repeatedly delays the TC 27 route, or the specific combat weakness the next research should address; current packs and healing needs.|Choose the next useful purchase without repeating paid work.|
+|Unlock the first mercenary hire|Current levels of the four training buildings and their matching Mill/Lumber Camp/Quarry/Gold Mine; available contracts after Camp unlock.|Subtract completed tiers from the Camp route and fund one useful hire.|
 |Further fifth-team spending|One complete trip’s returned resources and duration; available development materials.|Compare useful returns with a possible permanent improvement.|
 |Costly fighting or Auto deployment|Healthy stock, Hospital room, personal Auto settings and the alliance’s requested role.|Choose an affordable deployment; public rules cannot establish your saved limits.|
 |Gear or gem investment|Other heroes’ selected item/mount effects, useful spare mount attributes/traits, development materials, adornment unlock. Main-trio and Darius gear and mounts are identified; Darius and Attila ring slots retain their last separate observations.|Match researched effects and socket requirements to what you actually own.|

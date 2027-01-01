@@ -11,8 +11,8 @@ Curated dependency subgraphs, not an exhaustive export. Null prerequisites mean 
 |University — Military|personal; Resources; later Torch of Enlightenment|Curated dependency graph through T4/fifth march and Defense 2; selected early rank quotes. Later branches not fully imported.|Stone Gathering 1 complete. Finish paid Swordsmen’s Defense 2 rank 2, then compare Archers’ Defense 2 rank 3 with Gold Gathering 1 rank 5 for the actual need. Preserve TC 26 prerequisites and recovery.|
 |University — Economy|personal; Resources|First and second production/speed chains; selected rank quotes.|Research Speed 1, Building Speed 1 and Stone Gathering 1 complete. Gold Gathering 1 remains rank 4; compare its final rank for a recurring gold shortage after the current paid Sword research.|
 |University — Imperial Strategy|personal; Check current panel|Branch presence confirmed; individual dependencies not imported.|Hold until its current unlock panel and account branch are supplied.|
-|Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies only. Terminology/unlock needs client confirmation.|Later: compare economy/recovery with the active troop class after unlock.|
-|Mercenary Camp research|personal; Resources; Mercenary Knowledge Points by stage|StageI archer node names; later stage registry only. Full costs/edges not imported.|Later: inspect eligibility; retain archer focus; no knowledge exchange now.|
+|Advanced Castle / Castle Facilities|personal; Technique Points|Selected foundation dependencies; first Camp gates and costs reviewed January 1. Remaining rank quotes not imported.|Camp 1 only after prerequisite buildings and higher city funding; one useful facility branch, no blanket leveling.|
+|Mercenary Camp research|personal; Resources; Mercenary Knowledge Points by stage|Six Stage I Archer effects and first-rank resource plans; later stage registry only. Full costs/edges not imported.|Finish paid Archer counter job; check ordinary-troop scope before more research without a hire. One funded Archer effect, no Stage II rush.|
 |War Horse Insights|personal; Insight Points|First breeding dependency cluster only; repeated later names intentionally excluded.|Later: only when mounts/breeding and point income are actually unlocked.|
 |Alliance Science|alliance; Donated resources / Alliance Coins|First Politics cluster; branch names and reference source.|Now: follow alliance-selected donations within the city budget. Officers choose the tree.|
 |Hero talents, skill pools and rank advancement|personal; Talent points / skill points / medals / XP are separate|Maintained in hero-catalog.json, HEROES.md and ACCOUNT.md.|Now: Mulan38 combat and four level25 gatherers; use named routes.|
@@ -143,9 +143,9 @@ Registry entry only. Use the maintained specialist reference or obtain the accou
 
 ## Advanced Castle / Castle Facilities
 
-Later: compare economy/recovery with the active troop class after unlock.
+Camp 1 only after prerequisite buildings and higher city funding; one useful facility branch, no blanket leveling.
 
-Reference: [Advanced Castle / Castle Facilities](https://aoemdb.com/en/research/advanced-castle/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
+Reference: [Advanced Castle / Castle Facilities](https://aoemdb.com/en/research/advanced-castle/). Checked 2027-01-01; community compiled game data. Account availability and current quote decide.
 
 |ID / stage|Node|Maximum rank|Required technologies|
 |---|---|---:|---|
@@ -167,15 +167,18 @@ Reference: [Advanced Castle / Castle Facilities](https://aoemdb.com/en/research/
 
 ## Mercenary Camp research
 
-Later: inspect eligibility; retain archer focus; no knowledge exchange now.
+Finish paid Archer counter job; check ordinary-troop scope before more research without a hire. One funded Archer effect, no Stage II rush.
 
-Reference: [Mercenary Camp research](https://aoemdb.com/en/research/mercenary/). Checked 2026-12-08; community compiled game data. Account availability and current quote decide.
+Reference: [Mercenary Camp research](https://aoemdb.com/en/research/mercenary/). Checked 2027-01-01; community compiled game data. Account availability and current quote decide.
 
 |ID / stage|Node|Maximum rank|Required technologies|
 |---|---|---:|---|
 |merc.attack; 1|Archers' Attack Bonus|5|Not reviewed; do not treat as a root|
 |merc.defense; 1|Archers' Defense Bonus|5|Not reviewed; do not treat as a root|
 |merc.health; 1|Archers' Health Bonus|5|Not reviewed; do not treat as a root|
+|merc.damage; 1|Archers' Damage Bonus|5|Not reviewed; do not treat as a root|
+|merc.counter_dealt; 1|Archers' Bonus to Counter Damage Dealt|5|Not reviewed; do not treat as a root|
+|merc.counter_taken; 1|Archers' Counter Damage Taken Reduction|5|Not reviewed; do not treat as a root|
 
 ## War Horse Insights
 
@@ -235,4 +238,6 @@ Registry entry only. Use the maintained specialist reference or obtain the accou
 - Current rank-specific in-game research quotes and local building/season gates
 - Unshown Health1 and Deployable Troops1 ranks
 - Alliance science progress and officer priorities
-- Mercenary, castle, warhorse and Imperial Strategy account availability
+- Current Camp prerequisite building levels and hiring contract stock
+- Whether completed mercenary research appears in ordinary Archer Bonuses; published sources conflict
+- Warhorse and Imperial Strategy account availability

@@ -60,7 +60,7 @@ These are displayed snapshot values, which can include current buffs, talents or
 ### Consequences for the existing guide
 
 - The bear's Bite 4, Claw 4, Growl 4 and Swipe 2 are now confirmed learned.
-- Dash is not listed in the supplied spellbook pages. Do not apply the guide's optional Dash opener to this bear on the assumption that it is trained. No claim about family-wide eligibility is made from these images.
+- The older spellbook pages did not list Dash. A later direct player report confirms it learned on both the bear and Sabor; ranks were not supplied. Use the updated rank-free Dash opener.
 - Preserve the existing pet attack, recall and care macros; these screenshots do not establish a need to change them.
 - Before recommending autocast settings, verify how Bite, Claw, Swipe and Growl compete for focus in Forever and distinguish single-target, pack and dungeon use.
 
@@ -116,7 +116,7 @@ Source: [IMG_8381.heic](</Users/alejandro.castaneda/Library/Mobile Documents/com
 | Attack icons | Bite 4, Claw 4 and Cower 1; two unknown tiles |
 | Trainer row | Growl 4 with pet-40 prompt; Great Stamina 5 and Natural Armor 5 with pet-36 prompts; five resistance icons marked 1 |
 
-Bite 4 is identified by the familiar attack icon and rank; the “Sparkleshell Snapper” text below it is an addon teacher lead. The cat has no direct spellbook screenshots here, so trainer-row ranks are addon observations pending spellbook confirmation. Dash, autocast and active stance remain unconfirmed. Prowl was confirmed learned by the player after these screenshots; its rank was not supplied. The addon’s arrows and unknown tiles do not identify missing skills. Health, damage, Attack Power, critical strike and haste are not shown for the cat.
+Bite 4 is identified by the familiar attack icon and rank; the “Sparkleshell Snapper” text below it is an addon teacher lead. The cat has no direct spellbook screenshots here, so trainer-row ranks are addon observations pending spellbook confirmation. Dash is now player-confirmed learned; its rank, autocast and active stance remain unconfirmed. Prowl was confirmed learned by the player after these screenshots; its rank was not supplied. The addon’s arrows and unknown tiles do not identify missing skills. Health, damage, Attack Power, critical strike and haste are not shown for the cat.
 
 Use this cat record for current training advice. The next level goal is 34. Check eligible higher basic attacks in Beast Training; do not treat rank 4 as necessarily the highest available or send the player on trips for ranks already learned.
 
@@ -132,3 +132,10 @@ Prowl is an active pet-stealth skill, not a passive. It slows the cat while stea
 The [manual Prowl preparation macro](beast-mastery.html#macro-prowl) disables autocast, sets Passive/Follow and requests Prowl. It has no attack command and does not stealth Orken. Send Sabor with the existing opener when ready. The macro requests these settings when used; the player has not yet confirmed a live test or the current autocast setting.
 
 References: [Forever Prowl](https://www.wowhead.com/forever/spell=24450/prowl), [Hunter macro examples](https://classicwowforever.com/macros/hunter/), [cast toggle syntax](https://warcraft.wiki.gg/wiki/MACRO_cast).
+
+
+### Later player confirmation — both pets know Dash
+
+The player confirms that **Sabor and the bear have already learned Dash**. No Dash ranks, new pet levels or autocast settings were supplied. This supersedes the earlier screenshot-only uncertainty about whether either pet knows it.
+
+The [main pet-first opener](beast-mastery.html#combined-opener), [Group pet attack](beast-mastery.html#dungeon-pet) and [standalone send button](beast-mastery.html#macro-send) now request rank-free Dash when sending the active pet to a selected living enemy. Recopy the send buttons you actually use. A Dash request does not verify arrival, reset the cooldown or guarantee enough focus. Prowl remains Sabor’s separate manual preparation button.

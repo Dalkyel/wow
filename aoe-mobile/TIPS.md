@@ -1,6 +1,6 @@
 # Tips and tricks
 
-Simple habits that support Town Center 26, useful hero growth and affordable combat. Use the Priorities page to decide which purchase comes first.
+Simple habits that support Town Center 27, useful hero growth and affordable combat. Use the Priorities page to decide which purchase comes first.
 
 ## Check in when there is a useful decision
 
@@ -110,7 +110,7 @@ More soldiers can carry more; they do not automatically gather faster. A nearly 
 ## Follow the whole building requirement chain
 
 1. Open each required building’s own upgrade panel until the earlier requirements are clear.
-2. For Town Center 26, build Watch Tower 17–25 and Tavern 25 → Walls 25. The Watch Tower branch requires no extra resource-building upgrade; skip Tavern 25 if already paid or complete.
+2. For Town Center 27, finish each missing Warehouse tier before its matching Market tier through 26, plus Tavern 26 → Walls 26. Skip tiers already complete or paid.
 3. Add all unpaid steps, Town Center’s own bill and healing needs. Count shared requirements and choice chests once.
 4. Use speedups on the requirement actually delaying useful progress. Upgrade one qualifying resource building when the game requires one, rather than every copy.
 
@@ -154,3 +154,11 @@ Annihilator shows Passive 100%, but the description separately gives a chance of
 ### Review fusion inputs before pressing Fuse
 
 Keep useful defense, healing and attribute gems for their planned recipients. Compare the benefit of an upgrade with the useful sockets its consumed gems would leave empty. Start with one manual preview, and use Batch Fuse only after selecting surplus types. Targeted Fusion begins with the desired output, so read the following material selection before confirming.
+
+## Apply a mercenary without rebuilding the team
+
+Hire for the troop class the permanent team already uses, then apply the unit through that march's troop card during normal editing. Start with Korean Archer for Mulan/Josephine/Attila. Keep gathering skills, assigned equipment and Auto Replenish; no new soldier-production project follows just from hiring. Read the cooldown before removing a unit.
+
+## Keep Castle currencies and effects separate
+
+Technique Points unlock facilities; contracts hire units; ordinary resources fund mercenary research. A facility point balance does not fund prerequisite buildings. Wood/Milling Workshop bonuses improve city production, while Chamber of Harvest is the later world-gathering route. Buy the effect that solves your current problem and leave the rest saved.
